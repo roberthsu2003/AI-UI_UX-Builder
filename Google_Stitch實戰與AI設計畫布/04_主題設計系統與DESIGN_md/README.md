@@ -44,7 +44,14 @@ Stitch 的每個專案都有一套「主題」，決定全部畫面的基本樣�
 
 用 `##` 標題寫下「為什麼這樣設計」，章節順序是固定的：Overview → Colors → Typography → Layout → Elevation & Depth → Shapes → Motion & Micro-interaction → Voice & Content Strategy → Components → Do's and Don'ts。不需要每一節都寫，但寫了就要照這個順序。
 
-完整範例：[examples/DESIGN.md](./examples/DESIGN.md)（山城小旅行的設計規範，可以直接下載使用）。
+本章附兩份完整範例，可以直接下載使用：
+
+| 範例 | 風格 | 適合拿來比較 |
+| :--- | :--- | :--- |
+| [examples/DESIGN.md](./examples/DESIGN.md) | 山城小旅行：淺色、溫暖、襯線標題、膠囊按鈕 | 本單元主線專案使用 |
+| [examples/DESIGN-夜貓電競館.md](./examples/DESIGN-夜貓電競館.md) | 夜貓電競館：深色、科技感、等寬標籤、小圓角 | 第 01 章步驟 4 的題目 |
+
+**換你比較：** 兩份檔案並排，Token 的「名稱」大多一樣（primary、surface、button-primary），不一樣的是「值」。這就是設計系統好用的地方：版面結構不變，換一份 DESIGN.md 就換一種風格。
 
 > 想更深入學習怎麼從零寫出一份好的 DESIGN.md，可以參考課程單元〈[建立自己的 DESIGN.md 與創意發想](../../建立自己的DESIGN_md/README.md)〉。
 
@@ -129,9 +136,32 @@ npx @google/design.md diff DESIGN.md DESIGN-v2.md
 
 # 轉成 Tailwind CSS v4 的 @theme 設定，給網頁程式使用
 npx @google/design.md export --format css-tailwind DESIGN.md > theme.css
+
+# 其他格式：Tailwind 的 JSON 設定、W3C 設計 Token 標準格式（DTCG）
+npx @google/design.md export --format json-tailwind DESIGN.md > tailwind.theme.json
+npx @google/design.md export --format dtcg DESIGN.md > tokens.json
+
+# 查看完整規格與所有檢查規則
+npx @google/design.md spec --rules
 ```
 
-**換你試試：** 故意把 `button-primary` 的 `textColor` 改成淺灰色 `#DDDDDD`，再執行 `lint`，看它是否警告「對比不足」（WCAG AA 要求 4.5:1）。
+> Windows 的 PowerShell 如果出現錯誤，把套件名稱加上引號：`npx "@google/design.md" lint DESIGN.md`。
+
+`lint` 會檢查的常見問題：
+
+| 問題 | 等級 | 意思 |
+| :--- | :--- | :--- |
+| `broken-ref` | 錯誤 | 引用了不存在的 Token，例如 `{colors.primay}` 打錯字 |
+| `contrast-ratio` | 警告 | 元件的文字與背景對比低於 4.5:1 |
+| `missing-primary` | 警告 | 沒有定義 `primary` 顏色 |
+| `orphaned-tokens` | 警告 | 定義了卻沒有任何元件使用的 Token |
+| `section-order` | 警告 | Markdown 章節順序不對 |
+
+**換你試試：**
+
+1. 故意把 `button-primary` 的 `textColor` 改成淺灰色 `#DDDDDD`，再執行 `lint`，看它是否警告 `contrast-ratio`。
+2. 把某個 `"{colors.primary}"` 故意打錯成 `"{colors.primay}"`，看它是否報 `broken-ref` 錯誤。
+3. 把兩份範例檔案放在同一個資料夾，執行 `npx @google/design.md diff DESIGN.md DESIGN-夜貓電競館.md`，看看差異報告長什麼樣子。
 
 ---
 

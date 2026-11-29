@@ -41,6 +41,8 @@
 
 打開官方的 [Stitch MCP 設定說明](https://stitch.withgoogle.com/docs/mcp/setup)，選擇你使用的工具（Claude Code、Gemini CLI、Cursor、Antigravity 等），照著複製設定。設定時會需要填入剛剛的 API Key。
 
+官方 MCP Server 的網址是 `https://stitch.googleapis.com/mcp`，如果你的工具要求手動填寫，就用這個網址。
+
 > [!TIP]
 > 建議把 API Key 存成環境變數 `STITCH_API_KEY`，設定檔裡只引用變數名稱，這樣分享專案設定時才不會不小心把金鑰一起分享出去。
 
@@ -62,7 +64,21 @@ Google 提供一組搭配 Stitch MCP 使用的技能包 [stitch-skills](https://
 npx plugins add google-labs-code/stitch-skills --scope project --target claude-code
 ```
 
-其他工具的安裝方式請見該頁面的說明。
+Cursor 把最後改成 `--scope workspace --target cursor`；只想挑幾個技能安裝，可以用 `npx skills add google-labs-code/stitch-skills`。其他工具請見該頁面的說明。
+
+技能包分成三組，下面是本單元最常用到的：
+
+| 分組 | 技能 | 做什麼 |
+| :--- | :--- | :--- |
+| 設計 | `generate-design` | 依需求產生 Stitch 畫面 |
+| 設計 | `code-to-design` | 把現有網站程式碼轉成 Stitch 畫面（範例 D） |
+| 設計 | `extract-design-md` | 從 Stitch 專案整理出 DESIGN.md |
+| 設計 | `manage-design-system` | 建立、更新、套用設計系統 |
+| 建置 | `react-components` | 把 Stitch 畫面轉成 React 元件 |
+| 工具 | `enhance-prompt` | 把模糊的想法改寫成好的 Stitch Prompt |
+| 工具 | `taste-design` | 檢查設計品味，避免 AI 公版感 |
+
+> 技能名稱以安裝後的實際清單為準，Google 會持續增加。
 
 ---
 
@@ -143,6 +159,85 @@ npx plugins add google-labs-code/stitch-skills --scope project --target claude-c
 
 ---
 
+## 範例 E：先讓 AI 幫你改寫 Prompt（需要已安裝 stitch-skills）
+
+第 02 章學了好 Prompt 的五個部分，`enhance-prompt` 技能可以幫你檢查並補齊：
+
+<details>
+<summary>📋 Prompt</summary>
+
+```text
+請用 enhance-prompt 改寫這段需求，讓它適合給 Stitch 產生畫面：
+「幫我做一個二手書交換的網站首頁，給大學生用。」
+改寫後先給我看，並說明你補了哪些部分，我確認後再用 Stitch 產生桌機版與手機版。
+```
+
+</details>
+
+**換你比較：** AI 改寫後的 Prompt，和第 02 章的五個部分對照，它補了哪幾個？有沒有補錯的（例如猜錯了使用者）？
+
+---
+
+## 範例 F：用 SDK 寫一個批次產生的小程式（選做，需要會一點 JavaScript）
+
+MCP 是讓 AI 幫你呼叫 Stitch；**Stitch SDK**（`@google/stitch-sdk`）則是讓你自己寫程式呼叫。適合固定、重複的工作，例如「每次都要產生同一組頁面的手機版」。
+
+1. 準備一個新資料夾，安裝 SDK（需要 Node.js）：
+
+```bash
+npm init -y
+npm install @google/stitch-sdk
+```
+
+2. 取得「山城小旅行」的**專案 ID**：在 Stitch 網頁打開專案，網址列中那一長串數字通常就是；不確定的話，請已連上 MCP 的 AI 工具「列出我的 Stitch 專案與 ID」。
+3. 建立 `batch.mjs`：
+
+```js
+import { stitch } from "@google/stitch-sdk";
+
+// 會自動讀取環境變數 STITCH_API_KEY
+const project = stitch.project(process.env.STITCH_PROJECT_ID);
+
+const pages = [
+  "山城小旅行的「常見問題」頁手機版：分類標籤＋可展開的問答，沿用專案的設計系統。",
+  "山城小旅行的「聯絡我們」頁手機版：客服電話、LINE、表單（姓名、手機、問題），沿用專案的設計系統。",
+];
+
+for (const prompt of pages) {
+  const screen = await project.generate(prompt, "MOBILE");
+  console.log("完成：", screen.id);
+  console.log("預覽圖：", await screen.getImage());
+}
+```
+
+4. 在終端機設定環境變數後執行（macOS／Linux）：
+
+```bash
+export STITCH_API_KEY="你的金鑰"
+export STITCH_PROJECT_ID="你的專案 ID"
+node batch.mjs
+```
+
+> Windows PowerShell 請改用 `$env:STITCH_API_KEY="你的金鑰"`。
+
+5. 回到 Stitch 網頁，確認兩個新畫面出現在專案裡。
+
+**換你延伸：** SDK 也能修改畫面與產生變體，例如 `await screen.edit("背景改成米白色")`，或
+`await screen.variants("試試不同配色", { variantCount: 3, creativeRange: "EXPLORE", aspects: ["COLOR_SCHEME"] })`。
+試著在迴圈裡加上一行，讓每個新頁面都自動產生 3 個配色變體。
+
+> SDK 的完整用法請見官方 [stitch-sdk](https://github.com/google-labs-code/stitch-sdk) 說明。`getImage()` 與 `getHtml()` 回傳的是**下載網址**，不是檔案本身。
+
+---
+
+## 延伸閱讀：Stitch Loop（產品上線後的 AI）
+
+2026 年 11 月 Google 推出 **Stitch Loop**，它和本單元學的 Stitch 不同：Stitch 幫你**設計新畫面**，Stitch Loop 則是在網站**上線之後**，連接 GitHub 與使用數據，持續提出改善建議（例如無障礙、載入速度、資安），寫好程式後開 Pull Request 等你審核，沒有你同意不會合併。
+
+目前需要排隊申請（waitlist）。本單元不需要用到，但可以記住這個觀念：**AI 的角色從「幫你畫」延伸到「幫你維護」，而最後的審核者一直是你。**
+
+---
+
 ## 常見錯誤
 
 - **API Key 外流**：寫進設定檔後推上 GitHub，等於把帳號交給別人。用環境變數，並確認 `.gitignore` 有排除設定檔。
@@ -157,4 +252,4 @@ npx plugins add google-labs-code/stitch-skills --scope project --target claude-c
 
 ---
 
-🎉 **恭喜完成 Google Stitch 單元！** 你已經能從一句話開始，產生多頁設計、串成原型、找人測試，並發布成網站。接著可以把定稿交給 pen.dev 做成元件庫，或挑一個新題目，從第 02 章重新走一次完整流程。
+🎉 **恭喜完成 Google Stitch 單元！** 你已經能從一句話開始，產生多頁設計、串成原型、找人測試，並發布成網站。接著可以把定稿交給 pen.dev 做成元件庫，或挑一個自己的題目完成〈[期末專題：做出自己的 RWD 網站](../期末專題_做出自己的RWD網站.md)〉，獨立走一次完整流程。
