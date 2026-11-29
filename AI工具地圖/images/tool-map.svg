@@ -1,0 +1,88 @@
+<svg width="100%" height="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 858 492" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+  <rect x="0" y="0" width="858" height="492" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="24" y="40" font-size="18" fill="#111827" font-weight="700">AI 工具地圖：四個階段，各用哪些 AI</text>
+  <rect x="24" y="64" width="186" height="336" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <path d="M24 76a12 12 0 0 1 12 -12h162a12 12 0 0 1 12 12v66h-186z" fill="#DBEAFE"/>
+  <text x="40" y="88" font-size="11" fill="#2563EB" font-weight="700" font-family="'SF Mono','Menlo','Consolas',monospace">STAGE 01</text>
+  <text x="40" y="112" font-size="17" fill="#111827" font-weight="700">診斷</text>
+  <text x="40" y="132" font-size="12" fill="#6B7280">現在哪裡有問題？</text>
+  <circle cx="46" cy="163" r="5" fill="#2563EB"/>
+  <text x="58" y="168" font-size="13" fill="#111827" font-weight="600">Claude / Gemini</text>
+  <text x="58" y="186" font-size="11.5" fill="#6B7280">多模態截圖分析</text>
+  <circle cx="46" cy="209" r="5" fill="#2563EB"/>
+  <text x="58" y="214" font-size="13" fill="#111827" font-weight="600">Claude in Chrome</text>
+  <text x="58" y="232" font-size="11.5" fill="#6B7280">MCP 讀取網頁結構</text>
+  <circle cx="46" cy="255" r="5" fill="#2563EB"/>
+  <text x="58" y="260" font-size="13" fill="#111827" font-weight="600">Microsoft Clarity</text>
+  <text x="58" y="278" font-size="11.5" fill="#6B7280">熱點圖與錄影</text>
+  <circle cx="46" cy="301" r="4.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="58" y="306" font-size="13" fill="#6B7280">Lighthouse / axe</text>
+  <text x="58" y="324" font-size="11.5" fill="#6B7280">效能與無障礙檢測</text>
+  <path d="M212 104H229" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="232" y="64" width="186" height="336" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5"/>
+  <path d="M232 76a12 12 0 0 1 12 -12h162a12 12 0 0 1 12 12v66h-186z" fill="#EDE9FE"/>
+  <text x="248" y="88" font-size="11" fill="#7C3AED" font-weight="700" font-family="'SF Mono','Menlo','Consolas',monospace">STAGE 02</text>
+  <text x="248" y="112" font-size="17" fill="#111827" font-weight="700">定義</text>
+  <text x="248" y="132" font-size="12" fill="#6B7280">為誰改版、解決什麼？</text>
+  <circle cx="254" cy="163" r="5" fill="#7C3AED"/>
+  <text x="266" y="168" font-size="13" fill="#111827" font-weight="600">Claude</text>
+  <text x="266" y="186" font-size="11.5" fill="#6B7280">Persona・使用者旅程</text>
+  <circle cx="254" cy="209" r="5" fill="#7C3AED"/>
+  <text x="266" y="214" font-size="13" fill="#111827" font-weight="600">Relume</text>
+  <text x="266" y="232" font-size="11.5" fill="#6B7280">網站地圖・線框圖</text>
+  <circle cx="254" cy="255" r="4.5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="266" y="260" font-size="13" fill="#6B7280">FigJam / Miro AI</text>
+  <text x="266" y="278" font-size="11.5" fill="#6B7280">便利貼整理</text>
+  <circle cx="254" cy="301" r="4.5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="266" y="306" font-size="13" fill="#6B7280">NotebookLM</text>
+  <text x="266" y="324" font-size="11.5" fill="#6B7280">訪談資料彙整</text>
+  <path d="M420 104H437" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="440" y="64" width="186" height="336" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M440 76a12 12 0 0 1 12 -12h162a12 12 0 0 1 12 12v66h-186z" fill="#FEF3C7"/>
+  <text x="456" y="88" font-size="11" fill="#D97706" font-weight="700" font-family="'SF Mono','Menlo','Consolas',monospace">STAGE 03</text>
+  <text x="456" y="112" font-size="17" fill="#111827" font-weight="700">設計</text>
+  <text x="456" y="132" font-size="12" fill="#6B7280">新網站長什麼樣子？</text>
+  <circle cx="462" cy="163" r="5" fill="#D97706"/>
+  <text x="474" y="168" font-size="13" fill="#111827" font-weight="600">Google Stitch</text>
+  <circle cx="462" cy="195" r="5" fill="#D97706"/>
+  <text x="474" y="200" font-size="13" fill="#111827" font-weight="600">Claude Design</text>
+  <circle cx="462" cy="227" r="5" fill="#D97706"/>
+  <text x="474" y="232" font-size="13" fill="#111827" font-weight="600">網頁設計 Skill 技能</text>
+  <circle cx="462" cy="259" r="5" fill="#D97706"/>
+  <text x="474" y="264" font-size="13" fill="#111827" font-weight="600">Figma × MCP</text>
+  <circle cx="462" cy="291" r="4.5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+  <text x="474" y="296" font-size="13" fill="#6B7280">Figma Make</text>
+  <circle cx="462" cy="323" r="4.5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+  <text x="474" y="328" font-size="13" fill="#6B7280">v0 / Lovable / Bolt</text>
+  <circle cx="462" cy="355" r="4.5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+  <text x="474" y="360" font-size="13" fill="#6B7280">圖片生成 AI</text>
+  <path d="M628 104H645" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="648" y="64" width="186" height="336" rx="12" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.5"/>
+  <path d="M648 76a12 12 0 0 1 12 -12h162a12 12 0 0 1 12 12v66h-186z" fill="#DCFCE7"/>
+  <text x="664" y="88" font-size="11" fill="#16A34A" font-weight="700" font-family="'SF Mono','Menlo','Consolas',monospace">STAGE 04</text>
+  <text x="664" y="112" font-size="17" fill="#111827" font-weight="700">驗證與上線</text>
+  <text x="664" y="132" font-size="12" fill="#6B7280">真的比較好用嗎？</text>
+  <circle cx="670" cy="163" r="5" fill="#16A34A"/>
+  <text x="682" y="168" font-size="13" fill="#111827" font-weight="600">Claude</text>
+  <text x="682" y="186" font-size="11.5" fill="#6B7280">扮演使用者預演測試</text>
+  <circle cx="670" cy="209" r="5" fill="#16A34A"/>
+  <text x="682" y="214" font-size="13" fill="#111827" font-weight="600">Maze</text>
+  <text x="682" y="232" font-size="11.5" fill="#6B7280">遠端易用性測試</text>
+  <circle cx="670" cy="255" r="5" fill="#16A34A"/>
+  <text x="682" y="260" font-size="13" fill="#111827" font-weight="600">Claude Code</text>
+  <text x="682" y="278" font-size="11.5" fill="#6B7280">建立專案與部署</text>
+  <circle cx="670" cy="301" r="5" fill="#16A34A"/>
+  <text x="682" y="306" font-size="13" fill="#111827" font-weight="600">Microsoft Clarity</text>
+  <text x="682" y="324" font-size="11.5" fill="#6B7280">上線後再評估</text>
+  <circle cx="670" cy="347" r="4.5" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="682" y="352" font-size="13" fill="#6B7280">Dovetail</text>
+  <text x="682" y="370" font-size="11.5" fill="#6B7280">整理測試紀錄</text>
+  <path d="M741.0 402V430H117.0V406" fill="none" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m)"/>
+  <rect x="239.0" y="418" width="380" height="24" fill="#FFFFFF"/>
+  <text x="429.0" y="435" font-size="13" fill="#16A34A" font-weight="700" text-anchor="middle">上線後用真實數據再評估，進入下一輪改版</text>
+  <circle cx="34" cy="465" r="5" fill="#111827"/>
+  <text x="46" y="470" font-size="12" fill="#6B7280">主線工具（課程會實作）</text>
+  <circle cx="214" cy="465" r="4.5" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  <text x="226" y="470" font-size="12" fill="#6B7280">延伸工具（值得認識）</text>
+</svg>

@@ -6,21 +6,7 @@
 
 你只需要掌握 **`DESIGN.md` 設計規格** 與 **產品判斷力**，就能用自然語言直接控制 **Figma**、**pen.dev（Pencil）**、**Google Stitch** 與 **Claude Design** 四大設計畫布，實現真正的 **AI 驅動設計（AI-Controlled Design）**：
 
-```text
-DESIGN.md（設計規格合約） + 產品需求 / 靈感參考
-   │
-   ▼  你下達指令（自然語言 / MCP / 語音 / 滑桿）
-┌──────────────────────────────────────────────────────────┐
-│  AI 控制設計畫布（不再從零手繪，全部由 AI 建立與修改）         │
-│  • Figma × MCP      ：AI 寫入 Variables、元件與 RWD 頁面   │
-│  • pen.dev × MCP    ：AI 直接操作 .pen 向量畫布、多代理比稿 │
-│  • Google Stitch    ：AI 原生即時串流畫布 + Stitch MCP     │
-│  • Claude Design    ：對話、局部圈選評論與動態滑桿微調       │
-└──────────────────────────────────────────────────────────┘
-   │
-   ▼  AI 讀取定稿畫布結構（Design-to-Code）
-網頁原型 / React 前端專案（可點擊、可測試、可上線）
-```
+![DESIGN.md 與產品需求經由你的指令，交給 AI 控制 Figma、pen.dev、Google Stitch、Claude Design 四種設計畫布，再由 AI 讀取定稿轉成網頁原型或 React 專案](./images/ai-canvas-overview.svg)
 
 > [!IMPORTANT]
 > **本單元的核心精神：100% 用 AI 控制設計，你負責「下規格、比稿、調方向、驗收」。**

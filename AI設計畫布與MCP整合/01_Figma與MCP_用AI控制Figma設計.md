@@ -67,12 +67,7 @@ Figma MCP 只有**遠端 MCP Server（`https://mcp.figma.com/mcp`）**支援完�
 
 連線成功後，千萬別直接問 AI：「幫我看我剛剛開的 Figma 檔」——雲端遠端 MCP **不會監看你螢幕上打開哪個視窗，也無法自行搜尋你帳號的所有檔案**。你必須提供帶有 **`fileKey`** 與 **`node-id`** 的網址：
 
-```text
-https://www.figma.com/design/AbCdEf12345/My-Design-System?node-id=12-34
-                             └────┬────┘                          └──┬──┘
-                               fileKey                            node-id
-                           （目標檔案代碼）                  （目標畫框/元件節點）
-```
+![Figma 網址中，design/ 後面那段是 fileKey（目標檔案代碼），node-id= 後面那段是 node-id（目標畫框或元件節點）](./images/figma-url-anatomy.svg)
 
 * **要 AI 寫入整份檔案（或新增頁面）**：點擊 Figma 右上角 **`Share → Copy link`** 複製檔案網址給 AI（或直接請 AI 用 `create_new_file` 開新檔後自動回傳網址）。
 * **要 AI 讀取或局部修改特定畫框**：在 Figma 畫布點選目標 Frame → 按右鍵選擇 **`Copy link to selection`**（快捷鍵 Mac `Cmd + L` ／ Windows `Ctrl + L`），把該節點連結貼給 AI。

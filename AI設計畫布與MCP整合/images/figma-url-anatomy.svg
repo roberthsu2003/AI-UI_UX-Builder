@@ -1,0 +1,20 @@
+<svg width="100%" height="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 226" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+  <rect x="0" y="0" width="810" height="226" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="30" y="40" font-size="18" fill="#111827" font-weight="700">Figma 網址裡的兩個關鍵資訊</text>
+  <rect x="30" y="64" width="750" height="54" rx="10" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="46" y="97" font-size="16" fill="#6B7280" font-family="'SF Mono','Menlo','Consolas',monospace">https://www.figma.com/design/</text>
+  <rect x="321.4" y="76" width="111.6" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <path d="M377.2 108V140" stroke="#2563EB" stroke-width="2"/>
+  <rect x="287.2" y="142" width="180" height="58" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="377.2" y="166" font-size="15" fill="#2563EB" font-weight="700" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">fileKey</text>
+  <text x="377.2" y="189" font-size="13" fill="#6B7280" text-anchor="middle">目標檔案代碼</text>
+  <text x="324.4" y="97" font-size="16" fill="#111827" font-weight="700" font-family="'SF Mono','Menlo','Consolas',monospace">AbCdEf12345</text>
+  <text x="430.0" y="97" font-size="16" fill="#6B7280" font-family="'SF Mono','Menlo','Consolas',monospace">/My-Design-System?node-id=</text>
+  <rect x="676.6" y="76" width="54.0" height="30" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5"/>
+  <path d="M703.6 108V140" stroke="#7C3AED" stroke-width="2"/>
+  <rect x="613.6" y="142" width="180" height="58" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="703.6" y="166" font-size="15" fill="#7C3AED" font-weight="700" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">node-id</text>
+  <text x="703.6" y="189" font-size="13" fill="#6B7280" text-anchor="middle">目標畫框／元件節點</text>
+  <text x="679.6" y="97" font-size="16" fill="#111827" font-weight="700" font-family="'SF Mono','Menlo','Consolas',monospace">12-34</text>
+</svg>

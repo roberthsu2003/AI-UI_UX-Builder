@@ -1,0 +1,36 @@
+<svg width="100%" height="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 372" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+  <rect x="0" y="0" width="820" height="372" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="30" y="40" font-size="18" fill="#111827" font-weight="700">App.jsx 由上而下組合五個區塊元件</text>
+  <rect x="330" y="64" width="160" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="410" y="95" font-size="16" fill="#2563EB" font-weight="700" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">App.jsx</text>
+  <path d="M410 114V138" stroke="#6B7280" stroke-width="2"/>
+  <path d="M100.0 138H720.0" stroke="#6B7280" stroke-width="2"/>
+  <path d="M100.0 138V158" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="30" y="160" width="140" height="62" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="100.0" y="186" font-size="13" fill="#111827" font-weight="700" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">&lt;Header /&gt;</text>
+  <text x="100.0" y="208" font-size="13" fill="#6B7280" text-anchor="middle">導覽列</text>
+  <path d="M255.0 138V158" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="185" y="160" width="140" height="62" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="255.0" y="186" font-size="13" fill="#111827" font-weight="700" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">&lt;Hero /&gt;</text>
+  <text x="255.0" y="208" font-size="13" fill="#6B7280" text-anchor="middle">主視覺</text>
+  <path d="M410.0 138V158" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="340" y="160" width="140" height="62" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="410.0" y="186" font-size="13" fill="#111827" font-weight="700" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">&lt;ProductList /&gt;</text>
+  <text x="410.0" y="208" font-size="13" fill="#6B7280" text-anchor="middle">產品卡片區</text>
+  <path d="M565.0 138V158" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="495" y="160" width="140" height="62" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="565.0" y="186" font-size="13" fill="#111827" font-weight="700" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">&lt;Story /&gt;</text>
+  <text x="565.0" y="208" font-size="13" fill="#6B7280" text-anchor="middle">品牌故事</text>
+  <path d="M720.0 138V158" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="650" y="160" width="140" height="62" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="720.0" y="186" font-size="13" fill="#111827" font-weight="700" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">&lt;Footer /&gt;</text>
+  <text x="720.0" y="208" font-size="13" fill="#6B7280" text-anchor="middle">頁尾</text>
+  <path d="M410.0 222V244" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="350" y="246" width="120" height="40" rx="8" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="410.0" y="271" font-size="12" fill="#111827" font-weight="600" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">&lt;ProductCard /&gt;</text>
+  <rect x="30" y="306" width="760" height="44" rx="22" fill="#FEF3C7" stroke="#FEF3C7" stroke-width="1.5"/>
+  <text x="50" y="334" font-size="13" fill="#D97706" font-weight="700">共用元件</text>
+  <text x="120" y="334" font-size="14" fill="#111827" font-weight="700" font-family="'SF Mono','Menlo','Consolas',monospace">&lt;Button /&gt;</text>
+  <text x="210" y="334" font-size="13" fill="#6B7280">對應 Figma 的 Button 元件與 Variants，各區塊都可以重複使用</text>
+</svg>

@@ -21,18 +21,7 @@
 
 ## 🗺️ 整體流程
 
-```text
-DESIGN.md + Figma 定稿
-       │  ① 建立 React + Vite 專案，AI 依設計稿拆成元件
-       ▼
-本機執行 npm run dev（http://localhost:5173）
-       │  ② 本機預覽、修改、npm run build 驗證
-       ▼
-推上 GitHub
-       │  ③ GitHub Actions 自動建置與部署
-       ▼
-https://<你的帳號>.github.io/<專案名稱>/   ← 可以分享給任何人的網址 🎉
-```
+![從 DESIGN.md 與 Figma 定稿出發，建立 React 專案並在本機執行，推上 GitHub 後由 GitHub Actions 自動部署成公開網址](./images/deploy-overview.svg)
 
 ---
 
@@ -79,17 +68,7 @@ https://<你的帳號>.github.io/<專案名稱>/   ← 可以分享給任何人�
 
 ## 🔄 與本課程其他單元的連動關係
 
-```text
-[7. 建立自己的 DESIGN.md] 設計規範
-       ↓
-[8. Figma × MCP] 設計系統與人工定稿
-       ↓
-[9. 易用性測試] 確認好用之後再上線
-       ↓
-[10. 前端動態框架圖鑑]（選用）加上動態效果
-       ↓
-[11. 部署 Landing Page] React 實作 → 本機執行 → GitHub Pages 上線   ◀── 本單元（課程最終成果）
-```
+![本單元在課程中的位置：前一個單元的產出如何接到本單元，本單元的產出又交給哪個單元](./images/course-chain.svg)
 
 ---
 

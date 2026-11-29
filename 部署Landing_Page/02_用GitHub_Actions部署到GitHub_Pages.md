@@ -12,18 +12,7 @@
 | **GitHub Pages** | GitHub 提供的**免費**網站空間，網址是 `https://<帳號>.github.io/<Repo 名稱>/` |
 | **GitHub Actions** | GitHub 的「自動化機器人」：每次你推上新程式碼，它就自動幫你 `npm run build` 並把 `dist/` 放到 Pages |
 
-```text
-你在本機改程式 ──git push──▶ GitHub Repo
-                                  │ 觸發
-                                  ▼
-                     GitHub Actions 機器人
-                     ① 安裝套件 npm ci
-                     ② 打包 npm run build
-                     ③ 把 dist/ 部署到 Pages
-                                  │
-                                  ▼
-             https://<帳號>.github.io/my-landing/  ✅ 自動更新
-```
+![在本機修改程式後 git push 到 GitHub Repo，觸發 GitHub Actions 安裝套件、打包並部署到 GitHub Pages，網址自動更新](./images/actions-deploy-flow.svg)
 
 > [!NOTE]
 > **費用**：免費帳號的 **Public（公開）Repo** 可以免費使用 GitHub Pages 與 Actions，課程使用完全足夠。Private Repo 要使用 Pages 需要付費方案（學生可申請 [GitHub Education](https://education.github.com/) 取得免費升級）。

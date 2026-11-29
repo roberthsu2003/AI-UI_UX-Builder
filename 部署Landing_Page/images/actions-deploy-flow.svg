@@ -1,0 +1,29 @@
+<svg width="100%" height="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 284" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+  <rect x="0" y="0" width="810" height="284" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="30" y="40" font-size="18" fill="#111827" font-weight="700">push 就是發布：GitHub Actions 自動部署流程</text>
+  <rect x="30" y="80" width="130" height="90" rx="10" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="95" y="120" font-size="15" fill="#111827" font-weight="700" text-anchor="middle">你在本機</text>
+  <text x="95" y="145" font-size="13" fill="#6B7280" text-anchor="middle">修改程式</text>
+  <rect x="230" y="80" width="130" height="90" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="295" y="120" font-size="15" fill="#111827" font-weight="700" text-anchor="middle">GitHub Repo</text>
+  <text x="295" y="145" font-size="13" fill="#6B7280" text-anchor="middle">收到新程式碼</text>
+  <rect x="430" y="64" width="190" height="122" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="525" y="92" font-size="14" fill="#2563EB" font-weight="700" text-anchor="middle">GitHub Actions 機器人</text>
+  <text x="448" y="120" font-size="13" fill="#111827">① 安裝套件 npm ci</text>
+  <text x="448" y="144" font-size="13" fill="#111827">② 打包 npm run build</text>
+  <text x="448" y="168" font-size="13" fill="#111827">③ 把 dist/ 部署到 Pages</text>
+  <rect x="670" y="80" width="110" height="90" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="725" y="118" font-size="14" fill="#16A34A" font-weight="700" text-anchor="middle">GitHub Pages</text>
+  <text x="725" y="143" font-size="13" fill="#16A34A" text-anchor="middle">自動更新</text>
+  <path d="M164 125H226" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <text x="195" y="112" font-size="12" fill="#6B7280" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas',monospace">git push</text>
+  <path d="M364 125H426" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <text x="395" y="112" font-size="12" fill="#6B7280" text-anchor="middle">觸發</text>
+  <path d="M622 125H666" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <text x="644" y="112" font-size="12" fill="#6B7280" text-anchor="middle">部署</text>
+  <rect x="30" y="214" width="750" height="44" rx="22" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.5"/>
+  <text x="50" y="242" font-size="13" fill="#6B7280" font-weight="700">網址</text>
+  <text x="92" y="242" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">https://&lt;帳號&gt;.github.io/my-landing/</text>
+  <text x="760" y="242" font-size="13" fill="#6B7280" text-anchor="end">每次 push 都會自動重新部署</text>
+</svg>

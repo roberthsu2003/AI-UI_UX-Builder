@@ -31,21 +31,7 @@ npm install                          # 下載套件，會產生 node_modules 資
 
 ### Step 3：看懂專案結構
 
-```text
-my-landing/
-├── index.html          ← 網頁入口（通常只改 <title>）
-├── package.json        ← 專案的「身分證」：套件清單與指令
-├── vite.config.js      ← Vite 設定（第二章部署時會改）
-├── public/             ← 不需處理、原樣複製的檔案（如 favicon）
-├── src/                ← ⭐ 你和 AI 主要工作的地方
-│   ├── main.jsx        ← 啟動 React（通常不用改）
-│   ├── App.jsx         ← 整個頁面的組合處
-│   ├── App.css
-│   ├── index.css       ← 全站樣式（實作 1-3 放 CSS 變數）
-│   └── assets/         ← 圖片素材
-├── node_modules/       ← npm install 下載的套件（不要動、不要上傳）
-└── .gitignore          ← 告訴 Git 哪些檔案不要上傳（已包含 node_modules、dist）
-```
+![Vite + React 專案結構：index.html、package.json、vite.config.js、public、src（main.jsx、App.jsx、App.css、index.css、assets）、node_modules 與 .gitignore 各自的用途](./images/vite-project-structure.svg)
 
 ---
 
@@ -114,15 +100,7 @@ npm run dev
 
 **觀念**：一個 Landing Page 拆成幾個**區塊元件**，再在 `App.jsx` 由上而下組合起來——就像在 Figma 裡疊 Frame 一樣。
 
-```text
-App.jsx
-├── <Header />        導覽列
-├── <Hero />          主視覺
-├── <ProductList />   產品卡片區（裡面用到 <ProductCard />）
-├── <Story />         品牌故事
-└── <Footer />        頁尾
-共用元件：<Button />（對應 Figma 的 Button 元件與 Variants）
-```
+![App.jsx 由上而下組合 Header、Hero、ProductList、Story、Footer 五個區塊元件，ProductList 內含 ProductCard，Button 是各區塊共用的元件](./images/landing-components.svg)
 
 ### Step 1：讓 AI 讀 Figma 定稿並拆元件
 

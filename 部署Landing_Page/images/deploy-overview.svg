@@ -1,0 +1,23 @@
+<svg width="100%" height="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+  <rect x="0" y="0" width="680" height="470" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="30" y="40" font-size="18" fill="#111827" font-weight="700">從設計稿到公開網址的三個步驟</text>
+  <rect x="40" y="64" width="380" height="62" rx="10" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="60" y="91" font-size="15" fill="#111827" font-weight="700">DESIGN.md + Figma 定稿</text>
+  <text x="60" y="113" font-size="12" fill="#6B7280">設計規範與定稿畫面</text>
+  <path d="M230 128V168" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <text x="250" y="154.0" font-size="13" fill="#2563EB" font-weight="600">① 建立 React + Vite 專案，AI 依設計稿拆成元件</text>
+  <rect x="40" y="172" width="380" height="62" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="60" y="199" font-size="15" fill="#111827" font-weight="700">本機執行 npm run dev</text>
+  <text x="60" y="221" font-size="12" fill="#6B7280" font-family="'SF Mono','Menlo','Consolas',monospace">http://localhost:5173</text>
+  <path d="M230 236V276" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <text x="250" y="262.0" font-size="13" fill="#2563EB" font-weight="600">② 本機預覽、修改，用 npm run build 驗證</text>
+  <rect x="40" y="280" width="380" height="62" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="60" y="307" font-size="15" fill="#111827" font-weight="700">推上 GitHub</text>
+  <text x="60" y="329" font-size="12" fill="#6B7280" font-family="'SF Mono','Menlo','Consolas',monospace">git push</text>
+  <path d="M230 344V384" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
+  <text x="250" y="370.0" font-size="13" fill="#2563EB" font-weight="600">③ GitHub Actions 自動建置與部署</text>
+  <rect x="40" y="388" width="380" height="62" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="60" y="415" font-size="15" fill="#16A34A" font-weight="700">公開網址</text>
+  <text x="60" y="437" font-size="12" fill="#6B7280" font-family="'SF Mono','Menlo','Consolas',monospace">https://&lt;你的帳號&gt;.github.io/&lt;專案名稱&gt;/</text>
+</svg>

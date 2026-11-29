@@ -15,21 +15,7 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 
 ## 🗺️ 一張圖看懂
 
-```text
- STAGE 01 診斷            STAGE 02 定義             STAGE 03 設計                STAGE 04 驗證與上線
- 現在哪裡有問題？         為誰改版、解決什麼？      新網站長什麼樣子？           真的比較好用嗎？
-┌──────────────────┐   ┌──────────────────┐   ┌──────────────────────┐   ┌──────────────────────┐
-│⭐ Claude / Gemini│   │⭐ Claude          │   │⭐ Google Stitch       │   │⭐ Claude（AI 預演）   │
-│   多模態截圖分析 │   │   Persona・旅程   │   │⭐ Claude Design       │   │⭐ Maze 遠端測試       │
-│⭐ Claude in      │──▶│⭐ Relume          │──▶│⭐ Claude Skill        │──▶│⭐ Claude Code 部署    │
-│   Chrome（MCP）  │   │   網站地圖・線框  │   │⭐ Figma × MCP         │   │⭐ Microsoft Clarity   │
-│⭐ Microsoft      │   │➕ FigJam / Miro AI│   │➕ Figma Make          │   │   上線後再評估        │
-│   Clarity        │   │➕ NotebookLM      │   │➕ v0 / Lovable / Bolt │   │➕ Dovetail            │
-│➕ Lighthouse/axe │   │                  │   │➕ 圖片生成 AI         │   │                      │
-└──────────────────┘   └──────────────────┘   └──────────────────────┘   └──────────────────────┘
-         ▲                                                                          │
-         └──────────────────── 上線後用真實數據再評估，進入下一輪改版 ◀──────────────┘
-```
+![AI 工具地圖：診斷、定義、設計、驗證與上線四個階段各自的主線工具與延伸工具，上線後用真實數據再評估、進入下一輪改版](./images/tool-map.svg)
 
 ---
 

@@ -1,0 +1,44 @@
+<svg width="100%" height="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 484" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+  <rect x="0" y="0" width="820" height="484" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="30" y="42" font-size="18" fill="#111827" font-weight="700">Vite + React 專案結構</text>
+  <rect x="24" y="218" width="772" height="184" rx="8" fill="#DBEAFE" stroke="#DBEAFE" stroke-width="1.5"/>
+  <rect x="24" y="398" width="772" height="34" rx="8" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.5"/>
+  <path d="M40 78h7l2 3h9v10h-18z" fill="#D97706"/>
+  <text x="66" y="90" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">my-landing/</text>
+  <rect x="68" y="107" width="13" height="16" rx="2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+  <text x="92" y="120" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">index.html</text>
+  <text x="330" y="120" font-size="13" fill="#6B7280">網頁入口（通常只改 &lt;title&gt;）</text>
+  <rect x="68" y="137" width="13" height="16" rx="2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+  <text x="92" y="150" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">package.json</text>
+  <text x="330" y="150" font-size="13" fill="#6B7280">專案的「身分證」：套件清單與指令</text>
+  <rect x="68" y="167" width="13" height="16" rx="2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+  <text x="92" y="180" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">vite.config.js</text>
+  <text x="330" y="180" font-size="13" fill="#6B7280">Vite 設定（第二章部署時會改）</text>
+  <path d="M66 198h7l2 3h9v10h-18z" fill="#D97706"/>
+  <text x="92" y="210" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">public/</text>
+  <text x="330" y="210" font-size="13" fill="#6B7280">不需處理、原樣複製的檔案（如 favicon）</text>
+  <path d="M66 228h7l2 3h9v10h-18z" fill="#D97706"/>
+  <text x="92" y="240" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">src/</text>
+  <text x="330" y="240" font-size="13" fill="#2563EB" font-weight="700">你和 AI 主要工作的地方</text>
+  <rect x="94" y="257" width="13" height="16" rx="2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+  <text x="118" y="270" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">main.jsx</text>
+  <text x="330" y="270" font-size="13" fill="#6B7280">啟動 React（通常不用改）</text>
+  <rect x="94" y="287" width="13" height="16" rx="2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+  <text x="118" y="300" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">App.jsx</text>
+  <text x="330" y="300" font-size="13" fill="#6B7280">整個頁面的組合處</text>
+  <rect x="94" y="317" width="13" height="16" rx="2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+  <text x="118" y="330" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">App.css</text>
+  <rect x="94" y="347" width="13" height="16" rx="2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+  <text x="118" y="360" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">index.css</text>
+  <text x="330" y="360" font-size="13" fill="#6B7280">全站樣式（實作 1-3 放 CSS 變數）</text>
+  <path d="M92 378h7l2 3h9v10h-18z" fill="#D97706"/>
+  <text x="118" y="390" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">assets/</text>
+  <text x="330" y="390" font-size="13" fill="#6B7280">圖片素材</text>
+  <path d="M66 408h7l2 3h9v10h-18z" fill="#D97706"/>
+  <text x="92" y="420" font-size="14" fill="#6B7280" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">node_modules/</text>
+  <text x="330" y="420" font-size="13" fill="#6B7280">npm install 下載的套件（不要動、不要上傳）</text>
+  <rect x="68" y="437" width="13" height="16" rx="2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+  <text x="92" y="450" font-size="14" fill="#111827" font-weight="600" font-family="'SF Mono','Menlo','Consolas',monospace">.gitignore</text>
+  <text x="330" y="450" font-size="13" fill="#6B7280">告訴 Git 哪些檔案不要上傳（已包含 node_modules、dist）</text>
+</svg>
