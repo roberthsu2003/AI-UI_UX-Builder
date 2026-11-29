@@ -1,6 +1,6 @@
 # 第一章：Figma × MCP — 用 AI 控制 Figma 設計畫布 🟣
 
-[🏠 返回單元主頁](./) ｜ [➡️ 下一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md)
+[🏠 返回單元主頁](.) ｜ [➡️ 下一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md)
 
 在傳統工作流中，Figma 是純手動工具；但透過 Figma 官方的 **遠端 MCP Server（`https://mcp.figma.com/mcp`）**，AI 可以**雙向控制 Figma 畫布**——不僅能讀取圖層與變數轉成網頁程式碼，還能直接透過 Figma Plugin API（`use_figma`）與 `create_new_file`，自動幫你建立設計檔、寫入 Design Tokens、產出元件變體（Variants）並排好整頁 RWD 版面。
 
@@ -90,7 +90,7 @@ Figma MCP 只有**遠端 MCP Server（`https://mcp.figma.com/mcp`）**支援完�
 
 ## 🚀 5. 全 AI 控制實戰四部曲（零手繪工作流）
 
-請準備好你在 [建立自己的 `DESIGN.md`](../建立自己的DESIGN_md/) 單元完成的 `DESIGN.md`，全程只用指令讓 AI 操作 Figma：
+請準備好你在 [建立自己的 `DESIGN.md`](../建立自己的DESIGN_md) 單元完成的 `DESIGN.md`，全程只用指令讓 AI 操作 Figma：
 
 ### 步驟 A：命令 AI 自動開檔並建立 Variables 與色票指南頁
 ```text
@@ -156,4 +156,4 @@ Figma MCP 只有**遠端 MCP Server（`https://mcp.figma.com/mcp`）**支援完�
 
 ---
 
-[🏠 返回單元主頁](./) ｜ [➡️ 下一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md)
+[🏠 返回單元主頁](.) ｜ [➡️ 下一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md)

@@ -1,6 +1,6 @@
 # 第四章：Claude Design — 對話式視覺畫布、局部評論與滑桿控制 💬
 
-[⬅️ 上一章：Google Stitch × MCP](./03_Google_Stitch與MCP_AI原生無限畫布.md) ｜ [🏠 返回單元主頁](./)
+[⬅️ 上一章：Google Stitch × MCP](./03_Google_Stitch與MCP_AI原生無限畫布.md) ｜ [🏠 返回單元主頁](.)
 
 在 Anthropic 的設計生態系中，**Claude Design**（包含獨立視覺工作台 [`claude.ai/design`](https://claude.ai/design)、已深度整合進一般對話與免費版的 **Artifacts Design 模式**，以及開發端的 `/design` 交接工作流）代表另一種完全不同的 AI 控制哲學：
 
@@ -90,4 +90,4 @@ Claude Design 最強大的地方，在於把「修改設計」拆解成三種直
 
 ---
 
-[⬅️ 上一章：Google Stitch × MCP](./03_Google_Stitch與MCP_AI原生無限畫布.md) ｜ [🏠 返回單元主頁](./)
+[⬅️ 上一章：Google Stitch × MCP](./03_Google_Stitch與MCP_AI原生無限畫布.md) ｜ [🏠 返回單元主頁](.)

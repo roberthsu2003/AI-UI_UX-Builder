@@ -320,4 +320,4 @@ Claude 不會自動知道手機版要怎麼排。Prompt 裡要說清楚：
 
 ---
 
-[下一章：06. 分享、匯出與交給 Claude Code →](../06_分享匯出與交給Claude_Code/)
+[下一章：06. 分享、匯出與交給 Claude Code →](../06_分享匯出與交給Claude_Code)

@@ -1,6 +1,6 @@
 # 第二章：pen.dev（Pencil）× MCP — 程式碼即設計的 AI 向量畫布 ✏️
 
-[⬅️ 上一章：Figma × MCP](./01_Figma與MCP_用AI控制Figma設計.md) ｜ [🏠 返回單元主頁](./) ｜ [➡️ 下一章：Google Stitch × MCP](./03_Google_Stitch與MCP_AI原生無限畫布.md)
+[⬅️ 上一章：Figma × MCP](./01_Figma與MCP_用AI控制Figma設計.md) ｜ [🏠 返回單元主頁](.) ｜ [➡️ 下一章：Google Stitch × MCP](./03_Google_Stitch與MCP_AI原生無限畫布.md)
 
 如果你沒有 Figma Education 付費／教育座位，或是希望**設計稿直接住在程式碼專案裡、隨時讓 AI Agent 雙向修改**，那麼 **[pen.dev](https://www.pencil.dev/)**（原名 Pencil.dev）是目前最適合 AI Product Builder 的武器。
 
@@ -115,4 +115,4 @@ pen --in hero-v2.pen --export hero-v2.png
 
 ---
 
-[⬅️ 上一章：Figma × MCP](./01_Figma與MCP_用AI控制Figma設計.md) ｜ [🏠 返回單元主頁](./) ｜ [➡️ 下一章：Google Stitch × MCP](./03_Google_Stitch與MCP_AI原生無限畫布.md)
+[⬅️ 上一章：Figma × MCP](./01_Figma與MCP_用AI控制Figma設計.md) ｜ [🏠 返回單元主頁](.) ｜ [➡️ 下一章：Google Stitch × MCP](./03_Google_Stitch與MCP_AI原生無限畫布.md)
