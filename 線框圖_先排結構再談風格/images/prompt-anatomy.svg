@@ -1,0 +1,27 @@
+<svg width="100%" height="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 404" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+<defs><clipPath id="c"><rect width="800" height="404" rx="14"/></clipPath><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+<g clip-path="url(#c)"><rect x="0" y="0" width="800" height="404" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="30" y="40" font-size="18" fill="#111827" font-weight="700">線框圖 Prompt 的五個部分</text>
+<rect x="30" y="62" width="180" height="46" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="46" y="91" font-size="14" fill="#2563EB" font-weight="700">① 做哪一頁</text>
+<rect x="222" y="62" width="548" height="46" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="240" y="91" font-size="13.5" fill="#111827">「山城小旅行」桌機版首頁</text>
+<rect x="30" y="122" width="180" height="46" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5"/>
+<text x="46" y="151" font-size="14" fill="#7C3AED" font-weight="700">② 給誰、完成什麼</text>
+<rect x="222" y="122" width="548" height="46" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="240" y="151" font-size="13.5" fill="#111827">週末想帶家人出遊的上班族，3 秒內找到熱門路線並預約</text>
+<rect x="30" y="182" width="180" height="46" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="46" y="211" font-size="14" fill="#D97706" font-weight="700">③ 區塊（由上到下）</text>
+<rect x="222" y="182" width="548" height="46" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="240" y="211" font-size="13.5" fill="#111827">導覽列、主視覺、熱門路線 3 張、旅客評價、頁尾</text>
+<rect x="30" y="242" width="180" height="46" rx="10" fill="#DCEFE4" stroke="#2F6B4F" stroke-width="1.5"/>
+<text x="46" y="271" font-size="14" fill="#2F6B4F" font-weight="700">④ 線框規則</text>
+<rect x="222" y="242" width="548" height="46" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="240" y="271" font-size="13.5" fill="#111827">只用灰階、不放真實文字與照片、圖片用打叉方框</text>
+<rect x="30" y="302" width="180" height="46" rx="10" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="46" y="331" font-size="14" fill="#DB2777" font-weight="700">⑤ 輸出方式</text>
+<rect x="222" y="302" width="548" height="46" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="240" y="331" font-size="13.5" fill="#111827">一個 HTML 檔，每個區塊左上角標出名稱</text>
+<text x="30" y="380" font-size="13" fill="#6B7280">④ 是線框圖 Prompt 和一般設計 Prompt 最大的差別：明確告訴 AI「不要」做什麼。</text>
+</g><rect x="0.5" y="0.5" width="799" height="403" rx="14" fill="none" stroke="#E5E7EB" stroke-width="1"/>
+</svg>
