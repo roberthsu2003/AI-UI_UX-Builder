@@ -104,7 +104,7 @@
 
 **換你試試：** 換成另外兩種風格的 DESIGN.md，用同一段 Prompt 再做兩次，比較三種結果。只換一份檔案，整體風格就完全不同。
 
-> 想學會從零寫一份 DESIGN.md，可以參考課程單元〈[建立自己的 DESIGN.md 與創意發想](../../建立自己的DESIGN_md/README.md)〉。
+> 想學會從零寫一份 DESIGN.md，可以參考課程單元〈[建立自己的 DESIGN.md 與創意發想](../../建立自己的DESIGN_md/)〉。
 
 ---
 
@@ -152,4 +152,4 @@ Claude Code 會讀取程式碼裡的顏色、字型等設定與元件，整理�
 
 ---
 
-[下一章：05. RWD 網頁 Prompt 範例庫 →](../05_RWD網頁Prompt範例庫/README.md)
+[下一章：05. RWD 網頁 Prompt 範例庫 →](../05_RWD網頁Prompt範例庫/)

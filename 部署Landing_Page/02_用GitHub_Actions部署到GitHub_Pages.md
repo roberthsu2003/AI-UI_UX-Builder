@@ -1,6 +1,6 @@
 # 第二章：用 GitHub Actions 部署到 GitHub Pages 🌐
 
-[⬅️ 上一章：建立 React Landing Page 並在本機執行](./01_建立React_Landing_Page並本機執行.md) ｜ [🏠 返回部署單元主頁](./README.md)
+[⬅️ 上一章：建立 React Landing Page 並在本機執行](./01_建立React_Landing_Page並本機執行.md) ｜ [🏠 返回部署單元主頁](./)
 
 ---
 
@@ -240,4 +240,4 @@ Figma × MCP           → 用專業工具定稿，AI 協助搬磚
 
 ---
 
-[⬅️ 上一章：建立 React Landing Page 並在本機執行](./01_建立React_Landing_Page並本機執行.md) ｜ [🏠 返回部署單元主頁](./README.md)
+[⬅️ 上一章：建立 React Landing Page 並在本機執行](./01_建立React_Landing_Page並本機執行.md) ｜ [🏠 返回部署單元主頁](./)

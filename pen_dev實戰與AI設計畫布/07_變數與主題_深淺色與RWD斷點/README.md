@@ -153,4 +153,4 @@ primary、primary-hover、primary-soft 三個變數在 brand green 時改成綠�
 
 ---
 
-[下一章：08. 填色、特效與 AI 生圖 →](../08_填色特效與AI生圖/README.md)
+[下一章：08. 填色、特效與 AI 生圖 →](../08_填色特效與AI生圖/)

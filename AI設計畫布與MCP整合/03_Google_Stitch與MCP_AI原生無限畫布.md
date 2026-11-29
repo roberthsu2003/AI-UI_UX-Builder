@@ -1,6 +1,6 @@
 # 第三章：Google Stitch × MCP — AI 原生無限畫布與串流設計 🎨
 
-[⬅️ 上一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md) ｜ [🏠 返回單元主頁](./README.md) ｜ [➡️ 下一章：Claude Design](./04_Claude_Design_對話式視覺畫布與微調.md)
+[⬅️ 上一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md) ｜ [🏠 返回單元主頁](./) ｜ [➡️ 下一章：Claude Design](./04_Claude_Design_對話式視覺畫布與微調.md)
 
 在 2026 年的重大更新中，**[Google Stitch](https://stitch.withgoogle.com/)** 已經從早期的「單次文字轉 UI 生成器」，全面進化為 **AI 原生軟體設計工作台（AI-native software design canvas）**。
 
@@ -64,7 +64,7 @@ Google 官方除了提供網頁版畫布，還推出了 **Stitch MCP Server**（
 
 ### 實戰 3-1：在 Web 畫布用「發散 → 串接 → 匯出 `DESIGN.md`」三步開局
 1. 前往 [stitch.withgoogle.com](https://stitch.withgoogle.com/) 開啟新專案。
-2. 輸入你在 [產品需求實戰範例庫](../產品需求實戰範例庫/README.md) 挑選的題目（或貼上你喜歡的參考網站截圖）。
+2. 輸入你在 [產品需求實戰範例庫](../產品需求實戰範例庫/) 挑選的題目（或貼上你喜歡的參考網站截圖）。
 3. **一次要多種變體**：下指令要求 Stitch 同時畫出「暖色編輯雜誌風」與「極簡現代風」兩個方向，並在 Live 生成過程中直接用評論調整不滿意的區塊。
 4. 點選畫面中的導覽按鈕與 CTA 串連成多頁原型，按 **`Play`** 測試動線。
 5. 確認風格後，點擊 **匯出 `DESIGN.md`**（存進你的專案根目錄）與複製畫面結構。
@@ -98,4 +98,4 @@ Google 官方除了提供網頁版畫布，還推出了 **Stitch MCP Server**（
 
 ---
 
-[⬅️ 上一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md) ｜ [🏠 返回單元主頁](./README.md) ｜ [➡️ 下一章：Claude Design](./04_Claude_Design_對話式視覺畫布與微調.md)
+[⬅️ 上一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md) ｜ [🏠 返回單元主頁](./) ｜ [➡️ 下一章：Claude Design](./04_Claude_Design_對話式視覺畫布與微調.md)

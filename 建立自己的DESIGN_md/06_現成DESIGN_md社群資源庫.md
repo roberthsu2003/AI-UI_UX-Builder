@@ -128,4 +128,4 @@ DesignMD Gallery 上的 `DESIGN.md` 幾乎都是英文網站的規範，直接�
 
 🎉 **完成本單元！** 接著可以把你的 `DESIGN.md` 帶到 Claude Design、Google Stitch 或 pen.dev 單元中，做出完整的網站原型。
 
-[⬅️ 返回本單元目錄](./README.md)
+[⬅️ 返回本單元目錄](./)
