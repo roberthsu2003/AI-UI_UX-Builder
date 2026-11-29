@@ -1,7 +1,7 @@
 /* =========================================================
    框架圖鑑：資料 + 分頁 + demo 延遲載入 + 複製 Prompt
    ========================================================= */
-const REPO = 'https://github.com/roberthsu2003/UI_UX_Prototype/blob/main/前端動態框架圖鑑/';
+const REPO = 'https://github.com/roberthsu2003/AI-UI_UX-Builder/blob/main/前端動態框架圖鑑/';
 
 const CATEGORIES = [
   {
