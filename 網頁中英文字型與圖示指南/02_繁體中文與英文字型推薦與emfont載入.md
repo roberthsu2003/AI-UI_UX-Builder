@@ -93,35 +93,43 @@ emfont 官方提供了兩種載入模式（[CSS 文件](https://font.emtech.cc/d
 
 多數 AI 對 Google Fonts 很熟，但對台灣開源字型在 **emfont** 的字型 ID 經常會猜錯（最常見的錯誤就是拿 FontBase `Details` 看到的 `ChenYuluoyan 2.0 Thin` 去拼網址，導致載入失敗 404）。
 
-沒有放 `AGENTS.md` 時，請用下面**兩種方法之一**，直接把正確資訊 Copy 給 AI：
+沒有放 `AGENTS.md` 時，**不要去 FontBase 抄名稱**，直接到 [emfont 字型列表](https://font.emtech.cc/fonts) 點進你想用的字型頁面，把下面這幾項資訊告訴 AI 即可：
 
-#### 方法 A：通用萬用 Prompt（內建 5 款台灣字型 emfont 對照，直接複製整段貼給 AI）
+#### 1. 告訴 AI 使用 emfont 時，建議提供的 4 項核心資訊
 
-如果你使用的是本課程介紹的這 5 款字型，**直接整段複製以下 Prompt 貼給 AI**（把第一行的【字型名稱】換成你要的那一款就好）：
+1. **emfont 字型頁面網址（或字型 ID）**：例如 `https://font.emtech.cc/fonts/ChenYuLuoYanMono`（網址最後一節就是它的標準 ID，或直接寫出「辰宇落雁體 Mono」加上網址）。
+2. **CDN 引入網址（CSS `@import` 或 `<link>`）**：格式固定為 `@import url("https://font.emtech.cc/css/<字型ID>");`。
+3. **欲套用的 `font-family` 與字重（`font-weight`）**：`font-family` 第一順位必須跟網址最後的 `<字型ID>` 完全一致（例如 `'ChenYuLuoYanMono', sans-serif`），並標明該字型支援的字重（如 `100` Thin 或 `400` Regular）。
+4. **欲套用的範圍（選填）**：明確告訴 AI 是要「全站套用」、「僅主視覺大標題 `h1` 套用」，還是「特定區塊（如導覽列、按鈕）套用」。
+
+#### 2. 可以直接複製給 AI 的 3 個 Prompt 範本
+
+##### 範本 1：直接貼 emfont 字型頁面網址 ＋ 指定範圍（最簡潔推薦）
 
 ```text
-這個網頁的非 Google Fonts 中文字型請使用【例如：辰宇落雁體】，並嚴格透過台灣免費 WebFont CDN「emfont」載入，不可自行猜測網址或引用 GitHub / jsDelivr。
-
-請依以下對照表選用對應的 emfont ID 與規則：
-- jf open 粉圓：ID 為 jfOpenHuninn（支援字重 400）
-- 源流明體：ID 為 GenRyuMinTW（支援字重 200,300,400,500,600,700,900）
-- 源樣黑體：ID 為 GenYoGothicTW（支援字重 200,300,350,400,500,700,900）
-- Cubic 11 俐方體：ID 為 Cubic11（支援字重 400）
-- 辰宇落雁體：ID 為 ChenYuLuoYan（注意大小寫，僅支援字重 100，套用元素請設定 font-weight: 100）
-
-載入規定：
-1. 在全域 CSS 最上方加入：@import url("https://font.emtech.cc/css/<emfont ID>");
-2. CSS 的 font-family 第一順位請寫 '<emfont ID>'（例如 'ChenYuLuoYan', 'Noto Sans TC', sans-serif）。
+請幫我將畫面上標題（h1）的字型更換為 emfont 上的字型。
+字型頁面網址：https://font.emtech.cc/fonts/ChenYuLuoYanMono
+請從網址最後一節取得字型 ID，透過 https://font.emtech.cc/css/ChenYuLuoYanMono 引入 CDN；字重請用 Thin (100)，其餘內文與排版保持不變。
 ```
 
-#### 方法 B：從 emfont 官網一鍵複製（想挑表格以外的其他 90+ 款字型時）
+##### 範本 2：帶完整 CSS 代碼規格（最精準、零失誤）
 
-如果你想用 emfont 上收錄的其他字型（例如霞鶩文楷 Mono、精品點陣體等），**不要去 FontBase 抄名稱**，請照這兩步從 emfont 官網複製：
+```text
+請將主視覺標題 h1 更換字型，規格如下：
+- 引入 CDN：@import url("https://font.emtech.cc/css/ChenYuLuoYanMono");
+- font-family：'ChenYuLuoYanMono', sans-serif
+- font-weight：100
+請只修改該元素，保持既有文案「老宅裡的日常微光：木日 Kibi」與其他樣式不變。
+```
 
-1. 打開 [emfont 字型列表](https://font.emtech.cc/fonts)，點進你要的字型頁面（例如辰宇落雁體會打開 `https://font.emtech.cc/fonts/ChenYuLuoYan`）。
-2. 直接複製頁面上的 **CSS `@import` 語法**（或網址最後面的英文 ID）以及它標示的 **字重數字**，連同這句話一起貼給 AI：
-   > 「請用以下 emfont CDN 載入中文字型，並依此設定 `font-family` 與對應的 `font-weight`：
-   > `@import url("https://font.emtech.cc/css/ChenYuLuoYan");`（字重為 `100`，`font-family: 'ChenYuLuoYan', 'Noto Sans TC', sans-serif;`）」
+##### 範本 3：全站更換中文字型
+
+```text
+請透過 emfont CDN 替換全站中文字型：
+- 引入 CDN：@import url("https://font.emtech.cc/css/jfOpenHuninn");
+- font-family 設為：'jfOpenHuninn', 'jf-openhuninn-2.1', 'Noto Sans TC', sans-serif
+請將全站標題與內文一併更新。
+```
 
 ---
 
