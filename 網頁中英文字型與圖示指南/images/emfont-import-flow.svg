@@ -1,0 +1,66 @@
+<svg width="100%" height="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="440" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="28" y="38" font-size="18" font-weight="700" fill="#111827">進到 emfont 字型頁面後，照這 3 步複製給 AI（唯一標準做法）</text>
+
+  <!-- 左邊：emfont 瀏覽器畫面 -->
+  <rect x="24" y="58" width="448" height="354" rx="12" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <!-- 瀏覽器網址列區塊 -->
+  <rect x="24" y="58" width="448" height="44" rx="12" fill="#E5E7EB"/>
+  <rect x="24" y="88" width="448" height="14" fill="#E5E7EB"/>
+  <circle cx="44" cy="80" r="5" fill="#EF4444"/>
+  <circle cx="60" cy="80" r="5" fill="#F59E0B"/>
+  <circle cx="76" cy="80" r="5" fill="#10B981"/>
+  <rect x="92" y="66" width="368" height="28" rx="6" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <text x="102" y="84" font-family="Menlo,monospace" font-size="10.5" fill="#6B7280">https://font.emtech.cc/fonts/<tspan font-weight="700" fill="#1D4ED8">ChenYuLuoYanMono</tspan></text>
+
+  <!-- 標記 ① -->
+  <circle cx="442" cy="80" r="10" fill="#2563EB"/>
+  <text x="442" y="84" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+
+  <!-- 左邊頁面內容 -->
+  <text x="42" y="132" font-size="16" font-weight="700" fill="#111827">辰宇落雁體 Mono</text>
+  <text x="42" y="152" font-size="12" fill="#6B7280">① 網址尾端這串英文，就是「字型 ID」與 font-family 名稱</text>
+
+  <!-- 字重區塊 -->
+  <rect x="42" y="168" width="412" height="82" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <circle cx="60" cy="188" r="10" fill="#D97706"/>
+  <text x="60" y="192" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="78" y="192" font-size="13" font-weight="700" fill="#111827">查看網頁上支援的字重（Weight）</text>
+  <rect x="50" y="206" width="96" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="98" y="225" font-family="Menlo,monospace" font-size="12" font-weight="700" fill="#B45309" text-anchor="middle">100 (Thin)</text>
+  <text x="158" y="225" font-size="12" fill="#4B5563">其他字型可能顯示 400、700 等數字</text>
+
+  <!-- CSS 引入區塊 -->
+  <rect x="42" y="264" width="412" height="130" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <circle cx="60" cy="284" r="10" fill="#059669"/>
+  <text x="60" y="288" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="78" y="288" font-size="13" font-weight="700" fill="#111827">複製頁面上的 CSS @import 引入語法</text>
+  <rect x="52" y="302" width="392" height="58" rx="8" fill="#111827"/>
+  <text x="64" y="324" font-family="Menlo,monospace" font-size="10.5" fill="#6EE7B7">@import url(</text>
+  <text x="76" y="344" font-family="Menlo,monospace" font-size="10.5" fill="#FDE68A">"https://font.emtech.cc/css/ChenYuLuoYanMono"<tspan fill="#6EE7B7">);</tspan></text>
+  <text x="52" y="380" font-size="11.5" fill="#6B7280">別再去 FontBase 抄名稱！emfont 網址與 ID 一律以這裡為準</text>
+
+  <!-- 中間箭頭 -->
+  <path d="M482 235 H510" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+  <path d="M504 227 L514 235 L504 243" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="498" y="216" font-size="11" font-weight="700" fill="#1D4ED8" text-anchor="middle">複製</text>
+
+  <!-- 右邊：給 AI 的唯一規格範本 -->
+  <rect x="522" y="58" width="414" height="354" rx="12" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="538" y="88" font-size="15" font-weight="700" fill="#1E3A8A">給 AI 的唯一標準格式（直接複製改 3 個地方）</text>
+
+  <rect x="536" y="104" width="386" height="162" rx="10" fill="#111827"/>
+  <text x="550" y="128" font-size="12" fill="#E5E7EB">請將【主視覺標題 h1】更換字型，規格如下：</text>
+  <text x="550" y="152" font-family="Menlo,monospace" font-size="10" fill="#93C5FD">- 引入 CDN：</text>
+  <text x="550" y="170" font-family="Menlo,monospace" font-size="9.5" fill="#6EE7B7">  @import url("https://font.emtech.cc/css/ChenYuLuoYanMono");</text>
+  <text x="550" y="196" font-family="Menlo,monospace" font-size="10" fill="#93C5FD">- font-family：<tspan fill="#FDE68A">'ChenYuLuoYanMono', sans-serif</tspan></text>
+  <text x="550" y="220" font-family="Menlo,monospace" font-size="10" fill="#93C5FD">- font-weight：<tspan fill="#FCA5A5">100</tspan></text>
+  <text x="550" y="248" font-size="11.5" fill="#9CA3AF">請只修改該元素，其餘文案與樣式保持不變。</text>
+
+  <!-- 右下角對應提示 -->
+  <rect x="536" y="280" width="386" height="114" rx="10" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="552" y="304" font-size="13" font-weight="700" fill="#1E40AF">為什麼這樣寫絕對不會錯？</text>
+  <text x="552" y="328" font-size="12" fill="#374151">• <tspan font-weight="700" fill="#059669">③ 引入 CDN</tspan>：告訴 AI 正確的網址，不讓它自己亂猜</text>
+  <text x="552" y="350" font-size="12" fill="#374151">• <tspan font-weight="700" fill="#1D4ED8">① font-family</tspan>：與網址尾端 ID 完全一致，瀏覽器才找得到</text>
+  <text x="552" y="372" font-size="12" fill="#374151">• <tspan font-weight="700" fill="#B45309">② font-weight</tspan>：對齊字型支援的字重（如 100 或 400）</text>
+</svg>

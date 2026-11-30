@@ -93,47 +93,60 @@ emfont 官方提供了兩種載入模式（[CSS 文件](https://font.emtech.cc/d
 
 多數 AI 對 Google Fonts 很熟，但對台灣開源字型在 **emfont** 的字型 ID 經常會猜錯（最常見的錯誤就是拿 FontBase `Details` 看到的 `ChenYuluoyan 2.0 Thin` 去拼網址，導致載入失敗 404）。
 
-沒有放 `AGENTS.md` 時，**不要去 FontBase 抄名稱**，直接到 [emfont 字型列表](https://font.emtech.cc/fonts) 點進你想用的字型頁面，把下面這幾項資訊告訴 AI 即可：
+沒有放 `AGENTS.md` 時，**不要去 FontBase 抄名稱**，直接打開 [emfont 字型列表](https://font.emtech.cc/fonts) 點進你想用的字型頁面，照下圖從網頁上取得 3 項資訊，用這**唯一一種標準格式**貼給 AI：
 
-#### 1. 告訴 AI 使用 emfont 時，建議提供的 4 項核心資訊
-
-1. **emfont 字型頁面網址（或字型 ID）**：例如 `https://font.emtech.cc/fonts/ChenYuLuoYanMono`（網址最後一節就是它的標準 ID，或直接寫出「辰宇落雁體 Mono」加上網址）。
-2. **CDN 引入網址（CSS `@import` 或 `<link>`）**：格式固定為 `@import url("https://font.emtech.cc/css/<字型ID>");`。
-3. **欲套用的 `font-family` 與字重（`font-weight`）**：`font-family` 第一順位必須跟網址最後的 `<字型ID>` 完全一致（例如 `'ChenYuLuoYanMono', sans-serif`），並標明該字型支援的字重（如 `100` Thin 或 `400` Regular）。
-4. **欲套用的範圍（選填）**：明確告訴 AI 是要「全站套用」、「僅主視覺大標題 `h1` 套用」，還是「特定區塊（如導覽列、按鈕）套用」。
-
-#### 2. 可以直接複製給 AI 的 3 個 Prompt 範本
-
-##### 範本 1：直接貼 emfont 字型頁面網址 ＋ 指定範圍（最簡潔推薦）
+![進到 emfont 字型頁面後，照這 3 步複製給 AI](./images/emfont-import-flow.svg)
 
 ```text
-請幫我將畫面上標題（h1）的字型更換為 emfont 上的字型。
-字型頁面網址：https://font.emtech.cc/fonts/ChenYuLuoYanMono
-請從網址最後一節取得字型 ID，透過 https://font.emtech.cc/css/ChenYuLuoYanMono 引入 CDN；字重請用 Thin (100)，其餘內文與排版保持不變。
-```
-
-##### 範本 2：帶完整 CSS 代碼規格（最精準、零失誤）
-
-```text
-請將主視覺標題 h1 更換字型，規格如下：
+請將【主視覺標題 h1 / 全站內文】更換字型，規格如下：
 - 引入 CDN：@import url("https://font.emtech.cc/css/ChenYuLuoYanMono");
 - font-family：'ChenYuLuoYanMono', sans-serif
 - font-weight：100
-請只修改該元素，保持既有文案「老宅裡的日常微光：木日 Kibi」與其他樣式不變。
+請只修改該元素，其餘文案與樣式保持不變。
 ```
 
-##### 範本 3：全站更換中文字型
-
-```text
-請透過 emfont CDN 替換全站中文字型：
-- 引入 CDN：@import url("https://font.emtech.cc/css/jfOpenHuninn");
-- font-family 設為：'jfOpenHuninn', 'jf-openhuninn-2.1', 'Noto Sans TC', sans-serif
-請將全站標題與內文一併更新。
-```
+> [!TIP]
+> **換別款字型只要改這 3 個地方**：
+> 1. 把網址尾端與 `font-family` 第一順位的 `ChenYuLuoYanMono`，換成該字型頁面網址最後一節的英文 ID（例如 `jfOpenHuninn`、`GenRyuMinTW`）。
+> 2. 把 `font-weight` 換成該字型頁面上顯示支援的字重數字（例如粉圓體是 `400`）。
+> 3. 把最前面的【目標範圍】換成你要套用的位置（例如 `h1`、`body` 或導覽列）。
 
 ---
 
-## 三、英文字型推薦（中英混排的關鍵技巧）
+## 三、學生必學：使用 WebFont 的基本 CSS 語法
+
+看懂下面這張表，以後即使 AI 產出的字型大小、粗細或斜體不對勁，你也能直接看懂程式碼、請 AI 精準微調：
+
+| CSS 語法 | 白話意思 | 常見寫法與數值說明 | 新手最常踩的雷 |
+| :--- | :--- | :--- | :--- |
+| **`@import url(...)`** | **從雲端下載字型檔** | 必須寫在 CSS 最上方第一行，例如 `@import url("https://font.emtech.cc/css/jfOpenHuninn");` | 只寫 `font-family` 卻忘記寫 `@import`（或 `<link>`），網頁就會退回系統預設新細明體 |
+| **`font-family`** | **指定字體家族順序** | 依序寫 `'主字型', '備援中文字型', 通用分類`；通用分類有三種：`sans-serif`（無襯線）、`serif`（襯線）、`monospace`（等寬） | 名稱跟 emfont `@import` 尾端 ID 差一個字或大小寫不對，字體就會套用失敗 |
+| **`font-weight`** | **字重（筆畫粗細）** | 用 `100`～`900` 表示：`100` 極細（Thin）、`300` 細體（Light）、`400` 標準（Regular）、`500` 中等（Medium）、`700` 粗體（Bold）、`900` 特粗（Black） | **字型有出這個數字才能用！** 例如 `ChenYuLuoYanMono` 只有 `100`，`jfOpenHuninn` 只有 `400`；硬寫 `700` 會被瀏覽器強制加粗變糊 |
+| **`font-style`** | **字體姿態（正體／斜體）** | `normal`（標準正體）或 `italic`（斜體） | 英文襯線字常搭 `italic` 做強調；但**繁體中文字型大多沒有設計斜體**，硬加 `italic` 字會歪斜變形，中文請維持 `normal` |
+| **`font-size` / `line-height`** | **字級大小 / 行高** | 網頁內文建議 `font-size: 16px`～`18px`；繁體中文行高建議 `line-height: 1.6`～`1.8` | 中文字筆畫多，行高太小（如 `1.2`）會整坨黏在一起，閱讀會很累 |
+| **`letter-spacing`** | **字元間距（字距）** | 大標題或手寫體可微調為 `0.04em`～`0.08em`，讓字之間有一點呼吸感 | 內文設太寬會像一字一頓很難讀；一般內文保持 `normal` 或 `0.02em` 即可 |
+
+### 實際寫進 CSS 長這樣（每一行都有註解）
+
+```css
+/* 1. 先從雲端下載字型（一定要放在 CSS 最前面） */
+@import url("https://font.emtech.cc/css/ChenYuLuoYanMono");
+
+/* 2. 套用到網頁的主視覺大標題 h1 */
+h1 {
+  font-family: 'ChenYuLuoYanMono', 'Noto Sans TC', sans-serif; /* 字型名稱 + 後備黑體 */
+  font-weight: 100;       /* 對齊此字型支援的字重 100 (Thin) */
+  font-style: normal;     /* 中文維持正體，不用斜體 */
+  font-size: 48px;        /* 標題大小 */
+  line-height: 1.3;       /* 標題行高（比內文緊湊） */
+  letter-spacing: 0.05em; /* 稍微拉開字距，更有手寫呼吸感 */
+}
+```
+
+
+---
+
+## 四、英文字型推薦（中英混排的關鍵技巧）
 
 中文網頁一定會出現 **英文品牌名、價錢數字（NT$ 480）、日期（2026.11.20）、數據圖表**。如果只寫 `Noto Sans TC`，裡面的英文字母和數字常常顯得偏窄、不夠精緻。
 
@@ -167,8 +180,9 @@ emfont 官方提供了兩種載入模式（[CSS 文件](https://font.emtech.cc/d
 ## 自我檢核
 
 - [ ] 我能區分 A 區（Google Fonts）與 B 區（台灣開源字型，網頁統一用 emfont CDN）的載入差異。
+- [ ] 我知道進入 emfont 字型網頁後，要看哪 3 個地方並用唯一標準格式貼給 AI。
+- [ ] 我看懂了 `font-family`、`font-weight`、`font-style`、`line-height` 等基本 WebFont CSS 語法。
 - [ ] 我知道為什麼 `fontFamily` 必須把英文字型寫在中文字型前面。
-- [ ] 我能為自己的網站選出「英文＋中文」標題與內文的混排組合。
 
 ---
 
