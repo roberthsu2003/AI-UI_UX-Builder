@@ -218,4 +218,4 @@ npx @google/design.md diff DESIGN.md DESIGN-v2.md
 
 ---
 
-[下一章：05. 網頁中英文字型與圖示指南 →](./05_網頁中英文字型與圖示指南.md)
+[下一章：05. 現成 DESIGN.md 社群資源庫 →](./05_現成DESIGN_md社群資源庫.md)
