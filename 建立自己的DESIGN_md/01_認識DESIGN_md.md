@@ -56,7 +56,7 @@ typography:                        # 字體與排版設定
     fontSize: 17px                 # 內文字級大小
     lineHeight: 1.7                # 內文行高（1.7 倍）
 rounded:                           # 圓角設定
-  md: 8px                          # 中等圓角尺寸
+  md: 8px                          # 中號圓角（md = Medium）
 spacing:                           # 間距設定
   section: 96px                    # 大區塊之間的上下間距
 components:                        # 元件樣式設定
@@ -68,6 +68,14 @@ components:                        # 元件樣式設定
 ```
 
 - **大分類固定、細項名稱可自訂**：官方規格規定了第一層分類名稱（`name`、`colors`、`typography`、`rounded`、`spacing`、`components`），但底下的細項名稱（例如 `primary`、`surface`、`button-primary`）可以依你的習慣命名。
+- **尺寸縮寫（像衣服尺碼一樣分級）**：在 `rounded`（圓角）和 `spacing`（間距）裡，習慣用英文尺碼縮寫來分大小，方便不同元件挑尺寸：
+  - `none`：無圓角／直角（`0px`）
+  - `xs`（Extra Small）：特小（如間距 `4px`）
+  - `sm`（Small）：小號（如圓角 `4px`，適合小標籤、輸入框）
+  - `md`（Medium）：中號（如圓角 `8px`，適合一般按鈕）
+  - `lg`（Large）：大號（如圓角 `16px`，適合卡片外框）
+  - `xl`（Extra Large）：特大（如間距 `48px`）
+  - `full`：全圓角／膠囊形（`999px`，適合膠囊按鈕、標籤或圓形頭像）
 - **引用（`"{群組.名稱}"`）**：按鈕的 `"{colors.primary}"` 代表不寫死色碼，而是「使用 primary 這個顏色」。之後品牌色要改，只改一個地方。
 
 **下層：設計理由（Markdown 章節）**
