@@ -36,7 +36,7 @@
 | **源流明體** | `GenRyuMin2 TW` | `GenRyuMinTW` | 筆畫帶有人文抑揚頓挫的復古明體，極具雜誌印刷韻味（編輯雜誌、老宅、文創策展） | [⬇️ 下載台灣版 .otf (.zip)](https://github.com/ButTaiwan/genryu-font/releases/download/v2.100/GenRyuMin2TW-otf.zip) |
 | **源樣黑體** | `GenYoGothic2 TW` | `GenYoGothicTW` | 帶有傳統鉛字印刷溫度與現代比例的黑體（文化品牌、展覽活動、特色標題） | [⬇️ 下載台灣版 .otf (.zip)](https://github.com/ButTaiwan/genyog-font/releases/download/v2.100/GenYoGothic2TW-otf.zip) |
 | **Cubic 11（俐方體 11 號）** | `Cubic 11` | `Cubic11` | 專為繁體中文設計的 11×11 像素字型，不缺台灣用字（復古科技、遊戲專題、新粗野主義） | [⬇️ 下載 .ttf](https://github.com/ACh-K/Cubic-11/raw/main/fonts/ttf/Cubic_11.ttf) |
-| **辰宇落雁體** | `ChenYuluoyan 2.0` | `ChenYuLuoYan` | 自然流暢的台灣開源鋼筆手寫體（主視覺單句感性標語、品牌簽名點綴，不適合長篇內文） | [⬇️ 下載 .ttf (v2.0)](https://github.com/Chenyu-otf/chenyuluoyan_thin/releases/download/v2.0/ChenYuluoyan-2.0-Thin.ttf) |
+| **辰宇落雁體** | `ChenYuluoyan 2.0` / `ChenYuluoyan 2.0 Thin` | `ChenYuLuoYan`（僅字重 `100`） | 自然流暢的台灣開源鋼筆手寫體（主視覺單句感性標語、品牌簽名點綴，不適合長篇內文） | [⬇️ 下載 .ttf (v2.0)](https://github.com/Chenyu-otf/chenyuluoyan_thin/releases/download/v2.0/ChenYuluoyan-2.0-Thin.ttf) |
 
 ---
 
@@ -89,11 +89,39 @@ emfont 官方提供了兩種載入模式（[CSS 文件](https://font.emtech.cc/d
 > **為什麼我們優先推薦「方式 1（純 CSS）」？**
 > 因為 React、Vue 等現代前端框架是動態渲染畫面的，用 `emfont.js` 在畫面更新後必須重新呼叫 `emfont.init()`，也較容易在載入瞬間出現字體閃爍；而**純 CSS 模式跟 Google Fonts 結構完全相同**，AI 生成網頁與套用 `DESIGN.md` 時最穩定、最不會出錯。
 
-### 💬 補充：沒有 `AGENTS.md` 時，跟 AI 對話怎麼指定 emfont？
+### 🔍 我到底該 Copy 哪裡，AI 才會自動用對 emfont CDN？
 
-多數 AI 對 Google Fonts 很熟，但對台灣較新的 `emfont` 不一定每次都記得正確 ID。如果在純聊天視窗（未放 `AGENTS.md`）要請 AI 使用非 Google Fonts 字型，**請直接把網址公式貼給它**：
+多數 AI 對 Google Fonts 很熟，但對台灣開源字型在 **emfont** 的字型 ID 經常會猜錯（最常見的錯誤就是拿 FontBase `Details` 看到的 `ChenYuluoyan 2.0 Thin` 去拼網址，導致載入失敗 404）。
 
-> 「中文字型請用 **jf open 粉圓**，並透過 emfont CDN 載入：在 CSS 加入 `@import url("https://font.emtech.cc/css/jfOpenHuninn");`，`font-family` 設為 `'jfOpenHuninn', 'jf-openhuninn-2.1', sans-serif`。」
+沒有放 `AGENTS.md` 時，請用下面**兩種方法之一**，直接把正確資訊 Copy 給 AI：
+
+#### 方法 A：通用萬用 Prompt（內建 5 款台灣字型 emfont 對照，直接複製整段貼給 AI）
+
+如果你使用的是本課程介紹的這 5 款字型，**直接整段複製以下 Prompt 貼給 AI**（把第一行的【字型名稱】換成你要的那一款就好）：
+
+```text
+這個網頁的非 Google Fonts 中文字型請使用【例如：辰宇落雁體】，並嚴格透過台灣免費 WebFont CDN「emfont」載入，不可自行猜測網址或引用 GitHub / jsDelivr。
+
+請依以下對照表選用對應的 emfont ID 與規則：
+- jf open 粉圓：ID 為 jfOpenHuninn（支援字重 400）
+- 源流明體：ID 為 GenRyuMinTW（支援字重 200,300,400,500,600,700,900）
+- 源樣黑體：ID 為 GenYoGothicTW（支援字重 200,300,350,400,500,700,900）
+- Cubic 11 俐方體：ID 為 Cubic11（支援字重 400）
+- 辰宇落雁體：ID 為 ChenYuLuoYan（注意大小寫，僅支援字重 100，套用元素請設定 font-weight: 100）
+
+載入規定：
+1. 在全域 CSS 最上方加入：@import url("https://font.emtech.cc/css/<emfont ID>");
+2. CSS 的 font-family 第一順位請寫 '<emfont ID>'（例如 'ChenYuLuoYan', 'Noto Sans TC', sans-serif）。
+```
+
+#### 方法 B：從 emfont 官網一鍵複製（想挑表格以外的其他 90+ 款字型時）
+
+如果你想用 emfont 上收錄的其他字型（例如霞鶩文楷 Mono、精品點陣體等），**不要去 FontBase 抄名稱**，請照這兩步從 emfont 官網複製：
+
+1. 打開 [emfont 字型列表](https://font.emtech.cc/fonts)，點進你要的字型頁面（例如辰宇落雁體會打開 `https://font.emtech.cc/fonts/ChenYuLuoYan`）。
+2. 直接複製頁面上的 **CSS `@import` 語法**（或網址最後面的英文 ID）以及它標示的 **字重數字**，連同這句話一起貼給 AI：
+   > 「請用以下 emfont CDN 載入中文字型，並依此設定 `font-family` 與對應的 `font-weight`：
+   > `@import url("https://font.emtech.cc/css/ChenYuLuoYan");`（字重為 `100`，`font-family: 'ChenYuLuoYan', 'Noto Sans TC', sans-serif;`）」
 
 ---
 

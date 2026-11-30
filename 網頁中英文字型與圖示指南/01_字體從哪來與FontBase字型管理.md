@@ -54,9 +54,13 @@
 
 ### 3. 如何查出字型真正的「英文正式名稱」？（`Details`）
 
-字型的「檔案名稱」常常和「內部正式名稱」不同（例如檔名是 `ChenYuluoyan-2.0-Thin.ttf`，內部正式名稱卻是 `ChenYuluoyan 2.0`）。只要少一個空格或大小寫不對，Figma MCP 與 AI 就會找不到字。
+字型的「檔案名稱」常常和「內部正式名稱」不同（例如檔名是 `ChenYuluoyan-2.0-Thin.ttf`，內部正式名稱卻是 `ChenYuluoyan 2.0` 或 `ChenYuluoyan 2.0 Thin`）。只要少一個空格或大小寫不對，Figma MCP 與 AI 就會找不到字。
 
-- **查詢步驟**：在 FontBase 下方預覽輸入框打一段中英測試文字並**選取文字** → 點進該字型 → 切換到上方的 **`Details`**（或查看 **`Styles`** 頁籤下的各字重名稱），就能查到這套字型真正的內部正式名稱，方便直接抄進 `DESIGN.md`。
+- **查詢步驟**：在 FontBase 下方預覽輸入框打一段中英測試文字並**選取文字** → 點進該字型 → 切換到上方的 **`Details`**（或查看 **`Styles`** 頁籤下的各字重名稱），就能查到這套字型真正的 `Font Family`／`Preferred Family`，方便填進 `DESIGN.md` 給本機設計軟體使用。
+
+> [!WARNING]
+> **千萬別拿 FontBase `Details` 的名稱去拼 emfont 網址！**
+> FontBase 查到的名稱（例如 `ChenYuluoyan 2.0 Thin` / `ChenYuluoyan 2.0`）**只給電腦本機軟體（Figma / pen.dev）使用**。做網頁要透過 **emfont CDN** 載入時，emfont 有自己獨立的網頁字型 ID（例如辰宇落雁體在 emfont 叫做 `ChenYuLuoYan`，沒有 `2.0` 也沒有 `Thin`）。下一章會教你怎麼直接複製正確的 emfont ID 給 AI。
 
 <details>
 <summary>💡 補充：如果暫時不想安裝 FontBase，如何直接安裝進 macOS ／ Windows 系統？</summary>

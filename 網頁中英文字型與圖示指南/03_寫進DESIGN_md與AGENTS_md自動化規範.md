@@ -121,11 +121,12 @@ AI 寫網頁時很喜歡在按鈕或導覽列放 Emoji（例如 🔍 搜尋、�
    - `LXGW WenKai TC`（霞鶩文楷 TC：文青、獨立書店、茶香氛、引言標語）
    - `DotGothic16`（點陣體：新粗野主義、獨立遊戲裝飾標題，需搭 `Noto Sans TC` 後備）
 2. **繁體中文字型（B 區：非 Google Fonts 台灣開源特色字型，本機已安裝、網頁統一使用 emfont CDN）**：
-   - `jfOpenHuninn`（本機名 `jf-openhuninn-2.1`｜jf open 粉圓：柔和療癒、美食飲品、親子品牌）
-   - `GenRyuMinTW`（本機名 `GenRyuMin2 TW`｜源流明體：編輯雜誌、老宅品牌大標題）
-   - `GenYoGothicTW`（本機名 `GenYoGothic2 TW`｜源樣黑體：文化品牌、展覽活動）
-   - `Cubic11`（本機名 `Cubic 11`｜俐方體 11 號：復古科技、遊戲專題、新粗野主義）
-   - `ChenYuLuoYan`（本機名 `ChenYuluoyan 2.0`｜辰宇落雁體：主視覺單句感性標語點綴，不可用於長篇內文）
+   - **重要原則**：嚴禁拿 FontBase `Details` 查到的本機名稱（如 `ChenYuluoyan 2.0 Thin`）去拼湊 emfont 網址！emfont `@import` 與網頁 `font-family` 第一順位必須嚴格使用下方 **emfont ID**（注意大小寫與支援字重）：
+   - `jfOpenHuninn`（本機名 `jf-openhuninn-2.1`｜字重 `400`｜jf open 粉圓：柔和療癒、美食飲品、親子品牌）
+   - `GenRyuMinTW`（本機名 `GenRyuMin2 TW`｜字重 `200–900`｜源流明體：編輯雜誌、老宅品牌大標題）
+   - `GenYoGothicTW`（本機名 `GenYoGothic2 TW`｜字重 `200–900`｜源樣黑體：文化品牌、展覽活動）
+   - `Cubic11`（本機名 `Cubic 11`｜字重 `400`｜俐方體 11 號：復古科技、遊戲專題、新粗野主義）
+   - `ChenYuLuoYan`（本機名 `ChenYuluoyan 2.0` / `ChenYuluoyan 2.0 Thin`｜**僅支援字重 `100`，網頁套用時須設 `font-weight: 100`**｜辰宇落雁體：主視覺單句感性標語點綴，不可用於長篇內文）
 3. **英文字型（Google Fonts，負責英文與數字顯示）**：
    - 無襯線：`Inter`、`Plus Jakarta Sans`、`DM Sans`、`Manrope`
    - 幾何大標：`Space Grotesk`、`Outfit`、`Syne`
