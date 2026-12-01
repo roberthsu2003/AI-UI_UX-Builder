@@ -69,6 +69,23 @@
 - 避坑規則：玻璃材質只用在導覽列、卡片與浮動面板（不要整頁文字都浮在複雜圖片上）、不可使用灰色暗沉文字導致看不清楚
 ```
 
+<details>
+<summary>⚠️ 怕 AI 產出不符合 Google Stitch 規格的 DESIGN.md？點此展開 AGENTS.md 格式守則</summary>
+
+很多 AI 直接吃上方 Prompt 時，容易漏掉頂部的 `---` YAML front matter，或把欄位亂改名成 `palette`、`borderRadius`，導致 Google Stitch 讀不懂。
+
+建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則（或直接附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+
+```markdown
+## 生成或修改 DESIGN.md 的 Google Stitch 格式強制規範
+
+1. **最上方必須有 `---` YAML front matter**，第一層固定使用：`version: alpha`、`name`、`description`、`colors`、`typography`、`rounded`（不可改名為 `borderRadius`）、`spacing`、`components`（元件內用 `"{群組.名稱}"` 引用上方 Token）。
+2. **下方 Markdown 章節必須使用官方英文 `##` 標題與順序**：`Overview` → `Colors` → `Typography` → `Layout` → `Elevation & Depth` → `Shapes` → `Motion & Micro-interaction` → `Voice & Content Strategy` → `Components` → `Do's and Don'ts`。
+3. 陰影、漸層、紋理、微傾斜等純 CSS 視覺細節請寫在 `## Components` 或 `## Elevation & Depth` 文字說明中，不要自創 YAML 欄位。
+```
+
+</details>
+
 ### 🔑 這個 Prompt 的關鍵字教學：為什麼這樣寫？
 
 | 關鍵字 | AI 讀到它會做什麼 | 不寫會出現什麼問題 |

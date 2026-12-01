@@ -61,6 +61,23 @@ DesignMD Gallery 上的 `DESIGN.md` 幾乎都是英文網站的規範，直接�
 
 </details>
 
+<details>
+<summary>⚠️ 怕 AI 產出不符合 Google Stitch 規格的 DESIGN.md？點此展開 AGENTS.md 格式守則</summary>
+
+很多 AI 改寫社群範本時，容易漏掉頂部的 `---` YAML front matter，或保留原範本的自訂章節標題而導致 Google Stitch 讀不懂。
+
+建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則（或直接附上 [DESIGN_template.md](./DESIGN_template.md) 讓 AI 照抄結構）：
+
+```markdown
+## 生成或修改 DESIGN.md 的 Google Stitch 格式強制規範
+
+1. **最上方必須有 `---` YAML front matter**，第一層固定使用：`version: alpha`、`name`、`description`、`colors`、`typography`、`rounded`（不可改名為 `borderRadius`）、`spacing`、`components`（元件內用 `"{群組.名稱}"` 引用上方 Token）。
+2. **下方 Markdown 章節必須使用官方英文 `##` 標題與順序**：`Overview` → `Colors` → `Typography` → `Layout` → `Elevation & Depth` → `Shapes` → `Motion & Micro-interaction` → `Voice & Content Strategy` → `Components` → `Do's and Don'ts`。
+3. 陰影、漸層、紋理、微傾斜等純 CSS 視覺細節請寫在 `## Components` 或 `## Elevation & Depth` 文字說明中，不要自創 YAML 欄位。
+```
+
+</details>
+
 ### 步驟 3：準備一份簡單的 `PRD.md`，直接開始做網頁
 
 `DESIGN.md` 決定網站「長什麼樣子」，而 `PRD.md` 決定網站「有哪些區塊與文字」。下面這份精簡範本可以直接複製存成專案裡的 `PRD.md`（也可以把標題與文案換成自己的主題）：
