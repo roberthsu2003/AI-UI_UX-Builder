@@ -107,11 +107,17 @@ AI 寫網頁時很喜歡在按鈕或導覽列放 Emoji（例如 🔍 搜尋、�
 
 ---
 
-## 1. 生成或修改 `DESIGN.md` 時的字型規範
+## 1. 生成或修改 `DESIGN.md` 時的格式（Google Stitch 規格）與字型規範
 
 當使用者請你建立或更新 `DESIGN.md` 時：
 
-### A. 必須從以下「本機已安裝且支援網頁 CDN」的字型庫中挑選搭配
+### A. 必須嚴格遵守 Google Stitch 官方雙層格式
+1. **最上方必須有 `---` YAML front matter**（不可省略），第一層固定使用：`version: alpha`、`name`、`description`、`colors`、`typography`、`rounded`（不可改名為 `borderRadius`）、`spacing`、`components`。
+2. **Token 引用語法**：`components` 中引用色彩、字型、圓角時，必須使用 `"{群組.名稱}"`（例如 `backgroundColor: "{colors.primary}"`、`rounded: "{rounded.md}"`）。
+3. **下方 Markdown 章節必須照官方英文 `##` 標題與順序**（不需全部都寫，但寫了就不可改名或調換順序）：
+   `Overview` → `Colors` → `Typography` → `Layout` → `Elevation & Depth` → `Shapes` → `Motion & Micro-interaction` → `Voice & Content Strategy` → `Components` → `Do's and Don'ts`（可於文末附 `Changelog`）。
+
+### B. 必須從以下「本機已安裝且支援網頁 CDN」的字型庫中挑選搭配
 1. **繁體中文字型（A 區：Google Fonts 原生支援，最穩定首選）**：
    - `Noto Sans TC`（思源黑體：現代 SaaS、便當盒、極簡、公共服務、全站內文）
    - `Noto Serif TC`（思源宋體：編輯雜誌、暗黑奢華、老宅、茶飲、文化大標）
@@ -133,7 +139,7 @@ AI 寫網頁時很喜歡在按鈕或導覽列放 Emoji（例如 🔍 搜尋、�
    - 優雅襯線：`Playfair Display`、`Cormorant Garamond`、`Newsreader`、`Instrument Serif`
    - 等寬數字：`JetBrains Mono`、`Space Mono`、`IBM Plex Mono`
 
-### B. `DESIGN.md` 必寫格式與規則
+### C. `DESIGN.md` 字型寫法與必寫規則
 1. **中英混排順序**：所有 `fontFamily` 必須「**英文字型在前、繁體中文字型在後**」（例如 `'Playfair Display', 'Noto Serif TC', serif`），且一律使用上述**英文正式字型名稱**；若選用 B 區字型，請同時寫上 **emfont ID 與本機字型名**（例如 `'DM Sans', 'jfOpenHuninn', 'jf-openhuninn-2.1', 'Noto Sans TC', sans-serif`）。
 2. **必須寫出網頁載入方式**：在 `DESIGN.md` 的 `## Typography` 章節，**必須明確列出該專案選用字型的「網頁下載方式」**：
    - 若選用 **A 區（Google Fonts）**：寫明轉網頁時必須於 HTML `<head>` 自動加入對應的 Google Fonts `<link>`。

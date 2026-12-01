@@ -69,6 +69,10 @@
 - 避坑規則：千萬不要看起來像工整無聊的科技公司網頁、不要冰冷的純白或漸層背景、卡片旋轉角度不可過大（維持 ±2 度內確保文字好讀）
 ```
 
+> [!IMPORTANT]
+> **怕 AI 產出不符合 Google Stitch 規格的 `DESIGN.md`？**
+> 很多 AI 直接吃這段 Prompt 時，容易漏掉頂部的 `---` YAML front matter，或把欄位亂改名成 `palette`、`borderRadius`，導致 Google Stitch 讀不懂。建議先在專案根目錄的 **`AGENTS.md`** 加入第 03 章整理的「**Google Stitch 格式守則**」（或直接附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構），就能強制鎖死雙層格式。
+
 ### 🔑 這個 Prompt 的關鍵字教學：為什麼這樣寫？
 
 | 關鍵字 | AI 讀到它會做什麼 | 不寫會出現什麼問題 |
