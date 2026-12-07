@@ -59,16 +59,22 @@
 
 ### Stitch MCP 能做什麼？（功能列表與測試 Prompt）
 
-接上 Stitch MCP 後，Antigravity 可以幫你操作下面 6 大功能。你可以直接複製右欄的測試 Prompt 試用：
+接上 Stitch MCP 後，Antigravity 可以幫你操作下面 9 大功能（涵蓋專案管理、設計系統、畫面生成、三種畫面修改方式與下載）。你可以直接複製右欄的測試 Prompt 試用：
 
-| 功能 | 幫你做到什麼 | 可以直接貼給 Antigravity 的測試 Prompt |
+| 功能（對應 MCP 工具） | 幫你做到什麼 | 可以直接貼給 Antigravity 的測試 Prompt |
 | :--- | :--- | :--- |
-| **1. 查詢專案與畫面** | 列出 Stitch 帳號裡的專案名稱、畫面與桌機／手機裝置類型 | `請用 stitch MCP 列出「山城小旅行」專案裡所有畫面的名稱與裝置類型。` |
-| **2. 建立新專案** | 不用開瀏覽器，直接在 Stitch 建立新專案 | `請用 stitch MCP 建立一個新的 Stitch 專案，名稱叫「MCP 測試專案」。` |
-| **3. 推上 `DESIGN.md` 建立設計系統** | 把本機的風格規範檔（如 `DESIGN.md`、`編輯雜誌風.md`）推上 Stitch 並套用 | `請讀取專案裡的 @DESIGN.md，用 stitch MCP 建立成 Stitch 設計系統並套用到這個專案。` |
-| **4. 用文字產生新畫面** | 指定桌機或手機版，依需求直接生成頁面 | `請用 stitch MCP 為「MCP 測試專案」產生一頁桌機版的手沖咖啡店首頁，套用剛剛的設計系統。` |
-| **5. 一次產生多種變體** | 針對既有畫面變出 2～3 個不同版型或配色版本比較 | `請用 stitch MCP 針對剛剛的首頁畫面，產生 3 個不同版面配置的變體讓我看預覽圖。` |
-| **6. 修改畫面並下載程式碼／截圖** | 修改指定畫面後，直接將預覽圖與 HTML 程式碼拉回本機資料夾 | `請用 stitch MCP 把我選定的畫面主按鈕改成「立即預約」，並把截圖與 HTML 程式碼下載到 ./stitch-output 資料夾。` |
+| **1. 查詢專案與畫面**<br>`list_projects` / `get_project` / `list_screens` | 列出帳號裡的所有專案、畫面名稱與桌機／手機裝置類型 | `請用 stitch MCP 列出「山城小旅行」專案裡所有畫面的名稱與裝置類型。` |
+| **2. 建立／管理專案**<br>`create_project` / `delete_project` | 不用開瀏覽器，直接在 Stitch 建立（或刪除）專案 | `請用 stitch MCP 建立一個新的 Stitch 專案，名稱叫「MCP 測試專案」。` |
+| **3. 建立／更新設計系統**<br>`list_design_systems` / `create_design_system` / `update_design_system` | 查看現有設計系統，或把本機 `DESIGN.md` 轉成 Stitch 設計系統並更新規則 | `請讀取專案裡的 @DESIGN.md，用 stitch MCP 建立成 Stitch 設計系統。` |
+| **4. 套用設計系統到畫面**<br>`apply_design_system` | 把指定設計系統的配色、字體與圓角，一鍵套用到專案裡的多個畫面 | `請用 stitch MCP 把剛剛建立的設計系統，套用到「MCP 測試專案」裡的所有畫面。` |
+| **5. 用文字產生新畫面**<br>`generate_screen_from_text` | 指定桌機或手機版，依文字需求直接生成新頁面 | `請用 stitch MCP 為「MCP 測試專案」產生一頁桌機版的手沖咖啡店首頁，套用剛剛的設計系統。` |
+| **6. 用文字重新編輯畫面**<br>`edit_screens` | 適合**大方向調整**（改版面結構、換視覺風格、新增區塊或元件） | `請用 stitch MCP 的 edit_screens，在首頁最下方新增一個「顧客好評三欄卡片」區塊。` |
+| **7. 精準改 HTML 寫回 Stitch**<br>`update_screen` | 先下載畫面 HTML，精準改好文字、顏色、間距或元件再寫回，**不會重生成而跑版** | `請用 stitch MCP 先下載首頁 HTML，把主按鈕文字改成「立即預約」、背景改成深綠色後，用 update_screen 精準更新回 Stitch。` |
+| **8. 保留原稿產生 1～5 個變體**<br>`generate_variants` | 不動原本畫面，另行產生 1～5 個變體比較（可指定變動版面、配色、字體、文案或圖片） | `請用 stitch MCP 的 generate_variants，保留原首頁不動，另產生 3 個不同版面與配色的變體讓我比較。` |
+| **9. 取得畫面程式碼與截圖**<br>`get_screen` | 取得指定畫面的 HTML 程式碼與預覽截圖並下載回本機資料夾 | `請用 stitch MCP 的 get_screen，把我選定的畫面截圖與 HTML 程式碼下載到 ./stitch-output 資料夾。` |
+
+> [!TIP]
+> **修改畫面該選哪一種？** 大方向改版用 **`edit_screens`**；只想微調幾個字、配色或間距、不想整頁重生成跑版用 **`update_screen`**；想留著原稿多看 1～5 個版本比較用 **`generate_variants`**。
 
 ---
 
