@@ -39,10 +39,19 @@
 1. 我目前的 Stitch API Key 是：「貼上你的_STITCH_API_KEY」。
 2. 不要設定電腦的系統環境變數，請直接在本專案根目錄建立（或更新）.agents/mcp_config.json，加入名為 stitch 的 MCP 設定（command 為 npx，args 為 ["-y", "stitch-mcp"]，並在 env 內直接寫入 "STITCH_API_KEY": "貼上你的_STITCH_API_KEY"）。
 3. 請務必將 .agents/mcp_config.json 加入本專案根目錄的 .gitignore，並確認 git status 不會追蹤這個設定檔，避免金鑰被上傳到 GitHub。
-4. 設定完成後請測試列出我 Stitch 上的專案清單，確認連線成功。
+4. 設定完成後請告訴我如何重新載入 MCP。
 ```
 
-> 只要 Antigravity 成功列出你之前做過的 Stitch 專案名稱，就代表 MCP 已經接通！
+### 測試 MCP 是否連線成功
+
+建立完 `.agents/mcp_config.json` 後，先**重新載入專案（或開一個新對話）**讓 Antigravity 載入新的 MCP 設定，再貼上這段測試指令：
+
+```text
+請使用 stitch MCP 工具，幫我列出目前 Google Stitch 帳號裡的所有專案名稱，以及每個專案裡有幾個畫面（只要查詢回報，不要修改任何內容）。
+```
+
+- ✅ **連線成功**：Antigravity 會直接列出你在 Stitch 上的專案名稱（例如「山城小旅行」）與畫面數量。
+- ⚠️ **若找不到 `stitch` 工具**：請先重新開啟專案／重載 MCP，並確認 `.agents/mcp_config.json` 內的 `STITCH_API_KEY` 已完整貼上且沒有多餘空白。
 
 ---
 
