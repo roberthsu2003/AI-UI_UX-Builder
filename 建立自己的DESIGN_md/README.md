@@ -44,4 +44,4 @@
 - 一張樣式總覽頁 `style-guide.html`
 - 用同一份規範、在不同對話做出的兩個一致的頁面
 
-團隊選定方向後，定案的 `DESIGN.md`（或風格規範檔）可以直接帶到下一站〈[Google Stitch × Antigravity App 整合實戰](../Google_Stitch實戰與AI設計畫布)〉，透過 Stitch MCP 與 Antigravity 內建 Chrome 把原型落地並做視覺化局部精修；也可以搭配 Claude Design、pen.dev 等單元使用。
+團隊選定方向後，可以先到下一站〈[局部設計修改與頁面精修](../局部設計修改與頁面精修)〉微調內容、字型、配色、版面與 Navigation／Hero／Footer 等細節；再搭配〈[Google Stitch × Antigravity App 整合實戰](../Google_Stitch實戰與AI設計畫布)〉、Claude Design、pen.dev 等單元深化開發。
