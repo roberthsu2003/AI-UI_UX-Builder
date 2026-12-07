@@ -157,23 +157,60 @@ git clone --depth 1 https://github.com/google-labs-code/stitch-skills.git /tmp/s
 請檢查本專案 .agents/plugins/ 裡已安裝的 Stitch 官方 Plugins（stitch-design、stitch-build、stitch-utilities），列出各個 Plugin 載入了哪些技能與簡短用途（只要查詢回報，不要修改任何檔案）。
 ```
 
-### 官方 Stitch Skills 有哪些功能？（核心功能列表與測試 Prompt）
+### 官方 Stitch Skills 實作情境（直接貼給 Antigravity 跟著做）
 
-下面精選 8 個網頁 UI/UX 實戰最常用的官方技能，你可以直接複製右欄的測試 Prompt 貼給 Antigravity 試用：
+裝好 3 個官方 Plugin 後，一樣不用背技能名稱，直接挑下面任一個實作情境貼給 Antigravity，就能體驗官方技能帶來的進階工作流：
 
-| 技能名稱 | 幫你做到什麼 | 可以直接貼給 Antigravity 的測試 Prompt |
-| :--- | :--- | :--- |
-| **`enhance-prompt`** | 把一句簡單想法，自動補齊成 Stitch 畫得漂亮的完整 UI/UX Prompt | `請用 enhance-prompt 技能，幫我把「做一個手沖咖啡店的訂購首頁」改寫成適合 Stitch 的完整設計 Prompt。` |
-| **`taste-design`** | 產出質感講究、避開「AI 樣板味」的進階 `DESIGN.md` | `請用 taste-design 技能，幫我建立一份克制配色、排版講究的高質感 DESIGN.md。` |
-| **`generate-design`** | 用文字或參考圖生成新畫面、修改指定區塊，或一次產出多組設計變體 | `請用 generate-design 技能，在「MCP 測試專案」裡把首頁產生 3 個不同版面配置的設計變體。` |
-| **`manage-design-system`** | 將本機的 `DESIGN.md` 上傳建立成 Stitch 設計系統並套用到全部畫面 | `請用 manage-design-system 技能，讀取專案裡的 @DESIGN.md，上傳到 Stitch 並套用到目前專案的所有畫面。` |
-| **`design-md`** | 分析現有的 Stitch 專案畫面，自動反推出語意清楚的標準 `DESIGN.md` | `請用 design-md 技能，分析我的 Stitch 專案「山城小旅行」，整理並輸出成一份 DESIGN.md。` |
-| **`code-to-design`** | 把本機既有的前端網頁程式碼反向匯入 Stitch，變成可繼續設計編輯的畫面 | `請用 code-to-design 技能，把 ./src 裡的現有網頁匯入 Stitch，建立一個新專案「現有網頁改版」。` |
-| **`react-components`** | 把 Stitch 畫面轉成結構乾淨的 React 元件與設計系統變數，並可同步最新設計更新 | `請用 react-components 技能，把 Stitch 專案「山城小旅行」的畫面轉成本機 React 元件並保留所有顏色與字型變數。` |
-| **`stitch-loop`** | 依單一需求自動規劃並反覆迭代，一次產出完整多頁網站 | `請用 stitch-loop 技能，幫我規劃並產出一個包含首頁、作品集、關於我、聯絡方式的 4 頁個人作品集網站。` |
+#### 情境 1：腦中只有一句模糊想法，先升級成專業設計 Prompt
+- **什麼時候用**：只想到大概方向（例如「做手沖咖啡訂購首頁」），不知道怎麼描述版面、配色與元件層級，想先優化 Prompt 再丟給 Stitch。
+- **對應技能**：`enhance-prompt`（`stitch-utilities`）
+- **實作 Prompt**：
+  ```text
+  請用 enhance-prompt 技能，幫我把「做一個手沖咖啡店的訂購首頁」改寫成結構完整的 Stitch UI/UX 設計 Prompt，先給我看過確認後再送到 Stitch 生成。
+  ```
+
+#### 情境 2：拒絕「AI 樣板味」，做出高質感 `DESIGN.md` 並套用到 Stitch
+- **什麼時候用**：不想做出千篇一律的 AI 樣板風格，希望 AI 以克制配色、講究排版比例建立進階 `DESIGN.md` 並同步套用到專案。
+- **對應技能**：`taste-design`、`manage-design-system`（`stitch-utilities`、`stitch-design`）
+- **實作 Prompt**：
+  ```text
+  請用 taste-design 技能為「獨立書店線上選書誌」建立一份配色克制、排版講究的高質感 DESIGN.md；讓我確認後，再用 manage-design-system 技能上傳並套用到目前的 Stitch 專案。
+  ```
+
+#### 情境 3：把滿意的 Stitch 畫面反推出 `DESIGN.md` 保存複用
+- **什麼時候用**：在 Stitch 畫布上已經調出滿意的視覺風格，想自動萃取出色彩、字體、圓角與間距規範檔留給以後專案使用。
+- **對應技能**：`design-md`（`stitch-utilities`）
+- **實作 Prompt**：
+  ```text
+  請用 design-md 技能分析我的「山城小旅行」Stitch 專案畫面，整理並輸出成一份結構完整的 DESIGN.md，存在目前專案根目錄。
+  ```
+
+#### 情境 4：把既有的舊網頁程式碼「反向匯入」Stitch 視覺改版
+- **什麼時候用**：本機已經有一份舊網頁程式碼（例如 `./src`），想直接丟回 Stitch 畫布裡交給 AI 做視覺翻新與提案變體。
+- **對應技能**：`code-to-design`（`stitch-design`）
+- **實作 Prompt**：
+  ```text
+  請用 code-to-design 技能讀取本機 ./src 裡的現有網頁，匯入 Stitch 建立一個「舊網站視覺改版」專案，並幫我產生 2 個更現代化的版面變體。
+  ```
+
+#### 情境 5：把定稿的 Stitch 畫面轉成乾淨的 React 元件並開內建 Chrome 檢查
+- **什麼時候用**：Stitch 設計稿已經定案，想轉成好維護的本機 React 元件與設計變數，之後 Stitch 有改版還能再次同步。
+- **對應技能**：`react-components`（`stitch-build`）
+- **實作 Prompt**：
+  ```text
+  請用 react-components 技能把「山城小旅行」定稿畫面轉成本機 React 元件專案，保留所有顏色、字體與圓角變數；轉好後啟動本機預覽伺服器，用 Antigravity 內建 Chrome 打開讓我檢查。
+  ```
+
+#### 情境 6：一句話規劃並自動迭代產出完整多頁網站
+- **什麼時候用**：不只做單頁，而是想讓 AI 先擬定架構藍圖，再一頁一頁生成風格統一的多頁網站。
+- **對應技能**：`stitch-loop`（可搭配 `site-md`，`stitch-utilities`）
+- **實作 Prompt**：
+  ```text
+  請用 stitch-loop 技能幫我規劃並迭代產出一個包含首頁、作品集列表、關於我、聯絡方式的 4 頁個人作品集網站，先確認整體架構後再逐頁生成。
+  ```
 
 > [!NOTE]
-> 官方技能包共收錄 16 個技能。除了上表 8 個網頁實戰核心技能外，還包含 `shadcn-ui`（shadcn 元件整合）、`react-native`（手機 App）、`remotion`（產品展示影片）、`react-vite-dashboard`（儀表板）以及輔助流程技能（`site-md`、`extract-design-md`、`extract-static-html`、`upload-to-stitch`）。建議 3 個官方 Plugin 一次裝齊，避免部分技能因相依關係無法運作；平常不用的包再手動關閉即可。
+> 3 個官方 Plugin 共收錄 16 個技能。除了上述情境常用的核心技能外，還包含 `generate-design`、`shadcn-ui`（shadcn 元件整合）、`react-native`（手機 App）、`remotion`（產品展示影片）、`react-vite-dashboard`（儀表板）以及輔助流程技能（`extract-design-md`、`extract-static-html`、`upload-to-stitch`）。建議 3 個官方 Plugin 一次裝齊避免遺漏相依關係；平常不用的包再到 **Customizations → Installed** 手動關閉即可。
 
 ---
 
