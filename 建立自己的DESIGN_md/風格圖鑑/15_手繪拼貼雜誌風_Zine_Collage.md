@@ -65,7 +65,7 @@
 
 設計關鍵字與規則：
 - 核心關鍵字：手繪拼貼小誌風（Zine & Scrapbook 美學）、暖米牛皮紙底色（#FBF5E9）、手繪炭黑墨線（2px solid #1C1917）、標題後方加上半歪斜的螢光筆黃色底塊（#FDE047）、卡片頂部中央貼上半透明彩色紙膠帶（Washi Tape）裝飾條、三張卡片各自做輕微不對稱旋轉（-2deg, 1.5deg, -1deg）、點綴少量手繪感 SVG 波浪底線或星星塗鴉
-- 繁體中文字型：標題使用 Klee One（或 Zen Maru Gothic 700），內文使用 Noto Sans TC（附 Google Fonts CDN）
+- 繁體中文字型：標題使用 Klee One（或 Zen Maru Gothic 700），內文使用 Noto Sans TC；Klee One 與 Zen Maru Gothic 是日文字型，font-family 後方一定要接 Noto Sans TC 補足繁中缺字（附 Google Fonts CDN）
 - 避坑規則：千萬不要看起來像工整無聊的科技公司網頁、不要冰冷的純白或漸層背景、卡片旋轉角度不可過大（維持 ±2 度內確保文字好讀）
 ```
 

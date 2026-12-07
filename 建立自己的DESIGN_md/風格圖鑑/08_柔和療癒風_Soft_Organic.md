@@ -65,7 +65,7 @@
 
 設計關鍵字與規則：
 - 核心關鍵字：柔和療癒風、低飽和自然大地色系（燕麥米白 #FAF7F2 底、鼠尾草綠 #5B7B6D 主色、暖陶土粉淡點綴）、大圓角卡片（20-24px）、全圓角膠囊按鈕（999px）、背景點綴柔和的有機弧形色塊（organic blob）、非常輕柔的暖色陰影、舒適寬鬆的行高（1.8）
-- 繁體中文字型：標題與內文使用 DM Sans ＋ Zen Maru Gothic（或 Noto Sans TC）（附 Google Fonts CDN）
+- 繁體中文字型：標題使用 DM Sans ＋ Zen Maru Gothic，內文使用 DM Sans ＋ Noto Sans TC；Zen Maru Gothic 是日文字型，font-family 後方一定要接 Noto Sans TC 補足繁中缺字（附 Google Fonts CDN）
 - 避坑規則：不要銳利直角（0px）、不要純黑邊框或純黑文字、不要高飽和鮮豔亮色、不要有壓迫感的促銷倒數或緊湊排版
 ```
 
