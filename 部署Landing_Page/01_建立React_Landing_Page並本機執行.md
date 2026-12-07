@@ -121,7 +121,7 @@ npm run dev
 ```
 
 > [!NOTE]
-> 沒有 Figma 稿的同學，可以把 Figma 連結那段改成「**請依照 @DESIGN.md 與 [AI 設計畫布與 MCP 整合](../AI設計畫布與MCP整合)（pen.dev / Stitch / Claude Design）或 [DESIGN.md 第 04 章步驟 3](../建立自己的DESIGN_md/04_建立與驗證自己的DESIGN_md.md) 產出的 @index.html**」，讓 AI 把靜態 HTML 拆成 React 元件。
+> 沒有 Figma 稿的同學，可以把 Figma 連結那段改成「**請依照 @DESIGN.md 與 [AI 設計畫布與 MCP 整合](../AI設計畫布與MCP整合)（pen.dev / Stitch / Claude Design）或 [DESIGN.md 第 05 章步驟 3](../建立自己的DESIGN_md/05_建立與驗證自己的DESIGN_md.md) 產出的 @index.html**」，讓 AI 把靜態 HTML 拆成 React 元件。
 
 ### Step 2：用眼睛檢查（請開著 `npm run dev`）
 
