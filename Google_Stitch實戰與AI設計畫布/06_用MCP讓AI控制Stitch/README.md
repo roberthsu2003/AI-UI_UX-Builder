@@ -57,24 +57,68 @@
 - ⚠️ **若找不到 `stitch` 工具**：請確認設定已放在 `.agents/plugins/stitch/`（內含 `plugin.json` 與 `mcp_config.json`），在 **Customizations → Installed** 確認啟用後**開一個新對話**重試。
 - ⚠️ **若回傳 `Unauthorized` 錯誤**：請確認 `X-Goog-Api-Key` 完整且沒有多餘空白；若電腦先前曾在全域 `~/.gemini/config/mcp_config.json` 設過舊的同名 `stitch` 伺服器，請先移除舊的全域設定再重開新對話，避免被舊金鑰蓋過去。
 
-### Stitch MCP 能做什麼？（功能列表與測試 Prompt）
+### Stitch MCP 實作情境（直接貼給 Antigravity 跟著做）
 
-接上 Stitch MCP 後，Antigravity 可以幫你操作下面 9 大功能（涵蓋專案管理、設計系統、畫面生成、三種畫面修改方式與下載）。你可以直接複製右欄的測試 Prompt 試用：
+接上 Stitch MCP 後，不用死背工具名稱，直接挑下面任一個情境複製 Prompt 貼給 Antigravity，就能體驗不同功能的實作流程：
 
-| 功能（對應 MCP 工具） | 幫你做到什麼 | 可以直接貼給 Antigravity 的測試 Prompt |
-| :--- | :--- | :--- |
-| **1. 查詢專案與畫面**<br>`list_projects` / `get_project` / `list_screens` | 列出帳號裡的所有專案、畫面名稱與桌機／手機裝置類型 | `請用 stitch MCP 列出「山城小旅行」專案裡所有畫面的名稱與裝置類型。` |
-| **2. 建立／管理專案**<br>`create_project` / `delete_project` | 不用開瀏覽器，直接在 Stitch 建立（或刪除）專案 | `請用 stitch MCP 建立一個新的 Stitch 專案，名稱叫「MCP 測試專案」。` |
-| **3. 建立／更新設計系統**<br>`list_design_systems` / `create_design_system` / `update_design_system` | 查看現有設計系統，或把本機 `DESIGN.md` 轉成 Stitch 設計系統並更新規則 | `請讀取專案裡的 @DESIGN.md，用 stitch MCP 建立成 Stitch 設計系統。` |
-| **4. 套用設計系統到畫面**<br>`apply_design_system` | 把指定設計系統的配色、字體與圓角，一鍵套用到專案裡的多個畫面 | `請用 stitch MCP 把剛剛建立的設計系統，套用到「MCP 測試專案」裡的所有畫面。` |
-| **5. 用文字產生新畫面**<br>`generate_screen_from_text` | 指定桌機或手機版，依文字需求直接生成新頁面 | `請用 stitch MCP 為「MCP 測試專案」產生一頁桌機版的手沖咖啡店首頁，套用剛剛的設計系統。` |
-| **6. 用文字重新編輯畫面**<br>`edit_screens` | 適合**大方向調整**（改版面結構、換視覺風格、新增區塊或元件） | `請用 stitch MCP 的 edit_screens，在首頁最下方新增一個「顧客好評三欄卡片」區塊。` |
-| **7. 精準改 HTML 寫回 Stitch**<br>`update_screen` | 先下載畫面 HTML，精準改好文字、顏色、間距或元件再寫回，**不會重生成而跑版** | `請用 stitch MCP 先下載首頁 HTML，把主按鈕文字改成「立即預約」、背景改成深綠色後，用 update_screen 精準更新回 Stitch。` |
-| **8. 保留原稿產生 1～5 個變體**<br>`generate_variants` | 不動原本畫面，另行產生 1～5 個變體比較（可指定變動版面、配色、字體、文案或圖片） | `請用 stitch MCP 的 generate_variants，保留原首頁不動，另產生 3 個不同版面與配色的變體讓我比較。` |
-| **9. 取得畫面程式碼與截圖**<br>`get_screen` | 取得指定畫面的 HTML 程式碼與預覽截圖並下載回本機資料夾 | `請用 stitch MCP 的 get_screen，把我選定的畫面截圖與 HTML 程式碼下載到 ./stitch-output 資料夾。` |
+#### 情境 1：盤點雲端專案與畫面
+- **什麼時候用**：準備接手改版前，直接在 Antigravity 快速看清 Stitch 帳號有哪些專案與頁面。
+- **對應工具**：`list_projects`、`list_screens`
+- **實作 Prompt**：
+  ```text
+  請用 stitch MCP 列出我帳號裡的所有專案，並幫我查詢「山城小旅行」專案裡每個畫面的名稱、ID 與桌機／手機裝置類型（只要查詢回報，不要修改）。
+  ```
+
+#### 情境 2：帶著 DESIGN.md 從零開新專案並生出首頁
+- **什麼時候用**：已經做好風格規範檔（如 `DESIGN.md`、`編輯雜誌風.md`），想直接在 Stitch 建立新專案並套用風格產出第一頁。
+- **對應工具**：`create_project`、`create_design_system`、`generate_screen_from_text`
+- **實作 Prompt**：
+  ```text
+  請用 stitch MCP 幫我完成以下步驟：
+  1. 建立一個新的 Stitch 專案，名稱叫「MCP 實戰練習」。
+  2. 讀取專案裡的 @DESIGN.md，建立成這個專案的設計系統。
+  3. 套用剛剛的設計系統，為「MCP 實戰練習」產生一頁桌機版的手沖咖啡店首頁。
+  ```
+
+#### 情境 3：保留原稿，一次變出 3 種設計變體比稿
+- **什麼時候用**：想比較不同排版構圖或配色方向，但不想把原本滿意的畫面蓋掉。
+- **對應工具**：`generate_variants`
+- **實作 Prompt**：
+  ```text
+  請用 stitch MCP 的 generate_variants，保留我目前選定的首頁原稿不動，另行產生 3 個不同版面配置與配色的設計變體，並幫我比較三個版本的差異重點。
+  ```
+
+#### 情境 4：用一句話做大方向改版（新增整塊區塊）
+- **什麼時候用**：需要調整整體版面結構、換視覺風格，或在頁面多加一整塊新內容區。
+- **對應工具**：`edit_screens`
+- **實作 Prompt**：
+  ```text
+  請用 stitch MCP 的 edit_screens，幫我在目前的首頁畫面裡，於主要特色卡片下方新增一個「學員真實好評」的三欄卡片區塊，維持原本的字體與配色風格。
+  ```
+
+#### 情境 5：下載頁面 → 用內建 Chrome 打開精修 → 寫回更新 Stitch（精準不跑版）
+- **什麼時候用**：只想微調特定文字、按鈕顏色、間距或小元件，**不想讓 AI 整頁重新生成而跑版**，改完還想把成果同步回 Stitch 畫布。
+- **對應工具**：`get_screen` → Antigravity 內建 Chrome（Built-in Chrome） → `update_screen`
+- **步驟 A｜下載並用內建 Chrome 打開修改**：
+  ```text
+  請用 stitch MCP 的 get_screen，把我目前的 Stitch 首頁 HTML 與截圖下載到 ./stitch-edit 資料夾。
+  接著啟動本機預覽並用 Antigravity 內建 Chrome 打開這個頁面，幫我把主按鈕文字改成「立即預約」、背景改成深綠色，讓我在內建 Chrome 確認效果。
+  ```
+- **步驟 B｜確認滿意後寫回 Stitch**：
+  ```text
+  內建 Chrome 上的畫面我確認沒問題了！請用 stitch MCP 的 update_screen，把 ./stitch-edit 裡修改後的 HTML 精準上傳更新回原本的 Stitch 畫面（不要重新生成，保持其他區塊不動）。
+  ```
+
+#### 情境 6：調整設計系統，一鍵替整個專案「換膚」
+- **什麼時候用**：品牌主色或字體規則臨時修改，不想一頁一頁手動重改。
+- **對應工具**：`list_design_systems`、`update_design_system`、`apply_design_system`
+- **實作 Prompt**：
+  ```text
+  請用 stitch MCP 查出「MCP 實戰練習」目前使用的設計系統，將品牌主色改成赤陶橘（#C85A32）並更新設計系統，再用 apply_design_system 一鍵套用到這個專案的所有畫面。
+  ```
 
 > [!TIP]
-> **修改畫面該選哪一種？** 大方向改版用 **`edit_screens`**；只想微調幾個字、配色或間距、不想整頁重生成跑版用 **`update_screen`**；想留著原稿多看 1～5 個版本比較用 **`generate_variants`**。
+> **三種修改畫面情境怎麼選？** 大方向改版選 **情境 4（`edit_screens`）**；下載後在內建 Chrome 精修、不想重生成跑版選 **情境 5（`update_screen`）**；想留著原稿多看幾個版本比較選 **情境 3（`generate_variants`）**。
 
 ---
 
