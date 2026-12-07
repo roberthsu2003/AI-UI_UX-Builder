@@ -1,4 +1,4 @@
-# 07. 在 Antigravity App 串接 Stitch MCP 與官方 Stitch Skills
+# 06. 在 Antigravity App 串接 Stitch MCP 與官方 Stitch Skills
 
 > 前幾章我們都在 Stitch 網頁畫布上操作。這一章把 Stitch 直接接進 **Antigravity App**，透過 **Stitch MCP** 與 Google 官方開源的 **Stitch Skills**，讓你帶著前一單元做好的風格規範（`DESIGN.md` 或風格 `.md`），在同一個工作台裡自動化生成畫面、拉回程式碼並轉成乾淨的網頁元件。
 
@@ -138,7 +138,7 @@ npx skills add google-labs-code/stitch-skills --skill enhance-prompt --skill des
 
 </details>
 
-**換你判斷：** Antigravity 找到的問題，你在第 05 章用眼睛看的時候有發現嗎？哪些是人工檢查容易漏掉的？
+**換你判斷：** Antigravity 找到的問題，你在畫布預覽時有發現嗎？哪些是人工檢查容易漏掉的？
 
 ---
 
@@ -218,4 +218,4 @@ npx skills add google-labs-code/stitch-skills --skill enhance-prompt --skill des
 
 ---
 
-[下一章：08. 用 Antigravity 內建 Chrome 視覺化精修局部設計 →](../08_Antigravity內建Chrome視覺化局部精修)
+[下一章：07. 用 Antigravity 內建 Chrome 視覺化精修局部設計 →](../07_Antigravity內建Chrome視覺化局部精修)

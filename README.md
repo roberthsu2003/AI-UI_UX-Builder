@@ -75,7 +75,7 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 
 ### [Google Stitch × Antigravity 整合實戰](Google_Stitch實戰與AI設計畫布)
 
-承接 `DESIGN.md` 多原型之後的實戰關鍵：用 Google Stitch 快速產生五頁原型與變體，再進 Antigravity App 串接 Stitch MCP 與官方 `stitch-skills` 轉成網頁專案，最後用 Antigravity 內建 Chrome 視覺化精修局部設計並回寫規範；附八種題目 Prompt 範例庫與期末專題。
+承接 `DESIGN.md` 多原型之後的實戰關鍵：用 Google Stitch 快速產生畫面與變體，直接透過 `New Tab` 與 `Show QR Code` 即時預覽或匯出（AI Studio／Figma／`.zip`），再進 Antigravity App 串接 Stitch MCP 與官方 `stitch-skills` 轉成網頁專案，最後用 Antigravity 內建 Chrome 視覺化精修局部設計並回寫規範。
 
 ### [Claude Design 實戰](Claude_Design實戰_Artifact設計畫布)
 
