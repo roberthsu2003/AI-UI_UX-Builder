@@ -36,10 +36,19 @@
 1. 登入 Google Stitch，在個人設定（Settings）找到 **API Key**，建立一組金鑰。
 2. **把金鑰當成密碼保管**：絕對不要貼在聊天室、不要放進 GitHub、不要留在截圖裡。
 
-### 步驟 2：在 Antigravity App 新增 Stitch MCP Server
+### 步驟 2：在 Antigravity App 建立 Stitch MCP（全域、專案或 Plugin 層級）
 
-1. 打開 **Antigravity App**，在左側邊欄或 Agent 控制面板的選單（`...`）找到 **MCP Servers**（亦可從設定開啟 `mcp_config.json`）。
-2. 加入 Stitch MCP 設定，官方遠端端點為 `https://stitch.googleapis.com/mcp`；若依 [Stitch MCP 官方設定說明](https://stitch.withgoogle.com/docs/mcp/setup) 使用 `stitch-mcp` 橋接，設定結構如下：
+Antigravity 同時支援**全域層級**與**專案層級**的 MCP 設定（格式完全相同），不需要一定是全域；你也可以依需求打包成 Plugin：
+
+| 層級 | 適用情境 | 設定檔路徑 |
+| :--- | :--- | :--- |
+| **全域層級（Global）** | 個人練習最推薦——套用到本機所有專案，設定一次就能呼叫 Stitch MCP | macOS / Linux：`~/.gemini/config/mcp_config.json`<br>Windows：`C:\Users\<使用者名稱>\.gemini\config\mcp_config.json` |
+| **專案層級（Workspace）** | 只在目前專案生效（同名時優先於全域），適合專案專屬設定或跟著 Git 與團隊共享 | `<專案根目錄>/.agents/mcp_config.json` |
+| **Plugin 打包** | 想把 MCP 與專屬 Rules、Skills、Hooks 打包成同一個套件來開關或分享（需搭配 `plugin.json`） | 專案：`.agents/plugins/<plugin名稱>/mcp_config.json`<br>全域：`~/.gemini/config/plugins/<plugin名稱>/mcp_config.json` |
+
+1. 打開 **Antigravity App**，從左側邊欄 **Customizations → Installed → MCP Servers**（或對話面板選單 `...` → **MCP Servers**）即可管理設定。
+   > 註：透過 Antigravity App／IDE 介面新增 MCP 或執行 `agy mcp add` 時，預設會寫入**全域**的 `~/.gemini/config/mcp_config.json`；若要限定只在目前專案生效，建議直接手動在專案根目錄建立並維護 `.agents/mcp_config.json`。
+2. 依 [Stitch MCP 官方設定說明](https://stitch.withgoogle.com/docs/mcp/setup) 加入 Stitch MCP。本機 Stdio 橋接（`stitch-mcp`）寫法如下：
 
 ```json
 {
@@ -55,10 +64,12 @@
 }
 ```
 
-> [!TIP]
-> 建議先把金鑰存在本機環境變數 `STITCH_API_KEY`（例如寫在 `~/.zshrc` 或專案忽略版控的 `.env`），設定檔裡只寫 `${STITCH_API_KEY}`，避免團隊協作或推上 GitHub 時把 API Key 外流。
+> 若改用遠端端點（`https://stitch.googleapis.com/mcp`），Antigravity 支援 **Streamable HTTP**（在 `mcp_config.json` 中使用 `serverUrl` 或 `url` 搭配 `headers` 帶入認證），不支援舊版 HTTP+SSE。
 
-*(若同時使用 Claude Code、Gemini CLI 或 Cursor，也可依上述官方文件套用相同設定。)*
+> [!TIP]
+> **機密資訊安全提醒**：建議先把金鑰存在本機環境變數 `STITCH_API_KEY`（例如寫在 `~/.zshrc`），`mcp_config.json` 裡只寫 `${STITCH_API_KEY}`。若要將 `.agents/mcp_config.json` 推上 Git 分享給團隊，切勿在 `env` 或 `headers` 直接寫死個人 API Key；若是僅供本機使用且含密鑰的設定檔，記得加入 `.gitignore`。
+
+*(若同時使用 Claude Code、Gemini CLI 或 Cursor，也可依 Stitch 官方文件套用相同設定；Antigravity MCP 完整規格可參考 [Model Context Protocol (MCP) - Antigravity Docs](https://antigravity.google/docs/mcp)。)*
 
 ### 步驟 3：確認連線成功
 
