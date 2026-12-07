@@ -69,9 +69,9 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 
 四大 AI 設計工具的總覽：Figma、pen.dev、Google Stitch、Claude Design。了解各自的強項，以及怎麼用 MCP 讓 AI 直接操作設計畫布。
 
-### [Google Stitch 實戰](Google_Stitch實戰與AI設計畫布)
+### [Google Stitch × Antigravity 整合實戰](Google_Stitch實戰與AI設計畫布)
 
-用說的就能產生網站。以「山城小旅行」為例，從一句 Prompt 做到五頁 RWD 網站、可點擊的原型，再發布上線；附八種題目的 Prompt 範例庫與期末專題。
+承接 `DESIGN.md` 多原型之後的實戰關鍵：用 Google Stitch 快速產生五頁原型與變體，再進 Antigravity App 串接 Stitch MCP 與官方 `stitch-skills` 轉成網頁專案，最後用 Antigravity 內建 Chrome 視覺化精修局部設計並回寫規範；附八種題目 Prompt 範例庫與期末專題。
 
 ### [Claude Design 實戰](Claude_Design實戰_Artifact設計畫布)
 
@@ -88,10 +88,6 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 ### [產品需求範例庫](產品需求實戰範例庫)
 
 題目太模糊，AI 就只會做出公版。12 個台灣在地情境的產品需求書，涵蓋活動頁、多頁網站與互動 App，每題附可以直接貼給 AI 的啟動 Prompt。
-
-### [提案用的原型網頁](建立提案用的原型網頁)
-
-不寫長篇規格書，先把想法做成點得到的原型，再拿去和設計師、工程師溝通。涵蓋三種情境：探索新風格、修改既有頁面、建立全新頁面。
 
 ---
 

@@ -160,4 +160,4 @@ Stitch 適合發想，定稿後如果要做成元件庫、精確調整每個間�
 
 ---
 
-[下一章：07. 用 MCP 讓 AI 控制 Stitch →](../07_用MCP讓AI控制Stitch)
+[下一章：07. 在 Antigravity App 串接 Stitch MCP 與官方 Stitch Skills →](../07_用MCP讓AI控制Stitch)

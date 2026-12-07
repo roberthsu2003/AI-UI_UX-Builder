@@ -1,255 +1,210 @@
-# 07. 用 MCP 讓 AI 控制 Stitch
+# 07. 在 Antigravity App 串接 Stitch MCP 與官方 Stitch Skills
 
-> 前面都是你在 Stitch 網頁上操作。這一章把 Stitch 接上 Claude Code、Gemini CLI 等寫程式的 AI，讓它們幫你建立專案、批次產生畫面，一路從設計做到程式碼。
+> 前幾章我們都在 Stitch 網頁畫布上操作。這一章把 Stitch 直接接進 **Antigravity App**，透過 **Stitch MCP** 與 Google 官方開源的 **Stitch Skills**，讓你帶著前一單元做好的風格規範（`DESIGN.md` 或風格 `.md`），在同一個工作台裡自動化生成畫面、拉回程式碼並轉成乾淨的網頁元件。
 
 ---
 
-## 觀念：MCP 是什麼？
+## 觀念：為什麼要在 Antigravity App 接 Stitch MCP？
 
 ![你的 AI 工具透過 Stitch MCP Server 呼叫工具，建立專案、產生與修改畫面](./images/mcp-flow.svg)
 
-**MCP**（Model Context Protocol）是讓 AI 使用外部工具的標準介面。Stitch 提供官方的 **Stitch MCP Server**，接上之後，你在 Claude Code 裡說「建立一個專案、產生五個頁面」，AI 就會自己呼叫 Stitch 的工具完成，不用打開 Stitch 網頁。
+以前做設計要開 Stitch 網頁、匯出 ZIP、再手動把 HTML 貼給寫程式的 AI。接上 **Stitch MCP（Model Context Protocol）** 後，Antigravity App 可以直接操控你的 Stitch 雲端畫布；再搭配 Google 官方的 **Stitch Skills**，Antigravity 不只會叫工具，還懂得怎麼把 Stitch 畫面正確轉成結構乾淨、符合設計規範的網頁程式碼。
 
-**常用工具：**
+**常用 Stitch MCP 工具：**
 
 | 工具 | 做什麼 |
 | :--- | :--- |
-| `create_project` | 建立新專案 |
-| `list_projects`、`get_project` | 列出專案、讀取專案內容 |
-| `list_screens`、`get_screen` | 列出畫面、讀取單一畫面（含圖片與程式碼） |
-| `generate_screen_from_text` | 用文字產生新畫面，可指定裝置類型（手機、平板、桌機） |
-| `edit_screens` | 用文字修改既有畫面 |
-| `generate_variants` | 產生變體，可設定數量、創意幅度與面向（同第 03 章） |
+| `create_project` | 建立新的 Stitch 專案 |
+| `list_projects`、`get_project` | 列出既有專案、讀取專案與設計系統 |
+| `list_screens`、`get_screen` | 列出所有畫面、讀取單一畫面的預覽圖與程式碼 |
+| `generate_screen_from_text` | 依 Prompt 產生新畫面，可指定裝置類型（桌機／手機／平板） |
+| `edit_screens` | 在 Stitch 端修改既有畫面 |
+| `generate_variants` | 一次產生 1～5 個不同創意幅度或面向的變體 |
+| `create_design_system_from_design_md`、`apply_design_system` | 直接把本地的 `DESIGN.md`（或風格 `.md`）推上 Stitch 建立設計系統並套用到畫面 |
 
-除了這些，設計系統的建立與套用（第 04 章）也能透過 MCP 完成。實際能用的工具，以你的 AI 工具連線後列出的清單為準。
+**什麼時候留在 Stitch 網頁？什麼時候進 Antigravity App？**
 
-**什麼時候用 MCP，什麼時候用網頁？**
-
-- **用網頁**：還在發想、需要用眼睛比較和挑選的時候。
-- **用 MCP**：要大量產生畫面（例如十個頁面的桌機＋手機版）、要把設計直接轉成程式碼，或想讓整個流程自動化的時候。
-
----
-
-## 動手操作：連接 Stitch MCP
-
-### 步驟 1：取得 API Key
-
-1. 登入 Stitch，在設定中找到 **API Key**，建立一組金鑰。
-2. **把金鑰當成密碼保管**：不要貼在聊天室、不要放進 GitHub、不要寫在講義或截圖裡。
-
-### 步驟 2：在你的 AI 工具中設定
-
-打開官方的 [Stitch MCP 設定說明](https://stitch.withgoogle.com/docs/mcp/setup)，選擇你使用的工具（Claude Code、Gemini CLI、Cursor、Antigravity 等），照著複製設定。設定時會需要填入剛剛的 API Key。
-
-官方 MCP Server 的網址是 `https://stitch.googleapis.com/mcp`，如果你的工具要求手動填寫，就用這個網址。
-
-> [!TIP]
-> 建議把 API Key 存成環境變數 `STITCH_API_KEY`，設定檔裡只引用變數名稱，這樣分享專案設定時才不會不小心把金鑰一起分享出去。
-
-### 步驟 3：確認連線成功
-
-重新啟動 AI 工具，輸入：
-
-```text
-請列出我在 Stitch 上的所有專案，以及每個專案有幾個畫面。
-```
-
-如果 AI 列出了你在前面章節建立的「山城小旅行」，就成功了。
-
-### 步驟 4（建議）：安裝官方 Stitch Skills
-
-Google 提供一組搭配 Stitch MCP 使用的技能包 [stitch-skills](https://github.com/google-labs-code/stitch-skills)，教 AI 用更好的方式使用 Stitch，例如把模糊的想法改寫成好的 Prompt、從設計稿產生 React 元件、從現有程式碼整理出 DESIGN.md。以 Claude Code 為例，在專案資料夾執行：
-
-```bash
-npx plugins add google-labs-code/stitch-skills --scope project --target claude-code
-```
-
-Cursor 把最後改成 `--scope workspace --target cursor`；只想挑幾個技能安裝，可以用 `npx skills add google-labs-code/stitch-skills`。其他工具請見該頁面的說明。
-
-技能包分成三組，下面是本單元最常用到的：
-
-| 分組 | 技能 | 做什麼 |
-| :--- | :--- | :--- |
-| 設計 | `generate-design` | 依需求產生 Stitch 畫面 |
-| 設計 | `code-to-design` | 把現有網站程式碼轉成 Stitch 畫面（範例 D） |
-| 設計 | `extract-design-md` | 從 Stitch 專案整理出 DESIGN.md |
-| 設計 | `manage-design-system` | 建立、更新、套用設計系統 |
-| 建置 | `react-components` | 把 Stitch 畫面轉成 React 元件 |
-| 工具 | `enhance-prompt` | 把模糊的想法改寫成好的 Stitch Prompt |
-| 工具 | `taste-design` | 檢查設計品味，避免 AI 公版感 |
-
-> 技能名稱以安裝後的實際清單為準，Google 會持續增加。
+- **Stitch 網頁**：還在發想風格、要用眼睛並排比較很多變體時。
+- **Antigravity App（MCP ＋ Skills）**：已經在前一單元選定風格規範（或有現成需求書），要批次生成畫面、快速轉成本機 HTML／React 網頁，並準備進下一章用內建 Chrome 視覺化精修局部設計時。
 
 ---
 
-## 範例 A：讓 AI 讀取並整理你的專案
+## 動手操作：在 Antigravity App 連接 Stitch MCP
 
-<details>
-<summary>📋 Prompt</summary>
+### 步驟 1：取得 Stitch API Key
 
-```text
-請讀取我 Stitch 上的「山城小旅行」專案：
-1. 列出所有畫面的名稱與裝置類型（桌機／手機）。
-2. 找出只有桌機版、還沒有手機版的頁面。
-3. 檢查各畫面的導覽列與頁尾是否一致，列出不一致的地方。
-只要回報，先不要修改任何東西。
-```
+1. 登入 Google Stitch，在個人設定（Settings）找到 **API Key**，建立一組金鑰。
+2. **把金鑰當成密碼保管**：絕對不要貼在聊天室、不要放進 GitHub、不要留在截圖裡。
 
-</details>
+### 步驟 2：在 Antigravity App 新增 Stitch MCP Server
 
-**換你判斷：** AI 找到的問題，你在第 05 章有發現嗎？哪些是你漏掉的？
+1. 打開 **Antigravity App**，在左側邊欄或 Agent 控制面板的選單（`...`）找到 **MCP Servers**（亦可從設定開啟 `mcp_config.json`）。
+2. 加入 Stitch MCP 設定，官方遠端端點為 `https://stitch.googleapis.com/mcp`；若依 [Stitch MCP 官方設定說明](https://stitch.withgoogle.com/docs/mcp/setup) 使用 `stitch-mcp` 橋接，設定結構如下：
 
----
-
-## 範例 B：批次補齊手機版
-
-<details>
-<summary>📋 Prompt</summary>
-
-```text
-請在「山城小旅行」專案中，為每一個還沒有手機版的桌機頁面，產生對應的手機版（裝置類型 MOBILE）：
-- 內容與桌機版完全相同，只調整版面：單欄、導覽列改漢堡選單、主要按鈕固定在畫面底部。
-- 畫面名稱用「頁面名稱 - 手機」。
-每完成一頁就告訴我，並附上畫面的預覽圖。
-```
-
-</details>
-
-完成後回到 Stitch 網頁，**用眼睛檢查**每一個新的手機畫面。AI 批次產生的結果，一定要人看過才算完成。
-
----
-
-## 範例 C：一句話從新專案做到 RWD 網頁
-
-這是 MCP 最強大的用法：讓 AI 把第 02～06 章的流程一次跑完。挑一個新題目試試，例如「社區咖啡廳」或你自己的作品題目。
-
-<details>
-<summary>📋 Prompt</summary>
-
-```text
-請用 Stitch MCP 幫我完成以下流程，每一步完成後先停下來給我看結果，等我說「繼續」再往下：
-1. 建立新專案「（你的題目）」。
-2. 依照我資料夾裡的 DESIGN.md 建立設計系統（如果沒有，先問我幾個問題再幫我寫一份）。
-3. 產生首頁的桌機版，並用 generate_variants 產生 3 個 Explore 變體讓我挑選。
-4. 依我選的版本，產生其餘頁面（關於我們、商品／服務、聯絡我們）的桌機版與手機版。
-5. 下載所有畫面的程式碼，把桌機版與手機版合併成一個響應式網站（mobile first、CSS 變數來自 DESIGN.md、語意化 HTML）。
-6. 告訴我怎麼在瀏覽器打開檢查。
-```
-
-</details>
-
-**換你把關：** 注意 Prompt 裡的「每一步先停下來給我看」。讓 AI 自動化不代表放手不管，**挑選變體、檢查手機版、最後驗收**這三個判斷，一定要由你來做。
-
----
-
-## 範例 D：從現有網站程式碼建立 Stitch 設計（選做）
-
-如果你已經有一個網站的程式碼（例如 pen.dev 單元做出來的 LearnHub 網頁），可以反過來把它變成 Stitch 的設計，再用 Stitch 快速發想改版方向：
-
-<details>
-<summary>📋 Prompt（需要已安裝 stitch-skills）</summary>
-
-```text
-請使用 stitch-skills 的 code-to-design，把這個資料夾的網站首頁轉成 Stitch 的設計畫面，
-放進一個新專案「LearnHub 改版發想」。
-接著用 generate_variants 產生 3 個 Reimagine 變體，讓我看看完全不同的改版方向。
-```
-
-</details>
-
----
-
-## 範例 E：先讓 AI 幫你改寫 Prompt（需要已安裝 stitch-skills）
-
-第 02 章學了好 Prompt 的五個部分，`enhance-prompt` 技能可以幫你檢查並補齊：
-
-<details>
-<summary>📋 Prompt</summary>
-
-```text
-請用 enhance-prompt 改寫這段需求，讓它適合給 Stitch 產生畫面：
-「幫我做一個二手書交換的網站首頁，給大學生用。」
-改寫後先給我看，並說明你補了哪些部分，我確認後再用 Stitch 產生桌機版與手機版。
-```
-
-</details>
-
-**換你比較：** AI 改寫後的 Prompt，和第 02 章的五個部分對照，它補了哪幾個？有沒有補錯的（例如猜錯了使用者）？
-
----
-
-## 範例 F：用 SDK 寫一個批次產生的小程式（選做，需要會一點 JavaScript）
-
-MCP 是讓 AI 幫你呼叫 Stitch；**Stitch SDK**（`@google/stitch-sdk`）則是讓你自己寫程式呼叫。適合固定、重複的工作，例如「每次都要產生同一組頁面的手機版」。
-
-1. 準備一個新資料夾，安裝 SDK（需要 Node.js）：
-
-```bash
-npm init -y
-npm install @google/stitch-sdk
-```
-
-2. 取得「山城小旅行」的**專案 ID**：在 Stitch 網頁打開專案，網址列中那一長串數字通常就是；不確定的話，請已連上 MCP 的 AI 工具「列出我的 Stitch 專案與 ID」。
-3. 建立 `batch.mjs`：
-
-```js
-import { stitch } from "@google/stitch-sdk";
-
-// 會自動讀取環境變數 STITCH_API_KEY
-const project = stitch.project(process.env.STITCH_PROJECT_ID);
-
-const pages = [
-  "山城小旅行的「常見問題」頁手機版：分類標籤＋可展開的問答，沿用專案的設計系統。",
-  "山城小旅行的「聯絡我們」頁手機版：客服電話、LINE、表單（姓名、手機、問題），沿用專案的設計系統。",
-];
-
-for (const prompt of pages) {
-  const screen = await project.generate(prompt, "MOBILE");
-  console.log("完成：", screen.id);
-  console.log("預覽圖：", await screen.getImage());
+```json
+{
+  "mcpServers": {
+    "stitch": {
+      "command": "npx",
+      "args": ["-y", "stitch-mcp"],
+      "env": {
+        "STITCH_API_KEY": "${STITCH_API_KEY}"
+      }
+    }
+  }
 }
 ```
 
-4. 在終端機設定環境變數後執行（macOS／Linux）：
+> [!TIP]
+> 建議先把金鑰存在本機環境變數 `STITCH_API_KEY`（例如寫在 `~/.zshrc` 或專案忽略版控的 `.env`），設定檔裡只寫 `${STITCH_API_KEY}`，避免團隊協作或推上 GitHub 時把 API Key 外流。
 
-```bash
-export STITCH_API_KEY="你的金鑰"
-export STITCH_PROJECT_ID="你的專案 ID"
-node batch.mjs
+*(若同時使用 Claude Code、Gemini CLI 或 Cursor，也可依上述官方文件套用相同設定。)*
+
+### 步驟 3：確認連線成功
+
+重新整理或重開 Antigravity App 後，在對話框輸入：
+
+```text
+請用 Stitch MCP 列出我在 Stitch 上的所有專案，以及每個專案目前有哪些畫面。
 ```
 
-> Windows PowerShell 請改用 `$env:STITCH_API_KEY="你的金鑰"`。
-
-5. 回到 Stitch 網頁，確認兩個新畫面出現在專案裡。
-
-**換你延伸：** SDK 也能修改畫面與產生變體，例如 `await screen.edit("背景改成米白色")`，或
-`await screen.variants("試試不同配色", { variantCount: 3, creativeRange: "EXPLORE", aspects: ["COLOR_SCHEME"] })`。
-試著在迴圈裡加上一行，讓每個新頁面都自動產生 3 個配色變體。
-
-> SDK 的完整用法請見官方 [stitch-sdk](https://github.com/google-labs-code/stitch-sdk) 說明。`getImage()` 與 `getHtml()` 回傳的是**下載網址**，不是檔案本身。
+只要 Antigravity 成功列出你在前面章節建立的「山城小旅行」專案，代表 MCP 已經接通。
 
 ---
 
-## 延伸閱讀：Stitch Loop（產品上線後的 AI）
+## 步驟 4（關鍵）：安裝 Google 官方 Stitch Skills
 
-2026 年 11 月 Google 推出 **Stitch Loop**，它和本單元學的 Stitch 不同：Stitch 幫你**設計新畫面**，Stitch Loop 則是在網站**上線之後**，連接 GitHub 與使用數據，持續提出改善建議（例如無障礙、載入速度、資安），寫好程式後開 Pull Request 等你審核，沒有你同意不會合併。
+只接上 MCP，AI 知道怎麼「呼叫工具」，但未必知道怎麼把模糊需求改寫成好 Prompt，或把 Stitch 產出的大量 Tailwind HTML 整理成好維護的網頁。Google Labs 開源了專屬技能包 **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)**，推薦直接裝進 Antigravity：
 
-目前需要排隊申請（waitlist）。本單元不需要用到，但可以記住這個觀念：**AI 的角色從「幫你畫」延伸到「幫你維護」，而最後的審核者一直是你。**
+### 安裝方式（二選一）
+
+- **方式 A（請 Antigravity 直接看網址安裝）**：把下面這段話貼給 Antigravity App：
+
+```text
+請幫我從這個 GitHub 倉庫安裝 Google 官方的 stitch-skills：
+https://github.com/google-labs-code/stitch-skills
+
+請依我的需求安裝到專案的 .agents/skills/（或全域 ~/.gemini/config/skills/），包含 enhance-prompt、design-md、react-components 與 stitch-loop，安裝完告訴我實際存放路徑與呼叫方式。
+```
+
+- **方式 B（終端機 CLI 一行指令）**：
+
+```bash
+# 安裝到全域（或去掉 -g 安裝在目前專案）
+npx skills add google-labs-code/stitch-skills --skill enhance-prompt --skill design-md --skill react-components -g
+```
+
+*(若要讓專案內所有成員共用，建議不加 `-g`，直接裝在專案目錄 `.agents/skills/` 下跟著 Git 走。)*
+
+### 最實用的 Stitch Skills 清單
+
+| 技能名稱 | 主要功用 | 什麼時候叫它 |
+| :--- | :--- | :--- |
+| `enhance-prompt` | 把簡短模糊的想法改寫成五要素俱全的 Stitch 專屬 Prompt | 下指令生畫面之前，先幫自己把 Prompt 補齊 |
+| `design-md` | 從既有 Stitch 畫面整理或對齊標準 `DESIGN.md` | 需要把 Stitch 畫布風格反推成設計規範時 |
+| `react-components` | 把 Stitch 輸出的 HTML／Tailwind 拆解成模組化 React 元件與乾淨 CSS Token | 準備進入本地網頁開發與視覺化局部精修時 |
+| `stitch-loop` | 依序自動化接力產生多頁網站，每步更新進度接力檔 | 想讓 Agent 一次串起多頁網站結構時 |
+| `taste-design` | 檢查畫面排版與視覺品味，減少 AI 公版味 | 產出初稿後想做第一輪設計自我體檢時 |
+
+> 實際技能清單以 `google-labs-code/stitch-skills` 最新版本為準。
+
+---
+
+## 實戰演練：用 Antigravity App 跑通 Stitch 工作流
+
+### 範例 A：讀取並盤點現有 Stitch 專案
+
+<details>
+<summary>📋 Prompt（貼給 Antigravity App）</summary>
+
+```text
+請使用 Stitch MCP 讀取我 Stitch 上的「山城小旅行」專案：
+1. 列出所有畫面的名稱與裝置類型（桌機／手機）。
+2. 找出只有桌機版、還沒有手機版的頁面。
+3. 檢查各畫面的導覽列與頁尾是否一致，列出不一致的地方。
+先回報結果就好，不要修改任何東西。
+```
+
+</details>
+
+**換你判斷：** Antigravity 找到的問題，你在第 05 章用眼睛看的時候有發現嗎？哪些是人工檢查容易漏掉的？
+
+---
+
+### 範例 B：批次補齊所有頁面的手機版
+
+<details>
+<summary>📋 Prompt（貼給 Antigravity App）</summary>
+
+```text
+請在「山城小旅行」專案中，為每一個還沒有手機版的桌機頁面，用 Stitch MCP 產生對應的手機版（MOBILE）：
+- 內容與桌機版完全相同，只調整版面：單欄、導覽列改漢堡選單、主要按鈕固定在畫面底部。
+- 畫面名稱用「頁面名稱 - 手機」。
+每完成一頁就先讓我看畫面預覽圖，確認沒問題再繼續下一頁。
+```
+
+</details>
+
+---
+
+### 範例 C（核心）：帶著前一單元的風格 `.md` / `DESIGN.md`，一口氣生成並轉成本機網頁
+
+學完〈建立自己的 DESIGN.md〉後，你手邊可能已經有依風格命名的規範檔（例如 `編輯雜誌風.md`、`柔和療癒風.md` 或定案的 `DESIGN.md`）。現在在 Antigravity App 裡直接把它交給 Stitch MCP ＋ `stitch-skills`：
+
+<details>
+<summary>📋 Prompt（在 Antigravity App 執行）</summary>
+
+```text
+請搭配 Stitch MCP 與 stitch-skills，幫我完成以下設計到網頁流程，每一步停下來等我確認再往下：
+1. 先讀取我專案裡的 @編輯雜誌風.md（或 @DESIGN.md），用 Create Design System From Markdown 推上 Stitch 建立設計系統。
+2. 建立新專案「（你的專案名稱）」，套用該設計系統產生「首頁」桌機版，並產生 3 個 Explore 變體讓我挑選。
+3. 我選定其中 1 個變體後，補齊其餘頁面（或手機版）並下載程式碼與截圖。
+4. 使用 react-components（或整理成純淨的響應式 HTML/CSS）把定稿轉成本機可運行的網頁專案，所有顏色、字型與圓角都必須保留設計系統變數。
+5. 啟動本機預覽伺服器，準備好讓我用內建 Chrome 檢查與局部精修。
+```
+
+</details>
+
+> [!IMPORTANT]
+> **保留「每一步先停下來給我看」的節奏**：自動化不代表放手不管。挑選變體與檢查手機版仍要由你拍板；轉成本機專案之後，下一章我們就要用 **Antigravity 內建 Chrome** 直接在畫面上做視覺化局部精修！
+
+---
+
+### 範例 D：先用 `enhance-prompt` 強化需求描述
+
+第 02 章學了好 Prompt 的五個部分，遇到想不到怎麼寫細節時，可以先叫 `enhance-prompt` 技能幫你改寫：
+
+<details>
+<summary>📋 Prompt</summary>
+
+```text
+請使用 enhance-prompt 技能，把下面這句需求改寫成適合給 Stitch 產生畫面的完整 Prompt：
+「幫我做一個二手教科書交換網站首頁，給大學生用。」
+改寫後先給我看，並說明你補了哪些部分，我確認後再用 Stitch MCP 產生畫面。
+```
+
+</details>
+
+---
+
+### 範例 E（選做）：用 Stitch SDK 寫批次腳本
+
+如果需要對大量固定頁面做自動化生成，也可以使用官方 `@google/stitch-sdk`（`npm install @google/stitch-sdk`），在 Node.js 腳本裡讀取環境變數 `STITCH_API_KEY` 與 `STITCH_PROJECT_ID`，批次呼叫 `project.generate(prompt, "MOBILE")`、`screen.edit(...)` 或 `screen.variants(...)`，詳情可參考 `@google/stitch-sdk` 官方說明。
 
 ---
 
 ## 常見錯誤
 
-- **API Key 外流**：寫進設定檔後推上 GitHub，等於把帳號交給別人。用環境變數，並確認 `.gitignore` 有排除設定檔。
-- **讓 AI 一次跑完、自己不看**：批次產生的畫面常有小問題，每一步都要人檢查。
-- **用 MCP 做發想**：挑選設計需要用眼睛看，發想階段回到 Stitch 網頁比較有效率。
+- **把 `STITCH_API_KEY` 直接寫死在設定檔後推上 GitHub**：這等於把帳號交給別人。請務必改用環境變數 `${STITCH_API_KEY}`，並確認 `.gitignore` 有排除金鑰檔。
+- **安裝了 `stitch-skills` 卻沒有在 Prompt 點名或用 `@` 帶入規範檔**：剛開始使用時，明確在指令提到要使用 `react-components` 或 `enhance-prompt`，觸發率會準確得多。
+- **想用 MCP 的文字指令一路修完所有小像素誤差**：Stitch MCP 適合開局、多頁生成與批次變體；轉成本機網頁之後，局部微調請直接進下一章用 Antigravity 內建 Chrome 視覺化修改，既快又省 Stitch 額度。
 
 ## 自我檢核
 
-- [ ] 我已經取得 API Key，並安全地設定在環境變數中。
-- [ ] 我的 AI 工具能列出我的 Stitch 專案。
-- [ ] 我能用 MCP 批次產生畫面，並且在每一步親自檢查結果。
+- [ ] 我已經在 Antigravity App 設定好 Stitch MCP，並能列出自己的 Stitch 專案。
+- [ ] 我已經安裝官方 `stitch-skills`，知道 `enhance-prompt`、`design-md` 與 `react-components` 各自負責哪一段流程。
+- [ ] 我能帶著前一單元的風格規範檔，透過 Stitch MCP 生成畫面並轉成本機可運行的網頁專案。
 
 ---
 
-🎉 **恭喜完成 Google Stitch 單元！** 你已經能從一句話開始，產生多頁設計、串成原型、找人測試，並發布成網站。接著可以把定稿交給 pen.dev 做成元件庫，或挑一個自己的題目完成〈[期末專題：做出自己的 RWD 網站](../期末專題_做出自己的RWD網站.md)〉，獨立走一次完整流程。
+[下一章：08. 用 Antigravity 內建 Chrome 視覺化精修局部設計 →](../08_Antigravity內建Chrome視覺化局部精修)
