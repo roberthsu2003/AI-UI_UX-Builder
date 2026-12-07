@@ -35,5 +35,5 @@
 
 | 章節 | 核心主題 | 重點技能 |
 | :--- | :--- | :--- |
-| [06. 在 Antigravity App 串接 Stitch MCP 與官方 Stitch Skills](06_用MCP讓AI控制Stitch) | 自動化生成與轉碼 | ★ 設定專案等級 Stitch MCP、安裝 `google-labs-code/stitch-skills`，把風格規範一氣呵成轉成本機網頁專案 |
+| [06. 在 Antigravity App 串接 Stitch MCP 與官方 Stitch Skills](06_用MCP讓AI控制Stitch) | 自動化生成與轉碼 | ★ 用專案層級 Plugin 設定 Stitch MCP 與官方 `stitch-skills`（可隨時手動開關），把風格規範一氣呵成轉成本機網頁專案 |
 | [07. 用 Antigravity 內建 Chrome 視覺化精修局部設計](07_Antigravity內建Chrome視覺化局部精修) | 視覺化局部精修 | ★ 在內建 Chrome 點選元件、視覺標註與切換 RWD 寬度精修細節，定案後回寫 `DESIGN.md` |
