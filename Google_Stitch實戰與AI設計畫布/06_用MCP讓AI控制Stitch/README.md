@@ -24,34 +24,22 @@
 
 ---
 
-## 步驟 3：請 Antigravity 安裝 Stitch MCP（全域／專案二選一）
+## 步驟 3：請 Antigravity 建立「專案等級」Stitch MCP
 
-在 Antigravity App 裡，MCP 可以裝在**全域等級**或**專案等級**，兩者寫法一樣，只差在生效範圍：
+我們**只建立專案等級的 MCP**（放在目前專案的 `.agents/mcp_config.json`），有三個優點與保護原則：
 
-| 層級 | 適合誰 | 設定檔位置 |
-| :--- | :--- | :--- |
-| **全域等級（個人通用）** | 設定一次，電腦上所有專案都能用 Stitch MCP（個人學習最推薦） | `~/.gemini/config/mcp_config.json` |
-| **專案等級（團隊專案）** | 只在目前這個專案生效，方便跟著專案管理（同名時優先於全域） | `<專案根目錄>/.agents/mcp_config.json` |
+1. **不影響其他專案**：只在目前這個專案生效，不建議裝在全域，避免開別的專案時多餘連線佔用資源。
+2. **不改電腦環境變數**：直接把 API Key 寫在設定檔裡就好，省去設定 `~/.zshrc` 或 Windows 環境變數的麻煩。
+3. **不上傳 GitHub（必加 `.gitignore`）**：因為金鑰直接寫在 `.agents/mcp_config.json` 內，務必把這個檔案加進 `.gitignore`，推上 GitHub 時就不會外流。
 
-依你想裝的層級，把對應的 Prompt 貼給 **Antigravity App**（記得把 `你的_STITCH_API_KEY` 換成剛才複製的金鑰）：
-
-### 選項 A：安裝成「全域等級」MCP（推薦）
+把下面這段話貼給 **Antigravity App**（記得把 `貼上你的_STITCH_API_KEY` 換成剛剛複製的金鑰）：
 
 ```text
-請幫我在 Antigravity 安裝「全域等級」的 Google Stitch MCP：
+請幫我在目前專案建立「專案等級」的 Google Stitch MCP：
 1. 我目前的 Stitch API Key 是：「貼上你的_STITCH_API_KEY」。
-2. 請將環境變數 STITCH_API_KEY 存進我的電腦環境（不要寫死在公開專案裡），並在 ~/.gemini/config/mcp_config.json 加入名為 stitch 的 MCP 設定（使用 npx -y stitch-mcp，環境變數引用 ${STITCH_API_KEY}）。
-3. 設定完成後，請告訴我是否需要重新載入 MCP，並測試列出我 Stitch 上的專案清單確認連線成功。
-```
-
-### 選項 B：安裝成「專案等級」MCP
-
-```text
-請幫我在目前專案安裝「專案等級」的 Google Stitch MCP：
-1. 我目前的 Stitch API Key 是：「貼上你的_STITCH_API_KEY」。
-2. 請在本專案根目錄建立（或更新）.agents/mcp_config.json，加入名為 stitch 的 MCP 設定（使用 npx -y stitch-mcp，env 內的 STITCH_API_KEY 引用 ${STITCH_API_KEY}，不要把真實金鑰寫死在設定檔裡）。
-3. 請協助確認系統環境變數 STITCH_API_KEY 已設定好，並確認 .gitignore 有排除任何含金鑰的本機暫存檔。
-4. 完成後請測試列出我 Stitch 上的專案清單，確認連線成功。
+2. 不要設定電腦的系統環境變數，請直接在本專案根目錄建立（或更新）.agents/mcp_config.json，加入名為 stitch 的 MCP 設定（command 為 npx，args 為 ["-y", "stitch-mcp"]，並在 env 內直接寫入 "STITCH_API_KEY": "貼上你的_STITCH_API_KEY"）。
+3. 請務必將 .agents/mcp_config.json 加入本專案根目錄的 .gitignore，並確認 git status 不會追蹤這個設定檔，避免金鑰被上傳到 GitHub。
+4. 設定完成後請測試列出我 Stitch 上的專案清單，確認連線成功。
 ```
 
 > 只要 Antigravity 成功列出你之前做過的 Stitch 專案名稱，就代表 MCP 已經接通！
@@ -69,7 +57,7 @@
 https://github.com/google-labs-code/stitch-skills
 
 安裝需求：
-1. 安裝到我的【全域（或目前專案）】skills 目錄，包含 enhance-prompt、design-md 與 react-components。
+1. 安裝到本專案的 .agents/skills/ 目錄，包含 enhance-prompt、design-md 與 react-components。
 2. 安裝完成後告訴我實際存放路徑，以及這三個技能該怎麼觸發使用。
 ```
 
@@ -104,7 +92,7 @@ https://github.com/google-labs-code/stitch-skills
 ## 自我檢核
 
 - [ ] 我的電腦已經安裝好 Node.js（`node -v` 與 `npx -v` 都有版本號）。
-- [ ] 我已經請 Antigravity 裝好全域（或專案）Stitch MCP，並成功列出我的 Stitch 專案。
+- [ ] 我已經請 Antigravity 建立專案等級的 `.agents/mcp_config.json`（並已加入 `.gitignore`），且成功列出我的 Stitch 專案。
 - [ ] 我已經安裝 `google-labs-code/stitch-skills`，並能帶著自己的風格規範檔把 Stitch 畫面轉成本機網頁。
 
 ---
