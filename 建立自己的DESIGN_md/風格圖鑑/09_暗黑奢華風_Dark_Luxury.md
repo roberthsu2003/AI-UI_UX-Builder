@@ -57,24 +57,43 @@
 
 ---
 
-## 🤖 產生 `DESIGN.md` 的參考 Prompt
+## 🤖 產生 `DESIGN.md` 的兩種方法
+
+你可以搭配**自己的 `PRD.md`（或任何網站內容）**，也可以選用上方練習範例，或完全不附內容先產出這個風格的通用標準版：
+
+### 方法一：使用 `/design_md` Skill（推薦）
+
+已安裝〈[02. 建立專屬的 /design_md Skill 技能](../02_建立design_md專屬Skill技能.md)〉後，Skill 會自動把關 Google 官方雙層格式與審核清單，直接下這段指令即可：
 
 ```text
-請讀取附件 PRD.md，為「琥珀時光 Amber & Cask」產出一份暗黑奢華風（Dark Luxury）的 DESIGN.md
-（上方 YAML Token ＋ 下方 10 個標準 Markdown 章節）。
+/design_md 請套用「暗黑奢華風（Dark Luxury）」產出標準 DESIGN.md（若我有附上自己的 PRD.md 或網站內容，請依該內容設定設計系統名稱與語氣；若未附內容，請先產出通用標準版）。
 
 設計關鍵字與規則：
 - 核心關鍵字：暗黑奢華風、近黑曜石背景（#0D0C0A）、象牙米白文字（#F5F1E8）、低飽和香檳金點綴（#C9A962）、襯線標題置中對齊、英文眉標全大寫拉寬字距（letter-spacing: 0.25em）、直角（0px）、1px 金色細線框按鈕、極大留白（section 間距 128px）
 - 繁體中文字型：標題使用 Cormorant Garamond ＋ Noto Serif TC（600），內文使用 Manrope ＋ Noto Sans TC（附 Google Fonts CDN）
-- 避坑規則：嚴禁俗氣亮黃金色、嚴禁霓虹發光或紫色漸層、不要大圓角、不要把每個項目塞成圓角卡片、頁尾的酒類法定警語不可省略或縮成看不見的小字
+- 避坑規則：嚴禁俗氣亮黃金色、嚴禁霓虹發光或紫色漸層、不要大圓角、不要把每個項目塞成圓角卡片、頁尾的重要說明或法定警語不可省略或縮成看不見的小字
+```
+
+### 方法二：沒有使用 Skill（純對話／未安裝技能）
+
+如果目前在一般網頁聊天視窗、尚未安裝 `/design_md` Skill，請連同下方格式要求一起貼給 AI（建議一併附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+
+```text
+請依據我提供的 PRD.md 或網站內容（若未提供請先產出通用標準版），產出一份暗黑奢華風（Dark Luxury）的 DESIGN.md
+（嚴格遵守 Google 官方雙層格式：上方 --- YAML Token ＋ 下方 10 個標準英文 Markdown 章節）。
+
+設計關鍵字與規則：
+- 核心關鍵字：暗黑奢華風、近黑曜石背景（#0D0C0A）、象牙米白文字（#F5F1E8）、低飽和香檳金點綴（#C9A962）、襯線標題置中對齊、英文眉標全大寫拉寬字距（letter-spacing: 0.25em）、直角（0px）、1px 金色細線框按鈕、極大留白（section 間距 128px）
+- 繁體中文字型：標題使用 Cormorant Garamond ＋ Noto Serif TC（600），內文使用 Manrope ＋ Noto Sans TC（附 Google Fonts CDN）
+- 避坑規則：嚴禁俗氣亮黃金色、嚴禁霓虹發光或紫色漸層、不要大圓角、不要把每個項目塞成圓角卡片、頁尾的重要說明或法定警語不可省略或縮成看不見的小字
 ```
 
 <details>
-<summary>⚠️ 怕 AI 產出不符合 Google Stitch 規格的 DESIGN.md？點此展開 AGENTS.md 格式守則</summary>
+<summary>⚠️ 沒有用 Skill 時，怕 AI 寫錯 Google Stitch 格式？點此展開 AGENTS.md 格式守則</summary>
 
 很多 AI 直接吃上方 Prompt 時，容易漏掉頂部的 `---` YAML front matter，或把欄位亂改名成 `palette`、`borderRadius`，導致 Google Stitch 讀不懂。
 
-建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則（或直接附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則：
 
 ```markdown
 ## 生成或修改 DESIGN.md 的 Google Stitch 格式強制規範

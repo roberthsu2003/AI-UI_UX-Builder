@@ -58,11 +58,30 @@
 
 ---
 
-## 🤖 產生 `DESIGN.md` 的參考 Prompt
+## 🤖 產生 `DESIGN.md` 的兩種方法
+
+你可以搭配**自己的 `PRD.md`（或任何網站內容）**，也可以選用上方練習範例，或完全不附內容先產出這個風格的通用標準版：
+
+### 方法一：使用 `/design_md` Skill（推薦）
+
+已安裝〈[02. 建立專屬的 /design_md Skill 技能](../02_建立design_md專屬Skill技能.md)〉後，Skill 會自動把關 Google 官方雙層格式與審核清單，直接下這段指令即可：
 
 ```text
-請讀取附件 PRD.md，為「島嶼陶器 Shima Pottery」產出一份編輯雜誌風（Editorial）的 DESIGN.md
-（上方 YAML Token ＋ 下方 10 個標準 Markdown 章節）。
+/design_md 請套用「編輯雜誌風（Editorial）」產出標準 DESIGN.md（若我有附上自己的 PRD.md 或網站內容，請依該內容設定設計系統名稱與語氣；若未附內容，請先產出通用標準版）。
+
+設計關鍵字與規則：
+- 核心關鍵字：編輯雜誌風、暖色紙張底（#FAF6EF）、襯線大標題、大張留白照片比例、1px 細線分隔、小圓角（4px）、左右不對稱雜誌編排、眉標（Eyebrow）加上期刊編號
+- 繁體中文字型：標題使用 Playfair Display ＋ Noto Serif TC（700），內文使用 Plus Jakarta Sans ＋ Noto Sans TC（附 Google Fonts CDN）
+- 避坑規則：不要純白與純黑、不要任何陰影（elevation: none）、不要高飽和亮色、不要大圓角膠囊卡片
+```
+
+### 方法二：沒有使用 Skill（純對話／未安裝技能）
+
+如果目前在一般網頁聊天視窗、尚未安裝 `/design_md` Skill，請連同下方格式要求一起貼給 AI（建議一併附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+
+```text
+請依據我提供的 PRD.md 或網站內容（若未提供請先產出通用標準版），產出一份編輯雜誌風（Editorial）的 DESIGN.md
+（嚴格遵守 Google 官方雙層格式：上方 --- YAML Token ＋ 下方 10 個標準英文 Markdown 章節）。
 
 設計關鍵字與規則：
 - 核心關鍵字：編輯雜誌風、暖色紙張底（#FAF6EF）、襯線大標題、大張留白照片比例、1px 細線分隔、小圓角（4px）、左右不對稱雜誌編排、眉標（Eyebrow）加上期刊編號
@@ -71,11 +90,11 @@
 ```
 
 <details>
-<summary>⚠️ 怕 AI 產出不符合 Google Stitch 規格的 DESIGN.md？點此展開 AGENTS.md 格式守則</summary>
+<summary>⚠️ 沒有用 Skill 時，怕 AI 寫錯 Google Stitch 格式？點此展開 AGENTS.md 格式守則</summary>
 
 很多 AI 直接吃上方 Prompt 時，容易漏掉頂部的 `---` YAML front matter，或把欄位亂改名成 `palette`、`borderRadius`，導致 Google Stitch 讀不懂。
 
-建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則（或直接附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則：
 
 ```markdown
 ## 生成或修改 DESIGN.md 的 Google Stitch 格式強制規範

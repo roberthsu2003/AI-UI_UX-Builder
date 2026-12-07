@@ -57,11 +57,30 @@
 
 ---
 
-## 🤖 產生 `DESIGN.md` 的參考 Prompt
+## 🤖 產生 `DESIGN.md` 的兩種方法
+
+你可以搭配**自己的 `PRD.md`（或任何網站內容）**，也可以選用上方練習範例，或完全不附內容先產出這個風格的通用標準版：
+
+### 方法一：使用 `/design_md` Skill（推薦）
+
+已安裝〈[02. 建立專屬的 /design_md Skill 技能](../02_建立design_md專屬Skill技能.md)〉後，Skill 會自動把關 Google 官方雙層格式與審核清單，直接下這段指令即可：
 
 ```text
-請讀取附件 PRD.md，為「CYBER-TPE 2000」產出一份 Y2K 千禧潮流風（Y2K / Acid Cyber）的 DESIGN.md
-（上方 YAML Token ＋ 下方 10 個標準 Markdown 章節）。
+/design_md 請套用「Y2K 千禧潮流風（Y2K / Acid Cyber）」產出標準 DESIGN.md（若我有附上自己的 PRD.md 或網站內容，請依該內容設定設計系統名稱與語氣；若未附內容，請先產出通用標準版）。
+
+設計關鍵字與規則：
+- 核心關鍵字：Y2K 千禧未來風（Acid Graphics / Retro OS 美學）、深紫黑背景（#0B0719）搭配透視紫色網格背景線、螢光酸綠（#CCFF00）與電光粉（#FF00AA）高反差撞色、鉻銀金屬漸層（Chrome Silver）復古視窗標題列、直角邊框（0px）、斜角貼紙標籤（rotate）與水平捲動跑馬燈（Marquee）文字條
+- 繁體中文字型：英文大標使用 Syne，中文使用 Noto Sans TC（900），系統介面文字使用 Space Mono（附 Google Fonts CDN）
+- 避坑規則：不要保守的企業藍白灰、不要大圓角可愛卡片、深色底上的文字必須用亮白或螢光綠維持高可讀性、跑馬燈要支援 prefers-reduced-motion（使用者關閉動畫時改為靜態文字）
+```
+
+### 方法二：沒有使用 Skill（純對話／未安裝技能）
+
+如果目前在一般網頁聊天視窗、尚未安裝 `/design_md` Skill，請連同下方格式要求一起貼給 AI（建議一併附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+
+```text
+請依據我提供的 PRD.md 或網站內容（若未提供請先產出通用標準版），產出一份 Y2K 千禧潮流風（Y2K / Acid Cyber）的 DESIGN.md
+（嚴格遵守 Google 官方雙層格式：上方 --- YAML Token ＋ 下方 10 個標準英文 Markdown 章節）。
 
 設計關鍵字與規則：
 - 核心關鍵字：Y2K 千禧未來風（Acid Graphics / Retro OS 美學）、深紫黑背景（#0B0719）搭配透視紫色網格背景線、螢光酸綠（#CCFF00）與電光粉（#FF00AA）高反差撞色、鉻銀金屬漸層（Chrome Silver）復古視窗標題列、直角邊框（0px）、斜角貼紙標籤（rotate）與水平捲動跑馬燈（Marquee）文字條
@@ -70,11 +89,11 @@
 ```
 
 <details>
-<summary>⚠️ 怕 AI 產出不符合 Google Stitch 規格的 DESIGN.md？點此展開 AGENTS.md 格式守則</summary>
+<summary>⚠️ 沒有用 Skill 時，怕 AI 寫錯 Google Stitch 格式？點此展開 AGENTS.md 格式守則</summary>
 
 很多 AI 直接吃上方 Prompt 時，容易漏掉頂部的 `---` YAML front matter，或把欄位亂改名成 `palette`、`borderRadius`，導致 Google Stitch 讀不懂。
 
-建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則（或直接附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則：
 
 ```markdown
 ## 生成或修改 DESIGN.md 的 Google Stitch 格式強制規範

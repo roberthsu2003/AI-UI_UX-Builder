@@ -1,6 +1,6 @@
 # `/design_md` — 標準 DESIGN.md 產生與萃取技能
 
-這個技能包會讓 AI 嚴格產出符合 **Google 官方雙層規格** 的 `DESIGN.md`（上層 YAML Tokens ＋ 下層固定順序英文 Markdown 章節），並內建**設計風格定位、圖片／大圖防抓錯、參考網址萃取改寫**三大規則。
+這個技能包會讓 AI 嚴格產出符合 **Google 官方雙層規格** 的 `DESIGN.md`（上層 YAML Tokens ＋ 下層固定順序英文 Markdown 章節），並完整支援**四種建立情境**：只寫設計風格、上傳參考圖片（含大圖防抓錯規則）、上傳網站網址萃取，以及上傳網站內容後由 AI 建議適合的設計風格。
 
 ---
 
@@ -20,7 +20,7 @@ https://github.com/roberthsu2003/AI-UI_UX-Builder/tree/main/skills/design_md
 
 ## 方式二：終端機一行指令安裝
 
-如果你有安裝 Node.js，也可以直接在終端機執行：
+如果有安裝 Node.js，也可以直接在終端機執行：
 
 ```bash
 # 安裝為全域技能（所有專案都能用）
@@ -34,7 +34,7 @@ npx skills add roberthsu2003/AI-UI_UX-Builder --skill design_md
 
 ## 技能包含的檔案
 
-- [SKILL.md](./SKILL.md)：定義標準 `DESIGN.md` 雙層格式強制規則、三大來源判斷流程與審核清單。
+- [SKILL.md](./SKILL.md)：定義標準 `DESIGN.md` 雙層格式強制規則、四種輸入情境判斷流程與審核清單。
 - [references/DESIGN_template.md](./references/DESIGN_template.md)：AI 產出時對照的標準範本（含繁體中文字型與 Token 引用規範）。
 
 ---
@@ -42,7 +42,11 @@ npx skills add roberthsu2003/AI-UI_UX-Builder --skill design_md
 ## 安裝後怎麼使用？
 
 ```text
-/design_md 我的網站主題是「大稻埕手作陶藝體驗與選物」，請先推薦 3 個適合的設計風格，再產生 DESIGN.md。
+# 1. 上傳網站內容（PRD / 文案），請 AI 分析並推薦適合的設計風格
+/design_md 附上這份網站內容（PRD.md），請先分析定位並建議 3 個適合的設計風格，說明各自呈現效果，再讓我選擇產出 DESIGN.md。
+
+# 2. 只寫設計風格，直接建立標準 DESIGN.md
+/design_md 請以「編輯雜誌風」建立一套繁體中文標準 DESIGN.md。
 ```
 
 更多圖片拆圖、網址萃取與團隊多原型比稿技巧，請參考課程單元〈[02. 建立專屬的 /design_md Skill 技能](../../建立自己的DESIGN_md/02_建立design_md專屬Skill技能.md)〉。

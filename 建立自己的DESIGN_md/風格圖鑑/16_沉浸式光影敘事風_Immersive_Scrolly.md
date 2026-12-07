@@ -57,11 +57,30 @@
 
 ---
 
-## 🤖 產生 `DESIGN.md` 的參考 Prompt
+## 🤖 產生 `DESIGN.md` 的兩種方法
+
+你可以搭配**自己的 `PRD.md`（或任何網站內容）**，也可以選用上方練習範例，或完全不附內容先產出這個風格的通用標準版：
+
+### 方法一：使用 `/design_md` Skill（推薦）
+
+已安裝〈[02. 建立專屬的 /design_md Skill 技能](../02_建立design_md專屬Skill技能.md)〉後，Skill 會自動把關 Google 官方雙層格式與審核清單，直接下這段指令即可：
 
 ```text
-請讀取附件 PRD.md，為「深海微光 Abyssal Glow」產出一份沉浸式光影敘事風（Immersive / Scrollytelling）的 DESIGN.md
-（上方 YAML Token ＋ 下方 10 個標準 Markdown 章節）。
+/design_md 請套用「沉浸式光影敘事風（Immersive / Scrollytelling）」產出標準 DESIGN.md（若我有附上自己的 PRD.md 或網站內容，請依該內容設定設計系統名稱與語氣；若未附內容，請先產出通用標準版）。
+
+設計關鍵字與規則：
+- 核心關鍵字：沉浸式光影敘事風（Apple 旗艦產品頁／teamLab 數位展質感）、全螢幕宇宙深黑底（#05050A）、居中超大電影級標題搭配細微冰藍文字漸層（linear-gradient #FFFFFF to #93C5FD）、背景加入柔和的深海極光流體光暈（Mesh Gradient #38BDF8 & #6366F1）、上方懸浮半透明膠囊導覽列、隨捲動逐段淡入浮現的章節結構（Scroll-triggered fade-in）與章節深度進度條
+- 繁體中文字型：標題使用 Outfit ＋ Noto Sans TC（700-800），深度數值標籤使用 JetBrains Mono（附 Google Fonts CDN）
+- 避坑規則：文字段落保持極度簡短（每次螢幕只講一個重點，不要長篇大論）、確保深黑底上所有文字皆為高對比白色或淺霧藍（不要暗灰字）、捲動淡入與光暈動畫要支援 prefers-reduced-motion（關閉動畫時內容直接完整顯示）
+```
+
+### 方法二：沒有使用 Skill（純對話／未安裝技能）
+
+如果目前在一般網頁聊天視窗、尚未安裝 `/design_md` Skill，請連同下方格式要求一起貼給 AI（建議一併附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+
+```text
+請依據我提供的 PRD.md 或網站內容（若未提供請先產出通用標準版），產出一份沉浸式光影敘事風（Immersive / Scrollytelling）的 DESIGN.md
+（嚴格遵守 Google 官方雙層格式：上方 --- YAML Token ＋ 下方 10 個標準英文 Markdown 章節）。
 
 設計關鍵字與規則：
 - 核心關鍵字：沉浸式光影敘事風（Apple 旗艦產品頁／teamLab 數位展質感）、全螢幕宇宙深黑底（#05050A）、居中超大電影級標題搭配細微冰藍文字漸層（linear-gradient #FFFFFF to #93C5FD）、背景加入柔和的深海極光流體光暈（Mesh Gradient #38BDF8 & #6366F1）、上方懸浮半透明膠囊導覽列、隨捲動逐段淡入浮現的章節結構（Scroll-triggered fade-in）與章節深度進度條
@@ -70,11 +89,11 @@
 ```
 
 <details>
-<summary>⚠️ 怕 AI 產出不符合 Google Stitch 規格的 DESIGN.md？點此展開 AGENTS.md 格式守則</summary>
+<summary>⚠️ 沒有用 Skill 時，怕 AI 寫錯 Google Stitch 格式？點此展開 AGENTS.md 格式守則</summary>
 
 很多 AI 直接吃上方 Prompt 時，容易漏掉頂部的 `---` YAML front matter，或把欄位亂改名成 `palette`、`borderRadius`，導致 Google Stitch 讀不懂。
 
-建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則（或直接附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則：
 
 ```markdown
 ## 生成或修改 DESIGN.md 的 Google Stitch 格式強制規範

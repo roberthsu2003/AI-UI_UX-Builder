@@ -56,11 +56,30 @@
 
 ---
 
-## 🤖 產生 `DESIGN.md` 的參考 Prompt
+## 🤖 產生 `DESIGN.md` 的兩種方法
+
+你可以搭配**自己的 `PRD.md`（或任何網站內容）**，也可以選用上方練習範例，或完全不附內容先產出這個風格的通用標準版：
+
+### 方法一：使用 `/design_md` Skill（推薦）
+
+已安裝〈[02. 建立專屬的 /design_md Skill 技能](../02_建立design_md專屬Skill技能.md)〉後，Skill 會自動把關 Google 官方雙層格式與審核清單，直接下這段指令即可：
 
 ```text
-請讀取附件 PRD.md，為「Krono-01 模組化機械鍵盤」產出一份工業技術／工程規格書風（Technical / Monospace）的 DESIGN.md
-（上方 YAML Token ＋ 下方 10 個標準 Markdown 章節）。
+/design_md 請套用「工業技術／工程規格書風（Technical / Monospace）」產出標準 DESIGN.md（若我有附上自己的 PRD.md 或網站內容，請依該內容設定設計系統名稱與語氣；若未附內容，請先產出通用標準版）。
+
+設計關鍵字與規則：
+- 核心關鍵字：工業技術風（Teenage Engineering / Nothing Tech 精密儀器質感）、冷灰金屬底色（#E5E7EB）搭配淺灰規格框（#F3F4F6）、純黑細框線（1px solid #111827）與 1px 虛線分隔（dashed）、零圓角（0px）、高辨識工業橘狀態點綴（#FF5722）、大量使用等寬字體（Monospace）與中括號編號標籤（[01] / STATUS: ONLINE）
+- 繁體中文字型：英文與數據使用 JetBrains Mono，中文使用 Noto Sans TC（附 Google Fonts CDN）
+- 避坑規則：嚴禁大圓角卡片、嚴禁柔和漸層或發光效果、不要感性修辭或模糊陰影
+```
+
+### 方法二：沒有使用 Skill（純對話／未安裝技能）
+
+如果目前在一般網頁聊天視窗、尚未安裝 `/design_md` Skill，請連同下方格式要求一起貼給 AI（建議一併附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+
+```text
+請依據我提供的 PRD.md 或網站內容（若未提供請先產出通用標準版），產出一份工業技術／工程規格書風（Technical / Monospace）的 DESIGN.md
+（嚴格遵守 Google 官方雙層格式：上方 --- YAML Token ＋ 下方 10 個標準英文 Markdown 章節）。
 
 設計關鍵字與規則：
 - 核心關鍵字：工業技術風（Teenage Engineering / Nothing Tech 精密儀器質感）、冷灰金屬底色（#E5E7EB）搭配淺灰規格框（#F3F4F6）、純黑細框線（1px solid #111827）與 1px 虛線分隔（dashed）、零圓角（0px）、高辨識工業橘狀態點綴（#FF5722）、大量使用等寬字體（Monospace）與中括號編號標籤（[01] / STATUS: ONLINE）
@@ -69,11 +88,11 @@
 ```
 
 <details>
-<summary>⚠️ 怕 AI 產出不符合 Google Stitch 規格的 DESIGN.md？點此展開 AGENTS.md 格式守則</summary>
+<summary>⚠️ 沒有用 Skill 時，怕 AI 寫錯 Google Stitch 格式？點此展開 AGENTS.md 格式守則</summary>
 
 很多 AI 直接吃上方 Prompt 時，容易漏掉頂部的 `---` YAML front matter，或把欄位亂改名成 `palette`、`borderRadius`，導致 Google Stitch 讀不懂。
 
-建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則（或直接附上 [DESIGN_template.md](../DESIGN_template.md) 讓 AI 照抄結構）：
+建議先在專案根目錄的 **`AGENTS.md`** 加入以下規則：
 
 ```markdown
 ## 生成或修改 DESIGN.md 的 Google Stitch 格式強制規範
