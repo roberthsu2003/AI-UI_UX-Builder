@@ -103,7 +103,7 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 
 ### [部署 Landing Page](部署Landing_Page)
 
-課程的最後一哩路。用 React + Vite 把設計做成活動頁，設定 GitHub Actions 自動部署，之後每次 push 就會更新成公開網址。
+把 Google Stitch 原型交給 Antigravity App 整理與預覽，用 Cloudflare Drop 拖曳發布，再請同學用公開網址做手機驗收。想自動更新網站，可以加做 GitHub Pages 選修。
 
 ---
 

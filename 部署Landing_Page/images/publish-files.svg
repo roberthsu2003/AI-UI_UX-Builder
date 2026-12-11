@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">兩種專案各自要上傳的資料夾</title>
+  <desc id="desc">HTML 專案上傳包含 index.html 的發布資料夾。React 加 Vite 專案先打包，再上傳包含 index.html 的 dist 資料夾。</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+    <rect x="22" y="22" width="364" height="266" rx="16" fill="#EAF6F1" stroke="#B8DED1"/>
+    <rect x="414" y="22" width="364" height="266" rx="16" fill="#EEF4FF" stroke="#BFCFF4"/>
+    <g font-size="28" font-weight="700" fill="#172840">
+      <text x="46" y="66" font-size="24">HTML、CSS、JavaScript</text>
+      <text x="438" y="66">React + Vite</text>
+    </g>
+    <g font-size="21" fill="#34455B">
+      <text x="46" y="104">整理已可運作的網站檔案</text>
+      <text x="438" y="104">先打包，再拿輸出檔案</text>
+    </g>
+    <rect x="46" y="126" width="316" height="138" rx="10" fill="#FFFFFF"/>
+    <rect x="438" y="126" width="316" height="138" rx="10" fill="#FFFFFF"/>
+    <g fill="none" stroke="#70819A" stroke-width="2" stroke-linejoin="round">
+      <path d="M66 155h9l6 5h14v15H66zM458 155h9l6 5h14v15h-29z"/>
+      <path d="M79 186v54m0-41h16m-16 41h16m376-54v54m0-41h16m-16 41h16"/>
+    </g>
+    <g font-size="22" fill="#253852">
+      <text x="104" y="171" font-weight="700">網站發布資料夾</text>
+      <text x="496" y="171" font-weight="700">dist/</text>
+      <text x="104" y="207">index.html</text>
+      <text x="496" y="207">index.html</text>
+      <text x="104" y="248">圖片、樣式與指令碼</text>
+      <text x="496" y="248">打包後的網站檔案</text>
+    </g>
+  </g>
+</svg>

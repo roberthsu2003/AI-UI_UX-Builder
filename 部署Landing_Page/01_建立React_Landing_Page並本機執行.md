@@ -1,17 +1,19 @@
-# 第一章：建立 React Landing Page 並在本機執行 💻
+# 選修準備　建立 React 活動頁面並在本機執行
 
-[🏠 返回部署單元主頁](.) ｜ [➡️ 下一章：用 GitHub Actions 部署到 GitHub Pages](./02_用GitHub_Actions部署到GitHub_Pages.md)
+**選修進度** ｜ **建立 React 專案** ｜ [用 GitHub Actions 自動部署](./02_用GitHub_Actions部署到GitHub_Pages.md) ｜ [回總覽](./README.md)
+
+想從頭練習 React，可以先用本章建立專案。已有可預覽的網站時，依 [第一章](./01_在Antigravity預覽並整理網站檔案.md) 整理發布檔案即可。
 
 ---
 
-## 🧰 實作 1-1：安裝 Node.js 並建立專案（10 分鐘）
+## 🧰 實作 1-1：安裝 Node.js 並建立專案
 
 ### Step 1：安裝 Node.js
 
-到 [Node.js 官網](https://nodejs.org/) 下載 **LTS（長期支援）版本** 並安裝。安裝完成後打開終端機確認：
+到 [Node.js 官網](https://nodejs.org/) 下載 長期支援版（LTS） 並安裝。安裝完成後打開終端機確認：
 
 ```bash
-node -v    # 應顯示 v22 以上
+node -v    # 確認已安裝 Node.js
 npm -v
 ```
 
@@ -27,7 +29,7 @@ cd my-landing
 npm install                          # 下載套件，會產生 node_modules 資料夾
 ```
 
-> 💡 **Vibe Coding 版本**：也可以直接在 Claude Code 中說「**請用 Vite 建立一個名為 my-landing 的 React 專案並安裝套件**」，AI 會幫你執行上面的指令。但第一次建議自己打一遍，知道發生了什麼事。
+> 💡 **Vibe Coding 版本**：也可以直接在 Antigravity App 中輸入「**請用 Vite 建立一個名為 my-landing 的 React 專案並安裝套件**」，AI 會幫你執行上面的指令。但第一次建議自己打一遍，知道發生了什麼事。
 
 ### Step 3：看懂專案結構
 
@@ -35,7 +37,7 @@ npm install                          # 下載套件，會產生 node_modules 資
 
 ---
 
-## ▶️ 實作 1-2：本機執行，感受即時更新（5 分鐘）
+## ▶️ 實作 1-2：本機執行，感受即時更新
 
 ```bash
 npm run dev
@@ -51,7 +53,7 @@ npm run dev
 
 1. 用瀏覽器打開 `http://localhost:5173/`，會看到 Vite + React 的預設頁面。
 2. 打開 `src/App.jsx`，把 `<h1>` 裡的文字改成你的專案名稱，**存檔**。
-3. 不用重新整理——瀏覽器畫面**立刻更新**。這叫 **HMR（熱更新）**。
+3. 不用重新整理——瀏覽器畫面**立刻更新**。這叫 熱更新（HMR）。
 4. 結束時在終端機按 `Ctrl + C` 停止。
 
 > [!TIP]
@@ -65,7 +67,7 @@ npm run dev
 
 ---
 
-## 🎨 實作 1-3：DESIGN.md → CSS 變數（10 分鐘）
+## 🎨 實作 1-3：DESIGN.md → CSS 變數
 
 先把前面單元的 `DESIGN.md` 複製到 `my-landing/` 根目錄，然後對 AI 說：
 
@@ -96,7 +98,7 @@ npm run dev
 
 ---
 
-## 🧩 實作 1-4：Figma 定稿 → React 元件（25 分鐘）
+## 🧩 實作 1-4：Figma 定稿 → React 元件
 
 **觀念**：一個 Landing Page 拆成幾個**區塊元件**，再在 `App.jsx` 由上而下組合起來——就像在 Figma 裡疊 Frame 一樣。
 
@@ -141,7 +143,7 @@ npm run dev
 
 ---
 
-## 📋 實作 1-5：資料與畫面分離 — 用陣列產生卡片（10 分鐘）
+## 📋 實作 1-5：資料與畫面分離 — 用陣列產生卡片
 
 活動頁最常改的是**內容**（商品、價格、活動日期），而不是版型。把內容抽出成一份資料檔，之後改內容就不用碰元件程式碼。
 
@@ -172,7 +174,7 @@ export const products = [
 
 ---
 
-## 📦 實作 1-6：打包與預覽正式版（5 分鐘）
+## 📦 實作 1-6：打包與預覽正式版
 
 ```bash
 npm run build      # 產生 dist/ 資料夾
@@ -181,10 +183,10 @@ npm run preview    # 預覽正式版，網址通常是 http://localhost:4173/
 
 - [ ] `npm run build` 沒有出現紅色 error
 - [ ] `preview` 的畫面和 `dev` 一樣
-- [ ] 打開 `dist/` 資料夾看看：裡面只有 `index.html` 和 `assets/`——**這就是要放到網路上的全部東西**
+- [ ] 打開 `dist/` 資料夾看看：確認最外層有 `index.html`，還有打包後頁面需要的檔案
 
 > [!IMPORTANT]
-> **build 失敗就不能部署。** 第二章的 GitHub Actions 也是執行同一個 `npm run build`，所以**本機 build 成功，雲端部署才會成功**。養成「push 之前先 build 一次」的習慣。
+> GitHub Actions 也會執行 `npm run build`。先在本機完成打包和預覽，再把程式碼推送到 GitHub。
 
 ---
 
@@ -198,4 +200,4 @@ npm run preview    # 預覽正式版，網址通常是 http://localhost:4173/
 
 ---
 
-[🏠 返回部署單元主頁](.) ｜ [➡️ 下一章：用 GitHub Actions 部署到 GitHub Pages](./02_用GitHub_Actions部署到GitHub_Pages.md)
+[🏠 回總覽](./README.md) ｜ [繼續選修　用 GitHub Actions 自動部署 ➔](./02_用GitHub_Actions部署到GitHub_Pages.md)

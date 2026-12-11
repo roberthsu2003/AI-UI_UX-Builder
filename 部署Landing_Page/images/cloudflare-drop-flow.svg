@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 248" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">從臨時預覽到公開網址</title>
+  <desc id="desc">上傳網站後先取得臨時預覽，按 Claim 並登入完成認領，再用公開網址做手機驗收。</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">
+    <rect x="20" y="28" width="224" height="192" rx="16" fill="#FFF2E7" stroke="#F3D0B0"/>
+    <rect x="288" y="28" width="224" height="192" rx="16" fill="#EEF4FF" stroke="#BFCFF4"/>
+    <rect x="556" y="28" width="224" height="192" rx="16" fill="#E8F6F1" stroke="#B8DED1"/>
+    <g fill="none" stroke="#526681" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M252 123h27m-8-8 8 8-8 8m249-8h27m-8-8 8 8-8 8"/>
+      <path d="M118 76h28v20h-28zm0 5h28m246 1v-6a8 8 0 0 1 16 0v6m-19 0h22v16h-22zm269-9h20v28h-20zm8 23h4"/>
+    </g>
+    <g font-size="28" font-weight="700" fill="#172840">
+      <text x="132" y="141">臨時預覽</text>
+      <text x="400" y="141">Claim 認領</text>
+      <text x="668" y="141">公開網址</text>
+    </g>
+    <g font-size="20" fill="#34455B">
+      <text x="132" y="177">上傳後先開站檢查</text>
+      <text x="400" y="177">登入帳號完成認領</text>
+      <text x="668" y="177">手機實測後再繳交</text>
+    </g>
+  </g>
+</svg>

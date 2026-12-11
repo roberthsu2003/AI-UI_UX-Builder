@@ -1,6 +1,8 @@
-# 第二章：用 GitHub Actions 部署到 GitHub Pages 🌐
+# 選修　用 GitHub Actions 自動部署到 GitHub Pages
 
-[⬅️ 上一章：建立 React Landing Page 並在本機執行](./01_建立React_Landing_Page並本機執行.md) ｜ [🏠 返回部署單元主頁](.)
+**選修進度** ｜ [建立 React 專案](./01_建立React_Landing_Page並本機執行.md) ｜ **用 GitHub Actions 自動部署** ｜ [回總覽](./README.md)
+
+已經有 React + Vite 專案，而且希望修改程式碼後自動更新公開網址，可以加做這份選修。純 HTML 網站可直接依 [GitHub 官方指引從分支發布](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-from-a-branch)。
 
 ---
 
@@ -19,7 +21,7 @@
 
 ---
 
-## 📤 實作 2-1：建立 GitHub Repo 並推上程式碼（10 分鐘）
+## 📤 實作 2-1：建立 GitHub Repo 並推上程式碼
 
 ### Step 1：在 GitHub 網站建立 Repo
 
@@ -41,14 +43,14 @@ git remote add origin https://github.com/<你的帳號>/my-landing.git
 git push -u origin main
 ```
 
-> 💡 **Vibe Coding 版本**：在 Claude Code 中說「**請幫我把這個專案初始化為 git，並推到 https://github.com/<帳號>/my-landing.git 的 main 分支**」。
+> 💡 **Vibe Coding 版本**：在 Antigravity App 中輸入「**請幫我把這個專案初始化為 git，並推到 https://github.com/<帳號>/my-landing.git 的 main 分支**」。
 > 有安裝 [GitHub CLI](https://cli.github.com/) 的同學，甚至可以一行完成建立 + 推送：`gh repo create my-landing --public --source=. --push`
 
 **確認**：重新整理 GitHub 頁面，看到你的程式碼，而且**沒有** `node_modules/` 和 `dist/` 資料夾（被 `.gitignore` 排除了）。
 
 ---
 
-## ⚙️ 實作 2-2：設定 `base` 與部署工作流程（10 分鐘）
+## ⚙️ 實作 2-2：設定 `base` 與部署工作流程
 
 ### Step 1：設定 Vite 的 `base`
 
@@ -66,7 +68,10 @@ export default defineConfig({
 
 ### Step 2：建立部署工作流程檔
 
-新增檔案 `.github/workflows/deploy.yml`（注意 `.github` 前面有一個點）：
+在專案中新增 `.github/workflows/deploy.yml`。展開下方範例後，可請 Antigravity 依照範例建立檔案。
+
+<details>
+<summary>展開部署工作流程（Workflow）範例</summary>
 
 ```yaml
 name: Deploy Landing Page to GitHub Pages
@@ -114,6 +119,8 @@ jobs:
         uses: actions/deploy-pages@v5
 ```
 
+</details>
+
 > [!NOTE]
 > 這份 workflow 改寫自 [Vite 官方部署文件](https://vite.dev/guide/static-deploy#github-pages)（2026 年 11 月版本）。Actions 的版本號（`@v7`、`@v6`…）會隨時間更新，若執行時出現版本相關警告，可以請 AI「**依照 Vite 官方文件更新 deploy.yml 的 action 版本**」。
 
@@ -125,7 +132,7 @@ jobs:
 
 ---
 
-## 🎉 實作 2-3：第一次部署上線（5 分鐘）
+## 🎉 實作 2-3：第一次部署上線
 
 ```bash
 npm run build                 # 先在本機確認 build 成功！
@@ -135,13 +142,13 @@ git push
 ```
 
 1. 到 GitHub Repo 的 **Actions** 分頁，會看到一個正在執行的工作（黃色圓圈 🟡）。
-2. 點進去可以看到每個 step 的執行過程，約 1 分鐘後變成綠色勾勾 ✅。
+2. 點進去可以看到各個步驟的執行過程，部署完成時會顯示綠色勾勾 ✅。
 3. 點 `deploy` 工作下方的網址，或到 **Settings → Pages** 查看：`https://<你的帳號>.github.io/my-landing/`
 4. **用手機打開這個網址**，傳給隔壁同學看看！
 
 ---
 
-## 🔁 實作 2-4：修改 → push → 自動更新（5 分鐘）
+## 🔁 實作 2-4：修改 → push → 自動更新
 
 體驗一次完整的「上線後修改」流程：
 
@@ -155,7 +162,7 @@ git push
 
 ---
 
-## 🐞 實作 2-5：故意弄壞再修好（除錯練習，10 分鐘）
+## 🐞 實作 2-5：故意弄壞再修好（除錯練習）
 
 部署失敗是常態，重點是**看得懂錯誤、知道問 AI 什麼**。請依序做以下兩個實驗：
 
@@ -198,35 +205,10 @@ git push
 
 ---
 
-## 📦 本單元作業繳交（課程最終成果）
+## 驗收自動更新
 
-請繳交以下兩個網址：
-
-1. **網站網址**：`https://<帳號>.github.io/<Repo 名稱>/`
-2. **GitHub Repo 網址**：`https://github.com/<帳號>/<Repo 名稱>`
-
-| 項目 | 檢查方式 | 配分 |
-| :--- | :--- | :--- |
-| 網站可正常開啟 | 桌機與手機都能打開、沒有白畫面或破圖 | 25% |
-| 與 Figma 定稿 / `DESIGN.md` 一致 | 色彩、字體、元件樣式、RWD 符合設計 | 30% |
-| 專案結構 | 元件拆分於 `src/components/`、`Button` 有 variant props、內容在 `src/data/` | 20% |
-| 自動部署 | Repo 中有 `deploy.yml`，Actions 紀錄中至少 **3 次**成功部署 | 15% |
-| Commit 紀錄 | 至少 5 次有意義的 commit 訊息（不是全部叫 "update"） | 10% |
+確認本機改動已出現在原本的公開網址，再依 [第二章的手機驗收方式](./02_用Cloudflare_Drop發布並驗收.md#3-請同學用手機完成一個任務) 請同學完成一個任務。期末專案填寫通過驗收的公開網站網址。
 
 ---
 
-## 🎓 課程總回顧
-
-```text
-如何評估現有的網站     → 找出問題
-網站架構觀念           → 知道好設計的原則
-建立自己的 DESIGN.md   → 把設計決策寫成 AI 看得懂的規範
-Figma × MCP           → 用專業工具定稿，AI 協助搬磚
-部署 Landing Page     → 變成任何人都能打開的真實網站 🚀
-```
-
-恭喜你完成從「評估」到「上線」的完整流程！
-
----
-
-[⬅️ 上一章：建立 React Landing Page 並在本機執行](./01_建立React_Landing_Page並本機執行.md) ｜ [🏠 返回部署單元主頁](.)
+[⬅️ 選修準備　建立 React 專案](./01_建立React_Landing_Page並本機執行.md) ｜ [🏠 回總覽](./README.md) ｜ [前往期末專案 ➔](../期末專案/README.md)

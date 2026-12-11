@@ -1,75 +1,36 @@
-# 部署 Landing Page：從本機執行到 GitHub Pages 上線 🚀
+# 部署活動頁面（Landing Page）
 
-> 📅 **最後更新：2026-11**　｜　本單元涉及的工具介面、方案與額度變動快，若畫面與講義不符，請以官方文件為準。
+把 Google Stitch 的原型整理成真的網站，發布後拿公開網址請同學用手機操作。全班用 Antigravity App 管理專案，再用 Cloudflare Drop 拖曳發布。
 
-前面的單元中，我們已經有了 `DESIGN.md` 設計規範與 Figma 定稿。這個單元是課程的最後一哩路：**把設計變成一個真的可以分享網址的活動頁面（Landing Page）**。
+- **適合的作品**：活動頁、作品集、產品介紹頁，或能在瀏覽器裡完成操作的前端作品。
+- **開始前準備**：Google Stitch 匯出的網站檔案，或已在 Antigravity App 開啟的專案。登入或註冊 Cloudflare 帳號即可認領作品。
+- **期末成果**：一個在未登入狀態下也能打開的公開網址。同學能用它完成你指定的操作，例如找到活動地點或前往報名入口。
 
-我們使用 **React + Vite** 建立專案，原因很簡單：
+![Google Stitch 原型交給 Antigravity 整理與預覽，將發布檔案拖進 Cloudflare Drop，認領後用手機驗收](./images/deploy-overview.svg)
 
-| 你在前面學到的 | 在 React 中對應到 |
+## 章節導覽
+
+| 進度 | 章節 | 完成後手上有什麼 |
+| :--- | :--- | :--- |
+| 01 必做 | [在 Antigravity 預覽並整理網站檔案](./01_在Antigravity預覽並整理網站檔案.md) | 一份檢查過桌機與手機版面、可以上傳的網站資料夾 |
+| 02 必做 | [用 Cloudflare Drop 發布並驗收](./02_用Cloudflare_Drop發布並驗收.md) | 一個已認領、通過手機操作驗收的公開網址 |
+
+**快速開始** ｜ [從 Stitch 匯出接到第一章](./01_在Antigravity預覽並整理網站檔案.md) ｜ [已有發布資料夾，直接上線](./02_用Cloudflare_Drop發布並驗收.md)
+
+## 選修與備用平台
+
+| 平台 | 適用情境 |
 | :--- | :--- |
-| Figma 的 **Component**（Button、Card） | React 的 **元件**（`<Button />`、`<ProductCard />`） |
-| Figma 的 **Variants**（Primary / Secondary） | React 元件的 **props**（`<Button type="primary" />`） |
-| `DESIGN.md` / Figma **Variables** | CSS 變數（`var(--color-primary)`） |
-| 3 張一樣結構、內容不同的卡片 | 一份資料陣列 + `.map()` 產生 |
+| GitHub Pages（選修） | 想保留修改紀錄，之後更新同一個網站。純 HTML 網站可 [從分支發布](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-from-a-branch)。React + Vite 專案可接續 [用 GitHub Actions 自動部署](./02_用GitHub_Actions部署到GitHub_Pages.md)。 |
+| Render（教師備用） | 教師已在用 Render 管理課堂專案時，可將 GitHub 儲存庫接到靜態網站（Static Site）。[Render 靜態網站文件](https://render.com/docs/static-sites) |
+| Google AI Studio（延伸） | 在 Google AI Studio 裡製作的 Gemini 應用，可從 `Publish` 發布到 Cloud Run。[Google AI Studio 發布文件](https://aistudio.google.com/docs/aistudio-deploying) |
 
-> [!IMPORTANT]
-> **全程 Vibe Coding**：你不需要先學會 React 語法。程式碼由 AI 寫，你負責的是：
-> **看得懂專案結構、知道要叫 AI 做什麼、會檢查結果是否符合設計稿、會把網站部署上線。**
-
----
-
-## 🗺️ 整體流程
-
-![從 DESIGN.md 與 Figma 定稿出發，建立 React 專案並在本機執行，推上 GitHub 後由 GitHub Actions 自動部署成公開網址](./images/deploy-overview.svg)
-
----
-
-## 📖 本單元學習目錄
-
-### 1. [第一章 💻：建立 React Landing Page 並在本機執行](./01_建立React_Landing_Page並本機執行.md)
-* **學什麼**：安裝 Node.js、用 Vite 建立 React 專案、看懂專案結構、`dev` / `build` / `preview` 三個指令。
-* **實作**：把 `DESIGN.md` 轉成 CSS 變數、用 Figma MCP 把定稿拆成 React 元件、用資料陣列產生卡片。
-
-### 2. [第二章 🌐：用 GitHub Actions 部署到 GitHub Pages](./02_用GitHub_Actions部署到GitHub_Pages.md)
-* **學什麼**：建立 GitHub Repo、設定 Vite `base`、撰寫部署工作流程（workflow）、看懂 Actions 執行紀錄。
-* **實作**：第一次部署上線、修改後自動重新部署、排除最常見的「白畫面」問題。
-
----
-
-## 🛠️ 本單元實作一覽
-
-| 編號 | 實作內容 | 時間 | 產出 |
-| :--- | :--- | :--- | :--- |
-| 1-1 | 安裝 Node.js 並建立 React + Vite 專案 | 10 分 | `my-landing/` 專案 |
-| 1-2 | 本機執行，修改文字看即時更新 | 5 分 | — |
-| 1-3 | DESIGN.md → CSS 變數 | 10 分 | `src/index.css` |
-| 1-4 | Figma 定稿 → React 元件 | 25 分 | `src/components/` |
-| 1-5 | 資料與畫面分離：用陣列產生卡片 | 10 分 | `src/data/products.js` |
-| 1-6 | `build` 與 `preview` 驗證 | 5 分 | `dist/` |
-| 2-1 | 建立 GitHub Repo 並推上程式碼 | 10 分 | GitHub Repo |
-| 2-2 | 設定 `base` 與部署工作流程 | 10 分 | `.github/workflows/deploy.yml` |
-| 2-3 | 第一次部署上線 | 5 分 | 公開網址 |
-| 2-4 | 修改 → push → 自動更新 | 5 分 | — |
-| 2-5 | 故意弄壞再修好（除錯練習） | 10 分 | — |
-
----
+需要從頭建立 React 專案，可先讀 [建立 React 活動頁面並在本機執行](./01_建立React_Landing_Page並本機執行.md)。
 
 ## 📊 上線之後：用 Microsoft Clarity 觀察真實使用行為（選用）
 
-網站上線不是終點。把 **[Microsoft Clarity](https://clarity.microsoft.com/)** 的追蹤程式碼加進 `index.html` 的 `<head>`，push 之後 GitHub Actions 會自動重新部署。請同學或朋友實際操作幾次，就能在 Clarity 看到點擊熱點圖、捲動深度與錄影，並用 Copilot 的 AI 摘要快速整理行為模式。
-
-這等於回到第 1 單元：**用真實數據評估自己做的網站**，完成「評估 → 設計 → 上線 → 再評估」的循環。詳細說明請見 [如何評估現有的網站：用 Microsoft Clarity 看見真實使用者的行為](../如何評估現有的網站#-補充用-microsoft-clarity-看見真實使用者的行為)。
-
-> [!WARNING]
-> 加入追蹤程式碼前，請在頁面上告知訪客會收集匿名行為數據。
+網站上線後，可以用 Microsoft Clarity 觀察訪客的點擊和捲動，作為改版時的參考。啟用前先讓訪客知道網站會蒐集使用行為資料。操作方式見 [用 Microsoft Clarity 看見真實使用者的行為](../如何評估現有的網站/README.md#-補充用-microsoft-clarity-看見真實使用者的行為)。
 
 ---
 
-## 🔄 與本課程其他單元的連動關係
-
-![本單元在課程中的位置：前一個單元的產出如何接到本單元，本單元的產出又交給哪個單元](./images/course-chain.svg)
-
----
-
-[⬅️ 返回主目錄](..)
+[⬅️ 返回主目錄](../README.md)
