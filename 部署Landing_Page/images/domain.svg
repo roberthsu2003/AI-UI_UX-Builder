@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 300" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <title>從品牌網址到活動網站</title>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g text-anchor="middle" fill="#153552" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+    <text x="510" y="43" font-size="28" font-weight="700">從品牌網址到活動網站</text>
+    <g transform="translate(160 70)">
+      <rect x="-150" width="300" height="150" rx="16" fill="#eaf2ff"/>
+      <text y="36" font-size="19">註冊網域</text>
+      <text y="82" font-size="23" font-weight="700">GoDaddy</text>
+      <text y="122" font-size="20">example.com</text>
+    </g>
+    <g transform="translate(510 70)">
+      <rect x="-150" width="300" height="150" rx="16" fill="#dcf7f0"/>
+      <text y="36" font-size="19">設定活動網址</text>
+      <text y="82" font-size="23" font-weight="700">網域名稱系統（DNS）</text>
+      <text y="122" font-size="20">event.example.com</text>
+    </g>
+    <g transform="translate(860 70)">
+      <rect x="-150" width="300" height="150" rx="16" fill="#f0ebff"/>
+      <text y="36" font-size="19">顯示網站</text>
+      <text y="82" font-size="23" font-weight="700">Netlify 或 Cloudflare</text>
+      <text y="122" font-size="20">已上傳的活動頁面</text>
+    </g>
+    <path d="M317 145h34m-10-10 10 10-10 10M667 145h34m-10-10 10 10-10 10" fill="none" stroke="#536b83" stroke-width="3"/>
+    <text x="510" y="269" font-size="22">購買網域後，還要設定它連到哪一個網站。</text>
+  </g>
+</svg>

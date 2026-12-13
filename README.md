@@ -101,7 +101,9 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 
 把電腦上的網站發布成公開網址，讓別人不用登入就能在手機或電腦上開啟。
 
-[確認上傳資料夾](部署Landing_Page/01_確認上傳資料夾.md) → [用 Netlify 發布](部署Landing_Page/02_用Netlify_Drop發布.md) 或 [用 Cloudflare 發布](部署Landing_Page/02_用Cloudflare_Drop發布並驗收.md) → [確認網站已公開](部署Landing_Page/03_手機驗收.md)
+[認識前端與後端](部署Landing_Page/00_認識前端與後端.md) → [確認上傳資料夾](部署Landing_Page/01_確認上傳資料夾.md) → [用 Netlify 發布](部署Landing_Page/02_用Netlify_Drop發布.md) 或 [用 Cloudflare 發布](部署Landing_Page/02_用Cloudflare_Drop發布並驗收.md) → [確認網站已公開](部署Landing_Page/03_手機驗收.md)
+
+選修・[在 GoDaddy 註冊網域，讓作品使用自己的品牌網址](部署Landing_Page/04_GoDaddy網域註冊與設定.md)
 
 ---
 

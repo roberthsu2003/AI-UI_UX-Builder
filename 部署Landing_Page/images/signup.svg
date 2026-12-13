@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 300" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <title>按下報名後，資料去了哪裡？</title>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g text-anchor="middle" fill="#153552" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+    <text x="510" y="43" font-size="28" font-weight="700">按下報名後，資料去了哪裡？</text>
+    <g transform="translate(160 70)">
+      <rect x="-150" width="300" height="150" rx="16" fill="#eaf2ff"/>
+      <text y="36" font-size="19">訪客的瀏覽器</text>
+      <text y="82" font-size="23" font-weight="700">前端（Front End）</text>
+      <text y="122" font-size="20">填寫姓名、按下送出</text>
+    </g>
+    <g transform="translate(510 70)">
+      <rect x="-150" width="300" height="150" rx="16" fill="#dcf7f0"/>
+      <text y="36" font-size="19">主辦方的服務</text>
+      <text y="82" font-size="23" font-weight="700">後端（Back End）</text>
+      <text y="122" font-size="20">檢查名額、儲存資料</text>
+    </g>
+    <g transform="translate(860 70)">
+      <rect x="-150" width="300" height="150" rx="16" fill="#f0ebff"/>
+      <text y="36" font-size="19">訪客的瀏覽器</text>
+      <text y="82" font-size="23" font-weight="700">前端（Front End）</text>
+      <text y="122" font-size="20">顯示成功或額滿</text>
+    </g>
+    <path d="M317 145h34m-10-10 10 10-10 10M667 145h34m-10-10 10 10-10 10" fill="none" stroke="#536b83" stroke-width="3"/>
+    <text x="510" y="269" font-size="22">只有畫面跳轉，還不能確認資料已經送達。</text>
+  </g>
+</svg>
