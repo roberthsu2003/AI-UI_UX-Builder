@@ -64,11 +64,19 @@
   <text x="664" y="112" font-size="17" fill="#111827" font-weight="700">網站部署</text>
   <text x="664" y="132" font-size="12" fill="#6B7280">如何取得公開網址？</text>
   <circle cx="670" cy="163" r="5" fill="#16A34A"/>
-  <text x="682" y="168" font-size="13" fill="#111827" font-weight="600">Netlify Drop</text>
-  <text x="682" y="186" font-size="11.5" fill="#6B7280">登入後拖曳發布</text>
+  <text x="682" y="168" font-size="13" fill="#111827" font-weight="600">Cloudflare Drop</text>
+  <text x="682" y="186" font-size="11.5" fill="#6B7280">上傳後登入認領</text>
   <circle cx="670" cy="209" r="5" fill="#16A34A"/>
-  <text x="682" y="214" font-size="13" fill="#111827" font-weight="600">Cloudflare Drop</text>
-  <text x="682" y="232" font-size="11.5" fill="#6B7280">上傳後登入認領</text>
+  <text x="682" y="214" font-size="13" fill="#111827" font-weight="600">Cloudflare Workers</text>
+  <text x="682" y="232" font-size="11.5" fill="#6B7280">管理網址與版本</text>
+  <g font-size="13" fill="#111827">
+    <circle cx="670" cy="255" r="5" fill="#16A34A"/>
+    <text x="682" y="260" font-weight="600">GitHub Desktop</text>
+    <text x="682" y="278" font-size="11.5">提交與推送改稿</text>
+    <circle cx="670" cy="301" r="5" fill="#16A34A"/>
+    <text x="682" y="306" font-weight="600">Workers Builds</text>
+    <text x="682" y="324" font-size="11.5">自動檢查與部署</text>
+  </g>
   <path d="M741.0 402V430H117.0V406" fill="none" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m)"/>
   <rect x="239.0" y="418" width="380" height="24" fill="#FFFFFF"/>
   <text x="429.0" y="435" font-size="13" fill="#16A34A" font-weight="700" text-anchor="middle">上線後用真實數據再評估，進入下一輪改版</text>

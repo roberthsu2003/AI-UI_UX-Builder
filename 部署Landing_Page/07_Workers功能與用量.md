@@ -1,0 +1,48 @@
+# 07　Cloudflare Workers 功能與用量速查
+
+[總覽](./README.md) ｜ [03A 控制台](./03A_Workers控制台.md) ｜ [06 自動部署](./06_Workers自動部署.md) ｜ **07 功能與用量**
+
+把 Workers 想成網站收到請求時處理工作的地方。訪客開啟海報，可以直接取得圖片；按下報名，則可能需要執行程式來核對名額。這兩種工作有不同的用量計算方式。
+
+## 設計交付前先看這幾個數字
+
+| 免費方案項目 | 官方限制 | 對設計者的影響 |
+| --- | --- | --- |
+| 靜態資源（Static Assets） | 直接供應靜態檔案的請求免費且不限次數，檔案儲存不另計費 | 一般圖片和首頁直接提供給訪客。若設定每次都先執行程式，需另外計算。 |
+| 每個版本的靜態檔案 | 最多 20,000 個，每個最大 25 MiB（26,214,400 位元組） | 上傳前排除設計原檔，壓縮照片。大型影片考慮串流服務。這是 Workers 上限，個別上傳工具仍可能另有限制。 |
+| 程式請求（Requests） | 每日 100,000 次，每次可用中央處理器時間（CPU Time）10 毫秒 | 用於執行後端程式。請求次數與訪客人數不同。 |
+| 自動建置（Workers Builds） | 每月 3,000 建置分鐘，同時執行 1 次建置 | 多次推送可能排隊。這項額度與網站瀏覽量分開計算。 |
+
+用量與方案可能調整，請核對 [靜態資源計費](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)、[平台限制](https://developers.cloudflare.com/workers/platform/limits/)、[程式計費](https://developers.cloudflare.com/workers/platform/pricing/) 與 [建置用量](https://developers.cloudflare.com/workers/ci-cd/builds/limits-and-pricing/)。
+
+## 從設計需求找功能
+
+| 需求 | 可用功能 | 交付時要確認 |
+| --- | --- | --- |
+| 發布多頁作品集 | [靜態資源與內容傳遞網路（CDN）](https://developers.cloudflare.com/workers/static-assets/) | 核對每頁連結與檔案大小寫，也要直接貼上內頁網址測試。 |
+| 改版後保留舊海報連結 | [重新導向（Redirects）](https://developers.cloudflare.com/workers/static-assets/redirects/) | 請製作者在發布資料夾加入 `_redirects`，列出舊路徑與新路徑，測試舊連結。 |
+| 設定快取或允許嵌入的網站 | [回應標頭（Headers）](https://developers.cloudflare.com/workers/static-assets/headers/) | 靜態檔案可用 `_headers` 設定。由程式產生的回應需另外處理。 |
+| 單頁作品重新整理出現找不到頁面 | [資源路由（Asset Routing）](https://developers.cloudflare.com/workers/static-assets/binding/) | 確認是獨立頁面、單頁應用程式（SPA）還是需要自訂錯誤頁，再決定找不到檔案時顯示什麼。 |
+| 讓客戶先看稿 | [預覽網址](https://developers.cloudflare.com/workers/configuration/previews/)與 Cloudflare Access | 區分版本網址和建置產生的預覽，逐一測試允許與未允許的帳號。 |
+| 分批發布新版 | [漸進式部署（Gradual Deployments）](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/gradual-deployments/) | 將流量分配給兩個版本。需要另外設計成效追蹤，才能判斷哪個設計較好。 |
+| 查詢開站後的異常 | [指標](https://developers.cloudflare.com/workers/observability/metrics-and-analytics/)、[問題](https://developers.cloudflare.com/workers/observability/issues/)與[記錄查詢](https://developers.cloudflare.com/workers/observability/) | 提供出錯網址、發生時間與操作步驟。可用功能包含即時記錄、追蹤、查詢與匯出，依啟用狀態及方案而異。 |
+
+## 需要後端或其他服務的功能
+
+以下功能需要額外配置或開發。把畫面拖進 Drop，不會自動建立資料庫、會員系統或收件流程。每項服務的價格和額度也要分別確認。
+
+| 想做的功能 | 可與 Workers 搭配的服務 | 設計交接重點 |
+| --- | --- | --- |
+| 活動報名與查詢 | 應用程式介面（API）、關聯式資料庫（D1）、既有資料庫連線加速（Hyperdrive） | 設計送出中、重複報名、額滿及失敗後重試。 |
+| 活動公告與多語系文字 | 鍵值儲存（Workers KV） | 適合常讀、較少更新的內容。即時搶位要另外安排一致性控制。 |
+| 上傳作品、縮圖、影片 | 物件儲存（R2）、圖片處理（Cloudflare Images）、影音串流（Stream） | 交代檔案格式、裁切比例、大小上限與載入失敗畫面。 |
+| 即時剩餘名額或協作 | 狀態協調（Durable Objects）、雙向連線（WebSocket） | 定義多人同時操作、斷線及重新連線的狀態。 |
+| 排程通知與報名後續處理 | 排程觸發（Cron Triggers）、訊息佇列（Queues）、工作流程（Workflows） | 區分「已收到申請」和「確認信已寄出」。寄信還需串接寄送服務。 |
+| 以自然語言搜尋作品 | 人工智慧推論（Workers AI）、向量資料庫（Vectorize）、智慧搜尋（AI Search） | 設計等待、查無結果、回答來源和回報問題入口。 |
+| 自動擷取網頁或產生預覽 | 瀏覽器執行（Browser Run） | 規劃截圖尺寸、載入失敗與重試方式。 |
+| 第三方整合與團隊協作 | 服務綁定（Service Bindings）、環境變數（Environment Variables）、機密（Secrets）、速率限制（Rate Limiting） | 區分測試和正式環境，私人金鑰只能放後端。 |
+| 記錄活動成效 | 分析引擎（Analytics Engine） | 先定義「開始報名」與「完成報名」事件，避免將瀏覽量當成報名人數。 |
+
+進一步查看 [Workers 功能總覽](https://developers.cloudflare.com/workers/)、[可連接的服務清單](https://developers.cloudflare.com/workers/configuration/bindings/) 與 [機密管理](https://developers.cloudflare.com/workers/configuration/secrets/)。
+
+[⬅️ 上一章　自動部署](./06_Workers自動部署.md) ｜ [🏠 回總覽](./README.md) ｜ [回課程首頁 ➔](../README.md)

@@ -1,6 +1,8 @@
-# 02B　用 Cloudflare Drop 發布網站
+# 02　用 Cloudflare Drop 發布網站
 
-[總覽](./README.md) ｜ [01 確認檔案](./01_確認上傳資料夾.md) ｜ [02A Netlify](./02_用Netlify_Drop發布.md) ｜ **02B Cloudflare** ｜ [03 確認上線](./03_手機驗收.md)
+[總覽](./README.md) ｜ [01 確認檔案](./01_確認上傳資料夾.md) ｜ **02 拖曳發布** ｜ [03 確認上線](./03_手機驗收.md)
+
+**Cloudflare Drop 是上傳入口，Cloudflare Workers 是網站上線後的管理服務。** 先透過 Drop 發布靜態檔案，認領後會在帳號中看到一個網站專案（Worker）。下次改稿請回到同一個專案。
 
 在 Cloudflare Drop 可以先看網站上線的樣子，再登入保存作品。上傳前請準備好可收信的電子郵件地址，並確認資料夾內的內容都可以公開。
 
@@ -27,12 +29,15 @@
 
 1. 回到上傳結果頁，按 `Claim`。已有帳號請登入，第一次使用則建立帳號，依提示完成電子郵件驗證。
 2. 確認作品要存入的帳號，完成後續提示。進入 [Cloudflare 控制台](https://dash.cloudflare.com/)，在網站服務清單（`Workers & Pages`）找到這次建立的網站（`Worker`）。
-3. 點進網站，開啟該服務的 `workers.dev` 網址。核對首頁後複製瀏覽器網址列中的網站連結。
-4. 在無痕視窗貼上連結。若看到登入頁，檢查是否誤複製了 `dash.cloudflare.com` 開頭的管理或認領網址。
+3. 點進專案，按上方「網域」，在網站網址（`Worker URL`）區塊找到綠色「生產」那一列。確認開關已開啟，並看到「任何人皆可造訪此 URL」。
+4. 按右上角「造訪」，核對首頁後複製瀏覽器網址列中的完整網址。沒有自訂網域時，通常是 `https://專案名稱.帳號子網域.workers.dev`。請使用你畫面上的實際值。
+5. 用無痕視窗開啟剛複製的連結。如果網址含有 `dash.cloudflare.com`，請回到上一步重新取得訪客網址。
 
-## 4. 修改作品後，原連結還能用嗎？
+![在 Workers 網域分頁尋找生產網址，並辨認預覽開關和新增網域按鈕](./images/worker-domains.svg)
 
-從 Drop 首頁再次上傳時，請視為一次新的發布。完成認領後，比對新舊網址，再決定是否要更新作品集連結或重新製作行動條碼（QR Code）。如果需要經常拖曳換稿並沿用原網址，可在首次發布前參考 [Netlify 原專案更新方式](./02_用Netlify_Drop發布.md#改版時怎麼保留原網址)。
+## 4. 下次改稿要去哪裡？
+
+將專案管理頁加入書籤。下次修改內容時，到原專案右上角按「新部署」。如果再次從 Drop 首頁上傳，可能會建立另一個專案。詳見 [更新與回復版本](./03B_更新與回復版本.md)。
 
 [Cloudflare 官方上傳畫面](https://developers.cloudflare.com/changelog/post/2026-07-08-cloudflare-drag-and-drop/) · [認領與逾期說明](https://developers.cloudflare.com/workers/platform/claim-deployments/#claim-the-account)
 

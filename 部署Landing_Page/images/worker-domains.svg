@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 530" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<title>Workers 網域管理示意圖，範例名稱已替換</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="21" fill="#142841">
+ <text x="32" y="47" font-weight="700">Workers 和 Pages　›　market　›　生產</text>
+ <rect x="745" y="14" width="130" height="48" rx="10" fill="#edf2f7"/>
+ <text x="777" y="46">新部署</text>
+ <rect x="885" y="14" width="142" height="48" rx="10" fill="#165bcd"/>
+ <text x="906" y="46" fill="white">① 造訪 ↗</text>
+ <rect x="28" y="82" width="1000" height="58" rx="10" fill="#f2f5f9"/>
+ <text x="48" y="119">概觀　　指標　　部署　　Observability　　問題</text>
+ <rect x="564" y="88" width="97" height="46" rx="9" fill="#fff" stroke="#165bcd"/>
+ <text x="591" y="119" fill="#165bcd">網域</text>
+ <text x="696" y="119">Access　　設定</text>
+ <rect x="30" y="162" width="996" height="190" rx="14" stroke="#c7d2de" fill="#fff"/>
+ <text x="54" y="196" font-weight="700">網站網址（Worker URL）</text>
+ <text x="54" y="242" fill="#086849">② 生產</text><text x="170" y="242">market.studio.workers.dev</text>
+ <text x="170" y="273" font-size="18" fill="#52647a">任何人皆可造訪此 URL</text>
+ <text x="912" y="242" fill="#086849">已開啟</text>
+ <path d="M32 289H1024" stroke="#d8e1ea"/>
+ <text x="54" y="329">③ 預覽</text><text x="170" y="329">*-market.studio.workers.dev</text><text x="912" y="329">已關閉</text>
+ <text x="32" y="410" font-weight="700">④ 自訂網域與路由</text>
+ <text x="704" y="410">＋ 新增路由</text>
+ <rect x="850" y="376" width="176" height="48" rx="10" fill="#165bcd"/>
+ <text x="875" y="408" fill="white">＋ 新增網域</text>
+ <rect x="30" y="446" width="996" height="64" rx="12" fill="#f2f5f9"/>
+ <text x="54" y="486">www.example.com</text><text x="488" y="486">正式</text><text x="795" y="486">example.com</text>
+</g></svg>

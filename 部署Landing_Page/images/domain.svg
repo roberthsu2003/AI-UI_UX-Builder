@@ -18,7 +18,7 @@
     <g transform="translate(860 70)">
       <rect x="-150" width="300" height="150" rx="16" fill="#f0ebff"/>
       <text y="36" font-size="19">顯示網站</text>
-      <text y="82" font-size="23" font-weight="700">Netlify 或 Cloudflare</text>
+      <text y="82" font-size="23" font-weight="700">Cloudflare Workers</text>
       <text y="122" font-size="20">已上傳的活動頁面</text>
     </g>
     <path d="M317 145h34m-10-10 10 10-10 10M667 145h34m-10-10 10 10-10 10" fill="none" stroke="#536b83" stroke-width="3"/>

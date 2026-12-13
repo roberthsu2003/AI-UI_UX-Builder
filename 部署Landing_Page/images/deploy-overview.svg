@@ -1,23 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 268" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-  <title>同一份網站，選一個平台發布</title>
-  <rect width="100%" height="100%" fill="#fff"/>
-  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle" fill="#183456">
-    <path d="M234 134H277V66H323M277 134V202H323M637 66H683V202H637M683 134H726M313 56L323 66L313 76M313 192L323 202L313 212M716 124L726 134L716 144" stroke="#536881" stroke-width="3" fill="none"/>
-    <rect x="6" y="76" width="228" height="116" rx="16" fill="#edf3ff"/>
-    <rect x="332" y="10" width="305" height="112" rx="16" fill="#ddf8f3"/>
-    <rect x="332" y="146" width="305" height="112" rx="16" fill="#fff0db"/>
-    <rect x="735" y="76" width="219" height="116" rx="16" fill="#f1ecff"/>
-    <g font-size="25" font-weight="700">
-      <text x="120" y="124">網站資料夾</text>
-      <text x="484" y="56" fill="#075e56">Netlify Drop</text>
-      <text x="484" y="192" fill="#934109">Cloudflare Drop</text>
-      <text x="844" y="124">公開網址</text>
-    </g>
-    <g font-size="21">
-      <text x="120" y="163">含 index.html</text>
-      <text x="484" y="93">登入後拖曳上傳</text>
-      <text x="484" y="229">上傳預覽後登入認領</text>
-      <text x="844" y="163">用手機開啟</text>
-    </g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 390" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<title>首次上線與自動更新同一個網站</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#153552" text-anchor="middle" font-size="21">
+<rect x="14" y="16" width="700" height="112" rx="16" fill="#fff1df"/>
+<text x="364" y="59" font-size="25" font-weight="700">首次上線　Cloudflare Drop</text>
+<text x="364" y="98">拖入網站資料夾　→　開啟預覽　→　登入認領</text>
+<rect x="14" y="172" width="303" height="125" rx="16" fill="#e9f0ff"/>
+<text x="166" y="215" font-weight="700">改稿　GitHub Desktop</text>
+<text x="166" y="259">提交並推送到 GitHub</text>
+<rect x="374" y="172" width="340" height="125" rx="16" fill="#e1f7ef"/>
+<text x="544" y="215" font-weight="700">自動檢查　Workers Builds</text>
+<text x="544" y="259">正式分支通過才部署</text>
+<rect x="780" y="16" width="246" height="281" rx="16" fill="#183453"/>
+<g fill="#fff"><text x="903" y="105" font-weight="700">Cloudflare Workers</text><text x="903" y="164" font-size="28">同一個網站</text><text x="903" y="218">沿用公開網址</text></g>
+<path d="M722 72h48m-12-12 12 12-12 12M324 234h41m-12-12 12 12-12 12M722 234h48m-12-12 12 12-12 12" stroke="#4c6780" fill="none" stroke-width="3"/>
+<path d="M544 297v32m-9-10 9 10 9-10" stroke="#a83e25" fill="none" stroke-width="3"/>
+<text x="544" y="366" fill="#96351e">檢查失敗 → 保留線上版本，修正後再次推送</text>
+</g></svg>

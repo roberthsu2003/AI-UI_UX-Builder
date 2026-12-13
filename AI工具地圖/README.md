@@ -72,8 +72,10 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 
 | 工具 | 類型 | 能做什麼 | 課程位置 |
 | :--- | :---: | :--- | :--- |
-| **Netlify Drop** | ⭐ 主線 | 登入後拖曳發布，在原專案更新網站 | [發布網站](../部署Landing_Page/02_用Netlify_Drop發布.md) |
 | **Cloudflare Drop** | ⭐ 主線 | 拖曳發布、認領網站，再用公開網址做手機驗收 | [發布並驗收](../部署Landing_Page/02_用Cloudflare_Drop發布並驗收.md) |
+| **GitHub Desktop** | ⭐ 主線 | 保存改稿與推送 | [版本管理](../部署Landing_Page/05_GitHub_Desktop版本管理.md) |
+| **Workers Builds** | ⭐ 主線 | 推送後自動檢查與部署 | [自動部署](../部署Landing_Page/06_Workers自動部署.md) |
+| **Cloudflare Workers** | ⭐ 主線 | 管理正式網址、更新網站與回復版本 | [控制台導覽](../部署Landing_Page/03A_Workers控制台.md) |
 
 ---
 
@@ -86,7 +88,7 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 | **診斷** | Claude、Gemini in Chrome（評估）、Microsoft Clarity（行為數據） |
 | **定義** | Claude（Persona、旅程）、Relume（網站地圖） |
 | **設計** | Google Stitch／Claude Design（原型）、Claude Skill、`DESIGN.md`、Figma × MCP |
-| **網站部署** | Netlify Drop 或 Cloudflare Drop（擇一發布） |
+| **網站部署** | Cloudflare Drop 上傳，Cloudflare Workers 管理 |
 
 ---
 
