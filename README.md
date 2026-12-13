@@ -97,7 +97,7 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 
 ## 🚀 第四階段：網站部署
 
-### [部署活動頁面](部署Landing_Page/README.md)
+### [用 Cloudflare Workers 發布與管理網站](部署Landing_Page/README.md)
 
 把電腦上的網站發布成公開網址，讓別人不用登入就能在手機或電腦上開啟。
 
