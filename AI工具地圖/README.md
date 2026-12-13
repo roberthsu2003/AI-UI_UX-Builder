@@ -75,7 +75,8 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 | **Claude（扮演 Persona）** | ⭐ 主線 | 在找真人之前預演測試腳本，抓出明顯問題 | [單元 9 第 6 節](../易用性測試) |
 | **Maze** | ⭐ 主線 | 匯入 Figma 原型做遠端無主持測試，自動統計成功率與點擊路徑 | [單元 9 第 7 節](../易用性測試) |
 | **Antigravity App** | ⭐ 主線 | 預覽桌機與手機版面，整理網站發布資料夾 | [準備網站檔案](../部署Landing_Page/01_在Antigravity預覽並整理網站檔案.md) |
-| **Cloudflare Drop** | ⭐ 主線 | 拖曳發布、認領網站，再用公開網址做手機驗收 | [發布並驗收](../部署Landing_Page/02_用Cloudflare_Drop發布並驗收.md) |
+| **Netlify Drop** | ⭐ 主線 | 登入後拖曳發布，在原專案更新網站 | [發布網站](../部署Landing_Page/02_用Netlify_Drop發布.md) |
+| **Cloudflare Drop** | ➕ 備用 | 拖曳發布、認領網站，再用公開網址做手機驗收 | [發布並驗收](../部署Landing_Page/02_用Cloudflare_Drop發布並驗收.md) |
 | **GitHub Pages** | ➕ 延伸 | 開啟網站託管，搭配 GitHub Actions 自動更新 React 網站 | [GitHub Pages 選修](../部署Landing_Page/02_用GitHub_Actions部署到GitHub_Pages.md) |
 | **Microsoft Clarity** | ➕ 延伸 | 裝在上線的頁面上，用真實數據進行下一輪評估 | [上線之後](../部署Landing_Page/README.md#-上線之後用-microsoft-clarity-觀察真實使用行為選用) |
 | **Dovetail** | ➕ 延伸 | 研究資料庫，AI 自動標註並分群訪談與測試紀錄，適合企業團隊 | — |
@@ -94,7 +95,7 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 | **診斷** | Claude、Gemini in Chrome（評估）、Microsoft Clarity（行為數據） |
 | **定義** | Claude（Persona、旅程、測試預演）、Relume（網站地圖） |
 | **設計** | Google Stitch／Claude Design（原型）、Claude Skill、`DESIGN.md`、Figma × MCP |
-| **驗證與上線** | Maze（測試）、Antigravity App（預覽與整理檔案）、Cloudflare Drop（發布） |
+| **驗證與上線** | Maze（測試）、Antigravity App（預覽與整理檔案）、Netlify Drop（發布） |
 
 ---
 

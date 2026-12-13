@@ -103,7 +103,7 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 
 ### [部署 Landing Page](部署Landing_Page)
 
-把 Google Stitch 原型交給 Antigravity App 整理與預覽，用 Cloudflare Drop 拖曳發布，再請同學用公開網址做手機驗收。想自動更新網站，可以加做 GitHub Pages 選修。
+把 Google Stitch 原型交給 Antigravity App 整理與預覽，登入 Netlify Drop 拖曳發布，再請同學用公開網址做手機驗收。想自動更新網站，可以加做 GitHub Pages 選修。
 
 ---
 

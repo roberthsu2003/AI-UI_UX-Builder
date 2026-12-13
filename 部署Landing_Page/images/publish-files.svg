@@ -6,7 +6,7 @@
     <rect x="22" y="22" width="364" height="266" rx="16" fill="#EAF6F1" stroke="#B8DED1"/>
     <rect x="414" y="22" width="364" height="266" rx="16" fill="#EEF4FF" stroke="#BFCFF4"/>
     <g font-size="28" font-weight="700" fill="#172840">
-      <text x="46" y="66" font-size="24">HTML、CSS、JavaScript</text>
+      <text x="46" y="66" font-size="24">一般靜態網頁</text>
       <text x="438" y="66">React + Vite</text>
     </g>
     <g font-size="21" fill="#34455B">
