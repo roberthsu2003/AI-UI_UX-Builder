@@ -49,4 +49,4 @@ npx skills add roberthsu2003/AI-UI_UX-Builder --skill design_md
 /design_md 請以「編輯雜誌風」建立一套繁體中文標準設計規範。
 ```
 
-更多圖片拆圖、網址萃取與團隊多原型比稿技巧，請參考課程單元〈[02. 建立專屬的 /design_md Skill 技能](../../建立自己的DESIGN_md/02_建立design_md專屬Skill技能.md)〉。
+更多圖片拆圖、網址萃取與團隊多原型比稿技巧，請參考課程單元〈[02. 建立專屬的 /design_md Skill 技能](../../課程教材/定義風格/建立自己的DESIGN_md/02_建立design_md專屬Skill技能.md)〉。
