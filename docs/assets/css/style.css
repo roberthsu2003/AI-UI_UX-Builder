@@ -259,6 +259,13 @@ img, svg, canvas, iframe { max-width: 100%; }
 .stage-cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
 @media (max-width: 860px) { .stage { grid-template-columns: minmax(0, 1fr); } }
 
+/* 第四階段的單一部署單元 */
+.s4 .stage-cards { grid-template-columns: minmax(0, 1fr); }
+.deploy-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0; padding-left: 24px; list-style: decimal-leading-zero; color: var(--text-muted); font-size: 15px; }
+.deploy-steps li::marker { color: var(--stage); font-weight: 700; }
+.deploy-steps strong { display: block; color: var(--text); margin-bottom: 4px; }
+@media (max-width: 900px) { .deploy-steps { grid-template-columns: 1fr; } }
+
 /* 單元卡片 */
 .unit-card .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 26px; }
 .stage .unit-card .num { color: var(--stage); font-weight: 700; }
@@ -275,7 +282,7 @@ img, svg, canvas, iframe { max-width: 100%; }
 .depth:empty { display: none; }
 
 
-/* ---------- 首頁：互動圖鑑與期末專案 ---------- */
+/* ---------- 首頁：互動圖鑑 ---------- */
 .lab-grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin-bottom: 18px; }
 .lab-card {
   display: flex; flex-direction: column; gap: 8px; padding: 26px; border-radius: var(--radius);
@@ -288,15 +295,6 @@ img, svg, canvas, iframe { max-width: 100%; }
 .lab-card p { margin: 0; color: var(--text-muted); }
 .lab-card .go { margin-top: auto; padding-top: 8px; color: var(--accent); font-weight: 600; }
 
-.capstone { display: grid; gap: 24px; padding: clamp(24px, 4vw, 40px); border-radius: var(--radius); background: var(--bg-elev); border: 1px solid var(--border); box-shadow: var(--shadow); }
-.capstone h2 { font-family: var(--font-display); font-size: clamp(24px, 3.6vw, 34px); margin: 0 0 8px; }
-.capstone p { margin: 0; color: var(--text-muted); max-width: 720px; }
-.capstone .eyebrow { margin-bottom: 12px; }
-.chain { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 0; align-items: center; }
-.chain li { position: relative; white-space: nowrap; font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--bg-soft); }
-.chain li:not(:last-child) { margin-right: 26px; }
-.chain li:not(:last-child)::after { content: "→"; position: absolute; right: -20px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-weight: 400; }
-.chain li:last-child { background: var(--accent); color: var(--accent-ink); }
 
 .tool-banner {
   display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 40px;

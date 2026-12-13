@@ -61,23 +61,20 @@
   <rect x="648" y="64" width="186" height="336" rx="12" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.5"/>
   <path d="M648 76a12 12 0 0 1 12 -12h162a12 12 0 0 1 12 12v66h-186z" fill="#DCFCE7"/>
   <text x="664" y="88" font-size="11" fill="#16A34A" font-weight="700" font-family="'SF Mono','Menlo','Consolas',monospace">STAGE 04</text>
-  <text x="664" y="112" font-size="17" fill="#111827" font-weight="700">驗證與上線</text>
-  <text x="664" y="132" font-size="12" fill="#6B7280">真的比較好用嗎？</text>
+  <text x="664" y="112" font-size="17" fill="#111827" font-weight="700">網站部署</text>
+  <text x="664" y="132" font-size="12" fill="#6B7280">如何取得公開網址？</text>
   <circle cx="670" cy="163" r="5" fill="#16A34A"/>
-  <text x="682" y="168" font-size="13" fill="#111827" font-weight="600">Claude</text>
-  <text x="682" y="186" font-size="11.5" fill="#6B7280">扮演使用者預演測試</text>
+  <text x="682" y="168" font-size="13" fill="#111827" font-weight="600">Antigravity App</text>
+  <text x="682" y="186" font-size="11.5" fill="#6B7280">整理網站檔案</text>
   <circle cx="670" cy="209" r="5" fill="#16A34A"/>
-  <text x="682" y="214" font-size="13" fill="#111827" font-weight="600">Maze</text>
-  <text x="682" y="232" font-size="11.5" fill="#6B7280">遠端易用性測試</text>
-  <circle cx="670" cy="255" r="5" fill="#16A34A"/>
-  <text x="682" y="260" font-size="13" fill="#111827" font-weight="600">Claude Code</text>
-  <text x="682" y="278" font-size="11.5" fill="#6B7280">建立專案與部署</text>
-  <circle cx="670" cy="301" r="5" fill="#16A34A"/>
-  <text x="682" y="306" font-size="13" fill="#111827" font-weight="600">Microsoft Clarity</text>
-  <text x="682" y="324" font-size="11.5" fill="#6B7280">上線後再評估</text>
-  <circle cx="670" cy="347" r="4.5" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.5"/>
-  <text x="682" y="352" font-size="13" fill="#6B7280">Dovetail</text>
-  <text x="682" y="370" font-size="11.5" fill="#6B7280">整理測試紀錄</text>
+  <text x="682" y="214" font-size="13" fill="#111827" font-weight="600">Netlify Drop</text>
+  <text x="682" y="232" font-size="11.5" fill="#6B7280">拖曳發布網站</text>
+  <circle cx="670" cy="255" r="4.5" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="682" y="260" font-size="13" fill="#111827" font-weight="600">Cloudflare Drop</text>
+  <text x="682" y="278" font-size="11.5" fill="#6B7280">備用發布平台</text>
+  <circle cx="670" cy="301" r="4.5" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="682" y="306" font-size="13" fill="#111827" font-weight="600">GitHub Pages</text>
+  <text x="682" y="324" font-size="11.5" fill="#6B7280">自動部署網站</text>
   <path d="M741.0 402V430H117.0V406" fill="none" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m)"/>
   <rect x="239.0" y="418" width="380" height="24" fill="#FFFFFF"/>
   <text x="429.0" y="435" font-size="13" fill="#16A34A" font-weight="700" text-anchor="middle">上線後用真實數據再評估，進入下一輪改版</text>
