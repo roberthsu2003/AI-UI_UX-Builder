@@ -2,7 +2,7 @@
 
 **選修進度** ｜ **建立 React 專案** ｜ [用 GitHub Actions 自動部署](./02_用GitHub_Actions部署到GitHub_Pages.md) ｜ [回總覽](./README.md)
 
-想從頭練習 React，可以先用本章建立專案。已有可預覽的網站時，依 [第一章](./01_在Antigravity預覽並整理網站檔案.md) 整理發布檔案即可。
+想從頭練習 React，可以先用本章建立專案。已有可預覽的網站時，依 [第一章](./01_確認上傳資料夾.md) 整理發布檔案即可。
 
 ---
 
@@ -28,8 +28,6 @@ npm create vite@latest my-landing -- --template react
 cd my-landing
 npm install                          # 下載套件，會產生 node_modules 資料夾
 ```
-
-> 💡 **Vibe Coding 版本**：也可以直接在 Antigravity App 中輸入「**請用 Vite 建立一個名為 my-landing 的 React 專案並安裝套件**」，AI 會幫你執行上面的指令。但第一次建議自己打一遍，知道發生了什麼事。
 
 ### Step 3：看懂專案結構
 

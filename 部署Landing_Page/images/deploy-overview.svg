@@ -1,24 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
-  <title id="title">從原型到公開網站</title>
-  <desc id="desc">Google Stitch 的原型交給 Antigravity 整理與預覽，再上傳 Cloudflare Drop，認領後用手機驗收。</desc>
-  <rect width="100%" height="100%" fill="#FFFFFF"/>
-  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">
-    <rect x="24" y="22" width="340" height="112" rx="16" fill="#F4F0FF" stroke="#D7CAFA"/>
-    <rect x="436" y="22" width="340" height="112" rx="16" fill="#EEF4FF" stroke="#BFCFF4"/>
-    <rect x="436" y="186" width="340" height="112" rx="16" fill="#FFF2E7" stroke="#F3D0B0"/>
-    <rect x="24" y="186" width="340" height="112" rx="16" fill="#E8F6F1" stroke="#B8DED1"/>
-    <g font-size="28" font-weight="700" fill="#172840">
-      <text x="194" y="72">Google Stitch</text>
-      <text x="606" y="72">Antigravity App</text>
-      <text x="606" y="236">Cloudflare Drop</text>
-      <text x="194" y="236">手機驗收</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 268" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <title>同一份網站，選一個平台發布</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle" fill="#183456">
+    <path d="M234 134H277V66H323M277 134V202H323M637 66H683V202H637M683 134H726M313 56L323 66L313 76M313 192L323 202L313 212M716 124L726 134L716 144" stroke="#536881" stroke-width="3" fill="none"/>
+    <rect x="6" y="76" width="228" height="116" rx="16" fill="#edf3ff"/>
+    <rect x="332" y="10" width="305" height="112" rx="16" fill="#ddf8f3"/>
+    <rect x="332" y="146" width="305" height="112" rx="16" fill="#fff0db"/>
+    <rect x="735" y="76" width="219" height="116" rx="16" fill="#f1ecff"/>
+    <g font-size="25" font-weight="700">
+      <text x="120" y="124">網站資料夾</text>
+      <text x="484" y="56" fill="#075e56">Netlify Drop</text>
+      <text x="484" y="192" fill="#934109">Cloudflare Drop</text>
+      <text x="844" y="124">公開網址</text>
     </g>
-    <g font-size="21" fill="#34455B">
-      <text x="194" y="106">匯出原型</text>
-      <text x="606" y="106">預覽並準備發布檔案</text>
-      <text x="606" y="270">拖曳上傳並認領</text>
-      <text x="194" y="270">用公開網址完成任務</text>
+    <g font-size="21">
+      <text x="120" y="163">含 index.html</text>
+      <text x="484" y="93">登入後拖曳上傳</text>
+      <text x="484" y="229">上傳預覽後登入認領</text>
+      <text x="844" y="163">用手機開啟</text>
     </g>
   </g>
-  <path d="M380 78h40m-9-9 9 9-9 9M606 147v26m-9-9 9 9 9-9M420 242h-40m9-9-9 9 9 9" fill="none" stroke="#526681" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

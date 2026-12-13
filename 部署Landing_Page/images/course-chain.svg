@@ -23,5 +23,5 @@
   <rect x="668" y="425" width="96" height="26" rx="13" fill="#2563EB" stroke="#2563EB" stroke-width="1.5"/>
   <text x="716" y="443" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle">本單元</text>
   <text x="50" y="433" font-size="15" fill="#2563EB" font-weight="700">11. 部署 Landing Page（課程最終成果）</text>
-  <text x="50" y="455" font-size="13" fill="#111827">Antigravity 預覽 → Cloudflare Drop 上線 → 手機驗收</text>
+  <text x="50" y="455" font-size="13" fill="#111827">Netlify 或 Cloudflare 發布 → 確認公開網址</text>
 </svg>

@@ -101,9 +101,7 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 
 把電腦上的網站發布成公開網址，讓別人不用登入就能在手機或電腦上開啟。
 
-| 01　整理檔案 | 02　發布網站 | 03　確認上線 |
-| :--- | :--- | :--- |
-| [用 Antigravity 預覽網站](部署Landing_Page/01_在Antigravity預覽並整理網站檔案.md) | [拖曳到 Netlify Drop](部署Landing_Page/02_用Netlify_Drop發布.md) | [用手機開啟公開網址](部署Landing_Page/03_手機驗收.md) |
+[確認上傳資料夾](部署Landing_Page/01_確認上傳資料夾.md) → [用 Netlify 發布](部署Landing_Page/02_用Netlify_Drop發布.md) 或 [用 Cloudflare 發布](部署Landing_Page/02_用Cloudflare_Drop發布並驗收.md) → [確認網站已公開](部署Landing_Page/03_手機驗收.md)
 
 ---
 

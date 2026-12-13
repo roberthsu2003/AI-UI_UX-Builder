@@ -72,10 +72,8 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 
 | 工具 | 類型 | 能做什麼 | 課程位置 |
 | :--- | :---: | :--- | :--- |
-| **Antigravity App** | ⭐ 主線 | 預覽桌機與手機版面，整理網站發布資料夾 | [準備網站檔案](../部署Landing_Page/01_在Antigravity預覽並整理網站檔案.md) |
 | **Netlify Drop** | ⭐ 主線 | 登入後拖曳發布，在原專案更新網站 | [發布網站](../部署Landing_Page/02_用Netlify_Drop發布.md) |
-| **Cloudflare Drop** | ➕ 備用 | 拖曳發布、認領網站，再用公開網址做手機驗收 | [發布並驗收](../部署Landing_Page/02_用Cloudflare_Drop發布並驗收.md) |
-| **GitHub Pages** | ➕ 延伸 | 開啟網站託管，搭配 GitHub Actions 自動更新 React 網站 | [GitHub Pages 選修](../部署Landing_Page/02_用GitHub_Actions部署到GitHub_Pages.md) |
+| **Cloudflare Drop** | ⭐ 主線 | 拖曳發布、認領網站，再用公開網址做手機驗收 | [發布並驗收](../部署Landing_Page/02_用Cloudflare_Drop發布並驗收.md) |
 
 ---
 
@@ -88,7 +86,7 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 | **診斷** | Claude、Gemini in Chrome（評估）、Microsoft Clarity（行為數據） |
 | **定義** | Claude（Persona、旅程）、Relume（網站地圖） |
 | **設計** | Google Stitch／Claude Design（原型）、Claude Skill、`DESIGN.md`、Figma × MCP |
-| **網站部署** | Antigravity App（預覽與整理檔案）、Netlify Drop（發布） |
+| **網站部署** | Netlify Drop 或 Cloudflare Drop（擇一發布） |
 
 ---
 

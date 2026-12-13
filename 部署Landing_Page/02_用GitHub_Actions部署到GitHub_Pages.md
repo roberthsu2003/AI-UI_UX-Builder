@@ -43,7 +43,6 @@ git remote add origin https://github.com/<你的帳號>/my-landing.git
 git push -u origin main
 ```
 
-> 💡 **Vibe Coding 版本**：在 Antigravity App 中輸入「**請幫我把這個專案初始化為 git，並推到 https://github.com/<帳號>/my-landing.git 的 main 分支**」。
 > 有安裝 [GitHub CLI](https://cli.github.com/) 的同學，甚至可以一行完成建立 + 推送：`gh repo create my-landing --public --source=. --push`
 
 **確認**：重新整理 GitHub 頁面，看到你的程式碼，而且**沒有** `node_modules/` 和 `dist/` 資料夾（被 `.gitignore` 排除了）。
@@ -68,7 +67,7 @@ export default defineConfig({
 
 ### Step 2：建立部署工作流程檔
 
-在專案中新增 `.github/workflows/deploy.yml`。展開下方範例後，可請 Antigravity 依照範例建立檔案。
+在專案中新增 `.github/workflows/deploy.yml`。請依照下方範例填入內容。
 
 <details>
 <summary>展開部署工作流程（Workflow）範例</summary>
