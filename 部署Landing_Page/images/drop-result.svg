@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 312" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <title>Cloudflare Drop 上傳結果頁操作示意</title>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#172f48">
+    <rect x="12" y="12" width="936" height="288" rx="14" fill="#eff4fa"/>
+    <text x="42" y="54" text-anchor="start" fill="#172f48" font-size="24" font-weight="700">上傳結果頁（操作示意）</text>
+    <rect x="40" y="76" width="300" height="55" rx="9" fill="#ffffff"/>
+    <text x="190" y="112" text-anchor="middle" fill="#1956ab" font-size="22" font-weight="700">臨時預覽網址 ↗</text>
+    <text x="382" y="112" text-anchor="start" fill="#172f48" font-size="22" font-weight="400">開啟作品檢查畫面，保留這一頁。</text>
+    <rect x="40" y="149" width="300" height="55" rx="9" fill="#1956ab"/>
+    <text x="190" y="185" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">Claim</text>
+    <text x="382" y="185" text-anchor="start" fill="#172f48" font-size="22" font-weight="400">按這裡登入，完成認領才能保留作品。</text>
+    <rect x="40" y="222" width="300" height="55" rx="9" fill="#ffffff"/>
+    <text x="190" y="258" text-anchor="middle" fill="#172f48" font-size="22" font-weight="700">Copy claim link</text>
+    <text x="382" y="258" text-anchor="start" fill="#172f48" font-size="22" font-weight="400">這是認領權限，請勿當成作品連結分享。</text>
+  </g>
+</svg>

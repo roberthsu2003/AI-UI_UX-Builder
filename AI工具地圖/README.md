@@ -73,9 +73,9 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 | 工具 | 類型 | 能做什麼 | 課程位置 |
 | :--- | :---: | :--- | :--- |
 | **Cloudflare Drop** | ⭐ 主線 | 拖曳發布、認領網站，再用公開網址做手機驗收 | [發布並驗收](../部署Landing_Page/02_用Cloudflare_Drop發布並驗收.md) |
-| **GitHub Desktop** | ⭐ 主線 | 保存改稿與推送 | [版本管理](../部署Landing_Page/05_GitHub_Desktop版本管理.md) |
-| **Workers Builds** | ⭐ 主線 | 推送後自動檢查與部署 | [自動部署](../部署Landing_Page/06_Workers自動部署.md) |
-| **Cloudflare Workers** | ⭐ 主線 | 管理正式網址、更新網站與回復版本 | [控制台導覽](../部署Landing_Page/03A_Workers控制台.md) |
+| **GitHub Desktop** | ⭐ 主線 | 保存改稿與推送 | [版本管理](../部署Landing_Page/06_GitHub_Desktop版本管理.md) |
+| **Workers Builds** | ⭐ 主線 | 推送後自動檢查與部署 | [自動部署](../部署Landing_Page/07_Workers自動部署.md) |
+| **Cloudflare Workers** | ⭐ 主線 | 管理正式網址、更新網站與回復版本 | [控制台導覽](../部署Landing_Page/04_Workers控制台.md) |
 
 ---
 

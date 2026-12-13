@@ -1,6 +1,6 @@
-# 07　Cloudflare Workers 功能與用量速查
+# Cloudflare Workers 功能與用量速查
 
-[總覽](./README.md) ｜ [03A 控制台](./03A_Workers控制台.md) ｜ [06 自動部署](./06_Workers自動部署.md) ｜ **07 功能與用量**
+[總覽](./README.md) ｜ [控制台](./04_Workers控制台.md) ｜ [客戶看稿](./07B_客戶看稿與合併.md) ｜ **功能與用量**
 
 把 Workers 想成網站收到請求時處理工作的地方。訪客開啟海報，可以直接取得圖片；按下報名，則可能需要執行程式來核對名額。這兩種工作有不同的用量計算方式。
 
@@ -31,18 +31,39 @@
 
 以下功能需要額外配置或開發。把畫面拖進 Drop，不會自動建立資料庫、會員系統或收件流程。每項服務的價格和額度也要分別確認。
 
+<details>
+<summary>報名資料、公告、圖片與影片</summary>
+
 | 想做的功能 | 可與 Workers 搭配的服務 | 設計交接重點 |
 | --- | --- | --- |
 | 活動報名與查詢 | 應用程式介面（API）、關聯式資料庫（D1）、既有資料庫連線加速（Hyperdrive） | 設計送出中、重複報名、額滿及失敗後重試。 |
 | 活動公告與多語系文字 | 鍵值儲存（Workers KV） | 適合常讀、較少更新的內容。即時搶位要另外安排一致性控制。 |
 | 上傳作品、縮圖、影片 | 物件儲存（R2）、圖片處理（Cloudflare Images）、影音串流（Stream） | 交代檔案格式、裁切比例、大小上限與載入失敗畫面。 |
+
+</details>
+
+<details>
+<summary>即時協作、排程通知與智慧搜尋</summary>
+
+| 想做的功能 | 可與 Workers 搭配的服務 | 設計交接重點 |
+| --- | --- | --- |
 | 即時剩餘名額或協作 | 狀態協調（Durable Objects）、雙向連線（WebSocket） | 定義多人同時操作、斷線及重新連線的狀態。 |
 | 排程通知與報名後續處理 | 排程觸發（Cron Triggers）、訊息佇列（Queues）、工作流程（Workflows） | 區分「已收到申請」和「確認信已寄出」。寄信還需串接寄送服務。 |
 | 以自然語言搜尋作品 | 人工智慧推論（Workers AI）、向量資料庫（Vectorize）、智慧搜尋（AI Search） | 設計等待、查無結果、回答來源和回報問題入口。 |
+
+</details>
+
+<details>
+<summary>自動截圖、第三方整合與成效分析</summary>
+
+| 想做的功能 | 可與 Workers 搭配的服務 | 設計交接重點 |
+| --- | --- | --- |
 | 自動擷取網頁或產生預覽 | 瀏覽器執行（Browser Run） | 規劃截圖尺寸、載入失敗與重試方式。 |
 | 第三方整合與團隊協作 | 服務綁定（Service Bindings）、環境變數（Environment Variables）、機密（Secrets）、速率限制（Rate Limiting） | 區分測試和正式環境，私人金鑰只能放後端。 |
 | 記錄活動成效 | 分析引擎（Analytics Engine） | 先定義「開始報名」與「完成報名」事件，避免將瀏覽量當成報名人數。 |
 
+</details>
+
 進一步查看 [Workers 功能總覽](https://developers.cloudflare.com/workers/)、[可連接的服務清單](https://developers.cloudflare.com/workers/configuration/bindings/) 與 [機密管理](https://developers.cloudflare.com/workers/configuration/secrets/)。
 
-[⬅️ 上一章　自動部署](./06_Workers自動部署.md) ｜ [🏠 回總覽](./README.md) ｜ [回課程首頁 ➔](../README.md)
+[⬅️ 上一章　客戶看稿](./07B_客戶看稿與合併.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　選修品牌網址 ➔](./09_GoDaddy網域註冊與設定.md)

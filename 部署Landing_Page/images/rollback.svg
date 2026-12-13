@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 282" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <title>同一個公開網址，哪一版正在顯示？</title>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#172f48">
+    <text x="480" y="41" text-anchor="middle" fill="#172f48" font-size="25" font-weight="700">同一個公開網址，哪一版正在顯示？</text>
+    <rect x="12" y="67" width="288" height="146" rx="14" fill="#eff4fa"/>
+    <text x="156" y="103" text-anchor="middle" fill="#1956ab" font-size="20" font-weight="700">原本的版本</text>
+    <text x="156" y="150" text-anchor="middle" fill="#172f48" font-size="24" font-weight="700">海報與地圖正常</text>
+    <text x="156" y="187" text-anchor="middle" fill="#172f48" font-size="20" font-weight="400">記下版本識別碼</text>
+    <path d="M306 140h23m-9-9 9 9-9 9" fill="none" stroke="#61809a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="336" y="67" width="288" height="146" rx="14" fill="#fff0db"/>
+    <text x="480" y="103" text-anchor="middle" fill="#9c4614" font-size="20" font-weight="700">部署新版</text>
+    <text x="480" y="150" text-anchor="middle" fill="#172f48" font-size="24" font-weight="700">發現海報破圖</text>
+    <text x="480" y="187" text-anchor="middle" fill="#172f48" font-size="20" font-weight="400">打開「部署」分頁</text>
+    <path d="M630 140h23m-9-9 9 9-9 9" fill="none" stroke="#61809a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="660" y="67" width="288" height="146" rx="14" fill="#ddf6ed"/>
+    <text x="804" y="103" text-anchor="middle" fill="#046654" font-size="20" font-weight="700">回復舊版</text>
+    <text x="804" y="150" text-anchor="middle" fill="#172f48" font-size="24" font-weight="700">選正常版本的「⋯」</text>
+    <text x="804" y="187" text-anchor="middle" fill="#172f48" font-size="20" font-weight="400">按回復（Rollback）</text>
+    <text x="480" y="257" text-anchor="middle" fill="#172f48" font-size="21" font-weight="400">先用原網址確認服務恢復，再修正來源檔案，避免下次發布重現錯誤。</text>
+  </g>
+</svg>

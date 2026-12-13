@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 418" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <title>GitHub Desktop 日常改稿操作示意</title>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#172f48">
+    <rect x="12" y="12" width="936" height="394" rx="14" fill="#eff4fa"/>
+    <rect x="12" y="12" width="936" height="84" rx="14" fill="#172f48"/>
+    <text x="155" y="45" text-anchor="middle" fill="#c7ddf9" font-size="19" font-weight="400">目前儲存庫</text>
+    <text x="155" y="76" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">campus-market</text>
+    <text x="469" y="45" text-anchor="middle" fill="#c7ddf9" font-size="19" font-weight="400">目前分支</text>
+    <text x="469" y="76" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">main</text>
+    <text x="788" y="45" text-anchor="middle" fill="#c7ddf9" font-size="19" font-weight="400">③ 推送到 GitHub</text>
+    <text x="788" y="76" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">Push origin</text>
+    <rect x="32" y="113" width="332" height="271" rx="14" fill="#ffffff"/>
+    <rect x="382" y="113" width="546" height="271" rx="14" fill="#ffffff"/>
+    <text x="198" y="150" text-anchor="middle" fill="#1956ab" font-size="22" font-weight="700">① 檢查變更（Changes）</text>
+    <text x="198" y="195" text-anchor="middle" fill="#172f48" font-size="22" font-weight="400">☑  public/index.html</text>
+    <rect x="47" y="232" width="302" height="54" rx="6" fill="#eff4fa"/>
+    <text x="198" y="267" text-anchor="middle" fill="#172f48" font-size="20" font-weight="400">摘要　市集地點改到圖書館</text>
+    <rect x="47" y="304" width="302" height="57" rx="8" fill="#1956ab"/>
+    <text x="198" y="341" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">② Commit to main</text>
+    <text x="655" y="153" text-anchor="middle" fill="#172f48" font-size="22" font-weight="700">檔案差異示意</text>
+    <rect x="404" y="179" width="501" height="53" rx="5" fill="#ffebe9"/>
+    <text x="432" y="214" text-anchor="start" fill="#97342e" font-size="22" font-weight="400">−　操場入口</text>
+    <rect x="404" y="239" width="501" height="53" rx="5" fill="#ddf6ed"/>
+    <text x="432" y="274" text-anchor="start" fill="#046654" font-size="22" font-weight="400">＋　圖書館前廣場</text>
+    <text x="655" y="342" text-anchor="middle" fill="#172f48" font-size="22" font-weight="700">提交保存在本機，推送才會同步。</text>
+  </g>
+</svg>
