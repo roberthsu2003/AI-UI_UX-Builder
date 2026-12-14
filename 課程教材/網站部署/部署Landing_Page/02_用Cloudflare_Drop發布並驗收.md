@@ -1,38 +1,40 @@
-# 從 Cloudflare 控制台發布網站
+# 第一次用 Cloudflare 發布校園市集
 
-[總覽](./README.md) ｜ [確認檔案](./01_確認上傳資料夾.md) ｜ **拖曳發布** ｜ [確認上線](./03_手機驗收.md)
+[總覽](./README.md) ｜ [確認檔案](./01_確認上傳資料夾.md) ｜ **首次發布** ｜ [手機驗收](./03_手機驗收.md)
 
-這一章要讓同學用手機打開你的校園市集。先把練習包解開，準備好上一章的 `public` 資料夾。這個練習使用免費方案即可。
+這一章要把電腦上的校園市集變成一個同學也能開啟的網址。先解開 [校園市集練習包](./workers-starter.zip)，確認打開 `public` 資料夾就能看到 `index.html`。這個練習使用免費方案即可。
 
-## 先看作品清單
+> **已經發布過同一件作品？** 請直接到 [第 05 章更新原網站](./05_更新與回復版本.md)，沿用原本的網址。
 
-1. 登入 [Cloudflare 控制台](https://dash.cloudflare.com/)。第一次使用請先註冊，依畫面提示完成電子郵件驗證。
-2. 確認左上角的帳戶，展開左側「運算」，選「Workers 和 Pages」（`Workers & Pages`）。
-3. **第一次發布**，按清單右上方的「建立應用程式」（`Create application`）。**已經看到自己的作品**，直接點作品名稱。要換稿請看 [更新原網站](./05_更新與回復版本.md)。
+## 步驟 1　登入控制台，建立應用程式
 
-![控制台示意圖。左側選 Workers 和 Pages，第一次發布按建立應用程式，改稿點原作品](./images/drop-result.svg)
+登入 [Cloudflare 控制台](https://dash.cloudflare.com/)。第一次使用請先註冊，依提示完成電子郵件驗證。
 
-> 若看到「找不到事件」或「購買」，請先看左側選單。回到「Workers 和 Pages」就能找到作品清單，不用開通其他服務。
+- **① 找到作品清單**　確認左上角的帳戶，展開左側「運算」，選「Workers 和 Pages」（`Workers & Pages`）。
+- **② 建立新作品**　按右上角「建立應用程式」（`Create application`）。第一次使用時，清單可能是空的。
 
-## 上傳校園市集
+![首次發布入口。先選左側的 Workers 和 Pages，再按右上角的建立應用程式](./images/worker-first-upload.svg)
 
-![登入控制台，建立應用程式，上傳整個 public 資料夾，再開啟作品網址](./images/cloudflare-drop-flow.svg)
+若畫面顯示「找不到事件」或要求購買服務，先回到左側的「Workers 和 Pages」。
 
-1. 在建立畫面找到上傳靜態檔案的選項（`Upload your static files`）。這次直接從電腦上傳，略過連接 GitHub 和範本選項。
-2. 把整個 `public` 資料夾拖進上傳區。若畫面列出檔案，確認第一層就有 `index.html`，並包含 `style.css`、`script.js` 和 `images` 裡的插畫。
-3. 確認網站名稱。可用系統提供的名稱，或在可編輯時改成容易辨識的名稱，例如 `campus-market`。按「部署」（`Deploy`），等畫面顯示完成。
+## 步驟 2　選擇上傳方式，拖入網站資料夾
 
-## 找到能分享的網址
+在建立畫面選「上傳靜態檔案」（`Upload your static files`）。這次使用電腦裡的檔案，可以略過連接 GitHub 和選擇範本。
 
-回到「Workers 和 Pages」，在作品名稱下方找結尾為 `workers.dev` 的網址。點進作品，按「造訪」（`Visit`）或開啟作品網址。看到橘貓海報後，從瀏覽器網址列複製完整連結。
+把整個 **`public` 資料夾** 拖進上傳區。只拖首頁會漏掉圖片、樣式和互動程式。外層的 `check.mjs` 和 `wrangler.jsonc` 留在電腦裡。
 
-| 網址範例 | 用途 |
-| --- | --- |
-| `https://campus-market.studio.workers.dev` | 示範作品網址。分享時請複製自己網站的實際網址。 |
-| `https://dash.cloudflare.com/…` | 管理帳戶與修改作品，請自己保留。 |
+![解開練習包後，只拖曳 public 資料夾。上傳內容包含首頁、樣式檔、程式檔和四張插畫](./images/cloudflare-drop-flow.svg)
 
-用無痕視窗貼上作品網址，試按「查看地點」。看到「操場入口」後，再進入下一章做手機驗收。
+## 步驟 3　確認名稱，按「部署」
+
+確認畫面上的網站名稱。可以保留系統提供的名稱，也可以在欄位允許編輯時改成容易辨識的名稱，例如 `campus-market`。記下最後使用的名稱，按「部署」（`Deploy`），等畫面顯示部署完成。
+
+## 步驟 4　按「造訪」，複製作品網址
+
+回到「Workers 和 Pages」，點進剛才記下的作品名稱。按右上角「造訪」（`Visit`），看到橘貓海報後，從瀏覽器網址列複製完整網址。
+
+![按造訪開啟校園市集，複製作品分頁的完整網址。含有 dash.cloudflare.com 的管理頁請自己保留](./images/worker-share-url.svg)
 
 延伸閱讀　[Cloudflare 靜態網站資源](https://developers.cloudflare.com/workers/static-assets/) · [平台提供的網站網址](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/)
 
-[⬅️ 上一章　確認檔案](./01_確認上傳資料夾.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　確認上線 ➔](./03_手機驗收.md)
+[⬅️ 上一章　確認檔案](./01_確認上傳資料夾.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　手機驗收 ➔](./03_手機驗收.md)

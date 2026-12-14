@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 389" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">首次發布，從哪裡開始？</title>
+<desc id="desc">先選運算下的 Workers 和 Pages，再按建立應用程式。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">首次發布，從哪裡開始？</text>
+<text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">Cloudflare 控制台示意圖</text>
+<rect x="26" y="80" width="1148" height="282" rx="18" fill="#f1f5f9" stroke="#cbd8e5" stroke-width="2"/>
+<text x="54" y="127" font-size="23" fill="#142f47" font-weight="700" text-anchor="start">我的帳戶</text>
+<path d="M48 148H302" fill="none" stroke="#cbd8e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="192" font-size="22" fill="#425d73" font-weight="650" text-anchor="start">運算</text>
+<path d="M267 179l9 9 9-9" fill="none" stroke="#425d73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="43" y="214" width="263" height="57" rx="10" fill="#eaf2ff" stroke="#1558bc" stroke-width="2"/>
+<circle cx="71" cy="243" r="18" fill="#1558bc"/>
+<text x="71" y="250" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="99" y="250" font-size="20" fill="#1558bc" font-weight="700" text-anchor="start">Workers 和 Pages</text>
+<text x="61" y="319" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">Observability</text>
+<rect x="327" y="95" width="831" height="251" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="355" y="155" font-size="28" fill="#142f47" font-weight="700" text-anchor="start">Workers 和 Pages</text>
+<circle cx="852" cy="146" r="18" fill="#1558bc"/>
+<text x="852" y="153" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<rect x="887" y="116" width="243" height="60" rx="12" fill="#1558bc" stroke="none" stroke-width="2"/>
+<text x="1008" y="154" font-size="23" fill="#fff" font-weight="600" text-anchor="middle">＋ 建立應用程式</text>
+<path transform="translate(1096 166)" d="M0 0l6 39 9-12 12 17 8-6-12-17 16-2Z" fill="#193751" stroke="#fff" stroke-width="2"/>
+<rect x="351" y="211" width="775" height="50" rx="10" fill="#fff" stroke="#cbd8e5" stroke-width="2"/>
+<text x="371" y="244" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">搜尋應用程式…</text>
+<text x="739" y="310" font-size="22" fill="#425d73" font-weight="500" text-anchor="middle">第一次使用時，這裡可能還沒有作品。</text>
+</g>
+</svg>

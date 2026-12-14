@@ -1,34 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 222" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title">
-<title id="title">登入後建立應用程式，上傳網站並驗收</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 487" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">解開練習包後，只拖曳 public 資料夾</title>
+<desc id="desc">左邊為解壓縮後的電腦檔案，右邊為上傳內容示意。兩個設定和檢查檔案留在電腦。</desc>
 <rect width="100%" height="100%" fill="#fff"/>
-<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="22" fill="#153552">
-<g transform="translate(135 0)" text-anchor="middle">
-<rect x="-119" y="12" width="238" height="197" rx="18" fill="#eaf2ff"/>
-<circle cy="50" r="22" fill="#153552"/><text y="58" fill="white">1</text>
-<text y="108" font-size="25" font-weight="700">登入控制台</text>
-<text y="148" font-size="20">運算</text><text y="180" font-size="20">Workers 和 Pages</text>
-</g>
-<path d="M259 110h21l-8-8m8 8-8 8" fill="none" stroke="#546b80" stroke-width="3"/>
-<g transform="translate(405 0)" text-anchor="middle">
-<rect x="-119" y="12" width="238" height="197" rx="18" fill="#fff1db"/>
-<circle cy="50" r="22" fill="#153552"/><text y="58" fill="white">2</text>
-<text y="108" font-size="25" font-weight="700">建立應用程式</text>
-<text y="148" font-size="20">選擇上傳</text><text y="180" font-size="20">靜態檔案</text>
-</g>
-<path d="M529 110h21l-8-8m8 8-8 8" fill="none" stroke="#546b80" stroke-width="3"/>
-<g transform="translate(675 0)" text-anchor="middle">
-<rect x="-119" y="12" width="238" height="197" rx="18" fill="#dff6ef"/>
-<circle cy="50" r="22" fill="#153552"/><text y="58" fill="white">3</text>
-<text y="108" font-size="25" font-weight="700">上傳並部署</text>
-<text y="148" font-size="20">整個 public 資料夾</text><text y="180" font-size="20">按「部署」</text>
-</g>
-<path d="M799 110h21l-8-8m8 8-8 8" fill="none" stroke="#546b80" stroke-width="3"/>
-<g transform="translate(945 0)" text-anchor="middle">
-<rect x="-119" y="12" width="238" height="197" rx="18" fill="#f1edff"/>
-<circle cy="50" r="22" fill="#153552"/><text y="58" fill="white">4</text>
-<text y="108" font-size="25" font-weight="700">開啟作品</text>
-<text y="148" font-size="20">複製作品網址</text><text y="180" font-size="20">用手機驗收</text>
-</g>
-
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">解開練習包後，只拖曳 public 資料夾</text>
+<text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">Cloudflare 控制台示意圖</text>
+<rect x="25" y="80" width="484" height="321" rx="14" fill="#f1f5f9" stroke="#cbd8e5" stroke-width="2"/>
+<text x="50" y="124" font-size="25" fill="#142f47" font-weight="700" text-anchor="start">電腦上的練習包</text>
+<path d="M68 156v192h36M68 188h36M68 279h36" fill="none" stroke="#425d73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="104" y="150" width="378" height="76" rx="12" fill="#e0f6ee" stroke="#076b56" stroke-width="2"/>
+<path d="M127 209v-44h26l8 8h31v36Z" fill="#e29a29"/><rect x="127" y="178" width="65" height="31" rx="3" fill="#ffca57"/>
+<text x="211" y="197" font-size="27" fill="#076b56" font-weight="700" text-anchor="start">public</text>
+<text x="317" y="196" font-size="22" fill="#076b56" font-weight="650" text-anchor="start">整個拖曳</text>
+<path transform="translate(432 194)" d="M0 0l6 39 9-12 12 17 8-6-12-17 16-2Z" fill="#193751" stroke="#fff" stroke-width="2"/>
+<text x="122" y="287" font-size="22" fill="#425d73" font-weight="400" text-anchor="start">check.mjs</text>
+<text x="122" y="356" font-size="22" fill="#425d73" font-weight="400" text-anchor="start">wrangler.jsonc</text>
+<text x="335" y="287" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">留在電腦</text>
+<text x="335" y="356" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">留在電腦</text>
+<path d="M490 187H650m-20-17 20 17-20 17" fill="none" stroke="#1558bc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="574" y="155" font-size="20" fill="#1558bc" font-weight="600" text-anchor="middle">拖入上傳區</text>
+<rect x="672" y="80" width="500" height="321" rx="14" fill="#eaf2ff" stroke="#1558bc" stroke-width="2"/>
+<text x="699" y="124" font-size="24" fill="#1558bc" font-weight="700" text-anchor="start">上傳內容示意</text>
+<rect x="696" y="145" width="452" height="50" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="714" y="178" font-size="21" fill="#142f47" font-weight="650" text-anchor="start">index.html</text>
+<text x="940" y="178" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">市集首頁</text>
+<rect x="696" y="206" width="452" height="50" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="714" y="239" font-size="21" fill="#142f47" font-weight="650" text-anchor="start">style.css</text>
+<text x="940" y="239" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">配色與排版</text>
+<rect x="696" y="267" width="452" height="50" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="714" y="300" font-size="21" fill="#142f47" font-weight="650" text-anchor="start">script.js</text>
+<text x="940" y="300" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">攤位篩選</text>
+<rect x="696" y="328" width="452" height="50" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="714" y="361" font-size="21" fill="#142f47" font-weight="650" text-anchor="start">images/</text>
+<text x="940" y="361" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">四張插畫</text>
+<text x="600" y="452" font-size="23" fill="#076b56" font-weight="600" text-anchor="middle">拖曳前先打開 public 檢查，第一層就要看得到 index.html。</text>
 </g>
 </svg>
