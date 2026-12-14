@@ -1,6 +1,6 @@
 # 看懂 Cloudflare Workers 控制台
 
-[總覽](./README.md) ｜ [確認上線](./03_手機驗收.md) ｜ **控制台** ｜ [更新版本](./05_更新與回復版本.md)
+[總覽](./README.md) ｜ [確認上線](./03_手機驗收.md) ｜ **控制台** ｜ [手動更新](./05_更新與回復版本.md)
 
 登入 [Cloudflare 控制台](https://dash.cloudflare.com/)，先確認左上角的帳戶，再選「運算」→「Workers 和 Pages」→ 點進網站名稱。上方會顯示目前的專案和環境。以下以繁體中文介面中的「生產」環境為例。
 
@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | **概觀**（Overview） | 快速查看網站名稱、網址與最近一次發布紀錄。 | 同時做了好幾個作品時，先確認開到校園市集，再按右上角「造訪」看成品。 |
 | 指標（Metrics） | 查看網站檔案被讀取的次數、快取命中率和錯誤回應。 | 畫面顯示 31 次資產請求。一次開啟首頁就可能分別載入插畫、樣式和程式檔，不能據此推算有 31 位訪客。 |
-| **部署**（Deployments） | 查看發布歷史，確認目前使用哪一版。 | 把「操場入口」改成「圖書館前廣場」後，先核對發布時間，再開網站確認。詳見 [更新與回復版本](./05_更新與回復版本.md)。 |
+| **部署**（Deployments） | 查看發布歷史，確認目前使用哪一版。 | 把「操場入口」改成「圖書館前廣場」後，先核對發布時間，再開網站確認。詳見 [手動更新網站](./05_更新與回復版本.md)。 |
 | 可觀測性（Observability） | 查看後端程式執行時留下的紀錄，追查某一次操作。 | 若日後加上報名服務，有人送出失敗時，可提供發生時間給開發人員查詢。畫面顯示「已停用」時，靜態作品仍可正常展示。 |
 | 問題（Issues） | 啟用後，將相似的程式錯誤彙整在一起。 | 多人報名失敗時，可查看同一種錯誤出現幾次。文字被截斷或按鈕太小，仍要用手機檢查。 |
 | **網域**（Domains） | 查看正式網址、預覽網址，也能連接品牌網址。 | 在「生產」那列找正式網址。畫面顯示「沒有自訂網域」時，仍可使用已開啟的 `workers.dev` 網址。 |
@@ -66,4 +66,4 @@
 
 官方參考　[網域分頁](https://developers.cloudflare.com/changelog/post/2026-05-14-domains-tab/) · [版本網址與權限](https://developers.cloudflare.com/workers/configuration/previews/) · [正式網址](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) · [路由](https://developers.cloudflare.com/workers/configuration/routing/routes/) · [指標說明](https://developers.cloudflare.com/workers/observability/metrics-and-analytics/) · [問題偵測](https://developers.cloudflare.com/workers/observability/issues/) · [監測功能](https://developers.cloudflare.com/workers/observability/)
 
-[⬅️ 上一章　確認上線](./03_手機驗收.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　更新版本 ➔](./05_更新與回復版本.md)
+[⬅️ 上一章　確認上線](./03_手機驗收.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　手動更新 ➔](./05_更新與回復版本.md)

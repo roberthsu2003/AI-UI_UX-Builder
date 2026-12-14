@@ -27,11 +27,11 @@
 <text x="748" y="246" fill="#152f49" font-size="24" font-weight="500">分辨正式網址與預覽網址</text>
 <rect x="654" y="271" width="78" height="39" rx="18" fill="#1c559e"/>
 <text x="678.0" y="299" fill="white" font-size="22" font-weight="700">05</text>
-<text x="748" y="299" fill="#152f49" font-size="24" font-weight="500">手動更新作品，練習回復舊版</text>
+<text x="748" y="299" fill="#152f49" font-size="24" font-weight="500">手動上傳新版，沿用原網址</text>
 <path d="M579 287h26v-10l17 14-17 14v-10h-26Z" fill="#1c559e"/>
 <rect x="650" y="331" width="490" height="91" rx="18" fill="white"/>
 <text x="670" y="367" fill="#1c559e" font-size="24" font-weight="750">測試到這裡即可</text>
-<text x="670" y="401" fill="#152f49" font-size="22" font-weight="500">用原網址確認新版，也能切回舊版。</text>
+<text x="670" y="401" fill="#152f49" font-size="22" font-weight="500">用手機開啟原網址，確認內容已更新。</text>
 <text x="40" y="513" fill="#07685c" font-size="30" font-weight="750">進階｜正式上線與持續維護</text>
 <text x="476" y="512" fill="#152f49" font-size="24" font-weight="500">依需求選一項或兩項，也能沿用原本的網站。</text>
 <rect x="40" y="544" width="620" height="361" rx="18" fill="#dcf4ed"/>
