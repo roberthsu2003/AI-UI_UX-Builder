@@ -1,26 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 390" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title">
-<title id="title">從運算選單找到網站，第一次建立或回到原作品</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 622" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">從作品清單找到你的網站</title>
+<desc id="desc">選取 Workers 和 Pages，依專案名稱和網址找到校園市集。已發布的網站直接點名稱，第一次發布才建立應用程式。</desc>
 <rect width="100%" height="100%" fill="#fff"/>
-<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="22" fill="#153552">
-<rect x="16" y="16" width="1048" height="355" rx="18" fill="#f5f7fb"/>
-<text x="43" y="68" font-weight="700">運算</text>
-<rect x="31" y="90" width="246" height="52" rx="10" fill="#d9eaff"/>
-<text x="47" y="124" fill="#124e9b" font-weight="700">Workers 和 Pages</text>
-<g fill="#5c687a" font-size="19">
-<text x="48" y="182">Observability</text>
-<text x="48" y="227">Workers for Platforms</text>
-<text x="48" y="272">Containers</text>
-<text x="48" y="317">Durable Objects</text>
-</g>
-<rect x="294" y="29" width="756" height="328" rx="14" fill="#fff"/>
-<text x="325" y="90" font-size="29" font-weight="700">Workers 和 Pages</text>
-<text x="673" y="87" fill="#1556b3">首次發布 →</text>
-<rect x="807" y="50" width="215" height="58" rx="10" fill="#1556b3"/>
-<text x="826" y="87" fill="white">＋ 建立應用程式</text>
-<rect x="322" y="137" width="698" height="126" rx="12" fill="#e5f7ef" stroke="#208065" stroke-width="2"/>
-<text x="349" y="187" font-size="26" font-weight="700">campus-market</text>
-<text x="349" y="231" font-size="21">campus-market.studio.workers.dev</text>
-<text x="703" y="187" fill="#10624a" font-weight="700">← 改稿時點原作品名稱</text>
-<text x="325" y="320" fill="#566378" font-size="20">介面示意圖　請以自己帳戶中的作品名稱與網址為準。</text>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">從作品清單找到你的網站</text>
+<text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">Cloudflare 控制台示意圖</text>
+<rect x="26" y="81" width="1148" height="404" rx="19" fill="#f1f5f9" stroke="#cbd8e5" stroke-width="2"/>
+<text x="53" y="125" font-size="22" fill="#142f47" font-weight="700" text-anchor="start">我的帳戶</text>
+<path d="M48 149H291" fill="none" stroke="#cbd8e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54" y="190" font-size="21" fill="#425d73" font-weight="600" text-anchor="start">運算</text>
+<path d="M256 177l8 8 8-8" fill="none" stroke="#425d73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="207" width="266" height="56" rx="9" fill="#eaf2ff" stroke="#1558bc" stroke-width="2"/>
+<circle cx="67" cy="235" r="18" fill="#1558bc"/>
+<text x="67" y="242" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="95" y="242" font-size="20" fill="#1558bc" font-weight="700" text-anchor="start">Workers 和 Pages</text>
+<text x="57" y="307" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">Observability</text>
+<text x="57" y="353" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">Workers for Platforms</text>
+<text x="57" y="399" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">Containers</text>
+<text x="57" y="445" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">Durable Objects</text>
+<rect x="319" y="94" width="840" height="377" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="345" y="147" font-size="27" fill="#142f47" font-weight="700" text-anchor="start">Workers 和 Pages</text>
+<rect x="917" y="110" width="218" height="53" rx="12" fill="#1558bc" stroke="none" stroke-width="2"/>
+<text x="1026" y="145" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">＋ 建立應用程式</text>
+<rect x="345" y="182" width="790" height="47" rx="9" fill="#fff" stroke="#cbd8e5" stroke-width="2"/>
+<circle cx="371" cy="202" r="9" fill="none" stroke="#425d73" stroke-width="3"/>
+<path d="M378 210l8 8" fill="none" stroke="#425d73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="402" y="213" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">搜尋應用程式…</text>
+<rect x="345" y="246" width="790" height="108" rx="12" fill="#e0f6ee" stroke="#076b56" stroke-width="2"/>
+<circle cx="377" cy="282" r="18" fill="#076b56"/>
+<text x="377" y="289" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="410" y="290" font-size="25" fill="#076b56" font-weight="750" text-anchor="start">campus-market</text>
+<path d="M410 296H609" fill="none" stroke="#076b56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(622 265)" d="M0 0l6 39 9-12 12 17 8-6-12-17 16-2Z" fill="#193751" stroke="#fff" stroke-width="2"/>
+<text x="410" y="330" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">campus-market.studio.workers.dev</text>
+<text x="843" y="291" font-size="21" fill="#076b56" font-weight="700" text-anchor="start">點名稱進入原專案</text>
+<text x="843" y="328" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">下方可核對作品網址</text>
+<rect x="345" y="369" width="790" height="84" rx="12" fill="#fff" stroke="#cbd8e5" stroke-width="2"/>
+<text x="410" y="402" font-size="21" fill="#142f47" font-weight="650" text-anchor="start">design-portfolio</text>
+<text x="410" y="434" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">design-portfolio.studio.workers.dev</text>
+<rect x="26" y="505" width="566" height="102" rx="12" fill="#e0f6ee" stroke="none" stroke-width="2"/>
+<text x="48" y="545" font-size="23" fill="#076b56" font-weight="700" text-anchor="start">已經發布過</text>
+<text x="48" y="582" font-size="21" fill="#142f47" font-weight="400" text-anchor="start">點原作品名稱，改稿時可沿用同一個網址。</text>
+<rect x="608" y="505" width="566" height="102" rx="12" fill="#eaf2ff" stroke="none" stroke-width="2"/>
+<text x="630" y="545" font-size="23" fill="#1558bc" font-weight="700" text-anchor="start">第一次發布</text>
+<text x="630" y="582" font-size="21" fill="#142f47" font-weight="400" text-anchor="start">按右上角「建立應用程式」，再上傳資料夾。</text>
 </g>
 </svg>

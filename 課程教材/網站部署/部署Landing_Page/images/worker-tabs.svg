@@ -1,27 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 214" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-<title>網站專案的八個分頁與常用入口</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 784" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">點進網站後，該選哪個分頁？</title>
+<desc id="desc">依照上方選單的順序對照編號，了解八個分頁能回答的問題。</desc>
 <rect width="100%" height="100%" fill="#fff"/>
-<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle" fill="#153552" font-size="22">
-<rect x="14" y="14" width="1072" height="76" rx="16" fill="#eef2f7"/>
-<rect x="32" y="25" width="102" height="54" rx="10" fill="#1858a6"/>
-<path d="M83 83v40" stroke="#1858a6" stroke-width="3"/>
-<circle cx="83" cy="123" r="5" fill="#1858a6"/>
-<text x="83" y="166" fill="#1858a6" font-weight="700">確認作品</text>
-<text x="83" y="60" fill="white">概觀</text>
-<text x="205" y="60" fill="#153552">指標</text>
-<rect x="274" y="25" width="102" height="54" rx="10" fill="#1858a6"/>
-<path d="M325 83v40" stroke="#1858a6" stroke-width="3"/>
-<circle cx="325" cy="123" r="5" fill="#1858a6"/>
-<text x="325" y="166" fill="#1858a6" font-weight="700">核對版本</text>
-<text x="325" y="60" fill="white">部署</text>
-<text x="500" y="60" fill="#153552">Observability</text>
-<text x="673" y="60" fill="#153552">問題</text>
-<rect x="735" y="25" width="102" height="54" rx="10" fill="#1858a6"/>
-<path d="M786 83v40" stroke="#1858a6" stroke-width="3"/>
-<circle cx="786" cy="123" r="5" fill="#1858a6"/>
-<text x="786" y="166" fill="#1858a6" font-weight="700">找分享網址</text>
-<text x="786" y="60" fill="white">網域</text>
-<text x="902" y="60" fill="#153552">Access</text>
-<text x="1020" y="60" fill="#153552">設定</text>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">點進網站後，該選哪個分頁？</text>
+<text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">Cloudflare 控制台示意圖</text>
+<rect x="26" y="79" width="1148" height="134" rx="14" fill="#fff" stroke="#cbd8e5" stroke-width="2"/>
+<text x="49" y="122" font-size="21" fill="#142f47" font-weight="650" text-anchor="start">Workers 和 Pages   ›   campus-market   ›   生產</text>
+<rect x="850" y="92" width="134" height="45" rx="9" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<text x="917" y="122" font-size="20" fill="#142f47" font-weight="600" text-anchor="middle">新部署</text>
+<rect x="999" y="92" width="150" height="45" rx="9" fill="#1558bc" stroke="none" stroke-width="2"/>
+<text x="1074" y="122" font-size="20" fill="#fff" font-weight="600" text-anchor="middle">造訪 ↗</text>
+<rect x="44" y="149" width="112" height="49" rx="8" fill="#eaf2ff" stroke="none" stroke-width="2"/>
+<circle cx="68" cy="174" r="18" fill="#1558bc"/>
+<text x="68" y="181" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="119.0" y="181" font-size="19" fill="#1558bc" font-weight="600" text-anchor="middle">概觀</text>
+<rect x="164" y="149" width="112" height="49" rx="8" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="188" cy="174" r="18" fill="#425d73"/>
+<text x="188" y="181" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="239.0" y="181" font-size="19" fill="#425d73" font-weight="600" text-anchor="middle">指標</text>
+<rect x="284" y="149" width="112" height="49" rx="8" fill="#eaf2ff" stroke="none" stroke-width="2"/>
+<circle cx="308" cy="174" r="18" fill="#1558bc"/>
+<text x="308" y="181" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="359.0" y="181" font-size="19" fill="#1558bc" font-weight="600" text-anchor="middle">部署</text>
+<rect x="404" y="149" width="202" height="49" rx="8" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="428" cy="174" r="18" fill="#425d73"/>
+<text x="428" y="181" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="524.0" y="181" font-size="19" fill="#425d73" font-weight="600" text-anchor="middle">Observability</text>
+<rect x="614" y="149" width="112" height="49" rx="8" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="638" cy="174" r="18" fill="#425d73"/>
+<text x="638" y="181" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="689.0" y="181" font-size="19" fill="#425d73" font-weight="600" text-anchor="middle">問題</text>
+<rect x="734" y="149" width="112" height="49" rx="8" fill="#eaf2ff" stroke="none" stroke-width="2"/>
+<circle cx="758" cy="174" r="18" fill="#1558bc"/>
+<text x="758" y="181" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<text x="809.0" y="181" font-size="19" fill="#1558bc" font-weight="600" text-anchor="middle">網域</text>
+<rect x="854" y="149" width="145" height="49" rx="8" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="878" cy="174" r="18" fill="#425d73"/>
+<text x="878" y="181" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">7</text>
+<text x="945.5" y="181" font-size="19" fill="#425d73" font-weight="600" text-anchor="middle">Access</text>
+<rect x="1007" y="149" width="111" height="49" rx="8" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="1031" cy="174" r="18" fill="#425d73"/>
+<text x="1031" y="181" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">8</text>
+<text x="1081.5" y="181" font-size="19" fill="#425d73" font-weight="600" text-anchor="middle">設定</text>
+<rect x="26" y="235" width="566" height="122" rx="12" fill="#eaf2ff" stroke="none" stroke-width="2"/>
+<circle cx="59" cy="267" r="18" fill="#1558bc"/>
+<text x="59" y="274" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="91" y="274" font-size="22" fill="#1558bc" font-weight="700" text-anchor="start">概觀　確認作品</text>
+<text x="47" y="311" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">我現在開的是校園市集嗎？</text>
+<text x="47" y="341" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">核對名稱和網址，按「造訪」看成品。</text>
+<rect x="608" y="235" width="566" height="122" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="641" cy="267" r="18" fill="#425d73"/>
+<text x="641" y="274" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="673" y="274" font-size="22" fill="#425d73" font-weight="700" text-anchor="start">指標　查看流量</text>
+<text x="629" y="311" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">網站檔案被讀取了幾次？</text>
+<text x="629" y="341" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">一次開頁可能載入多張圖，請求數不等於人數。</text>
+<rect x="26" y="371" width="566" height="122" rx="12" fill="#eaf2ff" stroke="none" stroke-width="2"/>
+<circle cx="59" cy="403" r="18" fill="#1558bc"/>
+<text x="59" y="410" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="91" y="410" font-size="22" fill="#1558bc" font-weight="700" text-anchor="start">部署　核對版本</text>
+<text x="47" y="447" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">剛換的海報上線了嗎？</text>
+<text x="47" y="477" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">查目前生效的版本，再開網站確認新海報。</text>
+<rect x="608" y="371" width="566" height="122" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="641" cy="403" r="18" fill="#425d73"/>
+<text x="641" y="410" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="673" y="410" font-size="22" fill="#425d73" font-weight="700" text-anchor="start">Observability　查執行紀錄</text>
+<text x="629" y="447" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">哪一次送出報名失敗？</text>
+<text x="629" y="477" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">啟用後可依時間查後端程式的執行紀錄。</text>
+<rect x="26" y="507" width="566" height="122" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="59" cy="539" r="18" fill="#425d73"/>
+<text x="59" y="546" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="91" y="546" font-size="22" fill="#425d73" font-weight="700" text-anchor="start">問題　找重複錯誤</text>
+<text x="47" y="583" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">同一個程式錯誤常發生嗎？</text>
+<text x="47" y="613" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">啟用後會彙整相似錯誤，排版仍要自己檢查。</text>
+<rect x="608" y="507" width="566" height="122" rx="12" fill="#eaf2ff" stroke="none" stroke-width="2"/>
+<circle cx="641" cy="539" r="18" fill="#1558bc"/>
+<text x="641" y="546" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<text x="673" y="546" font-size="22" fill="#1558bc" font-weight="700" text-anchor="start">網域　找作品網址</text>
+<text x="629" y="583" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">交作業要複製哪個連結？</text>
+<text x="629" y="613" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">查看「生產」網址，再用無痕視窗測試。</text>
+<rect x="26" y="643" width="566" height="122" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="59" cy="675" r="18" fill="#425d73"/>
+<text x="59" y="682" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">7</text>
+<text x="91" y="682" font-size="22" fill="#425d73" font-weight="700" text-anchor="start">Access　限制看稿對象</text>
+<text x="47" y="719" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">誰能開啟這份提案？</text>
+<text x="47" y="749" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">查看是否已啟用保護，以及允許的對象。</text>
+<rect x="608" y="643" width="566" height="122" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<circle cx="641" cy="675" r="18" fill="#425d73"/>
+<text x="641" y="682" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">8</text>
+<text x="673" y="682" font-size="22" fill="#425d73" font-weight="700" text-anchor="start">設定　管理專案</text>
+<text x="629" y="719" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">為什麼有些選項無法使用？</text>
+<text x="629" y="749" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">純靜態網站用不到部分後端設定。</text>
 </g>
 </svg>
