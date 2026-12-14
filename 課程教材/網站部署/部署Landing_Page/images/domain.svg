@@ -1,27 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 300" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-  <title>從品牌網址到活動網站</title>
-  <rect width="100%" height="100%" fill="#FFFFFF"/>
-  <g text-anchor="middle" fill="#153552" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
-    <text x="510" y="43" font-size="28" font-weight="700">從品牌網址到活動網站</text>
-    <g transform="translate(160 70)">
-      <rect x="-150" width="300" height="150" rx="16" fill="#eaf2ff"/>
-      <text y="36" font-size="19">註冊網域</text>
-      <text y="82" font-size="23" font-weight="700">GoDaddy</text>
-      <text y="122" font-size="20">example.com</text>
-    </g>
-    <g transform="translate(510 70)">
-      <rect x="-150" width="300" height="150" rx="16" fill="#dcf7f0"/>
-      <text y="36" font-size="19">設定活動網址</text>
-      <text y="82" font-size="23" font-weight="700">網域名稱系統（DNS）</text>
-      <text y="122" font-size="20">event.example.com</text>
-    </g>
-    <g transform="translate(860 70)">
-      <rect x="-150" width="300" height="150" rx="16" fill="#f0ebff"/>
-      <text y="36" font-size="19">顯示網站</text>
-      <text y="82" font-size="23" font-weight="700">Cloudflare Workers</text>
-      <text y="122" font-size="20">已上傳的活動頁面</text>
-    </g>
-    <path d="M317 145h34m-10-10 10 10-10 10M667 145h34m-10-10 10 10-10 10" fill="none" stroke="#536b83" stroke-width="3"/>
-    <text x="510" y="269" font-size="22">購買網域後，還要設定它連到哪一個網站。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 379" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">換成自己的網址，作品需要重新上傳嗎？</title>
+<desc id="desc">平台網址和自訂網域都可以開啟同一個已發布的網站。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">換成自己的網址，作品需要重新上傳嗎？</text>
+<text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">Cloudflare 控制台示意圖</text>
+<rect x="28" y="82" width="550" height="110" rx="12" fill="#eaf2ff" stroke="none" stroke-width="2"/>
+<text x="54" y="122" font-size="22" fill="#1558bc" font-weight="700" text-anchor="start">原本的平台網址</text>
+<text x="54" y="164" font-size="25" fill="#142f47" font-weight="650" text-anchor="start">campus-market.studio.workers.dev</text>
+<path d="M590 136h80l60 68h36m-12-12 12 12-12 12" fill="none" stroke="#1558bc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="215" width="550" height="110" rx="12" fill="#e0f6ee" stroke="none" stroke-width="2"/>
+<text x="54" y="255" font-size="22" fill="#076b56" font-weight="700" text-anchor="start">設定後的品牌網址</text>
+<text x="54" y="297" font-size="25" fill="#142f47" font-weight="650" text-anchor="start">www.example.com</text>
+<path d="M590 269h80l60 -65h36m-12-12 12 12-12 12" fill="none" stroke="#076b56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="780" y="84" width="396" height="237" rx="18" fill="#164c40" stroke="none" stroke-width="2"/>
+<text x="797" y="147" font-size="30" fill="#fff" font-weight="700" text-anchor="start">校園市集</text>
+<text x="797" y="195" font-size="20" fill="#ffd56c" font-weight="700" text-anchor="start">秋日場</text>
+<svg x="907" y="107" width="266" height="212" viewBox="0 0 600 480" overflow="hidden"><g stroke="#183e36" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#fff4d7">
+
+<circle cx="337" cy="292" r="260" fill="#ffd56c" stroke="none"/>
+<g transform="translate(91 93)"><path d="M0-17Q2-2 14 0Q2 2 0 17Q-2 2-14 0Q-2-2 0-17" stroke="none"/></g><g transform="translate(548 54)"><path d="M0-17Q2-2 14 0Q2 2 0 17Q-2 2-14 0Q-2-2 0-17" stroke="none"/></g>
+<path d="M0 480Q-12 400 53 395Q-10 260 116 295Q111 213 208 274L484 345Q477 229 536 256Q559 185 607 212V480" fill="#689a69"/>
+<path d="M37 480Q14 390 101 425Q48 309 163 355M513 480Q501 340 598 322" fill="#32745c"/>
+<path d="M165 106Q350 14 509 106" fill="none"/>
+<path d="M200 91l43-13-6 41ZM309 64h46l-24 39ZM415 72l44 12-34 30Z" fill="#ec633b" stroke-width="3"/>
+<path d="M124 209h16v209h-16ZM526 209h16v209h-16Z" fill="#b46a3a"/>
+<path d="M144 111h39L147 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#ec623c" stroke-width="2"/><path d="M183 111h39L194 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#fff2cf" stroke-width="2"/><path d="M222 111h39L241 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#ec623c" stroke-width="2"/><path d="M261 111h39L288 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#fff2cf" stroke-width="2"/><path d="M300 111h39L335 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#ec623c" stroke-width="2"/><path d="M339 111h39L382 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#fff2cf" stroke-width="2"/><path d="M378 111h39L429 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#ec623c" stroke-width="2"/><path d="M417 111h39L476 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#fff2cf" stroke-width="2"/><path d="M456 111h39L523 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#ec623c" stroke-width="2"/><path d="M495 111h39L570 201v9a23.5 23.5 0 0 1-47 0v-9Z" fill="#fff2cf" stroke-width="2"/>
+<path d="M248 411q5-88 81-86t86 86" fill="#fff0cd"/>
+<path d="M262 359l63 35 64-35" fill="#df5c39"/>
+<path d="M243 295l5-82 56 41q24-7 52 0l55-41 7 82q12 73-88 73t-87-73Z" fill="#ffa940"/>
+<path d="M259 258l2-24 22 19M379 253l22-19 2 24" fill="#ed7850" stroke="none"/>
+<path d="M310 254l4 15m15-18v21m19-18-4 15" stroke="#cc632d" stroke-width="7"/>
+<ellipse cx="330" cy="335" rx="47" ry="27" stroke="none"/>
+<path d="M272 309q11-19 22 0m71 0q11-19 22 0M312 335q8 10 18-3 10 13 18 3" fill="none"/>
+<path d="M324 325h12l-6 7Z" fill="#183e36"/>
+<path d="M263 324l-36-6m36 17-34 6m166-17 36-6m-36 17 34 6" stroke-width="3"/>
+<path d="M95 416h474v70H95Z" fill="#ee7549"/>
+<path d="M103 461h454" stroke="#ffbf79" stroke-width="9" stroke-dasharray="12 20"/>
+<rect x="74" y="400" width="510" height="26" rx="8" fill="#ffe4a4"/>
+<g transform="translate(190 358) scale(.86)"><path d="M-80 14h150v32H-80q-23-16 0-32Z" fill="#ec6946"/>
+<path d="M67 22H-73q-12 8 0 16H67Z"/>
+<path d="M-62-18H85q14 15 0 32H-62Z" fill="#236755"/>
+<path d="M-60-11H73q12 8 0 17H-60Z"/>
+<g transform="rotate(-9 -54 -18)"><rect x="-80" y="-55" width="148" height="35" rx="6" fill="#f7b13d"/>
+<path d="M66-48H-66v20H66Z"/><path d="M14-46v40l10-9 10 9v-40" fill="#ed5936"/></g></g>
+<g transform="translate(329 377) scale(.52)"><path d="M53 1q51-15 36 18Q78 34 52 31" fill="none" stroke-width="10"/>
+<path d="M-80 45Q0 70 80 45Z" fill="#fff4d7"/>
+<path d="M-62-10Q-61 48 0 48T62-10Z" fill="#ec633b"/>
+<ellipse cy="-10" rx="62" ry="12"/>
+<ellipse cy="-8" rx="50" ry="7" fill="#623621" stroke="none"/>
+<path d="M-21-36q-12-10 0-21t0-19M9-32q-12-10 0-21t0-19" fill="none" stroke="#fff4d7" stroke-width="7"/></g>
+<g transform="translate(475 333) scale(.91)"><path d="M0 0Q18-56 44-75M0 0Q0-50-25-82" fill="none"/>
+<path d="M7-31q40-40 58-13Q37-18 7-31M-4-27q-50 0-54-32Q-16-62-4-27" fill="#368263"/>
+<g fill="#fcce5e"><ellipse cx="-25" cy="-99" rx="11" ry="17" transform="rotate(0 -25 -80)"/><ellipse cx="-25" cy="-99" rx="11" ry="17" transform="rotate(60 -25 -80)"/><ellipse cx="-25" cy="-99" rx="11" ry="17" transform="rotate(120 -25 -80)"/><ellipse cx="-25" cy="-99" rx="11" ry="17" transform="rotate(180 -25 -80)"/><ellipse cx="-25" cy="-99" rx="11" ry="17" transform="rotate(240 -25 -80)"/><ellipse cx="-25" cy="-99" rx="11" ry="17" transform="rotate(300 -25 -80)"/></g>
+<circle cx="-25" cy="-80" r="10" fill="#e75e37"/>
+<path d="M-26-17h52Q18 0 40 10q30 32-5 62h-70q-35-30-5-62Q-18 0-26-17Z" fill="#e87c50"/>
+<path d="M-45 26q12 16 23 0t23 0 23 0 21 0M-45 45q12 16 23 0t23 0 23 0 21 0" stroke="#ffe7b6" stroke-width="6" fill="none"/></g>
+
+</g>
+</svg>
+<text x="600" y="360" font-size="22" fill="#142f47" font-weight="600" text-anchor="middle">兩個網址都能連到同一份作品，網頁和圖片只要維護一份。</text>
+</g>
 </svg>

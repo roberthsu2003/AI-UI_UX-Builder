@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 615" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">在校園市集專案裡，將 www 連到作品</title>
+<desc id="desc">先選上方網域，再按新增網域。設定完成後，名稱欄顯示 www.example.com，類型為正式。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">在校園市集專案裡，將 www 連到作品</text>
+<text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">Cloudflare 控制台示意圖</text>
+<rect x="26" y="77" width="1148" height="112" rx="14" fill="#fff" stroke="#cbd8e5" stroke-width="2"/>
+<text x="45" y="113" font-size="20" fill="#142f47" font-weight="650" text-anchor="start">Workers 和 Pages   ›   campus-market   ›   生產</text>
+<rect x="44" y="128" width="738" height="47" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<text x="56" y="159" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">概觀　 指標　 部署　 Observability　 問題</text>
+<rect x="487" y="128" width="113" height="47" rx="9" fill="#eaf2ff" stroke="#1558bc" stroke-width="2"/>
+<circle cx="513" cy="151" r="18" fill="#1558bc"/>
+<text x="513" y="158" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="539" y="159" font-size="20" fill="#1558bc" font-weight="700" text-anchor="start">網域</text>
+<text x="617" y="159" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">Access　 設定</text>
+<rect x="805" y="128" width="94" height="47" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<text x="852" y="159" font-size="19" fill="#142f47" font-weight="600" text-anchor="middle">邀請</text>
+<rect x="910" y="128" width="104" height="47" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<text x="962" y="159" font-size="19" fill="#142f47" font-weight="600" text-anchor="middle">新部署</text>
+<rect x="1026" y="128" width="130" height="47" rx="12" fill="#1558bc" stroke="none" stroke-width="2"/>
+<text x="1091" y="159" font-size="19" fill="#fff" font-weight="600" text-anchor="middle">造訪 ↗</text>
+<rect x="26" y="207" width="1148" height="140" rx="12" fill="#fff" stroke="#cbd8e5" stroke-width="2"/>
+<text x="50" y="239" font-size="20" fill="#425d73" font-weight="650" text-anchor="start">Worker URL</text>
+<rect x="49" y="253" width="76" height="35" rx="18" fill="#e0f6ee" stroke="none" stroke-width="2"/>
+<text x="87" y="278" font-size="19" fill="#076b56" font-weight="600" text-anchor="middle">生產</text>
+<text x="143" y="278" font-size="20" fill="#142f47" font-weight="400" text-anchor="start">campus-market.studio.workers.dev</text>
+<rect x="1080" y="257" width="61" height="30" rx="16" fill="#1558bc" stroke="none" stroke-width="2"/>
+<rect x="1111" y="260" width="24" height="24" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="49" y="302" width="76" height="35" rx="18" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<text x="87" y="327" font-size="19" fill="#425d73" font-weight="600" text-anchor="middle">預覽</text>
+<text x="143" y="327" font-size="20" fill="#142f47" font-weight="400" text-anchor="start">*-campus-market.studio.workers.dev</text>
+<rect x="1080" y="306" width="61" height="30" rx="16" fill="#cbd8e5" stroke="none" stroke-width="2"/>
+<rect x="1084" y="309" width="24" height="24" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="29" y="390" font-size="25" fill="#142f47" font-weight="700" text-anchor="start">自訂網域與路由</text>
+<rect x="28" y="406" width="737" height="48" rx="9" fill="#fff" stroke="#cbd8e5" stroke-width="2"/>
+<text x="49" y="438" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">搜尋網域</text>
+<rect x="780" y="406" width="153" height="48" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<text x="856" y="438" font-size="20" fill="#142f47" font-weight="600" text-anchor="middle">＋ 新增路由</text>
+<circle cx="962" cy="430" r="18" fill="#1558bc"/>
+<text x="962" y="437" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<rect x="992" y="404" width="182" height="52" rx="12" fill="#1558bc" stroke="none" stroke-width="2"/>
+<text x="1083" y="438" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">＋ 新增網域</text>
+<path transform="translate(1144 440)" d="M0 0l6 39 9-12 12 17 8-6-12-17 16-2Z" fill="#193751" stroke="#fff" stroke-width="2"/>
+<rect x="28" y="474" width="1146" height="120" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<text x="103" y="507" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">名稱</text>
+<text x="624" y="507" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">類型</text>
+<text x="843" y="507" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">區域</text>
+<rect x="39" y="521" width="1124" height="62" rx="10" fill="#e0f6ee" stroke="none" stroke-width="2"/>
+<circle cx="70" cy="552" r="18" fill="#076b56"/>
+<text x="70" y="559" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="103" y="560" font-size="24" fill="#076b56" font-weight="700" text-anchor="start">www.example.com</text>
+<text x="624" y="560" font-size="22" fill="#076b56" font-weight="700" text-anchor="start">正式</text>
+<text x="843" y="560" font-size="22" fill="#076b56" font-weight="400" text-anchor="start">example.com</text>
+</g>
+</svg>
