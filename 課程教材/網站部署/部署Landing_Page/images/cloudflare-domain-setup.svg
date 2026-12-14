@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 494" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">在 Cloudflare 加入網域，取得兩組位址</title>
+<desc id="desc">左側網域概覽，右上新增網域，點名稱後選 DNS 設定。使用中是完成驗證後的狀態。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">在 Cloudflare 加入網域，取得兩組位址</text>
+<text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">Cloudflare 控制台示意圖</text>
+<rect x="26" y="79" width="1148" height="278" rx="16" fill="#f1f5f9" stroke="#cbd8e5" stroke-width="2"/>
+<text x="47" y="121" font-size="22" fill="#142f47" font-weight="700" text-anchor="start">預設帳戶</text>
+<text x="50" y="169" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">網域</text>
+<rect x="53" y="189" width="190" height="48" rx="8" fill="#eaf2ff" stroke="#1558bc" stroke-width="2"/>
+<circle cx="80" cy="213" r="18" fill="#1558bc"/>
+<text x="80" y="220" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="114" y="221" font-size="22" fill="#1558bc" font-weight="700" text-anchor="start">概覽</text>
+<text x="113" y="277" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">註冊</text>
+<text x="113" y="324" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">轉移</text>
+<rect x="268" y="91" width="894" height="252" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="298" y="146" font-size="27" fill="#142f47" font-weight="700" text-anchor="start">網域</text>
+<circle cx="927" cy="132" r="18" fill="#1558bc"/>
+<text x="927" y="139" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<rect x="959" y="106" width="179" height="52" rx="12" fill="#1558bc" stroke="none" stroke-width="2"/>
+<text x="1049" y="140" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">＋ 新增網域</text>
+<rect x="294" y="177" width="842" height="44" rx="8" fill="#fff" stroke="#cbd8e5" stroke-width="2"/>
+<text x="310" y="206" font-size="19" fill="#425d73" font-weight="400" text-anchor="start">按網域名稱搜尋…</text>
+<text x="309" y="257" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">網域</text>
+<text x="739" y="257" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">狀態</text>
+<text x="1023" y="257" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">方案</text>
+<path d="M298 270H1136" fill="none" stroke="#cbd8e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="322" cy="305" r="18" fill="#1558bc"/>
+<text x="322" y="312" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="355" y="313" font-size="23" fill="#1558bc" font-weight="650" text-anchor="start">example.com</text>
+<path d="M355 318H506" fill="none" stroke="#1558bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(516 293)" d="M0 0l6 39 9-12 12 17 8-6-12-17 16-2Z" fill="#193751" stroke="#fff" stroke-width="2"/>
+<text x="739" y="312" font-size="21" fill="#076b56" font-weight="700" text-anchor="start">使用中</text>
+<text x="1023" y="312" font-size="20" fill="#142f47" font-weight="400" text-anchor="start">Free</text>
+<rect x="26" y="376" width="1148" height="103" rx="12" fill="#eaf2ff" stroke="none" stroke-width="2"/>
+<text x="600" y="418" font-size="24" fill="#1558bc" font-weight="700" text-anchor="middle">點選 example.com　→　DNS　→　設定　→　複製兩組名稱伺服器位址</text>
+<text x="600" y="455" font-size="20" fill="#425d73" font-weight="600" text-anchor="middle">圖中的「使用中」是驗證完成後的狀態。剛加入網域時，可能仍在等待驗證。</text>
+</g>
+</svg>

@@ -1,39 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 445" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
-<title id="title">兩組名稱伺服器位址，要貼到哪裡？</title>
-<desc id="desc">從 Cloudflare 複製網域專屬的兩組位址，回 GoDaddy 各貼一格。圖中示意文字不可直接使用。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 504" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">在 GoDaddy 變更名稱伺服器</title>
+<desc id="desc">在自己的網域中選 DNS，再選名稱伺服器，按變更名稱伺服器。下方為儲存後的位址示意。</desc>
 <rect width="100%" height="100%" fill="#fff"/>
 <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
-<text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">兩組名稱伺服器位址，要貼到哪裡？</text>
-<text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">Cloudflare 控制台示意圖</text>
-<rect x="26" y="83" width="518" height="262" rx="12" fill="#eaf2ff" stroke="none" stroke-width="2"/>
-<text x="52" y="125" font-size="26" fill="#1558bc" font-weight="700" text-anchor="start">Cloudflare　複製</text>
-<text x="52" y="163" font-size="21" fill="#142f47" font-weight="400" text-anchor="start">網域概觀中的名稱伺服器</text>
-<rect x="47" y="184" width="476" height="60" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
-<circle cx="78" cy="214" r="18" fill="#1558bc"/>
-<text x="78" y="221" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
-<text x="114" y="222" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">第一組位址</text>
-<text x="490" y="221" font-size="21" fill="#142f47" font-weight="600" text-anchor="end">… .ns.cloudflare.com</text>
-<rect x="47" y="260" width="476" height="60" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
-<circle cx="78" cy="290" r="18" fill="#1558bc"/>
-<text x="78" y="297" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
-<text x="114" y="298" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">第二組位址</text>
-<text x="490" y="297" font-size="21" fill="#142f47" font-weight="600" text-anchor="end">… .ns.cloudflare.com</text>
-<rect x="656" y="83" width="518" height="262" rx="12" fill="#e0f6ee" stroke="none" stroke-width="2"/>
-<text x="682" y="125" font-size="26" fill="#076b56" font-weight="700" text-anchor="start">GoDaddy　貼上</text>
-<text x="682" y="163" font-size="21" fill="#142f47" font-weight="400" text-anchor="start">選「使用自己的名稱伺服器」</text>
-<rect x="677" y="184" width="476" height="60" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
-<circle cx="708" cy="214" r="18" fill="#076b56"/>
-<text x="708" y="221" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
-<text x="744" y="222" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">第一組位址</text>
-<text x="1120" y="221" font-size="21" fill="#142f47" font-weight="600" text-anchor="end">… .ns.cloudflare.com</text>
-<rect x="677" y="260" width="476" height="60" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
-<circle cx="708" cy="290" r="18" fill="#076b56"/>
-<text x="708" y="297" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
-<text x="744" y="298" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">第二組位址</text>
-<text x="1120" y="297" font-size="21" fill="#142f47" font-weight="600" text-anchor="end">… .ns.cloudflare.com</text>
-<path d="M556 214h87m-15-14 15 14-15 14" fill="none" stroke="#076b56" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M556 290h87m-15-14 15 14-15 14" fill="none" stroke="#076b56" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="26" y="364" width="1148" height="65" rx="12" fill="#fff1d9" stroke="none" stroke-width="2"/>
-<text x="600" y="405" font-size="21" fill="#98460c" font-weight="600" text-anchor="middle">請複製自己畫面上的完整位址。圖中省略了開頭，不要貼上作品網址或範例文字。</text>
+<text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">在 GoDaddy 變更名稱伺服器</text>
+<text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">GoDaddy 操作示意圖</text>
+<rect x="26" y="82" width="1148" height="315" rx="15" fill="#fff" stroke="#cbd8e5" stroke-width="2"/>
+<text x="53" y="123" font-size="26" fill="#142f47" font-weight="700" text-anchor="start">example.com</text>
+<text x="63" y="178" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">概覽</text>
+<circle cx="170" cy="170" r="18" fill="#076b56"/>
+<text x="170" y="177" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="203" y="178" font-size="22" fill="#076b56" font-weight="700" text-anchor="start">DNS</text>
+<text x="311" y="178" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">註冊設定　　　產品　　　活動記錄</text>
+<path d="M45 196H1152" fill="none" stroke="#cbd8e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M144 194H270" fill="none" stroke="#076b56" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="245" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">DNS 記錄　　　轉址</text>
+<rect x="300" y="209" width="219" height="53" rx="8" fill="#e0f6ee" stroke="#076b56" stroke-width="2"/>
+<circle cx="328" cy="235" r="18" fill="#076b56"/>
+<text x="328" y="242" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="361" y="243" font-size="22" fill="#076b56" font-weight="700" text-anchor="start">名稱伺服器</text>
+<text x="561" y="244" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">主機名稱　　　DS 記錄</text>
+<rect x="48" y="279" width="1104" height="97" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<text x="69" y="318" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">使用自訂名稱伺服器</text>
+<text x="69" y="353" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">儲存後，請核對下方顯示的兩組位址。</text>
+<circle cx="860" cy="326" r="18" fill="#076b56"/>
+<text x="860" y="333" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<rect x="892" y="299" width="235" height="55" rx="12" fill="#171717" stroke="none" stroke-width="2"/>
+<text x="1010" y="334" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">變更名稱伺服器</text>
+<path transform="translate(1100 341)" d="M0 0l6 39 9-12 12 17 8-6-12-17 16-2Z" fill="#193751" stroke="#fff" stroke-width="2"/>
+<rect x="28" y="414" width="564" height="69" rx="12" fill="#e0f6ee" stroke="none" stroke-width="2"/>
+<text x="50" y="456" font-size="21" fill="#076b56" font-weight="700" text-anchor="start">第一組位址</text>
+<text x="203" y="456" font-size="20" fill="#142f47" font-weight="400" text-anchor="start">依 Cloudflare 指派的完整內容貼上</text>
+<rect x="606" y="414" width="564" height="69" rx="12" fill="#e0f6ee" stroke="none" stroke-width="2"/>
+<text x="628" y="456" font-size="21" fill="#076b56" font-weight="700" text-anchor="start">第二組位址</text>
+<text x="781" y="456" font-size="20" fill="#142f47" font-weight="400" text-anchor="start">依 Cloudflare 指派的完整內容貼上</text>
 </g>
 </svg>
