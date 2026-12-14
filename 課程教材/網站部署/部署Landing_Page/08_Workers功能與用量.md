@@ -1,6 +1,6 @@
 # Cloudflare Workers 功能與用量速查
 
-[總覽](./README.md) ｜ [控制台](./04_Workers控制台.md) ｜ [客戶看稿](./07B_客戶看稿與合併.md) ｜ **功能與用量**
+[總覽](./README.md) ｜ [控制台](./04_Workers控制台.md) ｜ [客戶看稿](./07C_客戶看稿與合併.md) ｜ **功能與用量**
 
 ## 運算選單怎麼看？
 
@@ -91,4 +91,4 @@
 
 進一步查看 [Workers 功能總覽](https://developers.cloudflare.com/workers/)、[可連接的服務清單](https://developers.cloudflare.com/workers/configuration/bindings/) 與 [機密管理](https://developers.cloudflare.com/workers/configuration/secrets/)。
 
-[⬅️ 上一章　客戶看稿](./07B_客戶看稿與合併.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　自己的網域 ➔](./09_GoDaddy網域註冊與設定.md)
+[⬅️ 上一章　客戶看稿](./07C_客戶看稿與合併.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　自己的網域 ➔](./09_GoDaddy網域註冊與設定.md)

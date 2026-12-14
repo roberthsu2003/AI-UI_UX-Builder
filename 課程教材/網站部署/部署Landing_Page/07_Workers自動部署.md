@@ -1,8 +1,8 @@
-# 第一次連接 GitHub 與 Cloudflare
+# 07｜設定 Cloudflare Workers 自動部署
 
-[總覽](./README.md) ｜ [06A 回家接續](./06A_回家接續編輯.md) ｜ **首次設定** ｜ [日常改稿](./07A_日常改稿與發布.md)
+[總覽](./README.md) ｜ [06 版本管理](./06_GitHub_Desktop版本管理.md) ｜ **07 部署設定** ｜ [07A 日常改稿](./07A_日常改稿與發布.md)
 
-若第 06 章已連接成功，直接核對下表，不必重新連接。接好後，Cloudflare 會留意 GitHub 上的改動，依照你推送的分支決定要更新正式網站或產生草稿預覽。
+這一章把第 06 章準備好的儲存庫連到原本的 Worker。已連接的同學只需核對設定。接好後，Cloudflare 會留意 GitHub 上的改動，依照你推送的分支決定要更新正式網站或產生草稿預覽。
 
 ![推送後由 Workers Builds 檢查，失敗停下，成功才更新正式網址](./images/deploy-overview.svg)
 
@@ -29,10 +29,16 @@
 | 部署指令（Deploy command） | `npx wrangler deploy`，發布設定檔指定的 `public` |
 | 預覽建置（Preview builds） | 要先看稿再上線時啟用非正式分支建置，保留預覽指令 `npx wrangler preview` |
 
-確認 `public` 是打算上線的內容，再儲存連線。若畫面提供立即部署選項，請先核對目標。若尚未啟動，下一章的推送會觸發建置。
+私人儲存庫也能發布公開網站，請勿把私人資料放進 `public`。確認 `public` 是打算上線的內容，再儲存連線。若畫面提供立即部署選項，請先核對目標。若尚未啟動，下一章的推送會觸發建置。
+
+## 選擇哪些檔案異動會觸發建置
+
+**根目錄決定在哪裡執行指令，監控路徑決定何時執行。** 若同一個儲存庫有多個網站，可在設定（`Settings`）→ 建置（`Build`）→ 建置監控路徑（`Build watch paths`），把包含路徑（`Include paths`）的 `*` 換成 `landing-page/*`。網站放在最外層時保留預設值。
+
+例如修改 `landing-page/public/index.html` 會觸發建置，只修改最外層的 `README.md` 就不會。
 
 **完成條件**　原專案的建置設定能看到正確的儲存庫、正式分支與建置指令。若尚未連線成功，查看 [常見問題](./07A_日常改稿與發布.md#哪一步出了問題)。
 
-官方參考　[連接現有 Worker](https://developers.cloudflare.com/workers/ci-cd/builds/) · [建置與預覽指令](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)
+官方參考　[連接現有 Worker](https://developers.cloudflare.com/workers/ci-cd/builds/) · [建置與預覽指令](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/) · [監控路徑](https://developers.cloudflare.com/workers/ci-cd/builds/build-watch-paths/)
 
-[⬅️ 上一章　回家接續](./06A_回家接續編輯.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　日常改稿 ➔](./07A_日常改稿與發布.md)
+[⬅️ 上一章　版本管理](./06_GitHub_Desktop版本管理.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　日常改稿 ➔](./07A_日常改稿與發布.md)

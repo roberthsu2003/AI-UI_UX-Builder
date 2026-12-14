@@ -1,6 +1,6 @@
-# 06｜用 GitHub Desktop 管理現有網站
+# 06｜建立 GitHub 版本管理環境
 
-[總覽](./README.md) ｜ [05 手動更新](./05_更新與回復版本.md) ｜ **06 版本管理** ｜ [06A 回家接續](./06A_回家接續編輯.md) ｜ [07 部署設定](./07_Workers自動部署.md)
+[總覽](./README.md) ｜ [05 手動更新](./05_更新與回復版本.md) ｜ **06 版本管理** ｜ [07 部署設定](./07_Workers自動部署.md)
 
 教室裡已經有一份網站。這次要讓 Git 記錄它的每次修改，讓 GitHub 保存已推送的版本，再讓 Cloudflare 從指定資料夾發布網站。
 
@@ -29,7 +29,7 @@ campus-market/                  ← Git 與 GitHub Desktop 管理這一層
         └── images/
 ```
 
-若三個項目已直接放在專案最外層，可以維持原狀。後續檔案路徑省略 `landing-page/`，第 5 步的根目錄選 `/`。
+若三個項目已直接放在專案最外層，可以維持原狀。後續檔案路徑省略 `landing-page/`，第 07 章的根目錄選 `/`。
 
 ## 1｜讓人工智慧（AI）助理安裝 Git 並設定作者
 
@@ -81,33 +81,8 @@ campus-market/                  ← Git 與 GitHub Desktop 管理這一層
 
 > 教室已經有本機副本，直接加入即可。若程式提示建立新儲存庫，先回頭核對第 1 步的根目錄。回家第一次下載才使用複製儲存庫（`Clone repository`）。
 
-## 5｜讓原本的 Worker 只發布指定網站
+**完成檢查**　GitHub 與 GitHub Desktop 都看得到同一筆提交，就可以接著設定 Cloudflare。
 
-在 [Cloudflare 控制台](https://dash.cloudflare.com/) 選 `Workers & Pages` → 原本的練習網站 → 設定（`Settings`）→ 建置（`Build`）→ 連接（`Connect`）。授權 GitHub，選自己的 `campus-market`。已連接者直接核對設定。
+官方參考　[推送現有專案](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github) · [加入本機儲存庫](https://docs.github.com/en/desktop/adding-and-cloning-repositories/adding-a-repository-from-your-local-computer-to-github-desktop)
 
-| 欄位 | 本例填法 | 作用 |
-| --- | --- | --- |
-| 正式分支（Production branch） | `main` | 從這個分支發布正式網站 |
-| 根目錄（Root directory） | `/landing-page/` | 在設定檔與檢查程式所在的資料夾執行指令 |
-| 建置指令（Build command） | `node check.mjs` | 檢查首頁與網站檔案 |
-| 部署指令（Deploy command） | `npx wrangler deploy` | 依 `wrangler.jsonc` 的 `assets.directory` 發布 `./public` |
-
-確認內容後再儲存，連接時可能立即發布。若只想讓這個子資料夾的異動觸發建置，在建置監控路徑（`Build watch paths`）的包含路徑（`Include paths`）將預設的 `*` 換成 `landing-page/*`。網站放最外層時保留預設值。
-
-> **根目錄決定在哪裡執行指令，監控路徑決定何時執行。** 私人儲存庫也能發布公開網站，請勿把私人資料放進 `public`。需要逐欄核對時可跳到 [第 07 章](./07_Workers自動部署.md)。
-
-## 6｜用 GitHub Desktop 更新網站
-
-![在變更清單確認差異，提交到 main 後推送到 GitHub](./images/desktop.svg)
-
-1. **開始前先同步。** 在 `main` 按取得更新（`Fetch origin`），出現拉取（`Pull origin`）就按下。確認沒有未完成的變更。
-2. **修改並儲存。** 在 `landing-page/public/index.html` 把「操場入口」改成「圖書館前廣場」。
-3. **提交到本機。** 在變更（`Changes`）檢查紅色刪除與綠色新增內容。摘要（`Summary`）填「市集移到圖書館前廣場」，按 `Commit to main`。
-4. **推送到 GitHub。** 按 `Push origin`，到 GitHub 確認最新提交摘要。若只做上一步，回家就看不到這次改稿。
-5. **驗收上線結果。** 到原 Worker 查看部署紀錄（`Deployments`）。成功後開正式網址，按「查看地點」，確認顯示「圖書館前廣場」。
-
-離開共用電腦前，先確認推送成功，再登出 GitHub Desktop、瀏覽器和助理帳號。依教室規定清除本機儲存的登入憑證。登出後，電腦上的專案檔案仍會保留。
-
-官方參考　[推送現有專案](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github) · [加入本機儲存庫](https://docs.github.com/en/desktop/adding-and-cloning-repositories/adding-a-repository-from-your-local-computer-to-github-desktop) · [監控路徑](https://developers.cloudflare.com/workers/ci-cd/builds/build-watch-paths/)
-
-[⬅️ 上一章　手動更新](./05_更新與回復版本.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　回家接續編輯 ➔](./06A_回家接續編輯.md)
+[⬅️ 上一章　手動更新](./05_更新與回復版本.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　部署設定 ➔](./07_Workers自動部署.md)
