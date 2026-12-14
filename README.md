@@ -104,7 +104,7 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 - 登入 Cloudflare 控制台上傳網站，取得公開網址。
 - 在 Cloudflare Workers 管理網址、更新作品或回復舊版。
 - 用 GitHub Desktop 保存改稿，讓 Cloudflare 自動檢查並發布新版。
-- 選修・在 GoDaddy 註冊網域，讓作品使用自己的品牌網址。
+- 學會用 GoDaddy 和 Cloudflare 設定作品網址，網域可自行決定是否購買。
 
 ---
 
