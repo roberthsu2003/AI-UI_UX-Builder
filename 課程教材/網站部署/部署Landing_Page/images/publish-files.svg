@@ -1,24 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 345" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-  <title>找到首頁後，拖曳它所在的整個資料夾</title>
-  <rect width="100%" height="100%" fill="#FFFFFF"/>
-  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#172f48">
-    <rect x="12" y="12" width="452" height="319" rx="14" fill="#eff4fa"/>
-    <text x="44" y="61" text-anchor="start" fill="#172f48" font-size="26" font-weight="700">校園市集</text>
-    <path d="M55 83V269H96M55 112H96" fill="none" stroke="#61809a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <rect x="98" y="84" width="330" height="54" rx="14" fill="#ddf6ed"/>
-    <text x="120" y="119" text-anchor="start" fill="#046654" font-size="24" font-weight="700">網站</text>
-    <path d="M127 145V219H160M127 166H160" fill="none" stroke="#61809a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="180" y="174" text-anchor="start" fill="#172f48" font-size="23" font-weight="400">index.html</text>
-    <text x="180" y="226" text-anchor="start" fill="#172f48" font-size="23" font-weight="400">images /</text>
-    <text x="111" y="278" text-anchor="start" fill="#172f48" font-size="22" font-weight="400">海報原稿.psd</text>
-    <rect x="485" y="12" width="463" height="99" rx="14" fill="#ddf6ed"/>
-    <text x="515" y="50" text-anchor="start" fill="#046654" font-size="23" font-weight="700">選「網站」</text>
-    <text x="515" y="87" text-anchor="start" fill="#172f48" font-size="21" font-weight="400">打開就有首頁和圖片。</text>
-    <rect x="485" y="121" width="463" height="99" rx="14" fill="#fff0db"/>
-    <text x="515" y="159" text-anchor="start" fill="#9c4614" font-size="23" font-weight="700">多包一層</text>
-    <text x="515" y="196" text-anchor="start" fill="#172f48" font-size="21" font-weight="400">拖「校園市集」會夾帶原稿。</text>
-    <rect x="485" y="230" width="463" height="99" rx="14" fill="#fff0db"/>
-    <text x="515" y="268" text-anchor="start" fill="#9c4614" font-size="23" font-weight="700">少帶檔案</text>
-    <text x="515" y="305" text-anchor="start" fill="#172f48" font-size="21" font-weight="400">只拖 index.html 會漏掉圖片。</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">把網站需要的所有檔案都放進「網頁」資料夾</title>
+  <desc id="desc">首頁 index.html 直接放在「網頁」資料夾內。其他頁面、圖片、樣式和程式檔也要一起放入，保留原本的子資料夾結構。</desc>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <defs>
+    <g id="file">
+      <path d="M0 0h46l22 22v64H0Z" fill="white" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M46 0v22h22" fill="none" stroke="currentColor" stroke-width="3"/>
+    </g>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#153552" text-anchor="middle">
+    <text x="500" y="45" font-size="31" font-weight="750">把網站需要的所有檔案都放進「網頁」資料夾</text>
+    <path d="M30 151V95q0-20 20-20h163q13 0 23 12l25 28h689q20 0 20 20v30Z" fill="#ffcc68"/>
+    <text x="133" y="113" font-size="28" font-weight="750" fill="#503608">網頁</text>
+    <rect x="30" y="129" width="940" height="229" rx="20" fill="#fff4d9" stroke="#eab654" stroke-width="2"/>
+    <rect x="50" y="145" width="168" height="196" rx="15" fill="#fff" stroke="#24816c" stroke-width="2.5"/>
+    <g transform="translate(100 160)" color="#087460">
+      <use href="#file"/>
+      <path d="M12 51l22-19 22 19h-6v20H18V51Z" fill="currentColor"/>
+      <path d="M30 71V56h8v15" fill="white"/>
+    </g>
+    <g transform="translate(283 160)" color="#326ba8">
+      <use href="#file"/>
+      <rect x="12" y="31" width="44" height="19" rx="3" fill="#a7c9f2"/>
+      <path d="M12 60h44M12 71h29" stroke="currentColor" stroke-width="4"/>
+    </g>
+    <g transform="translate(466 160)" color="#7951af">
+      <use href="#file"/>
+      <path d="M14 32h40M14 51h40M14 70h40" stroke="currentColor" stroke-width="4"/>
+      <g fill="currentColor"><circle cx="24" cy="32" r="6"/><circle cx="44" cy="51" r="6"/><circle cx="30" cy="70" r="6"/></g>
+    </g>
+    <g transform="translate(649 160)" color="#ae521c">
+      <use href="#file"/>
+      <path d="M22 39 10 51l12 12m24-24 12 12-12 12M39 32 29 70" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(821 168)">
+      <path d="M0 73V5Q0 0 6 0h29l11 12h39q6 0 6 6v55Z" fill="#de8f1d"/>
+      <rect y="21" width="91" height="56" rx="6" fill="#ffc858"/>
+      <rect x="24" y="30" width="44" height="37" rx="4" fill="white"/>
+      <circle cx="55" cy="40" r="5" fill="#ee9623"/>
+      <path d="M28 62l12-17 9 11 6-6 9 12Z" fill="#25846c"/>
+    </g>
+    <g font-size="24" font-weight="700">
+      <text x="134" y="282" fill="#087460">首頁</text>
+      <text x="317" y="282">其他頁面</text>
+      <text x="500" y="282">樣式檔</text>
+      <text x="683" y="282">程式檔</text>
+      <text x="866" y="282">圖片資料夾</text>
+    </g>
+    <g font-size="21" fill="#425972">
+      <text x="134" y="316" fill="#087460" font-weight="700">index.html</text>
+      <text x="317" y="316">about.html</text>
+      <text x="500" y="316">style.css</text>
+      <text x="683" y="316">script.js</text>
+      <text x="866" y="316">images/</text>
+    </g>
   </g>
 </svg>

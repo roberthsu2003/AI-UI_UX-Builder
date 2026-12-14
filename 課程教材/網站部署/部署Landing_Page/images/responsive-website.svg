@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 650" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">上傳一份網站，電腦和手機共用同一個網址</title>
+  <desc id="desc">兩台裝置都開啟 market.example。寬螢幕上活動地點和操場入口左右並排，窄螢幕上改為上下排列。</desc>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <defs>
+    <g id="address">
+      <rect width="194" height="30" rx="15" fill="#fff"/>
+      <path d="M20 14v-3a4 4 0 0 1 8 0v3" fill="none" stroke="#457088" stroke-width="2"/>
+      <rect x="18" y="13" width="12" height="10" rx="2" fill="#457088"/>
+      <text x="106" y="21" text-anchor="middle" font-size="18" font-weight="600">market.example</text>
+    </g>
+    <clipPath id="wide"><rect width="508" height="200" rx="23"/></clipPath>
+    <clipPath id="narrow"><rect width="194" height="188" rx="20"/></clipPath>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#153552" font-size="20">
+    <text x="560" y="46" text-anchor="middle" font-size="32" font-weight="750">上傳一份網站，電腦和手機共用同一個網址</text>
+    <path d="M354 133v-24q0-10 10-10h392" fill="none" stroke="#3975bc" stroke-width="3"/>
+    <path d="M749 99h144q10 0 10 10v17M346 124l8 9 8-9m533-7 8 9 8-9" fill="none" stroke="#3975bc" stroke-width="3" stroke-linecap="round"/>
+    <rect x="438" y="73" width="244" height="52" rx="26" fill="#e5f0ff"/>
+    <path d="M462 85h16l6 6h19v24h-41Z" fill="#f2a52c"/>
+    <path d="M459 95h47l-4 20h-40Z" fill="#ffce60"/>
+    <text x="518" y="107" font-size="22" font-weight="700">校園市集網站</text>
+    <!-- 電腦版 -->
+    <path d="M302 530h104l10 40H292Z" fill="#93a9bb"/>
+    <rect x="248" y="567" width="212" height="10" rx="5" fill="#45617c"/>
+    <rect x="38" y="143" width="632" height="400" rx="21" fill="#18354d"/>
+    <rect x="51" y="156" width="606" height="374" rx="10" fill="#e4ebf2"/>
+    <path d="M72 177h1m14 0h1m14 0h1" stroke="#7992aa" stroke-width="8" stroke-linecap="round"/>
+    <use href="#address" x="257" y="162"/>
+    <path fill="#faf4e7" d="M51 198h606v322q0 10-10 10H61q-10 0-10-10Z"/>
+    <g fill="#153e37">
+      <path d="M100 216h508M100 482h508" stroke="#153e37" stroke-width="2"/>
+      <text x="100" y="242" font-weight="700">校園生活社</text>
+      <text x="608" y="242" text-anchor="end">秋日場　01</text>
+      <g transform="translate(100 256)" clip-path="url(#wide)" fill="#fff5d5">
+        <rect width="508" height="200" fill="#164c40"/>
+        <circle cx="440" cy="163" r="85" fill="#ffd56c"/>
+        <text x="34" y="40">週六限定</text>
+        <text x="31" y="105" font-size="58" font-weight="800">校園市集</text>
+        <text x="34" y="141">手作・舊書・咖啡</text>
+        <text x="34" y="177" font-weight="700">查看地點 ↓</text>
+        <path d="M34 182h101" stroke="#fff5d5" stroke-width="2"/>
+      </g>
+      <text x="100" y="511" font-weight="700">活動地點</text>
+      <text x="608" y="511" text-anchor="end">操場入口</text>
+    </g>
+    <!-- 手機版 -->
+    <rect x="775" y="136" width="256" height="445" rx="34" fill="#18354d"/>
+    <rect x="785" y="146" width="236" height="425" rx="25" fill="#e4ebf2"/>
+    <rect x="874" y="152" width="58" height="6" rx="3" fill="#18354d"/>
+    <use href="#address" x="806" y="164"/>
+    <path d="M785 200h236v346q0 25-25 25H810q-25 0-25-25Z" fill="#faf4e7"/>
+    <g fill="#153e37" font-size="18">
+      <path d="M806 215h194M806 480h194" stroke="#153e37" stroke-width="2"/>
+      <text x="806" y="239" font-weight="700">校園生活社</text>
+      <text x="806" y="263">秋日場　01</text>
+      <g transform="translate(806 277)" clip-path="url(#narrow)" fill="#fff5d5">
+        <rect width="194" height="188" fill="#164c40"/>
+        <circle cx="169" cy="157" r="45" fill="#ffd56c"/>
+        <text x="17" y="35">週六限定</text>
+        <text x="16" y="81" font-size="38" font-weight="800">校園市集</text>
+        <text x="17" y="110">手作・舊書・咖啡</text>
+        <text x="17" y="155" font-weight="700">查看地點 ↓</text>
+        <path d="M17 160h90" stroke="#fff5d5" stroke-width="2"/>
+      </g>
+      <text x="806" y="506" font-weight="700">活動地點</text>
+      <text x="806" y="536">操場入口</text>
+    </g>
+    <rect x="864" y="557" width="78" height="5" rx="3" fill="#18354d"/>
+    <g fill="none" stroke="#1971bf" stroke-width="2.5" stroke-dasharray="6 5">
+      <rect x="88" y="487" width="532" height="34" rx="7"/>
+      <rect x="797" y="485" width="212" height="61" rx="7"/>
+    </g>
+    <g text-anchor="middle" font-size="24" font-weight="700" fill="#175999">
+      <text x="354" y="623">電腦寬螢幕　地點資訊左右並排</text>
+      <text x="903" y="623">手機窄螢幕　地點資訊上下排列</text>
+    </g>
+  </g>
+</svg>

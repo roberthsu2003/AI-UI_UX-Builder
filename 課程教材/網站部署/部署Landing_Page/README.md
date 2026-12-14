@@ -2,17 +2,13 @@
 
 用 Cloudflare Workers 部署你的網站，取得可分享的公開網址。如果是靜態網站（Static Site），可以直接把網站資料夾拖到 Cloudflare Drop 上傳。日後更新內容時，可以手動發布，也可以用 GitHub Desktop 推送變更，讓 Cloudflare 自動部署。
 
-- **手上已有網站**　準備好含 `index.html` 的資料夾和能收信的帳號，[直接開始上傳](./02_用Cloudflare_Drop發布並驗收.md)。
-- **想跟著範例操作**　[下載網站部署練習包](./workers-starter.zip)，解壓縮後只上傳 `public`，其餘檔案留給自動部署練習。
-- **網站已經上線**　[開啟控制台](https://dash.cloudflare.com/)，選擇原本的網站。使用平台網址就能完成課程。
-
 ![首次上線用 Cloudflare Drop，日後用 GitHub Desktop 推送到同一個網站](./images/deploy-overview.svg)
 
 ## 第一次發布網站
 
 - [認識前端與後端](./00_認識前端與後端.md)　判斷哪些功能需要後端服務
 - [確認上傳資料夾](./01_確認上傳資料夾.md)　找出包含首頁和圖片的資料夾
-- [用 Cloudflare Drop 發布](./02_用Cloudflare_Drop發布並驗收.md)　拖曳上傳，預覽並認領網站
+- [用 Cloudflare Drop 發布](./02_用Cloudflare_Drop發布並驗收.md)　拖曳上傳並預覽，登入後保存網站
 - [確認公開網址](./03_手機驗收.md)　用手機和無痕視窗開啟網站
 
 ## 管理網址與更新作品

@@ -1,27 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 300" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-  <title>按下報名後，資料去了哪裡？</title>
-  <rect width="100%" height="100%" fill="#FFFFFF"/>
-  <g text-anchor="middle" fill="#153552" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
-    <text x="510" y="43" font-size="28" font-weight="700">按下報名後，資料去了哪裡？</text>
-    <g transform="translate(160 70)">
-      <rect x="-150" width="300" height="150" rx="16" fill="#eaf2ff"/>
-      <text y="36" font-size="19">訪客的瀏覽器</text>
-      <text y="82" font-size="23" font-weight="700">前端（Front End）</text>
-      <text y="122" font-size="20">填寫姓名、按下送出</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">報名校園市集時，按下「送出」後，資料去了哪裡？</title>
+  <desc id="desc">小安從電腦送出姓名，網頁伺服器上的後端程式檢查名額，將報名寫入資料庫，收到寫入確認後才回覆瀏覽器報名成功。</desc>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <defs>
+    <g id="rack">
+      <rect width="194" height="48" rx="7" fill="#163d50"/>
+      <rect x="5" y="5" width="184" height="36" rx="4" fill="#26586a"/>
+      <path d="M18 16h84m-84 7h84m-84 7h84" stroke="#102f43" stroke-width="4"/>
+      <circle cx="148" cy="23" r="5" fill="#5eead4"/>
+      <circle cx="170" cy="23" r="5" fill="#ffda86"/>
     </g>
-    <g transform="translate(510 70)">
-      <rect x="-150" width="300" height="150" rx="16" fill="#dcf7f0"/>
-      <text y="36" font-size="19">主辦方的服務</text>
-      <text y="82" font-size="23" font-weight="700">後端（Back End）</text>
-      <text y="122" font-size="20">檢查名額、儲存資料</text>
+    <path id="arrow" d="M0 0H168M155-11l13 11-13 11" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g id="disk">
+      <path d="M-99 0v42a99 26 0 0 0 198 0V0" fill="#c4b5fd" stroke="#58459b" stroke-width="4"/>
+      <path d="M-80 22q19 8 39 9" stroke="#f5f3ff" stroke-width="6" stroke-linecap="round"/>
     </g>
-    <g transform="translate(860 70)">
-      <rect x="-150" width="300" height="150" rx="16" fill="#f0ebff"/>
-      <text y="36" font-size="19">訪客的瀏覽器</text>
-      <text y="82" font-size="23" font-weight="700">前端（Front End）</text>
-      <text y="122" font-size="20">顯示成功或額滿</text>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle" fill="#142f49" font-size="22">
+    <text x="600" y="49" font-weight="750" font-size="32">報名校園市集時，按下「送出」後，資料去了哪裡？</text>
+    <rect x="20" y="82" width="300" height="340" rx="22" fill="#edf5ff"/>
+    <rect x="450" y="82" width="300" height="340" rx="22" fill="#e6f7f4"/>
+    <rect x="880" y="82" width="300" height="340" rx="22" fill="#f3efff"/>
+    <g font-weight="700">
+      <text x="170" y="123">訪客的電腦（Computer）</text>
+      <text x="600" y="123" font-size="20">網頁伺服器（Web Server）</text>
+      <text x="1030" y="123">資料庫（Database）</text>
     </g>
-    <path d="M317 145h34m-10-10 10 10-10 10M667 145h34m-10-10 10 10-10 10" fill="none" stroke="#536b83" stroke-width="3"/>
-    <text x="510" y="269" font-size="22">只有畫面跳轉，還不能確認資料已經送達。</text>
+    <!-- 電腦螢幕與瀏覽器 -->
+    <path d="M150 293h40l6 28h-52Z" fill="#68839d"/>
+    <rect x="116" y="319" width="108" height="7" rx="3" fill="#263f59"/>
+    <rect x="60" y="149" width="220" height="151" rx="11" fill="#203a55"/>
+    <rect x="68" y="157" width="204" height="134" rx="5" fill="white"/>
+    <path d="M68 169h204" stroke="#dbeafe" stroke-width="20"/>
+    <path d="M80 169h1m9 0h1m9 0h1" stroke="#6084aa" stroke-width="5" stroke-linecap="round"/>
+    <text x="170" y="204" font-size="19" font-weight="700">校園市集報名</text>
+    <rect x="89" y="213" width="162" height="29" rx="4" fill="#f8fafc" stroke="#9ab2cc"/>
+    <text x="170" y="234" font-size="18">姓名　小安</text>
+    <rect x="89" y="249" width="162" height="32" rx="6" fill="#1d59bb"/>
+    <text x="170" y="272" fill="white" font-size="18">送出</text>
+    <path d="M216 266l6 28 6-9 9 13 6-4-9-13 11-2Z" fill="#142f49" stroke="white" stroke-width="2"/>
+    <!-- 伺服器機架 -->
+    <rect x="496" y="151" width="208" height="171" rx="12" fill="#81bcb8"/>
+    <use href="#rack" x="503" y="159"/>
+    <use href="#rack" x="503" y="212"/>
+    <use href="#rack" x="503" y="265"/>
+    <!-- 資料庫與新增的紀錄 -->
+    <g transform="translate(1030 180)">
+      <use href="#disk" y="76"/>
+      <use href="#disk" y="38"/>
+      <use href="#disk"/>
+      <ellipse rx="99" ry="26" fill="#e4ddff" stroke="#58459b" stroke-width="4"/>
+      <rect x="-78" y="43" width="156" height="70" rx="9" fill="white" stroke="#58459b" stroke-width="2"/>
+      <text y="70" font-size="18" fill="#58459b">報名名單</text>
+      <text y="99" font-weight="700">018　小安</text>
+    </g>
+    <g font-weight="700" font-size="21">
+      <g fill="#174fa8" stroke="#2260b9">
+        <use href="#arrow" x="301" y="205"/>
+        <use href="#arrow" x="731" y="205"/>
+      </g>
+      <g fill="#174fa8">
+        <text x="385" y="183">① 送出姓名</text>
+        <text x="815" y="183">② 寫入報名</text>
+      </g>
+      <g stroke="#08786c">
+        <use href="#arrow" transform="translate(899 275) rotate(180)"/>
+        <use href="#arrow" transform="translate(469 275) rotate(180)"/>
+      </g>
+      <g fill="#06675d">
+        <text x="815" y="311">③ 已儲存</text>
+        <text x="385" y="311">④ 報名成功</text>
+      </g>
+      <text x="170" y="361">前端（Front End）</text>
+      <text x="600" y="361">後端（Back End）</text>
+      <text x="1030" y="361">儲存報名紀錄</text>
+    </g>
+    <g font-size="20">
+      <text x="170" y="396">顯示表單與報名結果</text>
+      <text x="600" y="396">檢查名額與重複報名</text>
+      <text x="1030" y="396">主辦單位可從後台查詢</text>
+    </g>
+    <rect x="20" y="446" width="1160" height="74" rx="16" fill="#fff5df"/>
+    <text x="600" y="491" fill="#79420a"><tspan font-weight="750">如果已經額滿呢？</tspan>　後端會直接回覆「已額滿」，略過第 ②、③ 步，名單裡就不會新增小安。</text>
   </g>
 </svg>

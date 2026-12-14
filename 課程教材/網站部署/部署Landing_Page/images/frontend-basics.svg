@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 530" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">同一張報名表，三項前端技術各做了什麼？</title>
+  <desc id="desc">超文字標記語言建立欄位和按鈕，階層式樣式表調整間距與配色，JavaScript 程式語言在送出後更新按鈕文字，並依後端回覆顯示結果。</desc>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <defs>
+    <g id="window">
+      <rect width="326" height="240" rx="12" fill="white" stroke="#bcccdc" stroke-width="2"/>
+      <path d="M1 32H325" stroke="#d6e1ec" stroke-width="2"/>
+      <path d="M17 16h1m12 0h1m12 0h1" stroke="#94a9bd" stroke-width="8" stroke-linecap="round"/>
+      <rect x="66" y="10" width="241" height="12" rx="6" fill="#edf2f7"/>
+    </g>
+    <g id="form">
+      <use href="#window"/>
+      <text x="25" y="76" font-size="26" font-weight="700">校園市集報名</text>
+      <text x="25" y="110">姓名</text>
+      <rect x="25" y="120" width="276" height="40" rx="7" fill="#f8fafc" stroke="#9baec5"/>
+      <text x="39" y="147">小安</text>
+    </g>
+    <path id="next" d="M0 0h36m-12-12 12 12-12 12" fill="none" stroke="#516981" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#142f49" font-size="20">
+    <g text-anchor="middle">
+      <text x="600" y="47" font-size="32" font-weight="750">同一張報名表，三項前端技術各做了什麼？</text>
+      <rect x="12" y="76" width="370" height="440" rx="22" fill="#fff3e8"/>
+      <rect x="415" y="76" width="370" height="440" rx="22" fill="#edf5ff"/>
+      <rect x="818" y="76" width="370" height="440" rx="22" fill="#e6f7f4"/>
+      <g font-size="27" font-weight="750">
+        <text x="197" y="119" fill="#a5410b">① 建立結構</text>
+        <text x="600" y="119" fill="#174fa8">② 設計外觀</text>
+        <text x="1003" y="119" fill="#06675d">③ 加入互動</text>
+      </g>
+      <text x="197" y="152">超文字標記語言（HTML）</text>
+      <text x="600" y="152">階層式樣式表（CSS）</text>
+      <text x="1003" y="152">JavaScript 程式語言</text>
+    </g>
+    <g transform="translate(34 173)">
+      <use href="#window"/>
+      <text x="12" y="78" font-size="26" font-weight="700">校園市集報名</text>
+      <text x="12" y="127">姓名</text>
+      <rect x="58" y="104" width="172" height="31" fill="white" stroke="#686868"/>
+      <text x="64" y="127">小安</text>
+      <rect x="236" y="104" width="62" height="31" rx="2" fill="#eee" stroke="#686868"/>
+      <text x="247" y="127">送出</text>
+    </g>
+    <use href="#next" x="380" y="293"/>
+    <use href="#next" x="783" y="293"/>
+    <g transform="translate(437 173)">
+      <use href="#form"/>
+      <rect x="25" y="176" width="276" height="44" rx="8" fill="#1d59bb"/>
+      <text x="163" y="206" text-anchor="middle" fill="white" font-weight="700">送出</text>
+    </g>
+    <g transform="translate(840 173)">
+      <use href="#form"/>
+      <rect x="25" y="176" width="276" height="44" rx="8" fill="#375679"/>
+      <circle cx="114" cy="198" r="10" stroke="#a6c3dc" stroke-width="4" fill="none"/>
+      <path d="M114 188a10 10 0 0 1 10 10" fill="none" stroke="white" stroke-width="4"/>
+      <text x="140" y="205" fill="white" font-weight="700">送出中</text>
+      <path d="M239 197l6 33 7-10 10 15 7-5-10-14 13-2Z" fill="#142f49" stroke="white" stroke-width="2"/>
+    </g>
+    <g text-anchor="middle" font-size="21">
+      <text x="197" y="456">放入標題、姓名輸入欄</text>
+      <text x="197" y="487">和「送出」按鈕。</text>
+      <text x="600" y="456">調整欄位間距，將按鈕加寬</text>
+      <text x="600" y="487">並改成藍底白字。</text>
+      <text x="1003" y="456">按下後顯示「送出中」，</text>
+      <text x="1003" y="487">收到後端回覆再顯示結果。</text>
+    </g>
+  </g>
+</svg>
