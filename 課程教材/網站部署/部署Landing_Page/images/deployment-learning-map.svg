@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">網站部署學習地圖</title>
+<desc id="desc">測試部署依序完成前兩單元。進階可分別選擇自動更新與個人網域，第 08 章供查詢用量。</desc>
+<rect width="100%" height="100%" fill="#f6f8fc"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<text x="40" y="57" fill="#152f49" font-size="38" font-weight="800">網站部署學習地圖</text>
+<text x="40" y="114" fill="#1c559e" font-size="30" font-weight="750">基礎｜學習與測試部署</text>
+<text x="426" y="113" fill="#152f49" font-size="24" font-weight="500">依序完成兩個單元，使用 Cloudflare 提供的網址。</text>
+<rect x="40" y="141" width="530" height="300" rx="18" fill="#e4efff"/>
+<text x="65" y="190" fill="#1c559e" font-size="29" font-weight="750">第一次發布網站</text>
+<rect x="64" y="218" width="78" height="39" rx="18" fill="#1c559e"/>
+<text x="88.0" y="246" fill="white" font-size="22" font-weight="700">00</text>
+<text x="158" y="246" fill="#152f49" font-size="24" font-weight="500">認識前端與後端的分工</text>
+<rect x="64" y="271" width="78" height="39" rx="18" fill="#1c559e"/>
+<text x="88.0" y="299" fill="white" font-size="22" font-weight="700">01</text>
+<text x="158" y="299" fill="#152f49" font-size="24" font-weight="500">確認首頁、圖片與樣式檔案</text>
+<rect x="64" y="324" width="78" height="39" rx="18" fill="#1c559e"/>
+<text x="88.0" y="352" fill="white" font-size="22" font-weight="700">02</text>
+<text x="158" y="352" fill="#152f49" font-size="24" font-weight="500">上傳網站資料夾，取得作品網址</text>
+<rect x="64" y="377" width="78" height="39" rx="18" fill="#1c559e"/>
+<text x="88.0" y="405" fill="white" font-size="22" font-weight="700">03</text>
+<text x="158" y="405" fill="#152f49" font-size="24" font-weight="500">用手機測試排版、連結與按鈕</text>
+<rect x="630" y="141" width="530" height="300" rx="18" fill="#e4efff"/>
+<text x="655" y="190" fill="#1c559e" font-size="29" font-weight="750">管理網址與更新作品</text>
+<rect x="654" y="218" width="78" height="39" rx="18" fill="#1c559e"/>
+<text x="678.0" y="246" fill="white" font-size="22" font-weight="700">04</text>
+<text x="748" y="246" fill="#152f49" font-size="24" font-weight="500">分辨正式網址與預覽網址</text>
+<rect x="654" y="271" width="78" height="39" rx="18" fill="#1c559e"/>
+<text x="678.0" y="299" fill="white" font-size="22" font-weight="700">05</text>
+<text x="748" y="299" fill="#152f49" font-size="24" font-weight="500">手動更新作品，練習回復舊版</text>
+<path d="M579 287h26v-10l17 14-17 14v-10h-26Z" fill="#1c559e"/>
+<rect x="650" y="331" width="490" height="91" rx="18" fill="white"/>
+<text x="670" y="367" fill="#1c559e" font-size="24" font-weight="750">測試到這裡即可</text>
+<text x="670" y="401" fill="#152f49" font-size="22" font-weight="500">用原網址確認新版，也能切回舊版。</text>
+<text x="40" y="513" fill="#07685c" font-size="30" font-weight="750">進階｜正式上線與持續維護</text>
+<text x="476" y="512" fill="#152f49" font-size="24" font-weight="500">依需求選一項或兩項，也能沿用原本的網站。</text>
+<rect x="40" y="544" width="620" height="361" rx="18" fill="#dcf4ed"/>
+<text x="64" y="593" fill="#07685c" font-size="28" font-weight="750">用 GitHub 自動更新網站</text>
+<rect x="64" y="623" width="78" height="39" rx="18" fill="#07685c"/>
+<text x="88.0" y="651" fill="white" font-size="22" font-weight="700">06</text>
+<text x="158" y="651" fill="#152f49" font-size="24" font-weight="500">建立版本紀錄，首次推送到 GitHub</text>
+<rect x="64" y="677" width="78" height="39" rx="18" fill="#07685c"/>
+<text x="88.0" y="705" fill="white" font-size="22" font-weight="700">07</text>
+<text x="158" y="705" fill="#152f49" font-size="24" font-weight="500">連接 Worker，指定分支與子資料夾</text>
+<rect x="64" y="731" width="78" height="39" rx="18" fill="#07685c"/>
+<text x="80.5" y="759" fill="white" font-size="22" font-weight="700">07A</text>
+<text x="158" y="759" fill="#152f49" font-size="24" font-weight="500">提交並推送改稿，驗收自動部署結果</text>
+<rect x="64" y="785" width="78" height="39" rx="18" fill="#07685c"/>
+<text x="80.5" y="813" fill="white" font-size="22" font-weight="700">07B</text>
+<text x="158" y="813" fill="#152f49" font-size="24" font-weight="500">回家下載專案，換電腦前後同步</text>
+<rect x="64" y="839" width="78" height="39" rx="18" fill="#07685c"/>
+<text x="80.5" y="867" fill="white" font-size="22" font-weight="700">07C</text>
+<text x="158" y="867" fill="#152f49" font-size="24" font-weight="500">分享草稿預覽，確認後再合併上線</text>
+<rect x="680" y="544" width="480" height="361" rx="18" fill="#fff0de"/>
+<text x="705" y="593" fill="#92410d" font-size="28" font-weight="750">使用自己的網域</text>
+<rect x="705" y="623" width="78" height="39" rx="18" fill="#92410d"/>
+<text x="729.0" y="651" fill="white" font-size="22" font-weight="700">09</text>
+<text x="799" y="651" fill="#152f49" font-size="24" font-weight="500">將個人網域連到網站</text>
+<text x="705" y="709" fill="#152f49" font-size="21" font-weight="500">①  準備已有的網域或向 GoDaddy 購買</text>
+<text x="705" y="751" fill="#152f49" font-size="21" font-weight="500">②  在 Cloudflare 新增網域</text>
+<text x="705" y="793" fill="#152f49" font-size="21" font-weight="500">③  到註冊商設定名稱伺服器</text>
+<text x="705" y="835" fill="#152f49" font-size="21" font-weight="500">④  啟用後連到 Worker，用新網址驗收</text>
+<text x="705" y="881" fill="#92410d" font-size="21" font-weight="650">手動更新與自動部署都能搭配個人網域。</text>
+<rect x="40" y="925" width="1120" height="60" rx="18" fill="#152f49"/>
+<text x="66" y="964" fill="white" font-size="22" font-weight="600">08　隨時查閱｜想知道免費額度、檔案大小限制或可用功能，請看「Workers 功能與用量」。</text>
+</g></svg>
