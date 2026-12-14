@@ -1,17 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 312" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-  <title>Cloudflare Drop 上傳結果頁操作示意</title>
-  <rect width="100%" height="100%" fill="#FFFFFF"/>
-  <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#172f48">
-    <rect x="12" y="12" width="936" height="288" rx="14" fill="#eff4fa"/>
-    <text x="42" y="54" text-anchor="start" fill="#172f48" font-size="24" font-weight="700">上傳結果頁（操作示意）</text>
-    <rect x="40" y="76" width="300" height="55" rx="9" fill="#ffffff"/>
-    <text x="190" y="112" text-anchor="middle" fill="#1956ab" font-size="22" font-weight="700">臨時預覽網址 ↗</text>
-    <text x="382" y="112" text-anchor="start" fill="#172f48" font-size="22" font-weight="400">開啟作品檢查畫面，保留這一頁。</text>
-    <rect x="40" y="149" width="300" height="55" rx="9" fill="#1956ab"/>
-    <text x="190" y="185" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">Claim</text>
-    <text x="382" y="185" text-anchor="start" fill="#172f48" font-size="22" font-weight="400">按這裡登入，完成認領才能保留作品。</text>
-    <rect x="40" y="222" width="300" height="55" rx="9" fill="#ffffff"/>
-    <text x="190" y="258" text-anchor="middle" fill="#172f48" font-size="22" font-weight="700">Copy claim link</text>
-    <text x="382" y="258" text-anchor="start" fill="#172f48" font-size="22" font-weight="400">這是認領權限，請勿當成作品連結分享。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 390" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title">
+<title id="title">從運算選單找到網站，第一次建立或回到原作品</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="22" fill="#153552">
+<rect x="16" y="16" width="1048" height="355" rx="18" fill="#f5f7fb"/>
+<text x="43" y="68" font-weight="700">運算</text>
+<rect x="31" y="90" width="246" height="52" rx="10" fill="#d9eaff"/>
+<text x="47" y="124" fill="#124e9b" font-weight="700">Workers 和 Pages</text>
+<g fill="#5c687a" font-size="19">
+<text x="48" y="182">Observability</text>
+<text x="48" y="227">Workers for Platforms</text>
+<text x="48" y="272">Containers</text>
+<text x="48" y="317">Durable Objects</text>
+</g>
+<rect x="294" y="29" width="756" height="328" rx="14" fill="#fff"/>
+<text x="325" y="90" font-size="29" font-weight="700">Workers 和 Pages</text>
+<text x="673" y="87" fill="#1556b3">首次發布 →</text>
+<rect x="807" y="50" width="215" height="58" rx="10" fill="#1556b3"/>
+<text x="826" y="87" fill="white">＋ 建立應用程式</text>
+<rect x="322" y="137" width="698" height="126" rx="12" fill="#e5f7ef" stroke="#208065" stroke-width="2"/>
+<text x="349" y="187" font-size="26" font-weight="700">campus-market</text>
+<text x="349" y="231" font-size="21">campus-market.studio.workers.dev</text>
+<text x="703" y="187" fill="#10624a" font-weight="700">← 改稿時點原作品名稱</text>
+<text x="325" y="320" fill="#566378" font-size="20">介面示意圖　請以自己帳戶中的作品名稱與網址為準。</text>
+</g>
 </svg>

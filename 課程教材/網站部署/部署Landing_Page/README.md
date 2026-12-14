@@ -1,14 +1,14 @@
 # 用 Cloudflare Workers 發布與管理網站
 
-用 Cloudflare Workers 部署你的網站，取得可分享的公開網址。如果是靜態網站（Static Site），可以直接把網站資料夾拖到 Cloudflare Drop 上傳。日後更新內容時，可以手動發布，也可以用 GitHub Desktop 推送變更，讓 Cloudflare 自動部署。
+**第一次交作品，完成第 00 到 03 章即可。** 先在電腦確認檔案，登入 Cloudflare 上傳網站，再用手機檢查排版與按鈕。已有網站資料夾的同學可以直接從 [確認檔案](./01_確認上傳資料夾.md) 開始。
 
-![首次上線用 Cloudflare Drop，日後用 GitHub Desktop 推送到同一個網站](./images/deploy-overview.svg)
+![首次上線從 Cloudflare 控制台發布，日後用 GitHub Desktop 推送到同一個網站](./images/deploy-overview.svg)
 
 ## 第一次發布網站
 
 - [認識前端與後端](./00_認識前端與後端.md)　判斷哪些功能需要後端服務
 - [確認上傳資料夾](./01_確認上傳資料夾.md)　找出包含首頁和圖片的資料夾
-- [用 Cloudflare Drop 發布](./02_用Cloudflare_Drop發布並驗收.md)　拖曳上傳並預覽，登入後保存網站
+- [從 Cloudflare 控制台發布](./02_用Cloudflare_Drop發布並驗收.md)　登入後上傳網站，取得作品網址
 - [確認公開網址](./03_手機驗收.md)　用手機和無痕視窗開啟網站
 
 ## 管理網址與更新作品
@@ -16,7 +16,7 @@
 - [Cloudflare Workers 控制台](./04_Workers控制台.md)　管理正式網址、預覽網址與訪客權限
 - [更新作品或回復舊版](./05_更新與回復版本.md)　沿用原網址換稿，出錯時恢復先前版本
 
-## 用 GitHub Desktop 管理改稿
+## 進階選修・用 GitHub Desktop 管理改稿
 
 - [用 GitHub Desktop 保存改稿](./06_GitHub_Desktop版本管理.md)　用圖形介面提交版本並推送到 GitHub
 - [第一次連接 GitHub 與 Cloudflare](./07_Workers自動部署.md)　設定持續整合與持續部署（CI/CD）

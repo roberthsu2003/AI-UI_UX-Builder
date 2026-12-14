@@ -3,8 +3,8 @@
 <rect width="100%" height="100%" fill="#fff"/>
 <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#153552" text-anchor="middle" font-size="21">
 <rect x="14" y="16" width="700" height="112" rx="16" fill="#fff1df"/>
-<text x="364" y="59" font-size="25" font-weight="700">首次上線　Cloudflare Drop</text>
-<text x="364" y="98">拖入網站資料夾　→　預覽網站　→　登入並保存網站</text>
+<text x="364" y="59" font-size="25" font-weight="700">首次上線　Cloudflare 控制台</text>
+<text x="364" y="98">登入帳戶　→　上傳網站資料夾　→　開啟作品網址</text>
 <rect x="14" y="172" width="303" height="125" rx="16" fill="#e9f0ff"/>
 <text x="166" y="215" font-weight="700">改稿　GitHub Desktop</text>
 <text x="166" y="259">提交並推送到 GitHub</text>

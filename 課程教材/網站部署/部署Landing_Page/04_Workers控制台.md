@@ -4,14 +4,44 @@
 
 登入 [Cloudflare 控制台](https://dash.cloudflare.com/)，先確認左上角的帳戶，再選「運算」→「Workers 和 Pages」→ 點進網站名稱。上方會顯示目前的專案和環境。以下以繁體中文介面中的「生產」環境為例。
 
-![Workers 網域分頁示意，依序標出造訪、正式網址、版本預覽和新增網域](./images/worker-domains.svg)
+**只想找到作品嗎？** 清單中每個名稱代表一個專案。核對名稱下方的網址，再點名稱進入。想了解左側其他選項，可看 [運算選單速查](./08_Workers功能與用量.md)。
+
+![從左側進入作品清單，點原作品名稱管理網站](./images/drop-result.svg)
+
+## 點進作品後，八個分頁各做什麼？
+
+上方的分頁都在管理**同一個網站**。剛發布作品時，先看「概觀」確認專案，按「造訪」看成品。要交作業時到「網域」找網址，改稿後到「部署」確認版本。
+
+![依照專案上方的分頁順序，標出概觀、部署、網域三個交作業常用的入口](./images/worker-tabs.svg)
+
+| 分頁（依畫面由左至右） | 用途 | 以校園市集為例 |
+| --- | --- | --- |
+| **概觀**（Overview） | 快速查看網站名稱、網址與最近一次發布紀錄。 | 同時做了好幾個作品時，先確認開到校園市集，再按右上角「造訪」看成品。 |
+| 指標（Metrics） | 查看網站檔案被讀取的次數、快取命中率和錯誤回應。 | 畫面顯示 31 次資產請求。一次開啟首頁就可能分別載入插畫、樣式和程式檔，不能據此推算有 31 位訪客。 |
+| **部署**（Deployments） | 查看發布歷史，確認目前使用哪一版。 | 把「操場入口」改成「圖書館前廣場」後，先核對發布時間，再開網站確認。詳見 [更新與回復版本](./05_更新與回復版本.md)。 |
+| 可觀測性（Observability） | 查看後端程式執行時留下的紀錄，追查某一次操作。 | 若日後加上報名服務，有人送出失敗時，可提供發生時間給開發人員查詢。畫面顯示「已停用」時，靜態作品仍可正常展示。 |
+| 問題（Issues） | 啟用後，將相似的程式錯誤彙整在一起。 | 多人報名失敗時，可查看同一種錯誤出現幾次。文字被截斷或按鈕太小，仍要用手機檢查。 |
+| **網域**（Domains） | 查看正式網址、預覽網址，也能連接品牌網址。 | 在「生產」那列找正式網址。畫面顯示「沒有自訂網域」時，仍可使用已開啟的 `workers.dev` 網址。 |
+| 存取控制（Access） | 限制哪些人可以開啟作品。 | 畫面顯示「此 Worker 未受 Access 保護」，表示這裡沒有設定看稿權限。若有保密需求，先確認誰能開啟連結。 |
+| 設定（Settings） | 管理專案選項與程式執行環境。 | 市集只提供靜態檔案，部分選項會顯示無法新增。換海報或改文字時，修改原始檔再發布即可。 |
+
+> **要換海報，該按哪裡？** 右上角「新部署」用來上傳新版，「部署」分頁用來查紀錄，「造訪」用來看訪客實際看到的畫面。
 
 ## 先找到能交給客戶的網址
 
+![Workers 網域分頁示意，依序標出造訪、正式網址、版本預覽和新增網域](./images/worker-domains.svg)
+
 1. 點右上角「造訪」，核對畫面是否為目前正式版本。要分享品牌網址時，請直接開啟下方已綁定的完整網域再複製。
 2. 在專案上方選「網域」。網站網址（`Worker URL`）區塊綠色「生產」那一列是平台提供的正式入口。右側開關控制這個入口能否使用。
-3. 灰色「預覽」那一列可能寫著 `*-market.studio.workers.dev`。星號代表多個可能的版本，不能直接複製這串給客戶。要看特定版本，請從「部署」選擇版本並尋找實際可開啟的網址。
-4. 往下看「自訂網域與路由」。若清單已列出 `www.example.com`，請在無痕視窗開啟 `https://www.example.com/` 核對。空白代表還沒有列出自訂設定，平台網址仍可使用。
+
+如果只是繳交公開作品，用手機確認網址能開啟就完成了。
+
+<details>
+<summary>選讀・版本預覽、品牌網址與協作按鈕</summary>
+
+灰色「預覽」那一列可能寫著 `*-market.studio.workers.dev`。星號代表多個可能的版本，不能直接複製這串給客戶。要看特定版本，請從「部署」選擇版本並尋找實際可開啟的網址。
+
+往下看「自訂網域與路由」。若清單已列出 `www.example.com`，請在無痕視窗開啟 `https://www.example.com/` 核對。空白代表還沒有列出自訂設定，平台網址仍可使用。
 
 | 右側按鈕 | 適合何時用 |
 | --- | --- |
@@ -19,28 +49,10 @@
 | 新增路由（Add route） | 既有網站由另一台伺服器提供內容，只想讓指定路徑經過 Worker，例如 `example.com/events/*`。需要對應的代理網域記錄。一般作品集可直接使用新增網域。 |
 | 邀請（Invite） | 給需要協作的成員。送出前檢查帳號、角色和可管理的範圍。只要看作品的客戶，給網站連結即可。 |
 
-## 日常管理先看這四個分頁
-
-| 分頁 | 遇到什麼問題時打開？ | 先看哪裡？ |
-| --- | --- | --- |
-| 概觀（Overview） | 我開對專案了嗎？ | 對照名稱、最近活動與網站入口。 |
-| 部署（Deployments） | 哪一版正在上線？ | 核對生效版本、部署時間、版本識別碼，必要時回復。 |
-| 網域（Domains） | 哪些網址能開啟作品？ | 核對生產、預覽和自訂網域三個入口。 |
-| 存取控制（Access） | 客戶提案只給指定人看？ | 確認保護範圍及允許登入的對象。 |
-
-<details>
-<summary>進階查閱｜網站異常或要設定自動部署時，另外四個分頁怎麼用？</summary>
-
-| 分頁 | 遇到什麼問題時打開？ | 先看哪裡？ |
-| --- | --- | --- |
-| 指標（Metrics） | 改版後錯誤是否增加？ | 選相同長度的日期區間，比較請求數、錯誤與處理時間。一次開頁可能載入多個檔案，請求數不能當作訪客人數。 |
-| 可觀測性（Observability） | 有人回報送出失敗，怎麼找線索？ | 先記下發生時間和網址，再查可用的記錄（Logs）和追蹤（Traces）。未開啟收集時可能沒有歷史資料。 |
-| 問題（Issues） | 同一種程式錯誤是否反覆發生？ | 查看分組後的例外、伺服器錯誤與發生次數。按鈕太小、字體跑版仍要自己看畫面。 |
-| 設定（Settings） | 想讓 GitHub 更新後自動上線？ | 找建置（Builds）連接儲存庫。環境變數、機密和服務綁定由需要後端功能的專案使用。 |
-
 </details>
 
-## 只讓指定客戶看稿
+<details>
+<summary>進階選讀・只讓指定客戶看稿</summary>
 
 開啟預覽功能並不會自動保密。請先用非機密範例測試。
 
@@ -50,6 +62,8 @@
 
 > **關閉預覽不會同時關閉正式網站。** 反過來，停用平台正式網址也不能代替檢查品牌網址。每個對外入口都要分別確認。
 
-官方參考　[網域分頁](https://developers.cloudflare.com/changelog/post/2026-05-14-domains-tab/) · [版本網址與權限](https://developers.cloudflare.com/workers/configuration/previews/) · [正式網址](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) · [路由](https://developers.cloudflare.com/workers/configuration/routing/routes/) · [監測功能](https://developers.cloudflare.com/workers/observability/)
+</details>
+
+官方參考　[網域分頁](https://developers.cloudflare.com/changelog/post/2026-05-14-domains-tab/) · [版本網址與權限](https://developers.cloudflare.com/workers/configuration/previews/) · [正式網址](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) · [路由](https://developers.cloudflare.com/workers/configuration/routing/routes/) · [指標說明](https://developers.cloudflare.com/workers/observability/metrics-and-analytics/) · [問題偵測](https://developers.cloudflare.com/workers/observability/issues/) · [監測功能](https://developers.cloudflare.com/workers/observability/)
 
 [⬅️ 上一章　確認上線](./03_手機驗收.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　更新版本 ➔](./05_更新與回復版本.md)

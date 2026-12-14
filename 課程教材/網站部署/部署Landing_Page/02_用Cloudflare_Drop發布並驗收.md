@@ -1,46 +1,38 @@
-# 用 Cloudflare Drop 發布網站
+# 從 Cloudflare 控制台發布網站
 
 [總覽](./README.md) ｜ [確認檔案](./01_確認上傳資料夾.md) ｜ **拖曳發布** ｜ [確認上線](./03_手機驗收.md)
 
-**Cloudflare Drop 是上傳入口，Cloudflare Workers 是網站上線後的管理服務。** 先透過 Drop 發布靜態檔案，認領後會在帳號中看到一個網站專案（Worker）。下次改稿請回到同一個專案。
+這一章要讓同學用手機打開你的校園市集。先把練習包解開，準備好上一章的 `public` 資料夾。這個練習使用免費方案即可。
 
-上傳前請準備好可收信的電子郵件地址，並確認資料夾內的內容都可以公開。
+## 先看作品清單
 
-![先上傳看臨時預覽，再登入認領，最後確認公開網址](./images/cloudflare-drop-flow.svg)
+1. 登入 [Cloudflare 控制台](https://dash.cloudflare.com/)。第一次使用請先註冊，依畫面提示完成電子郵件驗證。
+2. 確認左上角的帳戶，展開左側「運算」，選「Workers 和 Pages」（`Workers & Pages`）。
+3. **第一次發布**，按清單右上方的「建立應用程式」（`Create application`）。**已經看到自己的作品**，直接點作品名稱。要換稿請看 [更新原網站](./05_更新與回復版本.md)。
 
-## 上傳並看預覽
+![控制台示意圖。左側選 Workers 和 Pages，第一次發布按建立應用程式，改稿點原作品](./images/drop-result.svg)
 
-1. 在電腦開啟 [Cloudflare Drop](https://www.cloudflare.com/drop/)，找到拖曳上傳區。
-2. 將包含 `index.html` 的整個資料夾拖入。也可選用壓縮檔（`.zip`），但打開壓縮檔後應直接看見首頁，外面不要再包一層資料夾。
-3. 上傳完成後，保留結果頁，另開分頁查看臨時預覽。使用練習包時，按「查看地點」應看到「操場入口」。使用自己的作品時，請核對實際的活動資訊、圖片與連結。
-4. 若圖片消失，確認圖片資料夾有一起上傳，並檢查檔名大小寫，例如 `Poster.jpg` 和 `poster.jpg` 必須統一。修正後再上傳。
+> 若看到「找不到事件」或「購買」，請先看左側選單。回到「Workers 和 Pages」就能找到作品清單，不用開通其他服務。
 
-## 辨認結果頁上的三種操作
+## 上傳校園市集
 
-![結果頁操作示意，預覽網站、認領網站和複製認領連結的用途不同](./images/drop-result.svg)
+![登入控制台，建立應用程式，上傳整個 public 資料夾，再開啟作品網址](./images/cloudflare-drop-flow.svg)
 
-| 畫面上的項目 | 點下去會發生什麼？ |
+1. 在建立畫面找到上傳靜態檔案的選項（`Upload your static files`）。這次直接從電腦上傳，略過連接 GitHub 和範本選項。
+2. 把整個 `public` 資料夾拖進上傳區。若畫面列出檔案，確認第一層就有 `index.html`，並包含 `style.css`、`script.js` 和 `images` 裡的插畫。
+3. 確認網站名稱。可用系統提供的名稱，或在可編輯時改成容易辨識的名稱，例如 `campus-market`。按「部署」（`Deploy`），等畫面顯示完成。
+
+## 找到能分享的網址
+
+回到「Workers 和 Pages」，在作品名稱下方找結尾為 `workers.dev` 的網址。點進作品，按「造訪」（`Visit`）或開啟作品網址。看到橘貓海報後，從瀏覽器網址列複製完整連結。
+
+| 網址範例 | 用途 |
 | --- | --- |
-| 臨時預覽網址 | 可以先看網頁。即使打得開，也還沒有把作品存入帳號。 |
-| 認領（`Claim`） | 進入登入或註冊流程，把網站加入自己的 Cloudflare 帳號。 |
-| 複製認領連結（`Copy claim link`） | 取得能認領網站的連結。請自己保管，避免貼到群組或作品集。 |
+| `https://campus-market.studio.workers.dev` | 示範作品網址。分享時請複製自己網站的實際網址。 |
+| `https://dash.cloudflare.com/…` | 管理帳戶與修改作品，請自己保留。 |
 
-> **注意結果頁的倒數**　要在倒數結束前完成整個認領流程。只按下 `Claim` 或停在登入畫面，仍可能逾期。逾期後需要重新上傳。
+用無痕視窗貼上作品網址，試按「查看地點」。看到「操場入口」後，再進入下一章做手機驗收。
 
-## 認領後找到訪客網址
-
-1. 回到上傳結果頁，按 `Claim`。已有帳號請登入，第一次使用則建立帳號，依提示完成電子郵件驗證。
-2. 確認作品要存入的帳號，完成後續提示。進入 [Cloudflare 控制台](https://dash.cloudflare.com/)，在網站服務清單（`Workers & Pages`）找到這次建立的網站（`Worker`）。
-3. 點進專案，按上方「網域」，在網站網址（`Worker URL`）區塊找到綠色「生產」那一列。確認開關已開啟，並看到「任何人皆可造訪此 URL」。
-4. 按右上角「造訪」，核對首頁後複製瀏覽器網址列中的完整網址。沒有自訂網域時，通常是 `https://專案名稱.帳號子網域.workers.dev`。請使用你畫面上的實際值。
-5. 用無痕視窗開啟剛複製的連結。如果網址含有 `dash.cloudflare.com`，請回到上一步重新取得訪客網址。
-
-![在 Workers 網域分頁尋找生產網址，並辨認預覽開關和新增網域按鈕](./images/worker-domains.svg)
-
-## 下次改稿要去哪裡？
-
-將專案管理頁加入書籤。下次修改內容時，到原專案右上角按「新部署」。如果再次從 Drop 首頁上傳，可能會建立另一個專案。詳見 [更新與回復版本](./05_更新與回復版本.md)。
-
-[Cloudflare 官方上傳畫面](https://developers.cloudflare.com/changelog/post/2026-07-08-cloudflare-drag-and-drop/) · [認領與逾期說明](https://developers.cloudflare.com/workers/platform/claim-deployments/#claim-the-account)
+延伸閱讀　[Cloudflare 靜態網站資源](https://developers.cloudflare.com/workers/static-assets/) · [平台提供的網站網址](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/)
 
 [⬅️ 上一章　確認檔案](./01_確認上傳資料夾.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　確認上線 ➔](./03_手機驗收.md)

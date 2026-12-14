@@ -51,7 +51,7 @@ campus-market/
     └── images/         市集主視覺與攤位插畫
 ```
 
-- **先用範例練習**　用瀏覽器開啟 `public/index.html`，按「查看地點」會看到「操場入口」。若還沒有練習用的網站，依照 [Cloudflare Drop 發布教學](./02_用Cloudflare_Drop發布並驗收.md) 只上傳 `public` 資料夾，完成認領。請勿將整份練習包拖到 Drop。
+- **先用範例練習**　用瀏覽器開啟 `public/index.html`，按「查看地點」會看到「操場入口」。若還沒有練習用的網站，依照 [Cloudflare 控制台發布教學](./02_用Cloudflare_Drop發布並驗收.md) 登入後只上傳 `public` 資料夾，確認作品出現在「Workers 和 Pages」清單中。
 - **接手已上線的作品**　先備份，再把 `public` 裡的範例換成自己網站的完整內容。確認首頁直接位於 `public/index.html`，圖片和樣式也要帶齊。若漏換，下一章可能會把正式網站換成校園市集。
 
 ### 只改一個名稱，指定現有的網站

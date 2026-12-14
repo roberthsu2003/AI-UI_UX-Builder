@@ -2,9 +2,29 @@
 
 [總覽](./README.md) ｜ [控制台](./04_Workers控制台.md) ｜ [客戶看稿](./07B_客戶看稿與合併.md) ｜ **功能與用量**
 
-把 Workers 想成網站收到請求時處理工作的地方。訪客開啟海報，可以直接取得圖片；按下報名，則可能需要執行程式來核對名額。這兩種工作有不同的用量計算方式。
+## 運算選單怎麼看？
 
-## 設計交付前先看這幾個數字
+發布校園市集只需要「運算」裡的 **Workers 和 Pages**。其他選項是不同用途的工具，看到空白圖表或升級按鈕，都可以先回作品清單。
+
+![控制台示意圖，左側選取 Workers 和 Pages，右側列出作品與網址](./images/drop-result.svg)
+
+| 截圖中的選項 | 用設計情境理解 |
+| --- | --- |
+| Workers 和 Pages | 上傳作品、找回網址、進入原專案更新內容。 |
+| 可觀測性（Observability） | 協助查找程式執行時的錯誤。「找不到事件」只表示這次查詢沒有資料。要確認排版，請直接開作品網址。 |
+| Workers for Platforms | 給經營建站平台、讓其他人也能發布網站的團隊使用。 |
+| 容器（Containers） | 執行需要特定軟體環境的程式，例如影片轉檔。 |
+| Durable Objects | 讓多人共用即時狀態，例如協作白板上同步移動的游標。 |
+| 工作流程（Workflows） | 安排多步驟任務，例如收到報名、等候審核，再寄通知。 |
+| 瀏覽器執行（Browser Rendering） | 讓程式自動開啟網頁、產生截圖。課堂上直接用手機驗收即可。 |
+| Workers 方案 | 查看目前方案。校園市集只提供靜態檔案，可沿用免費方案。 |
+
+## 每日十萬次是十萬位訪客嗎？
+
+這個數字計算的是免費方案中執行後端程式的請求次數。校園市集的篩選功能在訪客的瀏覽器內執行，直接提供首頁、樣式、程式檔和圖片的請求不計入這項額度。詳見 [Cloudflare 靜態資源計費](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)。
+
+<details>
+<summary>選讀・檔案大小與免費方案用量</summary>
 
 | 免費方案項目 | 官方限制 | 對設計者的影響 |
 | --- | --- | --- |
@@ -15,7 +35,10 @@
 
 用量與方案可能調整，請核對 [靜態資源計費](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)、[平台限制](https://developers.cloudflare.com/workers/platform/limits/)、[程式計費](https://developers.cloudflare.com/workers/platform/pricing/) 與 [建置用量](https://developers.cloudflare.com/workers/ci-cd/builds/limits-and-pricing/)。
 
-## 從設計需求找功能
+</details>
+
+<details>
+<summary>選讀・改版、預覽與問題排查</summary>
 
 | 需求 | 可用功能 | 交付時要確認 |
 | --- | --- | --- |
@@ -27,9 +50,11 @@
 | 分批發布新版 | [漸進式部署（Gradual Deployments）](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/gradual-deployments/) | 將流量分配給兩個版本。需要另外設計成效追蹤，才能判斷哪個設計較好。 |
 | 查詢開站後的異常 | [指標](https://developers.cloudflare.com/workers/observability/metrics-and-analytics/)、[問題](https://developers.cloudflare.com/workers/observability/issues/)與[記錄查詢](https://developers.cloudflare.com/workers/observability/) | 提供出錯網址、發生時間與操作步驟。可用功能包含即時記錄、追蹤、查詢與匯出，依啟用狀態及方案而異。 |
 
+</details>
+
 ## 需要後端或其他服務的功能
 
-以下功能需要額外配置或開發。把畫面拖進 Drop，不會自動建立資料庫、會員系統或收件流程。每項服務的價格和額度也要分別確認。
+以下功能需要額外配置或開發。上傳網站檔案，不會自動建立資料庫、會員系統或收件流程。每項服務的價格和額度也要分別確認。
 
 <details>
 <summary>報名資料、公告、圖片與影片</summary>

@@ -27,7 +27,7 @@
 
 ### 讓 Cloudflare 管理網域記錄
 
-1. 登入認領網站的 [Cloudflare 帳號](https://dash.cloudflare.com/)，在網域（`Domains`）選加入網域（`Onboard a domain`）。輸入根網域 `example.com`，這一步不加 `event`。
+1. 登入管理網站的 [Cloudflare 帳號](https://dash.cloudflare.com/)，在網域（`Domains`）選加入網域（`Onboard a domain`）。輸入根網域 `example.com`，這一步不加 `event`。
 2. 選擇掃描現有記錄，按繼續（`Continue`），確認方案與費用。逐筆核對掃描結果，補齊漏掉的記錄，再複製 Cloudflare 指派的名稱伺服器。
 3. 若已啟用網域名稱系統安全擴充（DNSSEC），先依 [Cloudflare 網域加入指引](https://developers.cloudflare.com/fundamentals/manage-domains/add-site/) 在原註冊商停用，完成切換後再依新設定重新啟用。
 4. 回 GoDaddy 網域組合，選取網域，進入 `DNS` → 名稱伺服器（`Nameservers`）→ 變更名稱伺服器。選擇自行輸入，將舊值換成 Cloudflare 指派的完整清單，儲存並確認。
@@ -35,7 +35,7 @@
 
 ### 綁定活動網址
 
-1. 在左側選「運算」→「Workers 和 Pages」→ 選擇已認領的網站。點上方「網域」，找到「自訂網域與路由」，按右側藍色的「新增網域」。這一步請選網站內的分頁，左側的「網域」管理整個帳號。
+1. 在左側選「運算」→「Workers 和 Pages」→ 選擇已發布的網站。點上方「網域」，找到「自訂網域與路由」，按右側藍色的「新增網域」。這一步請選網站內的分頁，左側的「網域」管理整個帳號。
 2. 輸入完整的 `event.example.com`，按新增自訂網域（`Add Custom Domain`）。Cloudflare 會建立所需記錄並申請憑證。若提示名稱已使用，先查明原用途，或改用尚未使用的名稱。
 
 [GoDaddy 更換名稱伺服器圖解](https://www.godaddy.com/zh/help/change-my-domain-nameservers-664) · [Cloudflare 自訂網域設定](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
