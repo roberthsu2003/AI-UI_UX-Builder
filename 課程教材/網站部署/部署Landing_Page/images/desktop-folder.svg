@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 300" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">在 GitHub Desktop 選取整個專案</title>
+<desc id="desc">選取 campus-market。裡面的 landing-page 和 public 是網站子資料夾。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<defs><g id="folder"><path fill="#d5911d" d="M0 0h18l6 6h26v30H0Z"/><rect y="10" width="50" height="26" rx="3" fill="#ffcb59"/></g></defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="26" fill="#193951">
+<rect x="16" y="16" width="1008" height="268" rx="18" fill="#f2f6fb"/>
+<rect x="36" y="34" width="968" height="74" rx="13" fill="#d7f6eb" stroke="#08735d" stroke-width="2"/>
+<path d="M79 109v46h49m22 29v48h48" fill="none" stroke="#758da3" stroke-width="3"/>
+<use href="#folder" x="54" y="52"/><use href="#folder" x="136" y="136"/><use href="#folder" x="208" y="214"/>
+<g font-weight="700" fill="#065d4d"><text x="126" y="80">campus-market</text><text x="500" y="80">✓ 選這一層，管理整個專案</text></g>
+<text x="208" y="164">landing-page</text><text x="500" y="164">這次要發布的網站</text>
+<text x="280" y="242">public</text><text x="500" y="242">首頁、圖片與樣式檔案</text>
+</g></svg>

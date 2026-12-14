@@ -1,33 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img">
-<title>從教室電腦到正式網站</title>
-<rect width="100%" height="100%" fill="#f5f8fc"/>
-<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">
-<text x="600" y="57" font-size="34" fill="#16334c" font-weight="700">從教室電腦到正式網站</text>
-<rect x="32" y="102" width="326" height="347" rx="16" fill="#e3efff"/>
-<rect x="32" y="102" width="326" height="72" rx="16" fill="#215da3"/>
-<text x="195" y="148" font-size="26" fill="white" font-weight="700">教室電腦</text>
-<text x="195" y="227" font-size="22" fill="#215da3" font-weight="650">GitHub Desktop</text>
-<text x="195" y="285" font-size="22" fill="#16334c" font-weight="500">管理 campus-market</text>
-<text x="195" y="343" font-size="22" fill="#215da3" font-weight="650">提交（Commit）</text>
-<text x="195" y="401" font-size="22" fill="#16334c" font-weight="500">版本先留在本機</text>
-<rect x="437" y="102" width="326" height="347" rx="16" fill="#d9f4ed"/>
-<rect x="437" y="102" width="326" height="72" rx="16" fill="#006c63"/>
-<text x="600" y="148" font-size="26" fill="white" font-weight="700">GitHub</text>
-<text x="600" y="227" font-size="22" fill="#006c63" font-weight="650">campus-market</text>
-<text x="600" y="285" font-size="22" fill="#16334c" font-weight="500">正式分支 main</text>
-<text x="600" y="343" font-size="22" fill="#006c63" font-weight="650">landing-page/</text>
-<text x="600" y="401" font-size="22" fill="#16334c" font-weight="500">保留原始檔與提交紀錄</text>
-<rect x="842" y="102" width="326" height="347" rx="16" fill="#fff0de"/>
-<rect x="842" y="102" width="326" height="72" rx="16" fill="#974408"/>
-<text x="1005" y="148" font-size="26" fill="white" font-weight="700">Cloudflare Workers</text>
-<text x="1005" y="227" font-size="22" fill="#974408" font-weight="650">在 /landing-page/ 建置</text>
-<text x="1005" y="285" font-size="22" fill="#16334c" font-weight="500">執行 node check.mjs</text>
-<text x="1005" y="343" font-size="22" fill="#974408" font-weight="650">依 wrangler.jsonc 部署</text>
-<text x="1005" y="401" font-size="22" fill="#16334c" font-weight="500">只發布 public 裡的檔案</text>
-<path d="M367 302 H417" stroke="#215da3" stroke-width="5"/><path d="M429 302 l-19 -11 v22 Z" fill="#215da3"/>
-<text x="398" y="277" font-size="21" fill="#215da3" font-weight="700">推送</text>
-<path d="M772 302 H822" stroke="#006c63" stroke-width="5"/><path d="M834 302 l-19 -11 v22 Z" fill="#006c63"/>
-<text x="803" y="277" font-size="21" fill="#006c63" font-weight="700">建置</text>
-<rect x="32" y="483" width="1136" height="85" rx="16" fill="#16334c"/>
-<text x="600" y="535" font-size="23" fill="white" font-weight="600">按 Commit to main 保存版本　→　按 Push origin 同步到 GitHub　→　部署成功後驗收網站</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 626" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">改稿後，推送到 GitHub 就能更新網站</title>
+<desc id="desc">第 07 章設定完成後，在本機提交改稿，推送到雲端 GitHub 儲存庫。Cloudflare 自動部署，成功後訪客從原網址看到新版。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<defs>
+  <g id="poster">
+    <rect width="172" height="106" rx="5" fill="#fff2ca"/>
+    <circle cx="137" cy="26" r="16" fill="#ff9649"/>
+    <path d="M0 72 Q45 39 90 72 T172 66 V106 H0Z" fill="#55b79c"/>
+    <path d="M0 85 Q55 106 112 79 T172 88 V106 H0Z" fill="#10685f"/>
+    <text x="16" y="38" fill="#183b48" font-size="22" font-weight="800" text-anchor="start">校園市集</text>
+  </g>
+  <g id="arrow" fill="#193a56">
+    <path d="M0 0H83V-12L106 4 83 20V8H0Z"/>
+  </g>
+</defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle" fill="#16324b" font-size="24">
+  <text x="600" y="55" font-size="36" font-weight="800">改稿後，推送到 GitHub 就能更新網站</text>
+  <text x="600" y="98" fill="#405c72">完成第 07 章的自動部署設定後，每次只需上傳一次。</text>
+  <rect x="24" y="133" width="315" height="370" rx="24" fill="#eaf3ff"/>
+  <rect x="369" y="133" width="807" height="370" rx="24" fill="#edf8f5"/>
+  <g font-weight="750" font-size="25">
+    <text x="182" y="178" fill="#20539b">本機電腦</text>
+    <path d="M687 177a12 12 0 0 1-2-24 18 18 0 0 1 34 4 10 10 0 1 1 1 20Z" fill="#087562"/>
+    <text x="779" y="178" fill="#086653">雲端</text>
+  </g>
+  <g transform="translate(96 222)">
+    <rect x="-10" y="-10" width="192" height="126" rx="10" fill="#214a72"/>
+    <use href="#poster"/>
+    <path d="M-27 119H199L187 130H-15Z" fill="#214a72"/>
+  </g>
+  <g transform="translate(540 211)">
+    <rect x="-12" y="0" width="172" height="112" rx="10" fill="#a4dbcd"/>
+    <rect x="-23" y="12" width="172" height="112" rx="10" fill="#4ca491"/>
+    <rect x="-35" y="24" width="172" height="112" rx="10" fill="#fff" stroke="#10665b" stroke-width="4"/>
+    <path d="M-12 49V109" stroke="#087562" stroke-width="4"/>
+    <g fill="#087562"><circle cx="-12" cy="49" r="7"/><circle cx="-12" cy="79" r="7"/><circle cx="-12" cy="109" r="7"/></g>
+    <text x="61" y="56" font-size="19" font-weight="750" fill="#075f52">換上新海報</text>
+    <path d="M9 79H109M9 109H75" stroke="#b2cdc8" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(918 239)">
+    <rect x="-8" y="-28" width="188" height="142" rx="10" fill="#214758"/>
+    <path d="M6-14H8M19-14H21M32-14H34" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <rect x="51" y="-18" width="118" height="8" rx="4" fill="#c3d5dd"/>
+    <use href="#poster"/>
+  </g>
+  <use href="#arrow" x="337" y="288"/><use href="#arrow" x="753" y="288"/>
+  <g font-weight="750" font-size="23">
+    <text x="390" y="261">推送</text><text x="390" y="335" fill="#20539b">Push origin</text>
+    <text x="806" y="261">自動部署</text><text x="806" y="335" fill="#086653">免再上傳</text>
+  </g>
+  <g font-weight="750" font-size="26">
+    <text x="182" y="399">GitHub Desktop</text>
+    <text x="591" y="399">GitHub 儲存庫</text>
+    <text x="1004" y="399">Cloudflare Workers</text>
+  </g>
+  <text x="182" y="440">換海報、改文案</text><text x="182" y="476">提交後留在本機</text>
+  <text x="591" y="440">收到最新版本</text><text x="591" y="476">保留每次改稿紀錄</text>
+  <text x="1004" y="440">發布成功後</text><text x="1004" y="476">原網址顯示新海報</text>
+  <rect x="24" y="530" width="1152" height="74" rx="16" fill="#16324b"/>
+  <text x="600" y="576" fill="#fff" font-size="25" font-weight="650">你負責提交與推送　→　Cloudflare 負責發布　→　打開原網址，確認訪客看到的畫面</text>
+</g>
+</svg>

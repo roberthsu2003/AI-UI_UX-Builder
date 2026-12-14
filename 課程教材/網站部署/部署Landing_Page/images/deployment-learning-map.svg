@@ -36,26 +36,23 @@
 <text x="476" y="512" fill="#152f49" font-size="24" font-weight="500">依需求選一項或兩項，也能沿用原本的網站。</text>
 <rect x="40" y="544" width="620" height="361" rx="18" fill="#dcf4ed"/>
 <text x="64" y="593" fill="#07685c" font-size="28" font-weight="750">用 GitHub 自動更新網站</text>
-<rect x="64" y="623" width="78" height="39" rx="18" fill="#07685c"/>
-<text x="88.0" y="651" fill="white" font-size="22" font-weight="700">06</text>
-<text x="158" y="651" fill="#152f49" font-size="24" font-weight="500">建立版本紀錄，首次推送到 GitHub</text>
-<rect x="64" y="677" width="78" height="39" rx="18" fill="#07685c"/>
-<text x="88.0" y="705" fill="white" font-size="22" font-weight="700">07</text>
-<text x="158" y="705" fill="#152f49" font-size="24" font-weight="500">連接 Worker，指定分支與子資料夾</text>
-<rect x="64" y="731" width="78" height="39" rx="18" fill="#07685c"/>
-<text x="80.5" y="759" fill="white" font-size="22" font-weight="700">07A</text>
-<text x="158" y="759" fill="#152f49" font-size="24" font-weight="500">提交並推送改稿，驗收自動部署結果</text>
-<rect x="64" y="785" width="78" height="39" rx="18" fill="#07685c"/>
-<text x="80.5" y="813" fill="white" font-size="22" font-weight="700">07B</text>
-<text x="158" y="813" fill="#152f49" font-size="24" font-weight="500">回家下載專案，換電腦前後同步</text>
-<rect x="64" y="839" width="78" height="39" rx="18" fill="#07685c"/>
-<text x="80.5" y="867" fill="white" font-size="22" font-weight="700">07C</text>
-<text x="158" y="867" fill="#152f49" font-size="24" font-weight="500">分享草稿預覽，確認後再合併上線</text>
+<rect x="64" y="631" width="78" height="39" rx="18" fill="#07685c"/>
+<text x="88.0" y="659" fill="white" font-size="22" font-weight="700">06</text>
+<text x="158" y="659" fill="#152f49" font-size="24" font-weight="500">建立版本紀錄，首次推送到 GitHub</text>
+<rect x="64" y="697" width="78" height="39" rx="18" fill="#07685c"/>
+<text x="88.0" y="725" fill="white" font-size="22" font-weight="700">07</text>
+<text x="158" y="725" fill="#152f49" font-size="24" font-weight="500">連接 Worker，選擇要發布的資料夾</text>
+<rect x="64" y="763" width="78" height="39" rx="18" fill="#07685c"/>
+<text x="80.5" y="791" fill="white" font-size="22" font-weight="700">07A</text>
+<text x="158" y="791" fill="#152f49" font-size="24" font-weight="500">提交並推送改稿，驗收自動部署結果</text>
+<rect x="64" y="829" width="78" height="39" rx="18" fill="#07685c"/>
+<text x="80.5" y="857" fill="white" font-size="22" font-weight="700">07B</text>
+<text x="158" y="857" fill="#152f49" font-size="24" font-weight="500">回家下載專案，換電腦前後同步</text>
 <rect x="680" y="544" width="480" height="361" rx="18" fill="#fff0de"/>
 <text x="705" y="593" fill="#92410d" font-size="28" font-weight="750">使用自己的網域</text>
-<rect x="705" y="623" width="78" height="39" rx="18" fill="#92410d"/>
-<text x="729.0" y="651" fill="white" font-size="22" font-weight="700">09</text>
-<text x="799" y="651" fill="#152f49" font-size="24" font-weight="500">將個人網域連到網站</text>
+<rect x="705" y="631" width="78" height="39" rx="18" fill="#92410d"/>
+<text x="729.0" y="659" fill="white" font-size="22" font-weight="700">09</text>
+<text x="799" y="659" fill="#152f49" font-size="24" font-weight="500">將個人網域連到網站</text>
 <text x="705" y="709" fill="#152f49" font-size="21" font-weight="500">①  準備已有的網域或向 GoDaddy 購買</text>
 <text x="705" y="751" fill="#152f49" font-size="21" font-weight="500">②  在 Cloudflare 新增網域</text>
 <text x="705" y="793" fill="#152f49" font-size="21" font-weight="500">③  到註冊商設定名稱伺服器</text>

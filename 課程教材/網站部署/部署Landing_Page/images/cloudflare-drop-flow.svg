@@ -1,22 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 487" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
 <title id="title">解開練習包後，只拖曳 public 資料夾</title>
-<desc id="desc">左邊為解壓縮後的電腦檔案，右邊為上傳內容示意。兩個設定和檢查檔案留在電腦。</desc>
+<desc id="desc">左邊為解壓縮後的電腦檔案，右邊為上傳內容示意。部署設定檔留在電腦。</desc>
 <rect width="100%" height="100%" fill="#fff"/>
 <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
 <text x="32" y="49" font-size="32" fill="#142f47" font-weight="750" text-anchor="start">解開練習包後，只拖曳 public 資料夾</text>
 <text x="1166" y="46" font-size="18" fill="#425d73" font-weight="500" text-anchor="end">Cloudflare 控制台示意圖</text>
 <rect x="25" y="80" width="484" height="321" rx="14" fill="#f1f5f9" stroke="#cbd8e5" stroke-width="2"/>
 <text x="50" y="124" font-size="25" fill="#142f47" font-weight="700" text-anchor="start">電腦上的練習包</text>
-<path d="M68 156v192h36M68 188h36M68 279h36" fill="none" stroke="#425d73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 156v123h36M68 188h36" fill="none" stroke="#425d73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="104" y="150" width="378" height="76" rx="12" fill="#e0f6ee" stroke="#076b56" stroke-width="2"/>
 <path d="M127 209v-44h26l8 8h31v36Z" fill="#e29a29"/><rect x="127" y="178" width="65" height="31" rx="3" fill="#ffca57"/>
 <text x="211" y="197" font-size="27" fill="#076b56" font-weight="700" text-anchor="start">public</text>
 <text x="317" y="196" font-size="22" fill="#076b56" font-weight="650" text-anchor="start">整個拖曳</text>
 <path transform="translate(432 194)" d="M0 0l6 39 9-12 12 17 8-6-12-17 16-2Z" fill="#193751" stroke="#fff" stroke-width="2"/>
-<text x="122" y="287" font-size="22" fill="#425d73" font-weight="400" text-anchor="start">check.mjs</text>
-<text x="122" y="356" font-size="22" fill="#425d73" font-weight="400" text-anchor="start">wrangler.jsonc</text>
+<text x="122" y="287" font-size="22" fill="#425d73" font-weight="400" text-anchor="start">外層設定檔</text>
+<text x="122" y="356" font-size="22" fill="#425d73" font-weight="400" text-anchor="start">只上傳要公開的作品</text>
 <text x="335" y="287" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">留在電腦</text>
-<text x="335" y="356" font-size="21" fill="#425d73" font-weight="400" text-anchor="start">留在電腦</text>
 <path d="M490 187H650m-20-17 20 17-20 17" fill="none" stroke="#1558bc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="574" y="155" font-size="20" fill="#1558bc" font-weight="600" text-anchor="middle">拖入上傳區</text>
 <rect x="672" y="80" width="500" height="321" rx="14" fill="#eaf2ff" stroke="#1558bc" stroke-width="2"/>

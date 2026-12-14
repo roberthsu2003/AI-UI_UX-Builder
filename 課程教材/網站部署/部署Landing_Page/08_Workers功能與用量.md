@@ -1,6 +1,6 @@
 # Cloudflare Workers 功能與用量速查
 
-[總覽](./README.md) ｜ [控制台](./04_Workers控制台.md) ｜ [客戶看稿](./07C_客戶看稿與合併.md) ｜ **功能與用量**
+[總覽](./README.md) ｜ [控制台](./04_Workers控制台.md) ｜ [回家接續](./07B_回家接續編輯.md) ｜ **功能與用量**
 
 ## 運算選單怎麼看？
 
@@ -46,7 +46,6 @@
 | 改版後保留舊海報連結 | [重新導向（Redirects）](https://developers.cloudflare.com/workers/static-assets/redirects/) | 請製作者在發布資料夾加入 `_redirects`，列出舊路徑與新路徑，測試舊連結。 |
 | 設定快取或允許嵌入的網站 | [回應標頭（Headers）](https://developers.cloudflare.com/workers/static-assets/headers/) | 靜態檔案可用 `_headers` 設定。由程式產生的回應需另外處理。 |
 | 單頁作品重新整理出現找不到頁面 | [資源路由（Asset Routing）](https://developers.cloudflare.com/workers/static-assets/binding/) | 確認是獨立頁面、單頁應用程式（SPA）還是需要自訂錯誤頁，再決定找不到檔案時顯示什麼。 |
-| 讓客戶先看稿 | [預覽網址](https://developers.cloudflare.com/workers/configuration/previews/)與 Cloudflare Access | 區分版本網址和建置產生的預覽，逐一測試允許與未允許的帳號。 |
 | 分批發布新版 | [漸進式部署（Gradual Deployments）](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/gradual-deployments/) | 將流量分配給兩個版本。需要另外設計成效追蹤，才能判斷哪個設計較好。 |
 | 查詢開站後的異常 | [指標](https://developers.cloudflare.com/workers/observability/metrics-and-analytics/)、[問題](https://developers.cloudflare.com/workers/observability/issues/)與[記錄查詢](https://developers.cloudflare.com/workers/observability/) | 提供出錯網址、發生時間與操作步驟。可用功能包含即時記錄、追蹤、查詢與匯出，依啟用狀態及方案而異。 |
 
@@ -91,4 +90,4 @@
 
 進一步查看 [Workers 功能總覽](https://developers.cloudflare.com/workers/)、[可連接的服務清單](https://developers.cloudflare.com/workers/configuration/bindings/) 與 [機密管理](https://developers.cloudflare.com/workers/configuration/secrets/)。
 
-[⬅️ 上一章　客戶看稿](./07C_客戶看稿與合併.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　自己的網域 ➔](./09_GoDaddy網域註冊與設定.md)
+[⬅️ 上一章　回家接續](./07B_回家接續編輯.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　自己的網域 ➔](./09_GoDaddy網域註冊與設定.md)

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 350" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title">
+<title id="title">對照 GitHub 資料夾與 Cloudflare 根目錄</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+<rect x="12" y="12" width="1056" height="326" rx="14" fill="#f2f6fb"/>
+<rect x="36" y="90" width="1008" height="64" rx="14" fill="#d2f4e9"/>
+<path d="M62 69v53h34 M112 151v42h39 M169 218v45h39" stroke="#7891a8" stroke-width="3" fill="none"/>
+<text x="48" y="60" fill="#193651" font-size="26" font-weight="500" text-anchor="start">campus-market/</text>
+<text x="484" y="60" fill="#193651" font-size="26" font-weight="500" text-anchor="start">第 06 章加入 GitHub Desktop 的專案</text>
+<text x="105" y="130" fill="#00634f" font-size="26" font-weight="750" text-anchor="start">landing-page/</text>
+<text x="484" y="130" fill="#00634f" font-size="26" font-weight="750" text-anchor="start">根目錄填 /landing-page</text>
+<text x="162" y="200" fill="#193651" font-size="26" font-weight="500" text-anchor="start">public/</text>
+<text x="484" y="200" fill="#193651" font-size="26" font-weight="500" text-anchor="start">網站內容</text>
+<text x="218" y="270" fill="#193651" font-size="26" font-weight="500" text-anchor="start">index.html</text>
+<text x="484" y="270" fill="#193651" font-size="26" font-weight="500" text-anchor="start">訪客看到的首頁</text>
+<text x="484" y="311" fill="#076657" font-size="23" font-weight="650" text-anchor="start"></text>
+</g></svg>

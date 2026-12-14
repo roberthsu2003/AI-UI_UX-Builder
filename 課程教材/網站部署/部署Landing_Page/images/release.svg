@@ -6,7 +6,7 @@
     <rect x="12" y="67" width="288" height="146" rx="14" fill="#eff4fa"/>
     <text x="156" y="103" text-anchor="middle" fill="#1956ab" font-size="20" font-weight="700">GitHub Desktop</text>
     <text x="156" y="150" text-anchor="middle" fill="#172f48" font-size="24" font-weight="700">提交後推送</text>
-    <text x="156" y="187" text-anchor="middle" fill="#172f48" font-size="20" font-weight="400">核對分支與檔案差異</text>
+    <text x="156" y="187" text-anchor="middle" fill="#172f48" font-size="20" font-weight="400">核對這次改動的檔案</text>
     <path d="M306 140h23m-9-9 9 9-9 9" fill="none" stroke="#61809a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
     <rect x="336" y="67" width="288" height="146" rx="14" fill="#fff0db"/>
     <text x="480" y="103" text-anchor="middle" fill="#9c4614" font-size="20" font-weight="700">GitHub</text>

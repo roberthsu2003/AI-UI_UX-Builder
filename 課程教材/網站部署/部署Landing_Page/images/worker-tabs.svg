@@ -82,7 +82,7 @@
 <rect x="26" y="643" width="566" height="122" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>
 <circle cx="59" cy="675" r="18" fill="#425d73"/>
 <text x="59" y="682" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">7</text>
-<text x="91" y="682" font-size="22" fill="#425d73" font-weight="700" text-anchor="start">Access　限制看稿對象</text>
+<text x="91" y="682" font-size="22" fill="#425d73" font-weight="700" text-anchor="start">Access　限制訪客權限</text>
 <text x="47" y="719" font-size="22" fill="#142f47" font-weight="650" text-anchor="start">誰能開啟這份提案？</text>
 <text x="47" y="749" font-size="20" fill="#425d73" font-weight="400" text-anchor="start">查看是否已啟用保護，以及允許的對象。</text>
 <rect x="608" y="643" width="566" height="122" rx="12" fill="#f1f5f9" stroke="none" stroke-width="2"/>

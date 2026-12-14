@@ -21,7 +21,7 @@
 
 在建立畫面選「上傳靜態檔案」（`Upload your static files`）。這次使用電腦裡的檔案，可以略過連接 GitHub 和選擇範本。
 
-把整個 **`public` 資料夾** 拖進上傳區。只拖首頁會漏掉圖片、樣式和互動程式。外層的 `check.mjs` 和 `wrangler.jsonc` 留在電腦裡。
+把整個 **`public` 資料夾** 拖進上傳區。只拖首頁會漏掉圖片、樣式和互動程式。外層的設定檔留在電腦裡。
 
 ![解開練習包後，只拖曳 public 資料夾。上傳內容包含首頁、樣式檔、程式檔和四張插畫](./images/cloudflare-drop-flow.svg)
 
