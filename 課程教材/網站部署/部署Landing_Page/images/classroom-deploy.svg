@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img">
+<title>從教室電腦到正式網站</title>
+<rect width="100%" height="100%" fill="#f5f8fc"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">
+<text x="600" y="57" font-size="34" fill="#16334c" font-weight="700">從教室電腦到正式網站</text>
+<rect x="32" y="102" width="326" height="347" rx="16" fill="#e3efff"/>
+<rect x="32" y="102" width="326" height="72" rx="16" fill="#215da3"/>
+<text x="195" y="148" font-size="26" fill="white" font-weight="700">教室電腦</text>
+<text x="195" y="227" font-size="22" fill="#215da3" font-weight="650">GitHub Desktop</text>
+<text x="195" y="285" font-size="22" fill="#16334c" font-weight="500">管理 campus-market</text>
+<text x="195" y="343" font-size="22" fill="#215da3" font-weight="650">提交（Commit）</text>
+<text x="195" y="401" font-size="22" fill="#16334c" font-weight="500">版本先留在本機</text>
+<rect x="437" y="102" width="326" height="347" rx="16" fill="#d9f4ed"/>
+<rect x="437" y="102" width="326" height="72" rx="16" fill="#006c63"/>
+<text x="600" y="148" font-size="26" fill="white" font-weight="700">GitHub</text>
+<text x="600" y="227" font-size="22" fill="#006c63" font-weight="650">campus-market</text>
+<text x="600" y="285" font-size="22" fill="#16334c" font-weight="500">正式分支 main</text>
+<text x="600" y="343" font-size="22" fill="#006c63" font-weight="650">landing-page/</text>
+<text x="600" y="401" font-size="22" fill="#16334c" font-weight="500">保留原始檔與提交紀錄</text>
+<rect x="842" y="102" width="326" height="347" rx="16" fill="#fff0de"/>
+<rect x="842" y="102" width="326" height="72" rx="16" fill="#974408"/>
+<text x="1005" y="148" font-size="26" fill="white" font-weight="700">Cloudflare Workers</text>
+<text x="1005" y="227" font-size="22" fill="#974408" font-weight="650">在 /landing-page/ 建置</text>
+<text x="1005" y="285" font-size="22" fill="#16334c" font-weight="500">執行 node check.mjs</text>
+<text x="1005" y="343" font-size="22" fill="#974408" font-weight="650">依 wrangler.jsonc 部署</text>
+<text x="1005" y="401" font-size="22" fill="#16334c" font-weight="500">只發布 public 裡的檔案</text>
+<path d="M367 302 H417" stroke="#215da3" stroke-width="5"/><path d="M429 302 l-19 -11 v22 Z" fill="#215da3"/>
+<text x="398" y="277" font-size="21" fill="#215da3" font-weight="700">推送</text>
+<path d="M772 302 H822" stroke="#006c63" stroke-width="5"/><path d="M834 302 l-19 -11 v22 Z" fill="#006c63"/>
+<text x="803" y="277" font-size="21" fill="#006c63" font-weight="700">建置</text>
+<rect x="32" y="483" width="1136" height="85" rx="16" fill="#16334c"/>
+<text x="600" y="535" font-size="23" fill="white" font-weight="600">按 Commit to main 保存版本　→　按 Push origin 同步到 GitHub　→　部署成功後驗收網站</text>
+</g></svg>

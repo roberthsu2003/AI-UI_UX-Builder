@@ -1,8 +1,8 @@
 # 第一次連接 GitHub 與 Cloudflare
 
-[總覽](./README.md) ｜ [GitHub Desktop](./06_GitHub_Desktop版本管理.md) ｜ **首次設定** ｜ [日常改稿](./07A_日常改稿與發布.md)
+[總覽](./README.md) ｜ [06A 回家接續](./06A_回家接續編輯.md) ｜ **首次設定** ｜ [日常改稿](./07A_日常改稿與發布.md)
 
-這次只設定一次。接好後，Cloudflare 會留意 GitHub 上的改動，依照你推送的分支決定要更新正式網站或產生草稿預覽。
+若第 06 章已連接成功，直接核對下表，不必重新連接。接好後，Cloudflare 會留意 GitHub 上的改動，依照你推送的分支決定要更新正式網站或產生草稿預覽。
 
 ![推送後由 Workers Builds 檢查，失敗停下，成功才更新正式網址](./images/deploy-overview.svg)
 
@@ -24,7 +24,7 @@
 | 設定欄位 | 本練習填法 |
 | --- | --- |
 | 正式分支（Production branch） | `main`，或建立儲存庫時記下的實際名稱 |
-| 根目錄（Root directory） | 保留儲存庫根目錄。這一層要能找到 `check.mjs` 和 `wrangler.jsonc`，不要選 `public` |
+| 根目錄（Root directory） | 本例填 `/landing-page/`。若檔案就在最外層則填 `/`。這一層要能找到 `check.mjs` 和 `wrangler.jsonc`，不要選 `public` |
 | 建置指令（Build command） | `node check.mjs`，執行練習包檢查 |
 | 部署指令（Deploy command） | `npx wrangler deploy`，發布設定檔指定的 `public` |
 | 預覽建置（Preview builds） | 要先看稿再上線時啟用非正式分支建置，保留預覽指令 `npx wrangler preview` |
@@ -35,4 +35,4 @@
 
 官方參考　[連接現有 Worker](https://developers.cloudflare.com/workers/ci-cd/builds/) · [建置與預覽指令](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)
 
-[⬅️ 上一章　版本管理](./06_GitHub_Desktop版本管理.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　日常改稿 ➔](./07A_日常改稿與發布.md)
+[⬅️ 上一章　回家接續](./06A_回家接續編輯.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章　日常改稿 ➔](./07A_日常改稿與發布.md)

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img">
+<title>兩台電腦共用同一份 GitHub 儲存庫</title>
+<rect width="100%" height="100%" fill="#f5f8fc"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">
+<text x="600" y="57" font-size="34" fill="#16334c" font-weight="700">兩台電腦共用同一份 GitHub 儲存庫</text>
+<rect x="40" y="90" width="300" height="61" rx="16" fill="#215da3"/>
+<text x="190" y="130" font-size="26" fill="white" font-weight="700">教室電腦</text>
+<path d="M190 151 V500" stroke="#215da3" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="450" y="90" width="300" height="61" rx="16" fill="#006c63"/>
+<text x="600" y="130" font-size="26" fill="white" font-weight="700">GitHub</text>
+<path d="M600 151 V500" stroke="#006c63" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="860" y="90" width="300" height="61" rx="16" fill="#974408"/>
+<text x="1010" y="130" font-size="26" fill="white" font-weight="700">家裡電腦</text>
+<path d="M1010 151 V500" stroke="#974408" stroke-width="3" stroke-dasharray="7 7"/>
+<text x="395" y="201" font-size="21" fill="#215da3" font-weight="650">① 離校前推送 · Push origin</text>
+<path d="M190 215 H588" stroke="#215da3" stroke-width="5"/><path d="M600 215 l-19 -11 v22 Z" fill="#215da3"/>
+<text x="805" y="268" font-size="21" fill="#006c63" font-weight="650">② 首次下載 · Clone repository</text>
+<path d="M600 282 H998" stroke="#006c63" stroke-width="5"/><path d="M1010 282 l-19 -11 v22 Z" fill="#006c63"/>
+<text x="805" y="335" font-size="21" fill="#006c63" font-weight="650">③ 日後更新 · Pull origin</text>
+<path d="M600 349 H998" stroke="#006c63" stroke-width="5"/><path d="M1010 349 l-19 -11 v22 Z" fill="#006c63"/>
+<text x="805" y="402" font-size="21" fill="#974408" font-weight="650">④ 在家提交後推送 · Push origin</text>
+<path d="M1010 416 H612" stroke="#974408" stroke-width="5"/><path d="M600 416 l19 -11 v22 Z" fill="#974408"/>
+<text x="395" y="469" font-size="21" fill="#006c63" font-weight="650">⑤ 回教室拉取 · Pull origin</text>
+<path d="M600 483 H202" stroke="#006c63" stroke-width="5"/><path d="M190 483 l19 -11 v22 Z" fill="#006c63"/>
+<rect x="32" y="514" width="1136" height="64" rx="16" fill="#16334c"/>
+<text x="600" y="555" font-size="23" fill="white" font-weight="500">每台電腦只需複製一次。之後先按 Fetch origin 檢查更新，有新版本再按 Pull origin。</text>
+</g></svg>

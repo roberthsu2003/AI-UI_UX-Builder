@@ -18,7 +18,8 @@
 
 ## 進階選修・用 GitHub Desktop 管理改稿
 
-- [用 GitHub Desktop 保存改稿](./06_GitHub_Desktop版本管理.md)　用圖形介面提交版本並推送到 GitHub
+- [用 GitHub Desktop 保存改稿](./06_GitHub_Desktop版本管理.md)　讓人工智慧（AI）助理設定 Git，連接現有網站並推送更新
+- [回家接續編輯](./06A_回家接續編輯.md)　首次下載教室作品，之後在兩台電腦間同步
 - [第一次連接 GitHub 與 Cloudflare](./07_Workers自動部署.md)　設定持續整合與持續部署（CI/CD）
 - [日常改稿與發布](./07A_日常改稿與發布.md)　更新正式網站，排除發布失敗的原因
 - [客戶看稿與合併](./07B_客戶看稿與合併.md)　先分享草稿，確認後再上線
