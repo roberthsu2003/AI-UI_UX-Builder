@@ -45,7 +45,10 @@ campus-market/
 ├── check.mjs           上線前自動檢查
 ├── wrangler.jsonc      指定要更新哪個網站
 └── public/             唯一會發布的資料夾
-    └── index.html      市集練習首頁
+    ├── index.html      首頁內容與結構
+    ├── style.css       配色、字級與響應式排版
+    ├── script.js       攤位類別篩選
+    └── images/         市集主視覺與攤位插畫
 ```
 
 - **先用範例練習**　用瀏覽器開啟 `public/index.html`，按「查看地點」會看到「操場入口」。若還沒有練習用的網站，依照 [Cloudflare Drop 發布教學](./02_用Cloudflare_Drop發布並驗收.md) 只上傳 `public` 資料夾，完成認領。請勿將整份練習包拖到 Drop。

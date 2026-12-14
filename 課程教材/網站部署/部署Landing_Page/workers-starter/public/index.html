@@ -1,19 +1,65 @@
 <!doctype html>
 <html lang="zh-Hant">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>校園市集｜秋日場</title>
-<style>
-body{background:#faf4e7;color:#153e37;margin:0;font:1.15rem/1.6 system-ui,sans-serif}
-main{max-width:54rem;margin:auto;padding:7vw}
-header,footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:2px solid;padding-top:1rem}
-section{background:radial-gradient(circle at 87% 80%,#ffd56c 0 16%,transparent 16.2%),#164c40;color:#fff5d5;padding:clamp(1.3rem,6vw,5rem);margin:2rem 0;border-radius:2rem}
-h1{font-size:clamp(2.6rem,10vw,6.8rem);line-height:1.1;margin:.3em 0}
-a{color:inherit;font-weight:700;text-underline-offset:.3em}
-</style>
-<main>
-<header><strong>校園生活社</strong><span>秋日場　01</span></header>
-<section><span>週六限定</span><h1>校園市集</h1><p>手作・舊書・咖啡</p><a href="#place">查看地點 ↓</a></section>
-<footer id="place"><strong>活動地點</strong><span>操場入口</span></footer>
-</main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>校園市集｜秋日場</title>
+  <link rel="icon" href="images/coffee.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><span aria-hidden="true">✿</span> 校園生活社</a>
+    <nav aria-label="主選單"><a href="#stalls">逛攤位</a><a href="#place">交通資訊</a></nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="intro">
+        <strong>秋日場　／　週六限定</strong>
+        <h1 id="title">校園市集</h1>
+        <p>挑一本舊書，喝杯手沖，帶走一件手作。</p>
+        <p class="date">10.24 <small>（六）　11:00 – 17:00</small></p>
+        <a class="cta" href="#place">查看地點 <span aria-hidden="true">↓</span></a>
+      </div>
+      <img src="images/market.svg" alt="橘貓店長在秋日樹蔭下，擺出咖啡、舊書和手作花器">
+    </section>
+
+    <section id="stalls" aria-labelledby="guide">
+      <div class="toolbar">
+        <h2 id="guide">攤位指南</h2>
+        <div class="filters" role="group" aria-label="依類別篩選" hidden>
+          <button aria-pressed="true">全部</button>
+          <button aria-pressed="false">手作</button>
+          <button aria-pressed="false">舊書</button>
+          <button aria-pressed="false">咖啡</button>
+        </div>
+      </div>
+      <div class="cards" aria-live="polite">
+        <details data-category="手作">
+          <summary><img src="images/clay.svg" alt="盛著小花的陶瓶">
+            <small>01　手作</small>土曜日陶房</summary>
+          <p>挑一只手捏花器，插上今天喜歡的花。午後兩點開放彩繪陶片，現場提供顏料。</p>
+        </details>
+        <details data-category="舊書">
+          <summary><img src="images/books.svg" alt="夾著紅色書籤的舊書">
+            <small>02　舊書</small>翻頁小書店</summary>
+          <p>從旅行散文到絕版漫畫，帶一本讀完的書來交換。別忘了留張紙條給下一位讀者。</p>
+        </details>
+        <details data-category="咖啡">
+          <summary><img src="images/coffee.svg" alt="冒著熱氣的咖啡杯">
+            <small>03　咖啡</small>樹下手沖</summary>
+          <p>喜歡果香或堅果香？先聞聞今天的豆子，再選一杯熱手沖。自備杯可折五元。</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="place" aria-labelledby="location">
+      <div><small>活動地點</small><h2 id="location">操場入口</h2></div>
+      <p>從校門沿著樟樹大道直走，<br>看到橘白條紋的帳篷就到了。</p>
+      <a href="#top">回到頁首 ↑</a>
+    </section>
+  </main>
+  <footer>校園生活社　／　秋日場　 ·　教學示範網站</footer>
+</body>
 </html>

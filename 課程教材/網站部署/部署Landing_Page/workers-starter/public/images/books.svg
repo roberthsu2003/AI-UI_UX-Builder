@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 218" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<title>二手書</title>
+<rect width="100%" height="100%" fill="#a9d3bd"/>
+<g stroke="#183e36" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#fff4d7">
+<circle cx="200" cy="110" r="94" fill="#fff9df" opacity=".32" stroke="none"/>
+<ellipse cx="200" cy="179" rx="101" ry="9" fill="#163e37" opacity=".16" stroke="none"/>
+<g transform="translate(75 82)"><path d="M0-17Q2-2 14 0Q2 2 0 17Q-2 2-14 0Q-2-2 0-17" stroke="none"/></g><g transform="translate(320 127)"><path d="M0-17Q2-2 14 0Q2 2 0 17Q-2 2-14 0Q-2-2 0-17" stroke="none"/></g>
+<g transform="translate(200 130)"><path d="M-80 14h150v32H-80q-23-16 0-32Z" fill="#ec6946"/>
+<path d="M67 22H-73q-12 8 0 16H67Z"/>
+<path d="M-62-18H85q14 15 0 32H-62Z" fill="#236755"/>
+<path d="M-60-11H73q12 8 0 17H-60Z"/>
+<g transform="rotate(-9 -54 -18)"><rect x="-80" y="-55" width="148" height="35" rx="6" fill="#f7b13d"/>
+<path d="M66-48H-66v20H66Z"/><path d="M14-46v40l10-9 10 9v-40" fill="#ed5936"/></g></g>
+</g>
+</svg>
