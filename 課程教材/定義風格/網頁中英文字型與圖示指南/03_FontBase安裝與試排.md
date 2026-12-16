@@ -4,8 +4,12 @@
 
 ## 1. 安裝並加入基本包
 
+先將第二章下載的 `01_TC_Core.zip` 完整解壓縮到「文件」中的「課程字型」資料夾。
+
+![將 01_TC_Core.zip 解壓縮，選取包含三套字型的 01_TC_Core 資料夾加入 FontBase。](./images/unzip-folder.svg)
+
 1. 在 [FontBase 官網](https://fontba.se/) 選擇適合自己電腦的版本，下載安裝程式，依畫面指示安裝並開啟。
-2. 點選新增（`Add`），選擇監控資料夾（`Watched folder`），指定上一章解壓縮的 `01_TC_Core`。
+2. 點選新增（`Add`），選擇監控資料夾（`Watched folder`），指定解壓縮後的 `01_TC_Core`。
 3. 從左側資料夾（`FOLDERS`）開啟基本包。監控模式直接讀取原始檔，之後新增字型也會同步。若找不到字型，先確認選到的是解壓縮後的資料夾。
 
 ## 2. 用同一句話試排
@@ -46,4 +50,4 @@
 
 ---
 
-[⬅️ 上一章｜下載與解壓縮字型](./課程字型資源包/README.md) ｜ [🏠 回章節目錄](./README.md) ｜ [下一章｜從 FontBase 到 Google Stitch ➔](./04_從FontBase到GoogleStitch.md)
+[⬅️ 上一章｜下載字型包](./課程字型資源包/README.md) ｜ [🏠 回章節目錄](./README.md) ｜ [下一章｜從 FontBase 到 Google Stitch ➔](./04_從FontBase到GoogleStitch.md)
