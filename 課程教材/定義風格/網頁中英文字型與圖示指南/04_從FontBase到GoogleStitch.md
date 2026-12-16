@@ -9,10 +9,17 @@
 在 [Google Stitch](https://stitch.withgoogle.com/) 的新專案附上[第 0 章](./00_下載週末書店練習網頁.md)的 `weekend-books-desktop.png`，再輸入以下提示詞。先確認文字可以編輯，再練習替換字型。
 
 ```text
-請依照參考圖建立「週末書店」首頁，保留左右分欄、書封、共讀會與原有文案。
-標題和段落要做成可分別編輯的文字，不要用整張圖片當網頁背景。
+請依照參考圖建立「週末書店」首頁，保留左側長文、右側插畫與目錄、書封、共讀會與原有文案。
+〈夾在書裡的星期六〉的文章大標題、導言、三個小標題、九段內文與引文都要做成可分別編輯的文字，不要用整張圖片當網頁背景。
 主標題用 Noto Serif TC 700，40px。內文用 Noto Sans TC 400，18px。
 ```
+
+若文章有缺字，從練習包的 `article.txt` 複製全文補齊。接著可用[第 0 章](./00_下載週末書店練習網頁.md)的換字型提示詞，分別修改文章大標題、小標題、內文與引文。
+
+**直接做換字練習**　先確認畫面有三個小標題、九段內文與磚紅色引文，再用下方的換字提示詞修改這篇文章。
+
+<details>
+<summary>想自己挑另一套字型？展開看 FontBase 示範。請在副本試做，保留原稿供換字後比較。</summary>
 
 ## 1. 看懂 FontBase 畫面上的字型名稱
 
@@ -110,24 +117,28 @@ p  { font-family: "Noto Sans TC", sans-serif; font-weight: 400; }
 | 給桌面工具使用 | 第二章已下載基本包。要另找字型，可到 [Google Fonts](https://fonts.google.com/?subset=chinese-traditional&lang=zh_Hant) 選字型，按 `Get font`，再選下載選項。 |
 | 讓瀏覽器取得字型 | 在 Google Fonts 選好兩套字型後，使用 `Get embed code` 取得嵌入碼。核對字重，將樣式表連結留給第七章。 |
 
-FontBase 複製的樣式可以描述設計。Stitch 無法從這段文字直接取得你電腦裡的字型檔。本例的網頁載入連結如下。
+FontBase 複製的樣式可以描述設計。Stitch 無法從這段文字直接取得你電腦裡的字型檔。以下連結只示範原稿的兩套字型。換字後要增加的字重與文楷請看[第七章](./07_Antigravity網頁實作.md)。
 
 ```html
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400&amp;family=Noto+Serif+TC:wght@700&amp;display=swap">
 ```
 
-## 6. 請 Google Stitch 套用課堂設計稿
+</details>
 
-開啟 [Google Stitch](https://stitch.withgoogle.com/)，選擇已有的書店畫面。若是空白專案，先輸入「設計一個書店首頁，標題是週末書店，內文是每週六，一起讀一本好書。」再針對該畫面送出下列要求。
+## 替同一篇文章換字型
+
+選取剛才建立的書店畫面。先保留一份原稿，再把這段提示詞（Prompt）交給 Stitch。
 
 ```text
-只修改這個畫面的文字樣式，保留原本的文案、版面、圖片與配色。
-主標題「週末書店」使用 Noto Serif TC，字重 700，直立正體，字級 40px。
-內文「每週六，一起讀一本好書。」使用 Noto Sans TC，字重 400，直立正體，字級 18px。
-若指定字型無法套用，請告訴我哪一套無法使用，以及目前使用的替代字型。
+請只修改〈夾在書裡的星期六〉的字型，保留全文、原有字級、行距、顏色和版面。
+文章大標題與三個小標題改用 Noto Sans TC，字重 700。
+九段內文改用 Noto Serif TC，字重 400。
+磚紅色引文改用 LXGW WenKai TC，字重 400。
+書店名稱、導言、作者、目錄與選書區維持原樣。
+請使用 Google Fonts。若無法使用指定字型，請列出無法套用的項目。
 ```
 
-**檢查結果**　比較修改前後的「書」字與內文。若能檢視產生的程式碼，搜尋兩個家族名稱與字重。若只能看到預覽，先記下外觀差異，到第七章再驗證瀏覽器實際使用的字型。
+**核對結果**　比較「一張沒有寫完的清單」與下方第一段。小標題應是粗黑體，內文應是明體。確認引文「書籤替人記住讀到哪一頁」換成文楷，頁首「週末書店」仍是明體。只有預覽時，先記錄外觀差異，第七章再用瀏覽器確認網頁實際使用的字型。
 
 [FontBase 預覽功能說明](https://fontba.se/updates) ｜ [Google Stitch 官方介紹](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-updates/)
 

@@ -21,8 +21,8 @@
 <path d="M536 312L577 312" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
 <rect x="586" y="101" width="460" height="110" rx="15" fill="#def3eb" stroke="none" stroke-width="2"/>
 <rect x="586" y="248" width="460" height="124" rx="15" fill="#ffeddc" stroke="none" stroke-width="2"/>
-<text x="816" y="145" font-size="25" fill="#006557" font-weight="700" text-anchor="middle" >直接選用標題字型</text>
-<text x="816" y="181" font-size="21" fill="#006557" font-weight="500" text-anchor="middle" >確認有粗體（700）</text>
+<text x="816" y="145" font-size="25" fill="#006557" font-weight="700" text-anchor="middle" >直接選用內文字型</text>
+<text x="816" y="181" font-size="21" fill="#006557" font-weight="500" text-anchor="middle" >確認有標準體（400）</text>
 <text x="816" y="286" font-size="23" fill="#963e22" font-weight="700" text-anchor="middle" >新增字型（Add custom fonts）</text>
 <text x="816" y="321" font-size="21" fill="#963e22" font-weight="500" text-anchor="middle" >從 Noto_Serif_TC 選取字型檔</text>
 <text x="816" y="351" font-size="20" fill="#963e22" font-weight="500" text-anchor="middle" >儲存後回到選單套用</text>

@@ -8,7 +8,7 @@
 <text x="154" y="59" font-size="31" fill="#183549" font-weight="700" text-anchor="start" >寫下的字型，瀏覽器真的有用到嗎？</text>
 <text x="1045" y="57" font-size="19" fill="#465e70" font-weight="500" text-anchor="end" >Chrome 檢查示意</text>
 <rect x="34" y="95" width="1012" height="61" rx="15" fill="#183549" stroke="none" stroke-width="2"/>
-<text x="540" y="135" font-size="25" fill="#fff" font-weight="600" text-anchor="middle" >主標題樣式　 font-family: "Noto Serif TC", serif;</text>
+<text x="540" y="135" font-size="25" fill="#fff" font-weight="600" text-anchor="middle" >長文的樣式　 font-family: "Noto Serif TC", serif;</text>
 <rect x="34" y="183" width="324" height="185" rx="15" fill="#f1f5f7" stroke="none" stroke-width="2"/>
 <text x="196" y="221" font-size="23" fill="#183549" font-weight="700" text-anchor="middle" >Network → Font</text>
 <text x="196" y="254" font-size="20" fill="#465e70" font-weight="500" text-anchor="middle" >網路面板</text>

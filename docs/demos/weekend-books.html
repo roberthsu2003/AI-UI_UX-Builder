@@ -36,6 +36,31 @@ body {
   font-size: 18px;
 }
 
+/* 2C 文章大標題、小標題與引文。每一種文字都能單獨換字型。 */
+.story h2 {
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 700;
+}
+.story h3 {
+  font-family: "Noto Serif TC", serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+.story blockquote {
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 700;
+}
+
+/* 2D 長文沿用 2B 的黑體。把 inherit 換成指定字型，就能只改九段內文。 */
+.story section p {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.95;
+}
+
 /* 以下控制版面、色彩與其他元件，第一次練習先保留原樣。 */
 *{box-sizing:border-box}
 :root{--ink:#183d36;--paper:#fbf8ef;--red:#a73c20;--rule:#c8d0bf}
@@ -99,6 +124,22 @@ header{height:70px}.brand{font-size:20px;gap:6px}.brand svg{width:31px}nav{gap:1
 .frame{height:232px}#club{grid-template-columns:1fr;padding:24px;gap:12px;margin:24px 0}
 }
 @media(max-width:380px){nav{gap:10px}.brand{font-size:17px}.brand svg{display:none}}
+.mast{display:flex;align-items:center;gap:30px;border-bottom:3px double;padding:10px 0 16px}
+.mast small{margin-left:auto}
+article{display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:7%;padding:42px 0;border-bottom:1px solid}
+.story h2{letter-spacing:.04em}
+.lead{font-size:21px;line-height:1.85;margin:14px 0}
+.byline{font-size:14px;color:#715944;border-bottom:1px solid var(--rule);padding-bottom:22px}
+.story h3{margin:30px 0 12px;letter-spacing:.06em}
+.story section p{margin:0 0 1em;color:#263531;text-align:justify}
+.story blockquote{margin:32px 0;padding:20px 6%;border-left:4px solid;background:#f3ebdc;color:var(--red);letter-spacing:.05em}
+.index{position:sticky;top:24px;margin-top:28px;border-top:1px solid;padding-top:18px}
+.index a{display:block;border-bottom:1px solid var(--rule);padding:14px 0;font-size:16px}
+@media(max-width:760px){
+.mast{display:block;text-align:center}.mast small{display:none}
+article{display:block;padding:24px 0}.lead{font-size:19px}.byline{font-size:12px}
+.index{display:none}.story h3{font-size:22px}
+}
 </style>
 </head>
 <body id="top">
@@ -109,14 +150,41 @@ header{height:70px}.brand{font-size:20px;gap:6px}.brand svg{width:31px}nav{gap:1
 <button class="find" aria-label="搜尋書籍"><span class="material-symbols-outlined" aria-hidden="true">search</span><span class="word">搜尋書籍</span></button></nav>
 </header>
 <main>
-<section class="hero">
-<div class="intro">
-<span class="kicker">SATURDAY READING CLUB</span>
-<!-- 【3 找到文字】標題套用 2A，下一行的段落沿用 2B。 -->
+<div class="mast">
+<!-- 【3 找到文字】書店名稱套用 2A，旁邊的段落沿用 2B。 -->
 <h1>週末書店</h1>
 <p>每週六，一起讀一本好書。</p>
-<a class="cta" href="#books">翻開本週選書 <span aria-hidden="true">↓</span></a>
+<small>VOL. 08　／　書店手記</small>
 </div>
+<article>
+<div class="story">
+<!-- 3A 文章大標題、導言和作者 -->
+<h2>夾在書裡的星期六</h2>
+<p class="lead">有人用車票，有人用收據。整理舊書的那個下午，我才發現，讀者留在書裡的東西，往往比書上的日期更準。</p>
+<div class="byline">文／林以安　　臺北・大稻埕　　2026. 05. 16</div>
+
+<!-- 3B 三個小標題與九段長文，試著只改 .story section p 的字型。 -->
+<section id="ticket">
+<h3>一張沒有寫完的清單</h3>
+<p>星期六早上，鐵門才拉到一半，巷口賣水果的許阿姨就彎著腰鑽了進來。她把一只裝過水梨的紙箱擱在櫃檯上，交代我，最上面那本做菜的書要留下來，其他的都可以賣。</p>
+<p>我把書一本本搬到窗邊，拿軟毛刷拂去書頂的灰。翻到一本薄薄的旅行散文時，一張對摺的紙掉在腳背上。紙的正面是從臺北到宜蘭的火車票，背面用鉛筆寫著三行字。</p>
+<p>「蔥兩把、豆腐一塊、記得去接……」最後一個字拖出一條細細的灰線，像是寫到這裡，火車正好轉了個彎。我盯著那條線看了好一會兒，才想起手上還拿著刷子。</p>
+</section>
+<blockquote>書籤替人記住讀到哪一頁，<br>車票卻記得那天要去哪裡。</blockquote>
+<section id="window">
+<h3>窗邊的失物招領處</h3>
+<p>店裡有一只放茶包的舊鐵盒。茶喝完以後，我把它洗乾淨，專門收留這些從書縫裡溜出來的小東西。盒蓋上貼了一張白紙，寫著「失物招領」，底下又補了一行小字：請說出書名。</p>
+<p>第一個來認領的是附近美術班的學生。她找的書叫《植物的旅行》，找的東西是一片鳳凰木的葉子。我把鐵盒推過去，她搖搖頭，說那片葉子很長，夾在第 128 頁，葉尖應該還露在外面。</p>
+<p>我們沿著自然科學那排書架找，果然看見一小截褐色的葉梗。她從背包裡掏出一本素描簿，小心地把葉子移過去。攤開的那一頁已經畫好了半棵樹，只剩靠窗這邊的枝條還空著。</p>
+</section>
+<section id="return">
+<h3>下個星期六，還在這一頁</h3>
+<p>傍晚，許阿姨來拿她的食譜。我順口問起宜蘭的車票，她連眼鏡都沒戴就笑了起來。「接我女兒啊！那時候她在羅東學琴，每個禮拜六都得有人去接。」</p>
+<p>她翻開食譜，把票放進紅燒豆腐那一頁。書脊已經鬆了，攤在桌上剛好平平的。食材欄旁邊有一行藍色原子筆寫的小字，提醒自己，女兒不吃蔥。</p>
+<p>打烊前，我把那本旅行散文放回架上。原先夾著車票的地方留了一道淺黃的折痕。我抽出店裡新印的書籤，在背面寫下今天的日期，順手夾了進去。</p>
+</section>
+</div>
+<aside>
 <!-- 原創插畫與書封內嵌在網頁中，無須另外下載圖片。 -->
 <svg class="art" viewBox="0 0 690 404" role="img" aria-label="山間日落，窗前木桌上攤著一本書，旁邊有一杯熱茶">
 <defs>
@@ -158,7 +226,15 @@ header{height:70px}.brand{font-size:20px;gap:6px}.brand svg{width:31px}nav{gap:1
 <path d="M550 217q12-12 0-28t3-30m20 58q12-11 2-22t4-24" stroke="#fff3d2" stroke-width="4" fill="none"/>
 <rect width="690" height="404" filter="url(#paper)" opacity=".14" style="mix-blend-mode:multiply"/>
 </g></svg>
-</section>
+<div class="index">
+<small>本篇目錄　／　CONTENTS</small>
+<a href="#ticket">01　 一張沒有寫完的清單</a>
+<a href="#window">02　 窗邊的失物招領處</a>
+<a href="#return">03　 下個星期六，還在這一頁</a>
+</div>
+</aside>
+</article>
+
 <section id="books">
 <div class="row"><h2>本週選書<small>WEEKLY PICKS</small></h2><span>點選書封，閱讀推薦</span></div>
 <div class="shelf">
