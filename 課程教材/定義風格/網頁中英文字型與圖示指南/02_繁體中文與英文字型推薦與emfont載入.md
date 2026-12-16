@@ -1,17 +1,19 @@
 # 02. 繁體中文與英文字型推薦與 emfont 載入
 
-> 挑網頁字型有四個標準：**「免費開源、可商用、CDN 載入快、繁體字不會缺字」**。這一章幫你整理好 12 款精選繁體中文字型、多款質感英文字型，以及台灣開源字型專用的 **emfont** 載入攻略。
+[總覽](./README.md) › **02 中英文字型推薦** › [02-1 emfont 實作](./02-1_emfont繁體中文字型實作.md)
+
+挑選網頁字型時，先看風格與可讀性，再用實際文案測試缺字，並確認授權與下載量。這一章整理中英文字型搭配，下一篇示範如何用 emfont 載入特色字型。
 
 ---
 
 ## 一、繁體中文網頁字型推薦（12 款免費可商用）
 
 > [!TIP]
-> **課前建議準備清單**：如果你會搭配 **Antigravity、Figma 桌面版或 pen.dev** 進行設計，建議把下方 **A 區（7 款）與 B 區（5 款）共 12 款繁體中文字型**都先放進 FontBase 並點亮綠燈啟用，設計畫布與預覽才不會缺字或報錯。
+網頁使用下列服務時，訪客不必預先安裝字型。若要在設計軟體試排，先查看字型選單，缺少時再依軟體支援的方式加入。
 
-### A. Google Fonts 直接可用（最穩定、4 大工具皆支援）
+### A. 先從 Google Fonts 試排
 
-這 7 款字型不僅建議在 FontBase 啟用，做網頁時也只要一行 `<link>` 就能載入。Google 已幫中文字做好自動分塊（Subsetting），**不會缺字、載入速度最快**：
+先用實際的繁體中文標題、人名與標點試排。下表也收錄日文字型供風格比較，使用前要特別留意缺字與字形差異。
 
 | 字型名稱 | 風格與特色 | 字重支援 | 適合的網頁風格與主題 |
 | :--- | :--- | :--- | :--- |
@@ -26,9 +28,9 @@
 > [!NOTE]
 > **圓體與點陣體的使用提醒**：`Zen Maru Gothic` 與 `DotGothic16` 原先以日文漢字為基礎，極少數台灣冷僻繁體字可能會退回黑體，因此建議**用在主標語、卡片標題或搭配 `Noto Sans TC` 作為後備字型**（例如 `'Zen Maru Gothic', 'Noto Sans TC', sans-serif`）。
 
-### B. 台灣在地開源特色字型（FontBase 本機安裝 ＋ 網頁統一用 emfont CDN）
+### B. 再到 emfont 找台灣特色字型
 
-如果覺得思源系列太常見，以下 5 款都是台灣設計師愛用、**完全免費開源可商用**的繁體中文字型。點擊右側連結下載字型檔後，拖進 FontBase 即可在 Figma / pen.dev 使用；轉成網頁時，則統一透過 **emfont** 免費 WebFont CDN 載入：
+想呈現圓潤、手寫或復古風格，可以到 [emfont 字型庫](https://font.emtech.cc/fonts) 搜尋下列字型。網頁載入時請使用服務提供的字型識別碼（ID），本機設計才需要參考下載欄。
 
 | 字型名稱 | 本機字型名稱（Figma / pen.dev） | emfont 網頁字型 ID | 風格與適合用途 | 本機字型檔下載 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -40,76 +42,9 @@
 
 ---
 
-## 二、非 Google Fonts 網頁載入唯一首選：emfont CDN 詳解
+## 二、選好字型後，怎麼放上網頁？
 
-一整包中文字型檔通常有 8～20 MB，若直接把 `.ttf` 檔放到網路上，訪客打開網頁會等非常久。因此本課程**所有非 Google Fonts 的中文開源字型，網頁端一律統一使用台灣免費 WebFont 服務 [emfont](https://font.emtech.cc/)**。
-
-emfont 官方提供了兩種載入模式（[CSS 文件](https://font.emtech.cc/docs/css) 與 [JS Setup 文件](https://font.emtech.cc/docs/setup)），實作時請優先選擇**方式 1**：
-
-### 方式 1：純 CSS 載入（最推薦給 AI 寫網頁與 `DESIGN.md`）
-
-用法跟 Google Fonts 一樣直覺，不需要改動 HTML 標籤或寫 JavaScript。emfont 已將字型切成輕量的 `woff2` 分塊，瀏覽器只會下載頁面實際用到文字的區塊：
-
-1. **基本載入（在 CSS 最上方 `@import` 或 HTML `<head>` 用 `<link>`）**：
-   ```css
-   /* 在全域 CSS 最上方加入（以 jf open 粉圓與俐方體為例） */
-   @import url("https://font.emtech.cc/css/jfOpenHuninn");
-   @import url("https://font.emtech.cc/css/Cubic11");
-
-   body {
-     /* 同時寫入 emfont ID 與本機字型名，兼顧網頁 CDN 與本機預覽 */
-     font-family: 'Plus Jakarta Sans', 'jfOpenHuninn', 'jf-openhuninn-2.1', 'Noto Sans TC', sans-serif;
-   }
-   ```
-   若習慣放在 HTML `<head>`，也可以寫成 `<link>`：
-   ```html
-   <link rel="stylesheet" href="https://font.emtech.cc/css/jfOpenHuninn" />
-   ```
-
-2. **三個很實用的網址進階參數**（當網頁字重較多或只想用於標題時，可大幅加速載入）：
-   - **只載入指定字重**：例如源流明體只用粗體 `700` → `https://font.emtech.cc/css/GenRyuMinTW/700`（或用 `?weight=400,700` 指定多個字重）。
-   - **只下載指定文字（`?words=`）**：如果手寫字體只用於主視覺一句標語，可直接指定文字：
-     `https://font.emtech.cc/css/ChenYuLuoYan?words=老宅裡的日常微光`
-   - **極致壓縮（`?min=true`）**：搭配 `?words=` 使用，只會回傳僅幾 KB 的超小字型檔，適合 Hero 標題或品牌 Logo。
-
-### 方式 2：JavaScript 動態掃描載入（`emfont.js` 補充說明）
-
-如果你希望由 JS 自動掃描網頁上實際出現的文字並打包下載，也可以在標籤加上 `class="emfont-<字型ID>"` 並執行 `emfont.init()`：
-
-```html
-<h1 class="emfont-jfOpenHuninn">老宅裡的日常微光</h1>
-
-<script type="module">
-  import "https://font.emtech.cc/emfont.js";
-  emfont.init();
-</script>
-```
-
-> [!NOTE]
-> **為什麼我們優先推薦「方式 1（純 CSS）」？**
-> 因為 React、Vue 等現代前端框架是動態渲染畫面的，用 `emfont.js` 在畫面更新後必須重新呼叫 `emfont.init()`，也較容易在載入瞬間出現字體閃爍；而**純 CSS 模式跟 Google Fonts 結構完全相同**，AI 生成網頁與套用 `DESIGN.md` 時最穩定、最不會出錯。
-
-### 🔍 我到底該 Copy 哪裡，AI 才會自動用對 emfont CDN？
-
-多數 AI 對 Google Fonts 很熟，但對台灣開源字型在 **emfont** 的字型 ID 經常會猜錯（最常見的錯誤就是拿 FontBase `Details` 看到的 `ChenYuluoyan 2.0 Thin` 去拼網址，導致載入失敗 404）。
-
-沒有放 `AGENTS.md` 時，**不要去 FontBase 抄名稱**，直接打開 [emfont 字型列表](https://font.emtech.cc/fonts) 點進你想用的字型頁面，照下圖從網頁上取得 3 項資訊，用這**唯一一種標準格式**貼給 AI：
-
-![進到 emfont 字型頁面後，照這 3 步複製給 AI](./images/emfont-import-flow.svg)
-
-```text
-請將【主視覺標題 h1 / 全站內文】更換字型，規格如下：
-- 引入 CDN：@import url("https://font.emtech.cc/css/ChenYuLuoYanMono");
-- font-family：'ChenYuLuoYanMono', sans-serif
-- font-weight：100
-請只修改該元素，其餘文案與樣式保持不變。
-```
-
-> [!TIP]
-> **換別款字型只要改這 3 個地方**：
-> 1. 把網址尾端與 `font-family` 第一順位的 `ChenYuLuoYanMono`，換成該字型頁面網址最後一節的英文 ID（例如 `jfOpenHuninn`、`GenRyuMinTW`）。
-> 2. 把 `font-weight` 換成該字型頁面上顯示支援的字重數字（例如粉圓體是 `400`）。
-> 3. 把最前面的【目標範圍】換成你要套用的位置（例如 `h1`、`body` 或導覽列）。
+先查 [Google Fonts](https://fonts.google.com/?subset=chinese-traditional)。如果已經找到符合風格的字型與字重，可以直接沿用[總覽的載入範例](./README.md#web-fonts)。若需要 B 區的特色字型，請看 [02-1 emfont 繁體中文字型實作](./02-1_emfont繁體中文字型實作.md)，再回來練習下方的排版語法。
 
 ---
 
@@ -179,11 +114,11 @@ h1 {
 
 ## 自我檢核
 
-- [ ] 我能區分 A 區（Google Fonts）與 B 區（台灣開源字型，網頁統一用 emfont CDN）的載入差異。
-- [ ] 我知道進入 emfont 字型網頁後，要看哪 3 個地方並用唯一標準格式貼給 AI。
+- [ ] 我能說明何時先選 Google Fonts，何時改到 emfont 找特色字型。
+- [ ] 我知道如何核對 emfont 的字型識別碼、字重與載入網址。
 - [ ] 我看懂了 `font-family`、`font-weight`、`font-style`、`line-height` 等基本 WebFont CSS 語法。
 - [ ] 我知道為什麼 `fontFamily` 必須把英文字型寫在中文字型前面。
 
 ---
 
-[下一章：03. 寫進 DESIGN.md 與 AGENTS.md 自動化規範 →](./03_寫進DESIGN_md與AGENTS_md自動化規範.md)
+[⬅️ 上一章](./01_字體從哪來與FontBase字型管理.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章：emfont 實作 ➔](./02-1_emfont繁體中文字型實作.md)
