@@ -2,6 +2,7 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g font-family="system-ui, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#173e38">
 <text x="42" y="53" font-size="29" font-weight="700">週末書店｜從選字到建立設計規範</text>
+<rect x="596" y="14" width="464" height="54" rx="12" fill="#173e38"/><text x="828" y="49" text-anchor="middle" fill="white" font-size="21">第 0 章　下載並開啟「週末書店」練習網頁</text>
 <g transform="translate(40 86)"><rect width="222" height="119" rx="14" fill="#e3f3ed"/><text x="16" y="28" font-size="17">01</text><text x="16" y="62" font-size="24" font-weight="700">網頁字型</text><text x="16" y="96" font-size="19">分清字型來源</text></g>
 <g transform="translate(306 86)"><rect width="222" height="119" rx="14" fill="#e3f3ed"/><text x="16" y="28" font-size="17">02</text><text x="16" y="62" font-size="24" font-weight="700">下載基本包</text><text x="16" y="96" font-size="19">解壓縮到固定位置</text></g>
 <g transform="translate(572 86)"><rect width="222" height="119" rx="14" fill="#e3f3ed"/><text x="16" y="28" font-size="17">03</text><text x="16" y="62" font-size="24" font-weight="700">FontBase</text><text x="16" y="96" font-size="19">試排、啟用、記錄</text></g>

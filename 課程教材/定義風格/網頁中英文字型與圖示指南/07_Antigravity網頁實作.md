@@ -1,13 +1,13 @@
 # 第七章｜在 Antigravity 完成網頁
 
-[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **第七章**（共八章）
+[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **第七章**（共九章）
 
 ## 1. 把設計規格交給 Antigravity
 
-在 [Antigravity](https://antigravity.google/) 開啟練習專案。已有書店首頁就沿用原頁面，沒有專案可以先建立空資料夾。將這段提示詞（Prompt）交給代理（Agent）。
+在 [Antigravity](https://antigravity.google/) 開啟練習專案。使用[第 0 章](./00_下載週末書店練習網頁.md)練習包時，請開啟解壓縮後的資料夾，指定修改 `weekend-books.html`。將這段提示詞（Prompt）交給代理（Agent）。
 
 ```text
-請在目前專案實作「週末書店」首頁的字型。若是空資料夾，建立 index.html。
+請在目前專案實作「週末書店」首頁的字型。請直接編輯 weekend-books.html，若已符合規格就保留原樣。
 若已有頁面，保留原有版面與其他元件，只修改書店標題及介紹文字。
 使用 Google Fonts 載入 Noto Serif TC 700 和 Noto Sans TC 400。
 主標題「週末書店」用 Noto Serif TC，40px，字重 700，備用字型 serif。

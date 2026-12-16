@@ -1,8 +1,18 @@
 # 第四章｜從 FontBase 到 Google Stitch
 
-[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **第四章**（共八章）
+[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **第四章**（共九章）
 
 在 FontBase 挑到喜歡的字型後，怎麼讓 Google Stitch 知道你想用哪一款？先記下**字型家族、字重、字型樣式**，再告訴它要修改哪一段文字。兩個工具不需要直接連線。
+
+## 先把書店範例帶入 Stitch
+
+在 [Google Stitch](https://stitch.withgoogle.com/) 的新專案附上[第 0 章](./00_下載週末書店練習網頁.md)的 `weekend-books-desktop.png`，再輸入以下提示詞。先確認文字可以編輯，再練習替換字型。
+
+```text
+請依照參考圖建立「週末書店」首頁，保留左右分欄、書封、共讀會與原有文案。
+標題和段落要做成可分別編輯的文字，不要用整張圖片當網頁背景。
+主標題用 Noto Serif TC 700，40px。內文用 Noto Sans TC 400，18px。
+```
 
 ## 1. 看懂 FontBase 畫面上的字型名稱
 

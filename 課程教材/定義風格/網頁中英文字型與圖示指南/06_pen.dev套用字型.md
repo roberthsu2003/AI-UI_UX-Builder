@@ -1,8 +1,23 @@
 # 第六章｜在 pen.dev 套用字型
 
-[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **第六章**（共八章）
+[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **第六章**（共九章）
 
 ## 1. 重做同一張書店設計稿
+
+把[第 0 章](./00_下載週末書店練習網頁.md)的 `weekend-books-desktop.png` 拖到畫布上，放在練習區旁邊，對照標題與內文。圖片本身不能直接改字。
+
+<details>
+<summary>想把已公開的網頁匯入成可編輯圖層？</summary>
+
+如果老師已將範例發布到 GitHub Pages，在 pen.dev 網頁版的 `Import a website` 找到 `Website URL`，貼上老師提供的公開頁面網址，按 `Import`。本專案若從 `docs/` 發布，網址如下。
+
+```text
+https://roberthsu2003.github.io/AI-UI_UX-Builder/demos/weekend-books.html
+```
+
+先確認這個網址能顯示書店首頁。若尚未發布，請用上方的圖片對照法。匯入後在圖層（`Layers`）中選取文字，核對字型與換行。[官方匯入說明](https://docs.pencil.dev/core-concepts/import-and-export)
+
+</details>
 
 開啟 Pencil 的 `.pen` 文件，按 `T` 在畫布上分別建立「週末書店」和「每週六，一起讀一本好書。」兩個文字物件。先從選單找字型，缺少時才匯入。
 
