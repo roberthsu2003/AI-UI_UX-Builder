@@ -13,6 +13,8 @@
 
 ### A. 先從 Google Fonts 試排
 
+[回顧繁體中文語言篩選與字型清單](./01-1_GoogleFonts繁體中文選字指南.md)
+
 先用實際的繁體中文標題、人名與標點試排。下表也收錄日文字型供風格比較，使用前要特別留意缺字與字形差異。
 
 | 字型名稱 | 風格與特色 | 字重支援 | 適合的網頁風格與主題 |
@@ -44,7 +46,7 @@
 
 ## 二、選好字型後，怎麼放上網頁？
 
-先查 [Google Fonts](https://fonts.google.com/?subset=chinese-traditional)。如果已經找到符合風格的字型與字重，可以直接沿用[總覽的載入範例](./README.md#web-fonts)。若需要 B 區的特色字型，請看 [02-1 emfont 繁體中文字型實作](./02-1_emfont繁體中文字型實作.md)，再回來練習下方的排版語法。
+先查 [Google Fonts](https://fonts.google.com/?subset=chinese-traditional&lang=zh_Hant)。如果已經找到符合風格的字型與字重，可以直接沿用[總覽的載入範例](./README.md#web-fonts)。若需要 B 區的特色字型，請看 [02-1 emfont 繁體中文字型實作](./02-1_emfont繁體中文字型實作.md)，再回來練習下方的排版語法。
 
 ---
 
@@ -112,6 +114,10 @@ h1 {
 
 ---
 
+### 5. 英文標題設計練習
+
+[六款英文字型試排與中文搭配](./課程字型資源包/README.md)｜試著用同一句英文，分別設計書店招牌和音樂節海報。
+
 ## 自我檢核
 
 - [ ] 我能說明何時先選 Google Fonts，何時改到 emfont 找特色字型。
@@ -121,4 +127,4 @@ h1 {
 
 ---
 
-[⬅️ 上一章](./01_字體從哪來與FontBase字型管理.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章：emfont 實作 ➔](./02-1_emfont繁體中文字型實作.md)
+[⬅️ 上一章](./01-1_GoogleFonts繁體中文選字指南.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章：emfont 實作 ➔](./02-1_emfont繁體中文字型實作.md)

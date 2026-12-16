@@ -10,7 +10,7 @@
 
 ### 規則 1：`DESIGN.md` 一律寫「英文正式名稱」
 
-不要只寫中文「思源宋體」或「粉圓體」，請一律寫成工具與程式認得的**英文正式名稱**（例如 `Noto Serif TC`、`Chiron Hei HK`、`Plus Jakarta Sans`）。若選用 B 區非 Google Fonts 字型，請在 `fontFamily` 中**同時寫入 emfont ID 與本機字型名稱**（例如 `'jfOpenHuninn', 'jf-openhuninn-2.1'`）。
+不要只寫中文「思源宋體」或「粉圓體」，請一律寫成工具與程式認得的**英文正式名稱**（例如 `Noto Serif TC`、`Chiron Hei HK`、`Plus Jakarta Sans`）。若選用 B 區以 emfont 載入的字型，請在 `fontFamily` 中**同時寫入 emfont ID 與本機字型名稱**（例如 `'jfOpenHuninn', 'jf-openhuninn-2.1'`）。
 
 ### 規則 2：在 `DESIGN.md` 的 `## Typography` 加上「轉網頁自動載入 CDN」指令
 
@@ -32,7 +32,7 @@ typography:
 - **轉成網頁階段（重要）**：生成 HTML 或 React 網頁時，**必須在 `<head>` 自動加入 Google Fonts 的 `<link>`** 載入 `Playfair Display`、`Plus Jakarta Sans`、`Noto Serif TC` 與 `Noto Sans TC`；不可只寫 CSS `font-family` 而漏掉 `<link>`。
 ```
 
-#### 寫法 B：使用 B 區「非 Google Fonts 台灣開源字型」（統一透過 emfont CDN）
+#### 寫法 B：使用 B 區「以 emfont 載入的台灣開源字型」（統一透過 emfont CDN）
 
 因為 B 區字型不在 Google Fonts 上，請在 `DESIGN.md` 的 `## Typography` 明確貼上該字型的 **emfont 載入語法**：
 
@@ -126,7 +126,7 @@ AI 寫網頁時很喜歡在按鈕或導覽列放 Emoji（例如 🔍 搜尋、�
    - `Zen Maru Gothic`（禪丸圓體：柔和療癒、甜點、親子、寵物，需搭 `Noto Sans TC` 後備）
    - `LXGW WenKai TC`（霞鶩文楷 TC：文青、獨立書店、茶香氛、引言標語）
    - `DotGothic16`（點陣體：新粗野主義、獨立遊戲裝飾標題，需搭 `Noto Sans TC` 後備）
-2. **繁體中文字型（B 區：非 Google Fonts 台灣開源特色字型，本機已安裝、網頁統一使用 emfont CDN）**：
+2. **繁體中文字型（B 區：以 emfont 載入的台灣開源特色字型，本機已安裝、網頁統一使用 emfont CDN）**：
    - **重要原則**：嚴禁拿 FontBase `Details` 查到的本機名稱（如 `ChenYuluoyan 2.0 Thin`）去拼湊 emfont 網址！emfont `@import` 與網頁 `font-family` 第一順位必須嚴格使用下方 **emfont ID**（注意大小寫與支援字重）：
    - `jfOpenHuninn`（本機名 `jf-openhuninn-2.1`｜字重 `400`｜jf open 粉圓：柔和療癒、美食飲品、親子品牌）
    - `GenRyuMinTW`（本機名 `GenRyuMin2 TW`｜字重 `200–900`｜源流明體：編輯雜誌、老宅品牌大標題）
@@ -143,7 +143,7 @@ AI 寫網頁時很喜歡在按鈕或導覽列放 Emoji（例如 🔍 搜尋、�
 1. **中英混排順序**：所有 `fontFamily` 必須「**英文字型在前、繁體中文字型在後**」（例如 `'Playfair Display', 'Noto Serif TC', serif`），且一律使用上述**英文正式字型名稱**；若選用 B 區字型，請同時寫上 **emfont ID 與本機字型名**（例如 `'DM Sans', 'jfOpenHuninn', 'jf-openhuninn-2.1', 'Noto Sans TC', sans-serif`）。
 2. **必須寫出網頁載入方式**：在 `DESIGN.md` 的 `## Typography` 章節，**必須明確列出該專案選用字型的「網頁下載方式」**：
    - 若選用 **A 區（Google Fonts）**：寫明轉網頁時必須於 HTML `<head>` 自動加入對應的 Google Fonts `<link>`。
-   - 若選用 **B 區（非 Google Fonts 台灣開源字型）**：寫明轉網頁時必須統一於 CSS 最上方加入 emfont CDN `@import url("https://font.emtech.cc/css/<emfont字型ID>");`，不可只寫 `font-family` 而沒有網路載入語法。
+   - 若選用 **B 區（以 emfont 載入的台灣開源字型）**：寫明轉網頁時必須統一於 CSS 最上方加入 emfont CDN `@import url("https://font.emtech.cc/css/<emfont字型ID>");`，不可只寫 `font-family` 而沒有網路載入語法。
 
 ---
 
@@ -175,9 +175,9 @@ AI 寫網頁時很喜歡在按鈕或導覽列放 Emoji（例如 🔍 搜尋、�
 />
 ```
 
-若 `DESIGN.md` 選用了 **B 區（非 Google Fonts 台灣開源字型）**，必須統一透過 **emfont CDN** 在 `<style>` 或全域 CSS 最上方加入 `@import`（以下示範載入 `jfOpenHuninn`）：
+若 `DESIGN.md` 選用了 **B 區（以 emfont 載入的台灣開源字型）**，必須統一透過 **emfont CDN** 在 `<style>` 或全域 CSS 最上方加入 `@import`（以下示範載入 `jfOpenHuninn`）：
 ```css
-/* 統一透過 emfont 動態子集化 CDN 載入非 Google Fonts 字型 */
+/* 統一透過 emfont 動態子集化 CDN 載入指定字型 */
 @import url("https://font.emtech.cc/css/jfOpenHuninn");
 ```
 

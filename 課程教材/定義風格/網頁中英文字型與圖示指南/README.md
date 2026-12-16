@@ -79,7 +79,9 @@ Noto Sans TC 也包含英文字母與數字，所以這句話通常會全部使�
 
 ### 方法二｜使用網頁字型服務，首選 Google Fonts
 
-**為什麼先查 Google Fonts？** 以「週末書店」為例，內文要清楚，書展標題要有印刷感。你可以在 [Google Fonts 繁體中文清單](https://fonts.google.com/?subset=chinese-traditional) 用同一句話試排黑體與明體，也能在同一個網站挑選搭配的英文字型。
+> **先在右側選擇語言**（`Language`）→ **繁體中文**（`Chinese (Traditional)`）。[查看選字圖解與繁體中文字型清單](./01-1_GoogleFonts繁體中文選字指南.md)
+
+**為什麼先查 Google Fonts？** 以「週末書店」為例，內文要清楚，書展標題要有印刷感。你可以在 [Google Fonts 繁體中文清單](https://fonts.google.com/?subset=chinese-traditional&lang=zh_Hant) 用同一句話試排黑體與明體，也能在同一個網站挑選搭配的英文字型。
 
 - **容易開始**：選好字型與字重後，把服務提供的樣式表連結貼進網頁，就能用 `font-family` 套用，無須自己管理字型檔。
 - **能控制下載內容**：你可以選擇網頁需要哪些粗細。遇到已分檔的中文字型，瀏覽器還會依頁面上的文字決定要下載哪些檔案。
@@ -149,7 +151,7 @@ Noto Sans TC 也包含英文字母與數字，所以這句話通常會全部使�
 | [思源宋體（Noto Serif TC）](https://fonts.google.com/specimen/Noto+Serif+TC) | 橫細直粗，收筆有明顯裝飾 | 書展標題、專欄文章 |
 | [霞鶩文楷繁體版（LXGW WenKai TC）](https://fonts.google.com/specimen/LXGW+WenKai+TC) | 筆畫帶有手寫的起伏 | 店主推薦語、讀書會邀請 |
 
-更多選擇可到 [Google Fonts 繁體中文清單](https://fonts.google.com/?subset=chinese-traditional) 瀏覽。選定前，記得用實際的人名、地名與品牌名稱測試，確認有沒有缺字。
+更多選擇可到 [Google Fonts 繁體中文清單](https://fonts.google.com/?subset=chinese-traditional&lang=zh_Hant) 瀏覽。選定前，記得用實際的人名、地名與品牌名稱測試，確認有沒有缺字。
 
 **動手試試看**：用方法二顯示「週末書店」，再把網址中的 `Noto+Serif+TC` 和樣式中的 `Noto Serif TC` 分別改成 `Noto+Sans+TC` 和 `Noto Sans TC`。維持相同字級與字重，你會選哪一款當書店招牌？試著從筆畫說明原因。
 
@@ -178,12 +180,12 @@ h1 {
 
 emfont 和方法二的 Google Fonts 一樣，都是網頁字型服務。選用 emfont 收錄的字型時，不需要像方法三那樣自己存放字型檔。
 
-如果書店要做親子共讀活動，想用圓潤的「jf open 粉圓」，就到 [emfont 字型庫](https://font.emtech.cc/fonts) 找。這裡有許多適合繁體中文排版的選擇，從圓體、復古明體到手寫體，都可以依設計風格挑選。
+如果書店要做親子共讀活動，想用圓潤的「jf open 粉圓」，可以在 Google Fonts 選用 `Huninn`，也能到 [emfont 字型庫](https://font.emtech.cc/fonts) 找。這裡有許多適合繁體中文排版的選擇，從圓體、復古明體到手寫體，都可以依設計風格挑選。
 
 | 週末書店的需求 | 建議先去哪裡找？ |
 | --- | --- |
 | 全站內文與書展標題 | 先在 Google Fonts 試排 Noto Sans TC、Noto Serif TC |
-| 想用 Google Fonts 找不到的台灣特色字型 | 再到 emfont 找 jf open 粉圓、源流明體或辰宇落雁體 |
+| 想用 Google Fonts 找不到的台灣特色字型 | 再到 emfont 找源流明體或辰宇落雁體 |
 | 兩邊都沒有指定的品牌字型 | 確認授權允許網頁使用後，參考方法三自行託管 |
 
 > 這是**挑選服務的順序**。瀏覽器只會使用你提供的字型來源，不會自動從 Google Fonts 轉去搜尋 emfont。兩個服務也可以搭配使用，例如 [用 emfont 替親子活動標題換上粉圓體](./02-1_emfont繁體中文字型實作.md)。
@@ -240,10 +242,13 @@ emfont 和方法二的 Google Fonts 一樣，都是網頁字型服務。選用 e
 
 ## 延伸實作
 
+[學生下載：繁體中文基本包、進階包、香港字型選用包與 FontBase 設定](./課程字型資源包/README.md)
+
 | 章節 | 想進一步學什麼？ |
 | --- | --- |
 | [00 網頁字型下載與最佳化](./00_網頁字型下載與最佳化.md) | 比較完整字型與分檔下載，觀察瀏覽器的實際請求 |
-| [01 字體從哪來與 FontBase 字型管理](./01_字體從哪來與FontBase字型管理.md) | 管理電腦上的字型 |
+| [01 字體從哪來與 FontBase 字型管理](./01_字體從哪來與FontBase字型管理.md) | 用 FontBase 預覽、收藏與啟用字型，分清本機設計與網頁載入的差別 |
+| [01-1 Google Fonts 繁體中文選字指南](./01-1_GoogleFonts繁體中文選字指南.md) | 篩選語言、試排文字、確認字重 |
 | [02 繁體中文與英文字型推薦與 emfont 載入](./02_繁體中文與英文字型推薦與emfont載入.md) | 練習中英混排，認識更多字型 |
 | [02-1 emfont 繁體中文字型實作](./02-1_emfont繁體中文字型實作.md) | 查找字型識別碼，替活動標題換上粉圓體 |
 | [03 寫進 DESIGN.md 與 AGENTS.md 自動化規範](./03_寫進DESIGN_md與AGENTS_md自動化規範.md) | 記錄專案的字型與圖示規則 |
