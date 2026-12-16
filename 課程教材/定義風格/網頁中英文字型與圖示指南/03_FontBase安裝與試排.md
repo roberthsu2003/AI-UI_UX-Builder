@@ -103,7 +103,54 @@
 | 標題（`Font A`） | 週末書店 | `Noto Serif TC` | 700 | 40 像素 |
 | 內文（`Font B`） | 每週六，一起讀一本好書。 | `Noto Sans TC` | 400 | 18 像素 |
 
-**帶到第四章**　記下兩套字型的家族名稱和字重。下一章會把這些設定寫進提示詞，請 Google Stitch 套用。FontBase 啟用的字型只供本機使用，網頁還需要另外設定載入來源。
+## 7. 從 FontBase 的檔案路徑寫出換字提示詞
+
+假設你在 FontBase 試排「週末書店」，想把這款手寫風格的字型用在網頁主標題。先看預覽文字上方的路徑，找出**字型來源、字型家族與字重**。
+
+![FontBase 顯示基本包中的 LXGWWenKaiTC-Light.ttf，下面是「週末書店」的試排效果。](./images/fontbase-lxgw-wenkai-light.png)
+
+| 從左到右讀路徑 | 可以知道什麼？ | 交給編輯器的設定 |
+| --- | --- | --- |
+| `01_GoogleFonts_TC_Core` | 課程資料夾標示的網頁字型來源 | Google Fonts |
+| `LXGW_WenKai_TC` | 字型家族（Font Family），其中 `TC` 表示繁體中文 | 霞鶩文楷（`LXGW WenKai TC`） |
+| `LXGWWenKaiTC-Light.ttf` | 檔名中的 `Light` 代表細體 | 字重（Font Weight）為 `300` |
+
+這是課程字型包的命名方式。換成其他來源的檔案時，請到字型家族頁或 [Google Fonts 的霞鶩文楷頁面](https://fonts.google.com/specimen/LXGW+WenKai+TC) 核對正式名稱。左側的空心圓圈表示尚未在 FontBase 啟用，仍然可以先記下規格。
+
+### 在網頁版編輯器或 Antigravity 中怎麼說？
+
+截圖沒有指定這套字要用在哪裡，也看不出網頁原有的字級、行高和字距。若只想換主標題，可以把以下提示詞（Prompt）貼到 Google Stitch 或 Antigravity。
+
+```text
+請只修改首頁主標題「週末書店」。
+從 Google Fonts 載入 LXGW WenKai TC，使用細體（Light），字重 300，直立正體。
+保留原本的字級、行高、字距、顏色和版面，其他文字維持原樣。
+若目前的編輯器無法套用這款字型，請告訴我原因，先保留原字型。
+```
+
+<details>
+<summary>查看網頁程式碼，分清楚「載入字型」與「套用字型」</summary>
+
+以下假設首頁主標題是 `<h1 class="bookshop-title">週末書店</h1>`。將下列內容放入網頁的 `<head>`。網址中的 `wght@300` 和樣式中的 `font-weight: 300` 要互相對應。
+
+```html
+<!-- 從 Google Fonts 取得霞鶩文楷的細體樣式表 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@300&amp;display=swap">
+<style>
+  /* 只套用到書店主標題 */
+  .bookshop-title {
+    font-family: "LXGW WenKai TC", serif;
+    font-weight: 300;
+    font-style: normal;
+  }
+</style>
+```
+
+這裡選用 `serif` 作為備用字型類別。網頁訪客無法讀取你電腦裡的課程資料夾，因此不能直接把截圖中的檔案路徑當成下載網址。完成後可依[第七章](./07_Antigravity網頁實作.md)確認瀏覽器實際使用的字型。
+
+</details>
+
+**帶到第四章**　霞鶩文楷是讀取路徑的練習。下一章請帶著第 6 節的試排紀錄，主標題用 `Noto Serif TC`（700），內文用 `Noto Sans TC`（400），再請 Google Stitch 套用。
 
 <details>
 <summary>FontBase 官方操作教學</summary>
