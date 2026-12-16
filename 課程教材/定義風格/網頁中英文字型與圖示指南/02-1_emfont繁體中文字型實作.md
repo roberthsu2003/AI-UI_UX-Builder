@@ -1,6 +1,6 @@
-# 02-1. 用 emfont 替親子共讀活動換上粉圓體
+# 選讀｜emfont 繁體中文字型實作
 
-[總覽](./README.md) › [02 中英文字型推薦](./02_繁體中文與英文字型推薦與emfont載入.md) › **02-1 emfont 實作** › [03 設計規範](./03_寫進DESIGN_md與AGENTS_md自動化規範.md)
+[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **選讀教材**
 
 「週末書店」的內文已經用 Google Fonts 的 Noto Sans TC。現在要讓親子活動的標題更親切，可以只替這行字換上圓潤的 jf open 粉圓，其他文字維持原來的樣式。
 
@@ -101,4 +101,6 @@
 
 參考 [emfont 快速入門](https://font.emtech.cc/docs/setup) 與[字型載入參數](https://font.emtech.cc/docs/css)。
 
-[⬅️ 上一章](./02_繁體中文與英文字型推薦與emfont載入.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章：設計規範 ➔](./03_寫進DESIGN_md與AGENTS_md自動化規範.md)
+---
+
+[⬅️ 回第二章｜下載與解壓縮字型](./課程字型資源包/README.md) ｜ [🏠 回章節目錄](./README.md)

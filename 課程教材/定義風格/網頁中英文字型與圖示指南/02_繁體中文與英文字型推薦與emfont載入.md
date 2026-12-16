@@ -1,8 +1,8 @@
-# 02. 繁體中文與英文字型推薦與 emfont 載入
+# 選讀｜繁體中文與英文字型推薦與 emfont 載入
 
-[總覽](./README.md) › **02 中英文字型推薦** › [02-1 emfont 實作](./02-1_emfont繁體中文字型實作.md)
+[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **選讀教材**
 
-挑選網頁字型時，先看風格與可讀性，再用實際文案測試缺字，並確認授權與下載量。這一章整理中英文字型搭配，下一篇示範如何用 emfont 載入特色字型。
+挑選網頁字型時，先看風格與可讀性，再用實際文案測試缺字，並確認授權與下載量。這一章整理中英文字型搭配，另可參考[用 emfont 載入特色字型](./02-1_emfont繁體中文字型實作.md)。
 
 ---
 
@@ -46,7 +46,7 @@
 
 ## 二、選好字型後，怎麼放上網頁？
 
-先查 [Google Fonts](https://fonts.google.com/?subset=chinese-traditional&lang=zh_Hant)。如果已經找到符合風格的字型與字重，可以直接沿用[總覽的載入範例](./README.md#web-fonts)。若需要 B 區的特色字型，請看 [02-1 emfont 繁體中文字型實作](./02-1_emfont繁體中文字型實作.md)，再回來練習下方的排版語法。
+先查 [Google Fonts](https://fonts.google.com/?subset=chinese-traditional&lang=zh_Hant)。如果已經找到符合風格的字型與字重，可以直接沿用[第一章的載入範例](./01_網頁字型與圖示觀念.md#web-fonts)。若需要 B 區的特色字型，請看 [選讀：emfont 繁體中文字型實作](./02-1_emfont繁體中文字型實作.md)，再回來練習下方的排版語法。
 
 ---
 
@@ -127,4 +127,4 @@ h1 {
 
 ---
 
-[⬅️ 上一章](./01-1_GoogleFonts繁體中文選字指南.md) ｜ [🏠 回總覽](./README.md) ｜ [下一章：emfont 實作 ➔](./02-1_emfont繁體中文字型實作.md)
+[⬅️ 回第四章｜從 FontBase 到 Google Stitch](./04_從FontBase到GoogleStitch.md) ｜ [🏠 回章節目錄](./README.md)

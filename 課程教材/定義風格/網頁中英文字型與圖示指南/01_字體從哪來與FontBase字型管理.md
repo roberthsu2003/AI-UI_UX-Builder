@@ -1,4 +1,6 @@
-# 01. 字體從哪來與 FontBase 字型管理
+# 選讀｜設計工具與本機字型常見問題
+
+[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **選讀教材**
 
 > 在挑選字型之前，先搞懂一件事：**Figma、pen.dev、Stitch、Claude Design 與真實網頁「拿字體的地方」並不一樣**。摸清楚規則，才不會遇到「設計稿好好的、轉成網頁卻跳回新細明體」的窘境。
 
@@ -11,7 +13,7 @@
 | 階段與工具 | 字體從哪裡來？ | 電腦要裝字型嗎？ | 如何讓 AI 用對字體？ |
 | :--- | :--- | :---: | :--- |
 | **1. Claude Design**<br>（Artifacts 設計畫布） | 本質是即時網頁，**從網路 CDN 即時下載** | ❌ 不用 | 在 `DESIGN.md` 或 Prompt 指定字型，並要求加入 Google Fonts `<link>`（或 B 區 `emfont` CDN） |
-| **2. Google Stitch** | **內建 Google Fonts 雲端字庫** | ❌ 不用 | 只認得 **A 區 Google Fonts**（不支援 B 區自架字型）；在 `DESIGN.md` 寫英文正式名（如 `Noto Serif TC`）即可自動套用 |
+| **2. Google Stitch** | 依設計工具提供的字型而定 | 不必先安裝 | 在提示詞中指定家族與字重，完成後核對結果。詳見[第四章](./04_從FontBase到GoogleStitch.md)。 |
 | **3. Figma** | 內建字型與本機字型 | 選單已有時不用安裝 | 先核對字型與字重。若桌面版缺少指定的本機字型，可用 FontBase 啟用。 |
 | **4. pen.dev（Pencil）**<br>（`.pen` 向量畫布） | 字型選單中的可用字型及匯入目前文件的自訂字型（Custom Fonts） | 不必先安裝到系統 | 在 `DESIGN.md` 指定字型名稱與字重，請人工智慧（AI）套用後，在 `Typography` 檢查結果。 |
 | **5. 最後轉成真實網頁** | 訪客的系統字型、網頁字型服務或網站自行託管的字型 | 網站提供字型時，訪客不用安裝 | 在網頁設定字型來源與備用字型，並在其他裝置測試。 |
@@ -51,7 +53,7 @@
 
 > **為什麼自己的電腦看起來正常，同學的手機卻變了字型？**
 >
-> FontBase 只會在你的電腦上啟用字型。假如網頁只寫了 `font-family: "Huninn", sans-serif;`，自己的電腦可能剛好有粉圓，同學的手機卻只能顯示備用字型。要讓訪客也能取得粉圓，請另外設定[網頁字型的載入方式](./README.md#web-fonts)。
+> FontBase 只會在你的電腦上啟用字型。假如網頁只寫了 `font-family: "Huninn", sans-serif;`，自己的電腦可能剛好有粉圓，同學的手機卻只能顯示備用字型。要讓訪客也能取得粉圓，請另外設定[網頁字型的載入方式](./01_網頁字型與圖示觀念.md#web-fonts)。
 
 ### 課堂練習：建立「Google Fonts 繁體中文字型」收藏集
 
@@ -74,7 +76,7 @@
 如果只想加入個別字型，可以使用以下方式。
 
 - **Google Fonts 字型（A 區）**：FontBase 左側 `PROVIDERS → Google` 已內建大部分 Google Fonts，直接搜尋即可預覽與啟用，不必手動下載檔案。
-- **台灣在地開源字型（B 區）**：從下一章的字型表格下載 `.ttf` 或 `.otf` 字型檔（若是壓縮檔請先解壓縮，並選擇 `-otf.zip` 獨立字型檔），直接將字型檔或資料夾**拖拉進 FontBase 視窗**（或點擊左下角 `+ Add`）即可匯入。
+- **台灣在地開源字型（B 區）**：從[選讀教材的字型表格](./02_繁體中文與英文字型推薦與emfont載入.md)下載 `.ttf` 或 `.otf` 字型檔（若是壓縮檔請先解壓縮，並選擇 `-otf.zip` 獨立字型檔），直接將字型檔或資料夾**拖拉進 FontBase 視窗**（或點擊左下角 `+ Add`）即可匯入。
 
 ---
 
@@ -102,7 +104,7 @@
 
 > [!WARNING]
 > **千萬別拿 FontBase `Details` 的名稱去拼 emfont 網址！**
-> FontBase 查到的名稱（例如 `ChenYuluoyan 2.0 Thin` / `ChenYuluoyan 2.0`）可用來查找本機字型。若在 Pencil 匯入時重新命名，請以該文件的字型選單為準。做網頁要透過 **emfont CDN** 載入時，emfont 有自己獨立的網頁字型 ID（例如辰宇落雁體在 emfont 叫做 `ChenYuLuoYan`，沒有 `2.0` 也沒有 `Thin`）。下一章會教你怎麼直接複製正確的 emfont ID 給 AI。
+> FontBase 查到的名稱（例如 `ChenYuluoyan 2.0 Thin` / `ChenYuluoyan 2.0`）可用來查找本機字型。若在 Pencil 匯入時重新命名，請以該文件的字型選單為準。做網頁要透過 **emfont CDN** 載入時，emfont 有自己獨立的網頁字型 ID（例如辰宇落雁體在 emfont 叫做 `ChenYuLuoYan`，沒有 `2.0` 也沒有 `Thin`）。詳見 [emfont 字型實作](./02-1_emfont繁體中文字型實作.md)。
 
 <details>
 <summary>💡 補充：如果暫時不想安裝 FontBase，如何直接安裝進 macOS ／ Windows 系統？</summary>
@@ -125,4 +127,4 @@
 
 ---
 
-[下一章：Google Fonts 繁體中文選字指南 ➔](./01-1_GoogleFonts繁體中文選字指南.md)
+[⬅️ 回第三章｜安裝 FontBase 與試排](./03_FontBase安裝與試排.md) ｜ [🏠 回章節目錄](./README.md)

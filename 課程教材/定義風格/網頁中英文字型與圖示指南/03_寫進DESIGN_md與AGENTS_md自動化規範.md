@@ -1,4 +1,6 @@
-# 03. 寫進 DESIGN.md 與 AGENTS.md 自動化規範
+# 選讀｜寫進 DESIGN.md 與 AGENTS.md 自動化規範
+
+[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **選讀教材**
 
 > 選好字型只是第一步。這一章教你如何把「中英字型、emfont CDN 載入、以及 Google Material Symbols 圖示」寫進 `DESIGN.md` 與 `AGENTS.md`，讓 AI 從畫設計稿到轉成網頁全程自動照做，不再出現新細明體和廉價 Emoji。
 
@@ -219,4 +221,4 @@ AI 寫網頁時很喜歡在按鈕或導覽列放 Emoji（例如 🔍 搜尋、�
 
 ---
 
-[⬅️ 返回本單元目錄](.)
+[⬅️ 回第七章｜在 Antigravity 完成網頁](./07_Antigravity網頁實作.md) ｜ [🏠 回章節目錄](./README.md)

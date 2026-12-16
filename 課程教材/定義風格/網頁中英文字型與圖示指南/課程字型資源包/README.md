@@ -1,10 +1,14 @@
-# 課程字型資源包
+# 第二章｜下載與解壓縮字型
 
-[字型與圖示總覽](../README.md) › **課程字型資源包** › [FontBase 操作](../01_字體從哪來與FontBase字型管理.md)
+[課程教材](../../../README.md) › [定義風格](../../README.md) › [網頁中英文字型與圖示指南](../README.md) › **第二章**（共七章）
 
 ## 學生下載
 
-只練習網頁載入時，可以直接使用 Google Fonts 或 emfont。要在電腦上試排，建議先下載 **01 基本包**。想做手寫或文藝風格的中文標題，請選 **04 emfont**，中英混排再搭配 **05 英文設計包**。
+1. 點選表格第一列的 **01 繁體中文基本包**。確認下載的是 `01_TC_Core.zip`，其餘四包留待延伸練習。
+2. 將壓縮檔完整解壓縮到「文件」中的「課程字型」，保留各資料夾內的授權文件。
+3. 打開 `01_TC_Core`，確認看得到 `Noto_Serif_TC` 和 `Noto_Sans_TC`。下一章會用 FontBase 管理整個基本包，不必逐一安裝。
+
+> 若打開 GitHub 發布頁，請選附件（`Assets`）裡的字型包。標示 `Source code` 的檔案是教材原始碼。
 
 | 下載壓縮檔（ZIP） | 容量 | 收錄字型 |
 | --- | ---: | --- |
@@ -13,6 +17,9 @@
 | [03 香港字型選用包](https://github.com/roberthsu2003/AI-UI_UX-Builder/releases/download/fonts-v1.0/03_HK_Extra.zip) | 110.5 MB | Chiron Hei HK、Chiron Sung HK、Noto Sans HK、Noto Serif HK |
 | [04 emfont 手寫與文藝包](https://github.com/roberthsu2003/AI-UI_UX-Builder/releases/download/fonts-v1.0/04_emfont_TC.zip) | 260.1 MB | 辰宇落雁體、芫荽、源流明體、源樣明體、源雲明體 |
 | [05 英文設計包](https://github.com/roberthsu2003/AI-UI_UX-Builder/releases/download/fonts-v1.0/05_EnglishFonts.zip) | 1.01 MB | Fraunces、Bodoni Moda、Caveat、Bebas Neue、Monoton、Unbounded |
+
+<details>
+<summary>選讀：手寫與英文標題試排</summary>
 
 ## 04 emfont 手寫與文藝包
 
@@ -43,14 +50,13 @@
 
 **課堂練習**　輸入「Weekend Books 2026」，先為獨立書店挑一款，再為同一家書店的爵士樂之夜挑一款。從筆畫、字寬或留白說明選擇。這六款主要用於英文標題，中文搭配字型需另外載入。
 
-## 學生操作：用 FontBase 管理下載的字型
 
-1. 下載老師發布的壓縮檔，解壓縮到固定位置，例如「文件」中的「課程字型」。
-2. 在 FontBase 選擇新增監控資料夾（`Add` → `Watched folder`），加入已下載並解壓縮的資料夾，例如 `01_TC_Core`。
-3. 搜尋一套已下載的字型，例如基本包的 Noto Sans TC，輸入「週末書店 Weekend Books 2026」預覽，點選字型旁的圓圈啟用需要的款式。
+</details>
 
-> **請保留解壓縮後的資料夾。** FontBase 會直接讀取監控資料夾內的檔案。移動或刪除資料夾可能讓字型無法使用。詳見 [FontBase 官方匯入教學](https://fontba.se/learn/adding-fonts)。
+各套字型的授權與著作權聲明收在對應資料夾的 `OFL.txt`。
 
-各字型的授權與著作權聲明請參閱解壓縮後各字型資料夾內的 `OFL.txt`。
+**完成檢查**　確認已解壓縮，並記下基本包所在位置。啟用監控後，請保留這個資料夾。
 
-[⬅️ 上一頁](../01_字體從哪來與FontBase字型管理.md) ｜ [🏠 回總覽](../README.md) ｜ [下一章：Google Fonts 選字 ➔](../01-1_GoogleFonts繁體中文選字指南.md)
+---
+
+[⬅️ 上一章｜網頁字型與圖示觀念](../01_網頁字型與圖示觀念.md) ｜ [🏠 回章節目錄](../README.md) ｜ [下一章｜安裝 FontBase 與試排 ➔](../03_FontBase安裝與試排.md)
