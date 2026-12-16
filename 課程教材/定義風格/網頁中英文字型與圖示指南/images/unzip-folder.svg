@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" lang="zh-Hant" role="img" aria-labelledby="desc">
+<title id="desc">將 01_TC_Core.zip 解壓縮，選取包含三套字型的 01_TC_Core 資料夾加入 FontBase。</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#006557"/></marker></defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="0" y="0" width="1080" height="460" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="32" y="26" width="100" height="46" rx="12" fill="#183549" stroke="none" stroke-width="2"/>
+<text x="82" y="55.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle" >第二章</text>
+<text x="154" y="59" font-size="31" fill="#183549" font-weight="700" text-anchor="start" >解壓縮後，FontBase 要選哪一層？</text>
+<text x="1045" y="57" font-size="19" fill="#465e70" font-weight="500" text-anchor="end" >資料夾結構</text>
+<rect x="30" y="134" width="270" height="190" rx="15" fill="#ffeddc" stroke="none" stroke-width="2"/>
+<rect x="133" y="157" width="64" height="66" rx="5" fill="#fff" stroke="#963e22" stroke-width="2"/>
+<path d="M165 161v42m-7-31h14m-14 11h14m-14 11h14" fill="none" stroke="#963e22" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="165" y="264" font-size="24" fill="#963e22" font-weight="700" text-anchor="middle" >01_TC_Core.zip</text>
+<text x="165" y="300" font-size="20" fill="#963e22" font-weight="500" text-anchor="middle" >下載的壓縮檔</text>
+<text x="371" y="209" font-size="20" fill="#006557" font-weight="700" text-anchor="middle" >解壓縮</text>
+<path d="M314 232L430 232" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<rect x="445" y="102" width="585" height="65" rx="12" fill="#006557" stroke="none" stroke-width="2"/>
+<text x="737.5" y="143" font-size="25" fill="#fff" font-weight="700" text-anchor="middle" >文件  /  課程字型  /  01_TC_Core</text>
+<path d="M484 168V339M484 214h39M484 276h39M484 339h39" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="526" y="188" width="280" height="50" rx="12" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="666" y="220.14" font-size="21" fill="#183549" font-weight="700" text-anchor="middle" >Noto_Serif_TC</text>
+<text x="913" y="220" font-size="22" fill="#465e70" font-weight="500" text-anchor="middle" >標題用明體</text>
+<rect x="526" y="250" width="280" height="50" rx="12" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="666" y="282.14" font-size="21" fill="#183549" font-weight="700" text-anchor="middle" >Noto_Sans_TC</text>
+<text x="913" y="282" font-size="22" fill="#465e70" font-weight="500" text-anchor="middle" >內文用黑體</text>
+<rect x="526" y="312" width="280" height="50" rx="12" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="666" y="344.14" font-size="21" fill="#183549" font-weight="700" text-anchor="middle" >LXGW_WenKai_TC</text>
+<text x="913" y="344" font-size="22" fill="#465e70" font-weight="500" text-anchor="middle" >另附文楷</text>
+<rect x="32" y="391" width="1016" height="52" rx="10" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="540" y="425" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >監控綠色的基本包資料夾，就能一起管理三套字型。請保留裡面的授權文件。</text>
+</g></svg>

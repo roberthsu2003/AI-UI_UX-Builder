@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" lang="zh-Hant" role="img" aria-labelledby="desc">
+<title id="desc">主標題圖層用 Noto Serif TC 700，40 像素；內文圖層用 Noto Sans TC 400，18 像素。</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#006557"/></marker></defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="0" y="0" width="1080" height="460" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="32" y="26" width="100" height="46" rx="12" fill="#183549" stroke="none" stroke-width="2"/>
+<text x="82" y="55.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle" >第五章</text>
+<text x="154" y="59" font-size="31" fill="#183549" font-weight="700" text-anchor="start" >分開選取標題和內文，再核對右側樣式</text>
+<text x="1045" y="57" font-size="19" fill="#465e70" font-weight="500" text-anchor="end" >Figma 操作示意</text>
+<rect x="32" y="106" width="538" height="254" rx="15" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<rect x="58" y="130" width="486" height="207" rx="15" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="86" y="157" width="266" height="69" rx="5" fill="#ffeddc" stroke="#963e22" stroke-width="2"/>
+<text x="219" y="207" font-size="44" fill="#963e22" font-weight="700" text-anchor="middle" font-family="'Noto Serif TC', 'Songti TC', serif">週末書店</text>
+<rect x="86" y="253" width="386" height="53" rx="5" fill="#def3eb" stroke="#006557" stroke-width="2"/>
+<text x="279" y="287" font-size="24" fill="#006557" font-weight="500" text-anchor="middle" >每週六，一起讀一本好書。</text>
+<path d="M353 191H524L610 161H661" fill="none" stroke="#963e22" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M473 279H548L611 298H661" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="661" y="105" width="384" height="115" rx="15" fill="#ffeddc" stroke="none" stroke-width="2"/>
+<text x="853" y="149" font-size="28" fill="#963e22" font-weight="700" text-anchor="middle" >Noto Serif TC</text>
+<text x="853" y="191" font-size="22" fill="#963e22" font-weight="500" text-anchor="middle" >Bold  ／  700  ／  40 像素</text>
+<rect x="661" y="242" width="384" height="115" rx="15" fill="#def3eb" stroke="none" stroke-width="2"/>
+<text x="853" y="286" font-size="28" fill="#006557" font-weight="700" text-anchor="middle" >Noto Sans TC</text>
+<text x="853" y="328" font-size="22" fill="#006557" font-weight="500" text-anchor="middle" >Regular  ／  400  ／  18 像素</text>
+<rect x="32" y="391" width="1016" height="52" rx="10" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="540" y="425" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >色框標示兩個獨立圖層。先選取其中一層，再核對家族名稱、字重與字級。</text>
+</g></svg>

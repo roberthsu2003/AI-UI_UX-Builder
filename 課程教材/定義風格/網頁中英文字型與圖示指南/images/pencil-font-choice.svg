@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" lang="zh-Hant" role="img" aria-labelledby="desc">
+<title id="desc">先查 Pencil 字型選單，找得到就直接使用，找不到才匯入並儲存到目前文件。</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#006557"/></marker></defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="0" y="0" width="1080" height="460" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="32" y="26" width="100" height="46" rx="12" fill="#183549" stroke="none" stroke-width="2"/>
+<text x="82" y="55.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle" >第六章</text>
+<text x="154" y="59" font-size="31" fill="#183549" font-weight="700" text-anchor="start" >字型選單裡找得到嗎？</text>
+<text x="1045" y="57" font-size="19" fill="#465e70" font-weight="500" text-anchor="end" >Pencil 操作示意</text>
+<rect x="35" y="138" width="280" height="180" rx="15" fill="#e6efff" stroke="none" stroke-width="2"/>
+<text x="175" y="187" font-size="22" fill="#2b5091" font-weight="500" text-anchor="middle" >文字排版</text>
+<text x="175" y="225" font-size="27" fill="#2b5091" font-weight="700" text-anchor="middle" >Typography</text>
+<text x="175" y="273" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >搜尋 Noto Serif TC</text>
+<path d="M315 229H355V155H398" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M355 229V312H398" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<rect x="406" y="112" width="129" height="85" rx="12" fill="#def3eb" stroke="none" stroke-width="2"/>
+<text x="470.5" y="162.32" font-size="23" fill="#006557" font-weight="700" text-anchor="middle" >找得到</text>
+<rect x="406" y="269" width="129" height="85" rx="12" fill="#ffeddc" stroke="none" stroke-width="2"/>
+<text x="470.5" y="319.32" font-size="23" fill="#963e22" font-weight="700" text-anchor="middle" >找不到</text>
+<path d="M536 155L577 155" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M536 312L577 312" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<rect x="586" y="101" width="460" height="110" rx="15" fill="#def3eb" stroke="none" stroke-width="2"/>
+<rect x="586" y="248" width="460" height="124" rx="15" fill="#ffeddc" stroke="none" stroke-width="2"/>
+<text x="816" y="145" font-size="25" fill="#006557" font-weight="700" text-anchor="middle" >直接選用標題字型</text>
+<text x="816" y="181" font-size="21" fill="#006557" font-weight="500" text-anchor="middle" >確認有粗體（700）</text>
+<text x="816" y="286" font-size="23" fill="#963e22" font-weight="700" text-anchor="middle" >新增字型（Add custom fonts）</text>
+<text x="816" y="321" font-size="21" fill="#963e22" font-weight="500" text-anchor="middle" >從 Noto_Serif_TC 選取字型檔</text>
+<text x="816" y="351" font-size="20" fill="#963e22" font-weight="500" text-anchor="middle" >儲存後回到選單套用</text>
+<rect x="32" y="391" width="1016" height="52" rx="10" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="540" y="425" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >兩條路徑都要檢查字重與換行。分享文件時，記得一併保留匯入的字型檔。</text>
+</g></svg>

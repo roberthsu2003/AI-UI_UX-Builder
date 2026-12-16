@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" lang="zh-Hant" role="img" aria-labelledby="desc">
+<title id="desc">DESIGN.md 記錄外觀，AGENTS.md 說明如何實作與檢查，首頁和活動頁共用文字與圖示規格。</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#006557"/></marker></defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="0" y="0" width="1080" height="460" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="32" y="26" width="100" height="46" rx="12" fill="#183549" stroke="none" stroke-width="2"/>
+<text x="82" y="55.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle" >第八章</text>
+<text x="154" y="59" font-size="31" fill="#183549" font-weight="700" text-anchor="start" >新增活動頁，哪些設定可以沿用？</text>
+<text x="1045" y="57" font-size="19" fill="#465e70" font-weight="500" text-anchor="end" >專案規範</text>
+<rect x="33" y="97" width="373" height="126" rx="15" fill="#ffeddc" stroke="none" stroke-width="2"/>
+<text x="220" y="133" font-size="25" fill="#963e22" font-weight="700" text-anchor="middle" >DESIGN.md</text>
+<text x="220" y="171" font-size="23" fill="#183549" font-weight="700" text-anchor="middle" >決定兩頁的樣子</text>
+<text x="220" y="203" font-size="20" fill="#465e70" font-weight="500" text-anchor="middle" >標題用明體，內文用黑體</text>
+<rect x="33" y="241" width="373" height="126" rx="15" fill="#e6efff" stroke="none" stroke-width="2"/>
+<text x="220" y="277" font-size="25" fill="#2b5091" font-weight="700" text-anchor="middle" >AGENTS.md</text>
+<text x="220" y="315" font-size="23" fill="#183549" font-weight="700" text-anchor="middle" >交代實作與檢查方式</text>
+<text x="220" y="347" font-size="20" fill="#465e70" font-weight="500" text-anchor="middle" >共用樣式，驗證字型與圖示</text>
+<path d="M406 159H448V304H406" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M448 232L484 232" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<rect x="491" y="184" width="140" height="96" rx="12" fill="#def3eb" stroke="none" stroke-width="2"/>
+<text x="561" y="239.82" font-size="23" fill="#006557" font-weight="700" text-anchor="middle" >讀取規範</text>
+<path d="M631 232H671V160H703" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M671 232V305H703" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<rect x="712" y="97" width="335" height="126" rx="13" fill="#fff" stroke="#afcfc5" stroke-width="2"/>
+<text x="734" y="149" font-size="32" fill="#006557" font-weight="700" text-anchor="start" font-family="'Noto Serif TC', 'Songti TC', serif">週末書店</text>
+<circle cx="996" cy="139" r="13" fill="none" stroke="#006557" stroke-width="4"/>
+<path d="M1005 148l13 13" fill="none" stroke="#006557" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="734" y="193" font-size="20" fill="#183549" font-weight="500" text-anchor="start" >每週六，一起讀一本好書。</text>
+<rect x="712" y="241" width="335" height="126" rx="13" fill="#fff" stroke="#afcfc5" stroke-width="2"/>
+<text x="734" y="293" font-size="32" fill="#006557" font-weight="700" text-anchor="start" font-family="'Noto Serif TC', 'Songti TC', serif">週六共讀</text>
+<circle cx="996" cy="283" r="13" fill="none" stroke="#006557" stroke-width="4"/>
+<path d="M1005 292l13 13" fill="none" stroke="#006557" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="734" y="337" font-size="20" fill="#183549" font-weight="500" text-anchor="start" >帶一本喜歡的書來。</text>
+<rect x="32" y="391" width="1016" height="52" rx="10" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="540" y="425" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >讓代理讀取兩份文件後再建立新頁，並排檢查標題、內文和搜尋圖示。</text>
+</g></svg>

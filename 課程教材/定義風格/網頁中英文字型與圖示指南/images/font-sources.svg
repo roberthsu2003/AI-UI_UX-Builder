@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" lang="zh-Hant" role="img" aria-labelledby="desc">
+<title id="desc">設計者啟用的字型只在本機生效。訪客的瀏覽器可使用裝置字型、網頁服務或網站提供的字型檔。</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#006557"/></marker></defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="0" y="0" width="1080" height="460" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="32" y="26" width="100" height="46" rx="12" fill="#183549" stroke="none" stroke-width="2"/>
+<text x="82" y="55.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle" >第一章</text>
+<text x="154" y="59" font-size="31" fill="#183549" font-weight="700" text-anchor="start" >同一個標題，誰來提供字型？</text>
+<text x="1045" y="57" font-size="19" fill="#465e70" font-weight="500" text-anchor="end" >字型來源</text>
+<rect x="32" y="105" width="312" height="260" rx="15" fill="#e6efff" stroke="none" stroke-width="2"/>
+<rect x="96" y="138" width="184" height="98" rx="8" fill="#fff" stroke="#2b5091" stroke-width="2"/>
+<text x="188" y="199" font-size="32" fill="#2b5091" font-weight="700" text-anchor="middle" >週末書店</text>
+<path d="M188 237v16m-39 0h78" fill="none" stroke="#2b5091" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="188" y="302" font-size="26" fill="#2b5091" font-weight="700" text-anchor="middle" >設計者的電腦</text>
+<text x="188" y="340" font-size="20" fill="#2b5091" font-weight="500" text-anchor="middle" >FontBase 啟用本機字型</text>
+<path d="M370 120V354" fill="none" stroke="#cad5da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="538" y="116" font-size="22" fill="#183549" font-weight="700" text-anchor="middle" >訪客可用的來源</text>
+<rect x="395" y="140" width="294" height="57" rx="12" fill="#def3eb" stroke="none" stroke-width="2"/>
+<text x="542" y="175.3" font-size="20" fill="#006557" font-weight="700" text-anchor="middle" >裝置內建字型</text>
+<path d="M690 169H737V249" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="395" y="220" width="294" height="57" rx="12" fill="#ffeddc" stroke="none" stroke-width="2"/>
+<text x="542" y="255.3" font-size="20" fill="#963e22" font-weight="700" text-anchor="middle" >Google Fonts 或 emfont</text>
+<path d="M690 249H737V249" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="395" y="300" width="294" height="57" rx="12" fill="#ffeddc" stroke="none" stroke-width="2"/>
+<text x="542" y="335.3" font-size="20" fill="#963e22" font-weight="700" text-anchor="middle" >網站自己的字型檔</text>
+<path d="M690 329H737V249" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M737 249L791 249" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<rect x="799" y="121" width="230" height="240" rx="28" fill="#def3eb" stroke="none" stroke-width="2"/>
+<path d="M881 142h66" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="914" y="205" font-size="33" fill="#006557" font-weight="700" text-anchor="middle" >週末書店</text>
+<text x="914" y="272" font-size="23" fill="#006557" font-weight="700" text-anchor="middle" >訪客的瀏覽器</text>
+<text x="914" y="308" font-size="20" fill="#006557" font-weight="500" text-anchor="middle" >依網頁設定選字</text>
+<rect x="32" y="391" width="1016" height="52" rx="10" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="540" y="425" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >自己的電腦看得到字型，還要確認訪客的裝置能從哪裡取得它。</text>
+</g></svg>

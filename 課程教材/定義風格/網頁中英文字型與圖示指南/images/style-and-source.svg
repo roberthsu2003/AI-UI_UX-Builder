@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" lang="zh-Hant" role="img" aria-labelledby="desc">
+<title id="desc">把字型家族與字重寫入 Stitch 提示詞，另外保留 Google Fonts 樣式表連結給網頁使用。</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#006557"/></marker></defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="0" y="0" width="1080" height="460" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="32" y="26" width="100" height="46" rx="12" fill="#183549" stroke="none" stroke-width="2"/>
+<text x="82" y="55.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle" >第四章</text>
+<text x="154" y="59" font-size="31" fill="#183549" font-weight="700" text-anchor="start" >從試排到換字，要帶走哪些資訊？</text>
+<text x="1045" y="57" font-size="19" fill="#465e70" font-weight="500" text-anchor="end" >Google Stitch</text>
+<rect x="35" y="96" width="478" height="56" rx="12" fill="#def3eb" stroke="none" stroke-width="2"/>
+<text x="274" y="131.82" font-size="23" fill="#006557" font-weight="700" text-anchor="middle" >FontBase　記下設計樣式</text>
+<rect x="567" y="96" width="478" height="56" rx="12" fill="#e6efff" stroke="none" stroke-width="2"/>
+<text x="806" y="131.82" font-size="23" fill="#2b5091" font-weight="700" text-anchor="middle" >Google Fonts　取得載入方式</text>
+<text x="274" y="201" font-size="26" fill="#006557" font-weight="700" text-anchor="middle" >Noto Serif TC　／　700</text>
+<text x="806" y="201" font-size="25" fill="#2b5091" font-weight="700" text-anchor="middle" >樣式表連結（&lt;link&gt;）</text>
+<path d="M274 220L274 268" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M806 220L806 268" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<rect x="35" y="279" width="478" height="90" rx="15" fill="#def3eb" stroke="none" stroke-width="2"/>
+<rect x="567" y="279" width="478" height="90" rx="15" fill="#e6efff" stroke="none" stroke-width="2"/>
+<text x="274" y="313" font-size="22" fill="#006557" font-weight="700" text-anchor="middle" >第四章　交給 Stitch 的提示詞</text>
+<text x="274" y="349" font-size="20" fill="#183549" font-weight="500" text-anchor="middle" >「主標題改用 Noto Serif TC，字重 700。」</text>
+<text x="806" y="313" font-size="22" fill="#2b5091" font-weight="700" text-anchor="middle" >第七章　交給 Antigravity</text>
+<text x="806" y="349" font-size="20" fill="#183549" font-weight="500" text-anchor="middle" >讓瀏覽器取得標題需要的字型檔。</text>
+<rect x="32" y="391" width="1016" height="52" rx="10" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="540" y="425" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >樣式描述文字要長什麼樣子，載入連結告訴瀏覽器去哪裡取得字型。</text>
+</g></svg>

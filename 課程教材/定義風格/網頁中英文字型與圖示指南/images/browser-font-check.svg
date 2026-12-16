@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" lang="zh-Hant" role="img" aria-labelledby="desc">
+<title id="desc">網路面板看載入請求，計算後樣式看生效規則，實際算繪字型才顯示最後選用的字型。</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#006557"/></marker></defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="0" y="0" width="1080" height="460" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="32" y="26" width="100" height="46" rx="12" fill="#183549" stroke="none" stroke-width="2"/>
+<text x="82" y="55.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle" >第七章</text>
+<text x="154" y="59" font-size="31" fill="#183549" font-weight="700" text-anchor="start" >寫下的字型，瀏覽器真的有用到嗎？</text>
+<text x="1045" y="57" font-size="19" fill="#465e70" font-weight="500" text-anchor="end" >Chrome 檢查示意</text>
+<rect x="34" y="95" width="1012" height="61" rx="15" fill="#183549" stroke="none" stroke-width="2"/>
+<text x="540" y="135" font-size="25" fill="#fff" font-weight="600" text-anchor="middle" >主標題樣式　 font-family: "Noto Serif TC", serif;</text>
+<rect x="34" y="183" width="324" height="185" rx="15" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="196" y="221" font-size="23" fill="#183549" font-weight="700" text-anchor="middle" >Network → Font</text>
+<text x="196" y="254" font-size="20" fill="#465e70" font-weight="500" text-anchor="middle" >網路面板</text>
+<text x="196" y="297" font-size="22" fill="#183549" font-weight="500" text-anchor="middle" >字型檔有載入嗎？</text>
+<text x="196" y="339" font-size="22" fill="#2b5091" font-weight="700" text-anchor="middle" >查看請求是否成功</text>
+<rect x="378" y="183" width="324" height="185" rx="15" fill="#e6efff" stroke="none" stroke-width="2"/>
+<text x="540" y="221" font-size="23" fill="#183549" font-weight="700" text-anchor="middle" >Computed</text>
+<text x="540" y="254" font-size="20" fill="#465e70" font-weight="500" text-anchor="middle" >計算後樣式</text>
+<text x="540" y="297" font-size="22" fill="#183549" font-weight="500" text-anchor="middle" >哪條樣式生效？</text>
+<text x="540" y="339" font-size="22" fill="#2b5091" font-weight="700" text-anchor="middle" >Noto Serif TC, serif</text>
+<rect x="722" y="183" width="324" height="185" rx="15" fill="#def3eb" stroke="none" stroke-width="2"/>
+<text x="884" y="221" font-size="23" fill="#183549" font-weight="700" text-anchor="middle" >Rendered Fonts</text>
+<text x="884" y="254" font-size="20" fill="#465e70" font-weight="500" text-anchor="middle" >實際算繪字型</text>
+<text x="884" y="297" font-size="22" fill="#183549" font-weight="500" text-anchor="middle" >文字實際用了哪套字？</text>
+<text x="884" y="339" font-size="22" fill="#006557" font-weight="700" text-anchor="middle" >Noto Serif TC</text>
+<rect x="32" y="391" width="1016" height="52" rx="10" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="540" y="425" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >先選取要檢查的文字。即使下載成功，仍要核對它實際使用的字型。</text>
+</g></svg>

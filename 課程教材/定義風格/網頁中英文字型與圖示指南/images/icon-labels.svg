@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" lang="zh-Hant" role="img" aria-labelledby="desc">
+<title id="desc">搜尋、收藏和購物車按鈕採用同色外框圖示與文字，下方標示對應的搜尋名稱。</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#006557"/></marker></defs>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="0" y="0" width="1080" height="460" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="32" y="26" width="100" height="46" rx="12" fill="#183549" stroke="none" stroke-width="2"/>
+<text x="82" y="55.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle" >第一章</text>
+<text x="154" y="59" font-size="31" fill="#183549" font-weight="700" text-anchor="start" >讓圖示與按鈕文字一起說明功能</text>
+<text x="1045" y="57" font-size="19" fill="#465e70" font-weight="500" text-anchor="end" >外框樣式示意</text>
+<rect x="40" y="111" width="320" height="238" rx="15" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<rect x="62" y="151" width="276" height="83" rx="15" fill="#fff" stroke="#006557" stroke-width="2"/>
+<text x="224" y="201" font-size="26" fill="#006557" font-weight="700" text-anchor="middle" >搜尋書籍</text>
+<text x="200" y="294" font-size="25" fill="#183549" font-weight="600" text-anchor="middle" >search</text>
+<rect x="380" y="111" width="320" height="238" rx="15" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<rect x="402" y="151" width="276" height="83" rx="15" fill="#fff" stroke="#006557" stroke-width="2"/>
+<text x="564" y="201" font-size="26" fill="#006557" font-weight="700" text-anchor="middle" >收藏書籍</text>
+<text x="540" y="294" font-size="25" fill="#183549" font-weight="600" text-anchor="middle" >favorite</text>
+<rect x="720" y="111" width="320" height="238" rx="15" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<rect x="742" y="151" width="276" height="83" rx="15" fill="#fff" stroke="#006557" stroke-width="2"/>
+<text x="904" y="201" font-size="26" fill="#006557" font-weight="700" text-anchor="middle" >查看購物車</text>
+<text x="880" y="294" font-size="25" fill="#183549" font-weight="600" text-anchor="middle" >shopping_cart</text>
+<circle cx="119" cy="187" r="13" fill="none" stroke="#006557" stroke-width="4"/>
+<path d="M128 196l13 13" fill="none" stroke="#006557" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M461 214 L439 193 C421 170 451 157 461 178 C471 157 501 170 483 193 Z" fill="none" stroke="#006557" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M769 169h8l11 30h27l11-22h-43M789 211h1M814 211h1" fill="none" stroke="#006557" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="32" y="391" width="1016" height="52" rx="10" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<text x="540" y="425" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >到 Google 圖示庫搜尋下方的英文名稱，選用同一種線條風格，並保留清楚的按鈕文字。</text>
+</g></svg>

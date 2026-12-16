@@ -1,6 +1,6 @@
 # 第三章｜安裝 FontBase 與試排
 
-[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **第三章**（共七章）
+[課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **第三章**（共八章）
 
 ## 1. 安裝並加入基本包
 
@@ -16,13 +16,33 @@
 
 ## 3. 收藏與啟用
 
+![監控資料夾指定檔案位置，收藏集用來分類，啟用後支援本機字型的軟體才能使用。](./images/fontbase-actions.svg)
+
 1. 在收藏集（`COLLECTIONS`）建立「週末書店」，把兩套字型加入。收藏集用來分類，不會移動檔案。
 2. 點字型名稱旁的空心圓圈，確認亮起綠點。到已啟用清單（`Active`）核對兩套字型。使用本機字型時讓 FontBase 保持開啟。
 3. 點進字型，在詳細資料（`Details`）核對家族名稱，再從樣式（`Styles`）確認粗體與標準體。若可變字型只顯示一個檔案，保留家族名稱，下一步再指定數字字重。
 
 **帶到下一章**　記下「標題 Noto Serif TC 700、內文 Noto Sans TC 400」。不要把檔名中的 `VariableFont_wght.ttf` 抄進提示詞。
 
-[FontBase 官方匯入說明](https://fontba.se/learn/adding-fonts) ｜ [字型管理常見問題](./01_字體從哪來與FontBase字型管理.md)
+[FontBase 官方匯入說明](https://fontba.se/learn/adding-fonts)
+
+<details>
+<summary>常見問題：收藏、匯入與啟用有什麼不同？</summary>
+
+- **收藏**只做分類。把字型加進收藏集，不代表已經啟用。
+- **一般匯入**預設會複製檔案到 FontBase 的根目錄（Root Folder）。**監控資料夾**直接使用原始檔案，移動前要先檢查路徑。
+- **啟用**讓支援本機字型的軟體讀取字型。若重開機後找不到，先確認 FontBase 已開啟、監控路徑有效，再檢查綠點。
+
+</details>
+
+<details>
+<summary>💡 補充：如果暫時不想安裝 FontBase，如何直接安裝進 macOS ／ Windows 系統？</summary>
+
+1. **macOS**：選取 `.ttf` 或 `.otf` 字型檔，按兩下打開「字體簿（Font Book）」點擊右下角 **「安裝」**，或直接把字型檔拖進字體簿清單。
+2. **Windows**：在檔案總管全選所有 `.ttf` 或 `.otf` 字型檔 → 按滑鼠右鍵 → 點選 **「安裝」**（或拖進「設定 → 個人化 → 字型」）。
+3. **確認字型**：若 Figma 桌面版尚未顯示新字型，請重新啟動。若 Pencil 找不到字型，可直接將字型檔匯入目前文件。
+
+</details>
 
 ---
 
