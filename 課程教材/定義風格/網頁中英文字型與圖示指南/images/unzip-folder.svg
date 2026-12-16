@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" lang="zh-Hant" role="img" aria-labelledby="desc">
-<title id="desc">將 01_TC_Core.zip 解壓縮，選取包含三套字型的 01_TC_Core 資料夾加入 FontBase。</title>
+<title id="desc">將 01_TC_Core.zip 解壓縮，選取包含三套字型的 01_GoogleFonts_TC_Core 資料夾加入 FontBase。</title>
 <defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#006557"/></marker></defs>
 <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
 <rect x="0" y="0" width="1080" height="460" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
@@ -15,7 +15,7 @@
 <text x="371" y="209" font-size="20" fill="#006557" font-weight="700" text-anchor="middle" >解壓縮</text>
 <path d="M314 232L430 232" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
 <rect x="445" y="102" width="585" height="65" rx="12" fill="#006557" stroke="none" stroke-width="2"/>
-<text x="737.5" y="143" font-size="25" fill="#fff" font-weight="700" text-anchor="middle" >文件  /  課程字型  /  01_TC_Core</text>
+<text x="737.5" y="143" font-size="25" fill="#fff" font-weight="700" text-anchor="middle" >課程字型  /  01_GoogleFonts_TC_Core</text>
 <path d="M484 168V339M484 214h39M484 276h39M484 339h39" fill="none" stroke="#006557" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
 <rect x="526" y="188" width="280" height="50" rx="12" fill="#f1f5f7" stroke="none" stroke-width="2"/>
 <text x="666" y="220.14" font-size="21" fill="#183549" font-weight="700" text-anchor="middle" >Noto_Serif_TC</text>

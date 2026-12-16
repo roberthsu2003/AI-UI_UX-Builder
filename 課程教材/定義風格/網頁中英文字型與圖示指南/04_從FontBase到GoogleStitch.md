@@ -2,7 +2,85 @@
 
 [課程教材](../../README.md) › [定義風格](../README.md) › [網頁中英文字型與圖示指南](./README.md) › **第四章**（共八章）
 
-## 1. 從 FontBase 取得排版樣式
+在 FontBase 挑到喜歡的字型後，怎麼讓 Google Stitch 知道你想用哪一款？先記下**字型家族、字重、字型樣式**，再告訴它要修改哪一段文字。兩個工具不需要直接連線。
+
+## 1. 看懂 FontBase 畫面上的字型名稱
+
+以下用[第二章](./課程字型資源包/README.md)的「03 香港字型選用包」示範。只有基本包也能跟著看圖練習，後面會用回「週末書店」原本的兩套字型。
+
+![FontBase 樣式頁。左側選取 03_HK_Extra，上方顯示 Chiron Hei HK - Extra Light Italic，右上角預覽字級為 42px。](./images/fontbase-chiron-hei-hk.png)
+
+看畫面上方的 **Chiron Hei HK - Extra Light Italic**。先從連字號拆開，左邊是家族名稱，右邊再分成粗細和斜體兩項。
+
+| 從畫面讀到的內容 | 代表什麼？ | 寫進提示詞或樣式表的值 |
+| --- | --- | --- |
+| `Chiron Hei HK` | 字型家族（Font Family） | `font-family: "Chiron Hei HK", sans-serif;` |
+| `Extra Light` | 特細字重（Font Weight） | `font-weight: 200;` |
+| `Italic` | 斜體樣式（Font Style） | `font-style: italic;` |
+
+右上角的 `42px` 是**目前的預覽字級**。想沿用這個大小才加上 `font-size: 42px;`。如果只想換字型，就在提示詞中要求保留原字級。
+
+## 2. 看左側資料夾，就知道提示詞要寫哪個來源
+
+先在 FontBase 左側的 `FOLDERS` 選擇課程資料夾，再從右側抄下字型家族與樣式。資料夾名稱中間的英文就是課程建議使用的網頁字型服務。
+
+| 課程資料夾 | 提示詞中的字型來源 |
+| --- | --- |
+| `01_GoogleFonts_TC_Core` | Google Fonts |
+| `02_GoogleFonts_TC_Extra` | Google Fonts |
+| `03_GoogleFonts_HK_Extra` | Google Fonts |
+| `04_emfont_TC` | emfont |
+| `05_GoogleFonts_English` | Google Fonts |
+
+上方截圖是舊版的 `03_HK_Extra`，新版改名為 `03_GoogleFonts_HK_Extra`。因此，這次可以直接寫「使用 Google Fonts 的 Chiron Hei HK」。資料夾名稱用來辨認來源，不必貼給 Stitch。
+
+<details>
+<summary>如果是自己另外下載的字型，怎麼查來源？</summary>
+
+若路徑開頭是 `/Providers/Google/`，表示來自 FontBase 的 Google 字型庫。其他來源可依下列步驟確認。
+
+1. **抄下家族名稱。** 例如 `Chiron Hei HK`。需要核對時，可以開啟詳細資料（`Details`）。搜尋時先省略 `Extra Light Italic` 和檔名。
+2. **先查 Google Fonts。** 在 [Chiron Hei HK 字型頁](https://fonts.google.com/specimen/Chiron+Hei+HK) 核對家族名稱，再確認有沒有需要的字重與斜體。本例要找的是字重 `200` 的斜體。
+3. **找不到就查 [emfont 字型庫](https://font.emtech.cc/fonts)。** 若有收錄，記下服務提供的字型識別碼（ID）和字重。例如辰宇落雁體使用 `ChenYuLuoYan`。若兩邊都找不到，可改選相近字型，或在授權允許時自行託管。
+
+> **還沒確認來源時，也可以先請 Google Stitch 協助。** 試著輸入「我想用 Chiron Hei HK，字重 200、斜體。請先確認目前能否套用。如果無法確認，請告訴我，先保留原字型。」最後仍要核對產生的樣式與網頁實際顯示結果。
+
+</details>
+
+## 3. 把畫面上的設定寫成提示詞（Prompt）
+
+在 [Google Stitch](https://stitch.withgoogle.com/) 開啟已有「週末書店」標題的畫面。想試試截圖中的特細斜體，可以直接貼上這段話。
+
+```text
+請只修改首頁主標題「週末書店」，使用 Google Fonts 的 Chiron Hei HK。
+字重 200（Extra Light），字型樣式為斜體（Italic），字級 42px。
+保留原本的內文、版面、圖片與配色。
+如果無法套用指定字型或樣式，請說明哪一項無法套用，以及實際使用的替代設定。
+```
+
+**核對結果**　先看標題有沒有變細、向右傾斜，再確認內文維持原樣。外觀相似時，還要核對產生的樣式設定。
+
+<details>
+<summary>想直接貼上階層式樣式表（CSS）？展開查看同一個範例</summary>
+
+若主標題使用 `h1`，可以把下列設定附在提示詞後面，並註明只修改首頁主標題。
+
+```css
+h1 {
+  font-family: "Chiron Hei HK", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+  font-size: 42px;
+}
+```
+
+這段只指定外觀。製作網頁時，還要從 [Google Fonts 的 Chiron Hei HK 頁面](https://fonts.google.com/specimen/Chiron+Hei+HK) 取得包含字重 200 斜體的載入設定。
+
+</details>
+
+## 4. 回到課堂範例，從 FontBase 複製排版樣式
+
+回到第三章的兩套字型。若剛才試過特細斜體，接下來要把主標題改回粗體、直立的明體。
 
 在預覽頁（`Preview`）選取標題範例，設定思源宋體（Noto Serif TC）粗體。使用頁面上的樣式複製功能，將階層式樣式表（CSS）貼到文字編輯器。再用內文重做一次。若版本或畫面不同，直接依上一章的筆記寫出這兩條規則即可。
 
@@ -13,7 +91,7 @@ p  { font-family: "Noto Sans TC", sans-serif; font-weight: 400; }
 
 `font-family` 決定優先使用哪套字，`font-weight` 決定粗細。兩個值就足以寫出明確的換字要求。
 
-## 2. 分清楚本機下載與網頁載入
+## 5. 分清楚本機下載與網頁載入
 
 ![把字型家族與字重寫入 Stitch 提示詞，另外保留 Google Fonts 樣式表連結給網頁使用。](./images/style-and-source.svg)
 
@@ -28,14 +106,14 @@ FontBase 複製的樣式可以描述設計。Stitch 無法從這段文字直接�
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400&amp;family=Noto+Serif+TC:wght@700&amp;display=swap">
 ```
 
-## 3. 用提示詞（Prompt）請 Google Stitch 換字型
+## 6. 請 Google Stitch 套用課堂設計稿
 
 開啟 [Google Stitch](https://stitch.withgoogle.com/)，選擇已有的書店畫面。若是空白專案，先輸入「設計一個書店首頁，標題是週末書店，內文是每週六，一起讀一本好書。」再針對該畫面送出下列要求。
 
 ```text
 只修改這個畫面的文字樣式，保留原本的文案、版面、圖片與配色。
-主標題「週末書店」使用 Noto Serif TC，字重 700。
-內文「每週六，一起讀一本好書。」使用 Noto Sans TC，字重 400。
+主標題「週末書店」使用 Noto Serif TC，字重 700，直立正體，字級 40px。
+內文「每週六，一起讀一本好書。」使用 Noto Sans TC，字重 400，直立正體，字級 18px。
 若指定字型無法套用，請告訴我哪一套無法使用，以及目前使用的替代字型。
 ```
 

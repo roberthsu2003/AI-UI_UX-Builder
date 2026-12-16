@@ -12,7 +12,7 @@
 <text x="196" y="178" font-size="20" fill="#2b5091" font-weight="500" text-anchor="middle" >Watched folder</text>
 <text x="196" y="221" font-size="21" fill="#183549" font-weight="500" text-anchor="middle" >檔案放在哪裡？</text>
 <rect x="48" y="241" width="296" height="54" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
-<text x="196" y="275.48" font-size="22" fill="#2b5091" font-weight="700" text-anchor="middle" >01_TC_Core</text>
+<text x="196" y="275.48" font-size="18" fill="#2b5091" font-weight="700" text-anchor="middle" >01_GoogleFonts_TC_Core</text>
 <text x="196" y="336" font-size="20" fill="#2b5091" font-weight="500" text-anchor="middle" >讀取原始字型檔</text>
 <rect x="376" y="100" width="328" height="264" rx="15" fill="#ffeddc" stroke="none" stroke-width="2"/>
 <text x="540" y="146" font-size="27" fill="#963e22" font-weight="700" text-anchor="middle" >收藏集</text>

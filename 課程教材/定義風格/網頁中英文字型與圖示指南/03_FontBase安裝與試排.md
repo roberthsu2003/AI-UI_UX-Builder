@@ -26,11 +26,13 @@
 
 先將[第二章的基本包](./課程字型資源包/README.md) `01_TC_Core.zip` 完整解壓縮到「文件」中的「課程字型」資料夾。
 
-![選取 01_TC_Core 這一層，即可一起管理下方的三套字型。](./images/unzip-folder.svg)
+若解壓縮後看到舊名稱 `01_TC_Core`，請先將它改為 `01_GoogleFonts_TC_Core`，再加入 FontBase。這樣看左側資料夾就知道要用 Google Fonts。
+
+![選取 01_GoogleFonts_TC_Core 這一層，即可一起管理下方的三套字型。](./images/unzip-folder.svg)
 
 1. 點左下角的 `＋ Add`，在選單中選擇監控資料夾（`Watched`）。
-2. 在選取視窗中找到「文件 → 課程字型」，選取 **`01_TC_Core` 整個資料夾**，再確認選取。
-3. 點左側 `FOLDERS` 旁的三角形展開清單，找到並點選 `01_TC_Core`。若只看到子資料夾，展開後可分別查看 `Noto_Serif_TC` 與 `Noto_Sans_TC`。
+2. 在選取視窗中找到「文件 → 課程字型」，選取 **`01_GoogleFonts_TC_Core` 整個資料夾**，再確認選取。
+3. 點左側 `FOLDERS` 旁的三角形展開清單，找到並點選 `01_GoogleFonts_TC_Core`。若只看到子資料夾，展開後可分別查看 `Noto_Serif_TC` 與 `Noto_Sans_TC`。
 
 **完成檢查**　左側能找到基本包，右側能看到課程字型。監控模式會直接讀取這個位置的檔案，請保留解壓縮後的資料夾。
 

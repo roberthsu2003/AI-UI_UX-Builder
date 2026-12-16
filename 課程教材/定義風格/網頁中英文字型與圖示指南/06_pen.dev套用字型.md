@@ -18,7 +18,7 @@
 > 匯入的字型**只在目前這份文件中可用**。搬移或分享設計稿時，請將匯入的字型檔與 `.pen` 檔一起保留。詳見 [Pencil 官方字型操作說明](https://docs.pencil.dev/core-concepts/drawing-and-editing#text-and-fonts)。
 
 
-在 `01_TC_Core` 裡，從 `Noto_Serif_TC` 選標題用的字型檔，從 `Noto_Sans_TC` 選內文用的字型檔。兩者檔名只差幾個字母，選好後再看一次家族名稱。
+在 `01_GoogleFonts_TC_Core` 裡，從 `Noto_Serif_TC` 選標題用的字型檔，從 `Noto_Sans_TC` 選內文用的字型檔。兩者檔名只差幾個字母，選好後再看一次家族名稱。
 
 ## 3. 套用並檢查換行
 
