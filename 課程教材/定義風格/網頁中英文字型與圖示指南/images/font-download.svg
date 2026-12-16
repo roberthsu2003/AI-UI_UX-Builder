@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 452" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle" fill="#193744" font-size="24">
+<text x="530" y="52" font-size="31" font-weight="700">同樣顯示「週末書店」，要下載幾個檔案？</text>
+<rect x="24" y="83" width="494" height="344" rx="20" fill="#fcf2e5"/>
+<rect x="542" y="83" width="494" height="344" rx="20" fill="#eaf6f4"/>
+<g font-weight="700"><text x="271" y="135">網站只提供一個完整檔案</text><text x="789" y="135">網站預先分成四個檔案</text></g>
+<rect x="61" y="166" width="420" height="140" rx="12" fill="#884225"/>
+<g fill="#fff"><text x="271" y="226">週、末、書、店、山、水……</text><text x="271" y="265">全部字形都在同一檔</text></g>
+<g fill="#11665d"><rect x="579" y="166" width="202" height="62" rx="10"/><rect x="797" y="166" width="202" height="62" rx="10"/></g>
+<g fill="#fff"><text x="680" y="206">週、末……</text><text x="898" y="206">書、店……</text></g>
+<g stroke="#839a9b" fill="#fff" stroke-dasharray="5 4"><rect x="579" y="244" width="202" height="62" rx="10"/><rect x="797" y="244" width="202" height="62" rx="10"/></g>
+<text x="680" y="284">山、海……</text><text x="898" y="284">水、火……</text>
+<g font-weight="700"><text x="271" y="361">下載整份檔案</text><text x="789" y="361">只下載上方兩個綠色檔案</text></g>
+<g font-size="21"><text x="271" y="398">即使只用四個字，也要取回全部字形</text><text x="789" y="398">下方兩個檔案沒有用到，略過下載</text></g>
+</g></svg>
