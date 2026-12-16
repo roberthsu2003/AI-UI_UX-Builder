@@ -8,8 +8,6 @@
 
 全班從同一份網頁開始。先下載範例，再按照第一至第八章練習選字、試排、修改與驗證。
 
-[![週末書店網頁預覽，點圖進入第 0 章下載。](./images/weekend-books-desktop.png)](./00_下載週末書店練習網頁.md)
-
 ![先理解網頁字型、下載字型並用 FontBase 試排，再到 Stitch、Figma、pen.dev 套用，在 Antigravity 驗證網頁，最後寫下專案規範](./images/font-course.svg)
 
 ## 章節目錄
