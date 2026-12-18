@@ -10,7 +10,7 @@
 <g fill="#345d89" font-size="21"><text x="180" y="137">File → New File</text><text x="540" y="137">File → Save As…</text><text x="900" y="137">File → Open…</text></g>
 <path d="M338 108h42m-12 -12 12 12-12 12M698 108h42m-12 -12 12 12-12 12" stroke="#345d89" stroke-width="4" fill="none"/>
 <rect x="30" y="246" width="300" height="78" rx="16" fill="#11695f"/>
-<text x="180" y="293" fill="white">Codex（選用）</text>
+<text x="180" y="293" fill="white">Antigravity</text>
 <path d="M180 246V185m-12 12 12-12 12 12" stroke="#11695f" stroke-width="4" fill="none"/>
 <text x="208" y="221" text-anchor="start" fill="#11695f" font-size="20">模型上下文協定（MCP）</text>
 <rect x="390" y="246" width="660" height="78" rx="16" fill="#e1eefa"/>

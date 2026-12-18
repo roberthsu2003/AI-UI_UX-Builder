@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 280" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#f4f7fc"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle" fill="#173351">
+<g transform="translate(182 0)">
+<rect x="-156" y="26" width="312" height="228" rx="18" fill="white" stroke="#CBD9E8"/>
+<text y="82" font-size="25" font-weight="700">①　pen.dev</text>
+<text y="135" font-size="22">Other MCP clients</text>
+<rect x="-130" y="162" width="260" height="62" rx="12" fill="#09685D"/>
+<text y="201" font-size="22" fill="white">Copy MCP config</text></g>
+<g transform="translate(540 0)">
+<rect x="-156" y="26" width="312" height="228" rx="18" fill="white" stroke="#CBD9E8"/>
+<text y="82" font-size="25" font-weight="700">Antigravity</text>
+<text y="135" font-size="22">② 貼上設定和提示詞</text>
+<rect x="-130" y="162" width="260" height="62" rx="12" fill="#09685D"/>
+<text y="201" font-size="22" fill="white">③ 完全退出再重開</text></g>
+<g transform="translate(898 0)">
+<rect x="-156" y="26" width="312" height="228" rx="18" fill="white" stroke="#CBD9E8"/>
+<text y="82" font-size="25" font-weight="700">④ 確認 pencil 工具</text>
+<text y="135" font-size="22">⑤ 修改「會員登入」</text>
+<rect x="-130" y="162" width="260" height="62" rx="12" fill="#09685D"/>
+<text y="201" font-size="22" fill="white">歡迎回來</text></g>
+<path d="M345 140h30l-10-10m10 10-10 10M703 140h30l-10-10m10 10-10 10" fill="none" stroke="#345d89" stroke-width="3"/></g></svg>

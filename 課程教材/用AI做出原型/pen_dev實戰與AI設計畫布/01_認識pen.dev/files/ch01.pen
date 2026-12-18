@@ -1,0 +1,214 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "h7yz5Z",
+          "x": 0,
+          "y": 0,
+          "name": "LearnHub｜會員登入",
+          "width": 600,
+          "height": 760,
+          "fill": "#E2EFEB",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 40,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "xUEZ1",
+              "name": "登入卡片",
+              "width": 440,
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 24,
+              "padding": 40,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QOLcf",
+                  "name": "品牌",
+                  "fill": "#006C60",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 22,
+                  "fontWeight": "800",
+                  "content": "LearnHub"
+                },
+                {
+                  "type": "frame",
+                  "id": "OLOMK",
+                  "name": "標題區",
+                  "width": 360,
+                  "fill": "#FFFFFF",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "L2KYc",
+                      "name": "標題",
+                      "fill": "#152E39",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 32,
+                      "fontWeight": "700",
+                      "content": "歡迎回來"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vNHki",
+                      "name": "說明",
+                      "fill": "#526673",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 16,
+                      "fontWeight": "500",
+                      "content": "歡迎回來，繼續上次的課程。"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZO9HY",
+                  "name": "電子郵件",
+                  "width": 360,
+                  "fill": "#FFFFFF",
+                  "layout": "vertical",
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Jjf8C",
+                      "name": "欄位名稱",
+                      "fill": "#152E39",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "content": "電子郵件"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TWkju",
+                      "name": "輸入框",
+                      "width": 360,
+                      "height": 52,
+                      "fill": "#F2F5F6",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NFHET",
+                          "name": "示意內容",
+                          "fill": "#526673",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "content": "student@example.com"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "K2bga",
+                  "name": "密碼",
+                  "width": 360,
+                  "fill": "#FFFFFF",
+                  "layout": "vertical",
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qR6Yn",
+                      "name": "欄位名稱",
+                      "fill": "#152E39",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "content": "密碼"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "b2gyT",
+                      "name": "輸入框",
+                      "width": 360,
+                      "height": 52,
+                      "fill": "#F2F5F6",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eVFCt",
+                          "name": "示意內容",
+                          "fill": "#526673",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "content": "••••••••••"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PXCjy",
+                  "name": "登入按鈕",
+                  "width": 360,
+                  "height": 54,
+                  "fill": "#006C60",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "t6Ed7",
+                      "name": "按鈕文字",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 18,
+                      "fontWeight": "700",
+                      "content": "登入"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "gODMq",
+                  "name": "找回密碼",
+                  "fill": "#006C60",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 15,
+                  "fontWeight": "500",
+                  "content": "忘記密碼？"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "d1f1db5e-ea96-4c3a-8f1b-b95cfb09f81f"
+}

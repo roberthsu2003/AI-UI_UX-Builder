@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 370" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F5F8FC"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#162D43">
+<text x="40" y="54" font-size="29" font-weight="700">同一天，Antigravity 執行 3 次計入額度的讀取操作</text>
+<g transform="translate(0 82)" text-anchor="middle">
+<rect x="34" width="1012" height="118" rx="18" fill="white" stroke="#CFDBE6"/>
+<rect x="756" width="290" height="118" rx="18" fill="#534394"/>
+<path d="M306 59h42l-10-10m10 10-10 10M682 59h42l-10-10m10 10-10 10" fill="none" stroke="#534394" stroke-width="3"/>
+<g font-size="27" font-weight="700"><text x="172" y="49">Figma</text><text x="515" y="49">遠端伺服器</text><text x="901" y="49" fill="white">計 3 次</text></g>
+<g font-size="21"><text x="172" y="87">入門方案（Starter）</text><text x="515" y="87">由 Figma 託管</text><text x="901" y="87" fill="white">每月上限 20 次</text></g>
+</g>
+<g transform="translate(0 222)" text-anchor="middle">
+<rect x="34" width="1012" height="118" rx="18" fill="white" stroke="#CFDBE6"/>
+<rect x="756" width="290" height="118" rx="18" fill="#086759"/>
+<path d="M306 59h42l-10-10m10 10-10 10M682 59h42l-10-10m10 10-10 10" fill="none" stroke="#086759" stroke-width="3"/>
+<g font-size="27" font-weight="700"><text x="172" y="49">pen.dev</text><text x="515" y="49">本機伺服器</text><text x="901" y="49" fill="white">計 1 天</text></g>
+<g font-size="21"><text x="172" y="87">免費方案（Free）</text><text x="515" y="87">在桌面應用程式內執行</text><text x="901" y="87" fill="white">每月上限 5 天</text></g>
+</g>
+</g></svg>
