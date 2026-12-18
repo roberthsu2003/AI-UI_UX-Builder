@@ -44,4 +44,4 @@
 - 一張樣式總覽頁 `style-guide.html`
 - 用同一份規範、在不同對話做出的兩個一致的頁面
 
-團隊選定方向後，可以先到下一站〈[局部設計修改與頁面精修](../局部設計修改與頁面精修)〉微調內容、字型、配色、版面與 Navigation／Hero／Footer 等細節；再搭配〈[Google Stitch × Antigravity App 整合實戰](../../用AI做出原型/Google_Stitch實戰與AI設計畫布)〉、Claude Design、pen.dev 等單元深化開發。
+團隊選定方向後，可以先到下一站〈[局部設計修改與頁面精修](../局部設計修改與頁面精修/README.md)〉微調內容、字型、配色、版面與 Navigation／Hero／Footer 等細節；再搭配〈[Google Stitch × Antigravity App 整合實戰](../../用AI做出原型/Google_Stitch實戰與AI設計畫布/README.md)〉、Claude Design、pen.dev 等單元深化開發。

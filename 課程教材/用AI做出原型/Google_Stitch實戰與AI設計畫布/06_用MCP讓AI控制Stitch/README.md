@@ -240,4 +240,4 @@ git clone --depth 1 https://github.com/google-labs-code/stitch-skills.git /tmp/s
 
 ---
 
-[下一章：07. 用 Antigravity 內建 Chrome 視覺化精修局部設計 →](../07_Antigravity內建Chrome視覺化局部精修)
+[下一章：07. 用 Antigravity 內建 Chrome 視覺化精修局部設計 →](../07_Antigravity內建Chrome視覺化局部精修/README.md)

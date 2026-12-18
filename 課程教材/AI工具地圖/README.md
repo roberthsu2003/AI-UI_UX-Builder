@@ -26,7 +26,7 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 | **Claude／ChatGPT／Gemini** | ⭐ 主線 | 上傳截圖，依尼爾森十大原則做啟發式評估 | [單元 1 方法一](../看懂網站/如何評估現有的網站/01_多模態截圖分析.md) |
 | **Gemini／Grok 等聯網 AI** | ⭐ 主線 | 給網址，評估資訊架構與文案 | [單元 1 方法二](../看懂網站/如何評估現有的網站/02_提供URL分析.md) |
 | **Claude in Chrome（MCP 連接器）** | ⭐ 主線 | 讀取 DOM 結構，檢查無障礙、SEO、資安 | [單元 1 方法三](../看懂網站/如何評估現有的網站/03_使用MCP連接器審查結構.md) |
-| **Microsoft Clarity** | ⭐ 主線 | 免費熱點圖、錄影與挫折訊號，Copilot AI 摘要行為模式 | [單元 1 補充](../看懂網站/如何評估現有的網站#-補充用-microsoft-clarity-看見真實使用者的行為) |
+| **Microsoft Clarity** | ⭐ 主線 | 免費熱點圖、錄影與挫折訊號，Copilot AI 摘要行為模式 | [單元 1 補充](../看懂網站/如何評估現有的網站/README.md#-補充用-microsoft-clarity-看見真實使用者的行為) |
 | **Lighthouse／axe DevTools** | ➕ 延伸 | 自動檢測效能與無障礙分數，用來驗證 AI 的判斷 | — |
 
 > [!TIP]
@@ -38,7 +38,7 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 
 | 工具 | 類型 | 能做什麼 | 課程位置 |
 | :--- | :---: | :--- | :--- |
-| **Claude** | ⭐ 主線 | 整理網頁評估報告、需求脈絡、任務流程、線框圖 | [單元 1](../看懂網站/如何評估現有的網站) |
+| **Claude** | ⭐ 主線 | 整理網頁評估報告、需求脈絡、任務流程、線框圖 | [單元 1](../看懂網站/如何評估現有的網站/README.md) |
 | **Relume** | 選用工具 | 從描述產生網站地圖，再一鍵轉成各頁線框圖並匯出到 Figma | — |
 | **FigJam AI／Miro AI** | ➕ 延伸 | 在白板上用 AI 產生旅程地圖、流程圖、便利貼分群，適合小組協作 | — |
 | **NotebookLM** | ➕ 延伸 | 上傳訪談逐字稿、問卷、客服紀錄，請 AI 歸納並附上出處 | — |
@@ -54,8 +54,8 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 | :--- | :---: | :--- | :--- |
 | **Google Stitch** | ⭐ 主線 | Live 串流畫布氛圍發散、語音控制、匯出 `DESIGN.md`，並可透過 `stitch-mcp` 批次生成變體 | [Stitch × MCP 專章](../用AI做出原型/AI設計畫布與MCP整合/03_Google_Stitch與MCP_AI原生無限畫布.md) |
 | **Claude Design** | ⭐ 主線 | 自動萃取規範、對話／局部圈選評論與滑桿即時微調視覺（Artifacts Design 免費可用） | [Claude Design 專章](../用AI做出原型/AI設計畫布與MCP整合/04_Claude_Design_對話式視覺畫布與微調.md) |
-| **Claude Skill**（如 UI UX Pro Max） | ⭐ 主線 | 替 Claude 掛載設計工作手冊，提升生成品質 | [單元 5](../用AI做出原型/網頁設計Skill技能實戰指南) |
-| **`DESIGN.md` ＋ 任一 AI** | ⭐ 主線 | 用一份設計規範讓多頁生成風格一致 | [單元 7](../定義風格/建立自己的DESIGN_md) |
+| **Claude Skill**（如 UI UX Pro Max） | ⭐ 主線 | 替 Claude 掛載設計工作手冊，提升生成品質 | [單元 5](../用AI做出原型/網頁設計Skill技能實戰指南/README.md) |
+| **`DESIGN.md` ＋ 任一 AI** | ⭐ 主線 | 用一份設計規範讓多頁生成風格一致 | [單元 7](../定義風格/建立自己的DESIGN_md/README.md) |
 | **Figma × MCP**（Claude.ai／ChatGPT／Antigravity） | ⭐ 主線 | 用 `use_figma` 寫入 Variables／元件，並用 `get_design_context` 讀稿轉網頁 | [Figma × MCP 專章](../用AI做出原型/AI設計畫布與MCP整合/01_Figma與MCP_用AI控制Figma設計.md) |
 | **pen.dev（Pencil）× MCP** | ⭐ 主線 | Design-in-Code 無限向量畫布（`.pen` 隨 Git 版控），支援 `browser` 逆向與多 Agent 平行比稿 | [pen.dev × MCP 專章](../用AI做出原型/AI設計畫布與MCP整合/02_pen_dev與MCP_程式碼即設計的AI畫布.md) |
 | **Figma Make** | ➕ 延伸 | Figma 內建的 Prompt 生成可互動原型，和 MCP 路線互相對照 | — |

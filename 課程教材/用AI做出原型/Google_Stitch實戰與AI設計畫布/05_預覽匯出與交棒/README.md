@@ -149,7 +149,7 @@ Stitch 的畫面是**依裝置分開產生**的：「首頁 - 桌機」和「首
 
 ## 範例 D：交給 pen.dev 或 Antigravity 加上互動功能（選做）
 
-- **想做元件庫與像素級向量調整**：把範例 C 合併好的網頁交給〈[pen.dev 實戰](../../pen_dev實戰與AI設計畫布)〉用 `browser` 工具匯入畫布並綁定 `DESIGN.md` 變數。
+- **想做元件庫與像素級向量調整**：把範例 C 合併好的網頁交給〈[pen.dev 實戰](../../pen_dev實戰與AI設計畫布/README.md)〉用 `browser` 工具匯入畫布並綁定 `DESIGN.md` 變數。
 - **想直接在本機加上互動邏輯**：打開 Antigravity App，請 AI 為「山城小旅行」補上表單必填驗證、大人 `NT$ 1,280`／孩童 `NT$ 880` 即時總價試算，以及送出後顯示隨機預約編號（存在 `localStorage` 即可）。
 
 ---
@@ -168,4 +168,4 @@ Stitch 的畫面是**依裝置分開產生**的：「首頁 - 桌機」和「首
 
 ---
 
-[下一章：06. 在 Antigravity App 串接 Stitch MCP 與官方 Stitch Skills →](../06_用MCP讓AI控制Stitch)
+[下一章：06. 在 Antigravity App 串接 Stitch MCP 與官方 Stitch Skills →](../06_用MCP讓AI控制Stitch/README.md)
