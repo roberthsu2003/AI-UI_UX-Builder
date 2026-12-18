@@ -4,17 +4,7 @@
 
 在 pen.dev 裡，你可以自己修改畫布（Canvas）上的物件，也可以請人工智慧（AI）代理（Agent）動手改同一份設計稿。本章用 LearnHub 登入頁練習兩種方式。
 
-**[第一次使用，從安裝開始](./01_安裝與開檔.md)**　｜　[下載會員登入練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/01_認識pen.dev/files/ch01.zip)　｜　[已開啟範例，直接設定連線](./02_連線與驗證.md)
-
 ![同一張登入頁，先手動把按鈕改成登入學習，再請 Antigravity 把標題改成歡迎回來。](./images/login-practice.svg)
-
-## 本章怎麼練習？
-
-| 你想做什麼？ | 完成時會看到什麼？ |
-| --- | --- |
-| [安裝桌面版，練習手動編輯](./01_安裝與開檔.md) | 從本機重開 `ch01.pen`，按鈕顯示「登入學習」。 |
-| [連接 Antigravity，請代理改標題](./02_連線與驗證.md) | 標題變成「歡迎回來」，按鈕仍是「登入學習」。 |
-| [查詢免費額度與重置日期](./03_免費額度.md) | 能從用量頁算出這個月還有幾天可用。 |
 
 > [!TIP]
 > **不用訂閱 ChatGPT 或 Claude。** 本章使用 pen.dev 桌面版和 Google Antigravity 的免費方案。手動編輯不扣天數，pen.dev 每月可使用代理協助設計 5 天，模型額度另計。
