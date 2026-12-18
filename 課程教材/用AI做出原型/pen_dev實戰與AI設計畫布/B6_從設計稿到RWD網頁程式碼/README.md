@@ -1,6 +1,6 @@
-# 10. 從設計稿到 RWD 網頁程式碼
+# B6. 從設計稿到 RWD 網頁程式碼
 
-> 最後一哩路：把第 07～09 章的 LearnHub 設計稿交給 AI 精修，再轉成真正的 RWD 網頁，並在 pen.dev 畫布上把設計稿和真實網頁並排驗收。
+> 最後一哩路：把 B3～B5 的 LearnHub 設計稿交給 AI 精修，再轉成真正的 RWD 網頁，並在 pen.dev 畫布上把設計稿和真實網頁並排驗收。
 
 ---
 
@@ -17,7 +17,7 @@
 這套方法在「設計稿精修」和「網頁程式碼修改」都能用：在畫布上的 `browser` 節點裡，你也可以用元素挑選器（element picker）點選網頁上的某個元素，請 AI 找到對應的程式碼修改。
 
 <details>
-<summary>📋 Prompt：處理第 07 章留下的便利貼</summary>
+<summary>📋 Prompt：處理 B3 留下的便利貼</summary>
 
 ```text
 我在「活動頁 - Desktop」旁邊貼了幾張便利貼，寫了修改需求。
@@ -51,7 +51,7 @@ AI 把設計稿轉成網頁時，會遵守這幾條對應規則。這也是為�
 > [!IMPORTANT]
 > 畫布上的 1440／768／390 只是「示範寬度」。真正的 RWD 網頁必須在**任何寬度**都正常，所以程式碼要用 flex 與 grid，而不是照抄設計稿的固定像素。
 
-**參考解答**：[examples/learnhub](./examples/learnhub/index.html) 是第 07、08 章設計稿轉成純 HTML／CSS 的參考版本。打開 `styles.css`，可以看到每段 CSS 都標註了它對應的元件、變體與主題軸。用瀏覽器開啟後，拖曳視窗寬度看看三種版面怎麼切換。
+**參考解答**：[examples/learnhub](./examples/learnhub/index.html) 是 B3、B4 設計稿轉成純 HTML／CSS 的參考版本。打開 `styles.css`，可以看到每段 CSS 都標註了它對應的元件、變體與主題軸。用瀏覽器開啟後，拖曳視窗寬度看看三種版面怎麼切換。
 
 ---
 
@@ -203,4 +203,4 @@ pen.dev 桌面版可以把**真正在跑的網頁**放進畫布，叫做 `browse
 
 ---
 
-[延伸章節：11. 設計稿轉 PyQt 桌面程式 →](../11_延伸_設計稿轉PyQt桌面程式/README.md)
+[延伸章節：B7. 設計稿轉 PyQt 桌面程式 →](../B7_延伸_設計稿轉PyQt桌面程式/README.md)

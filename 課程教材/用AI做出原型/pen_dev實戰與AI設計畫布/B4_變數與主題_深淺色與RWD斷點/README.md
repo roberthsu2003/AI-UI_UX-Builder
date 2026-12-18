@@ -1,4 +1,4 @@
-# 08. 變數與主題：深淺色與 RWD 斷點
+# B4. 變數與主題：深淺色與 RWD 斷點
 
 > 把顏色、字級、間距變成「變數」，一個設定就能讓整個網站換成深色模式，或讓手機版的字級與留白自動縮小。這也是設計稿轉成 CSS 時最省力的部分。
 
@@ -8,7 +8,7 @@
 
 ![primary 變數被按鈕底色、卡片框線、Logo 文字三處引用；轉成 CSS 是 :root 的 --primary](./images/token-binding.svg)
 
-第 07 章的步驟 0 已經用過變數：屬性值寫 `$primary`，代表「使用名為 primary 的變數」。
+B3 的步驟 0 已經用過變數：屬性值寫 `$primary`，代表「使用名為 primary 的變數」。
 
 變數有三種類型：
 
@@ -45,7 +45,7 @@
 
 接著在最上層的**畫面 frame** 上設定主題（屬性面板的 Theme 區塊，底層屬性是 `theme: { mode: "dark", device: "phone" }`），這個畫面裡所有綁定變數的屬性就會自動換成對應的值。
 
-**`device` 軸是 pen.dev 做 RWD 最好用的技巧。** 第 07 章做手機版時，你要逐一修改每個區塊的 padding 與字級；改用變數後，只要把手機畫面的主題設成 `device: phone`，全部自動縮小。
+**`device` 軸是 pen.dev 做 RWD 最好用的技巧。** B3 做手機版時，你要逐一修改每個區塊的 padding 與字級；改用變數後，只要把手機畫面的主題設成 `device: phone`，全部自動縮小。
 
 ### 對照表：pen.dev → CSS
 
@@ -60,7 +60,7 @@
 
 ## 範例 A：LearnHub 活動頁的深色模式
 
-延續第 07 章的 `ch07_learnhub.pen`（先另存一份 `ch08_learnhub.pen` 再練習）。
+延續 B3 的 `b3_learnhub.pen`（先另存一份 `b4_learnhub.pen` 再練習）。
 
 <details>
 <summary>📋 Prompt</summary>
@@ -105,7 +105,7 @@ Hero 大標綁定 $size-h1、各區塊標題綁定 $size-h2、段落綁定 $size
 1. 選取 Phone 畫面，把主題從 `phone` 暫時切成 `desktop`，觀察字級與留白一起放大（手機上就會擠爆），再切回來。
 2. 覺得平板的大標太大？打開變數面板，把 `size-h1` 的 tablet 值改成 40，只有平板畫面會變。
 3. 新增一個 `radius-card` 變數（desktop 20、phone 12），手動綁定到 CourseCard 主元件的圓角。
-4. 想一想：哪些東西用 device 變數處理（數值不同），哪些要用第 05 章的方法處理（排法不同）？
+4. 想一想：哪些東西用 device 變數處理（數值不同），哪些要用 B1 的方法處理（排法不同）？
 
 ---
 
@@ -153,4 +153,4 @@ primary、primary-hover、primary-soft 三個變數在 brand green 時改成綠�
 
 ---
 
-[下一章：09. 填色、特效與 AI 生圖 →](../09_填色特效與AI生圖/README.md)
+[下一章：B5. 填色、特效與 AI 生圖 →](../B5_填色特效與AI生圖/README.md)
