@@ -40,7 +40,7 @@
 
 - 一個能產生 HTML 的 AI 對話工具：Claude、ChatGPT 或 Gemini 都可以。
 - 一張紙和一支筆（範例 F 會用到手繪草圖）。
-- （選用）Google Stitch 或 Claude Design，用來在第 03 章把線框圖上色。
+- （選用）Google Stitch，用來在第 03 章把線框圖上色。
 
 > [!TIP]
 > 還沒有題目的話，可以從[產品需求實戰範例庫](../../用AI做出原型/產品需求實戰範例庫/README.md)挑一個。講義的範例都用 Google Stitch 單元的「山城小旅行」，方便你和其他單元對照。

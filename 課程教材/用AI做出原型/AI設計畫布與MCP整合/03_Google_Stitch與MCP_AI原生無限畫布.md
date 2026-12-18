@@ -1,6 +1,6 @@
 # 第三章：Google Stitch × MCP — AI 原生無限畫布與串流設計 🎨
 
-[⬅️ 上一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md) ｜ [🏠 返回單元主頁](./README.md) ｜ [➡️ 下一章：Claude Design](./04_Claude_Design_對話式視覺畫布與微調.md)
+[⬅️ 上一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md) ｜ [🏠 返回單元主頁](./README.md)
 
 在 2026 年的重大更新中，**[Google Stitch](https://stitch.withgoogle.com/)** 已經從早期的「單次文字轉 UI 生成器」，全面進化為 **AI 原生軟體設計工作台（AI-native software design canvas）**。
 
@@ -98,4 +98,4 @@ Google 官方除了提供網頁版畫布，還推出了 **Stitch MCP Server**（
 
 ---
 
-[⬅️ 上一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md) ｜ [🏠 返回單元主頁](./README.md) ｜ [➡️ 下一章：Claude Design](./04_Claude_Design_對話式視覺畫布與微調.md)
+[⬅️ 上一章：pen.dev（Pencil）× MCP](./02_pen_dev與MCP_程式碼即設計的AI畫布.md) ｜ [🏠 返回單元主頁](./README.md)

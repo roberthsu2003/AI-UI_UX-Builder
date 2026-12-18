@@ -4,12 +4,11 @@
 
 在透過 AI 生成網頁原型時，若沒有提供具體的設計規範，AI 往往會產出千篇一律的「公版感」畫面。透過替 Claude 掛載 **Skill**，就如同交給一位設計師一份專屬的「工作手冊」，能顯著影響最終的視覺質感、動效表現與版面結構。
 
-本單元整理自頻道 **P & H** 的實測影片 [《Claude 做網頁該裝哪個 Skill？實測 8 款：第一名「免費版」就能用！》](https://www.youtube.com/watch?v=GfYDsJvDQoc)，完整收錄 **Skill 原理、安裝排雷、10 位選手兩輪實測結果、實戰 Prompt 模板**，以及 **Skill 管理最佳實踐**。
+本單元整理自頻道 **P & H** 的實測影片 [《Claude 做網頁該裝哪個 Skill？實測 8 款：第一名「免費版」就能用！》](https://www.youtube.com/watch?v=GfYDsJvDQoc)，完整收錄 **Skill 原理、安裝排雷、9 位選手兩輪實測結果、實戰 Prompt 模板**，以及 **Skill 管理最佳實踐**。
 
 > [!TIP]
 > **快速結論先看**
 > * **免費版 Claude 使用者**：不裝 Skill 已有基礎水準；若想明顯提升視覺與互動質感，**首推安裝免費開源的 `UI UX Pro Max`**。
-> * **付費版 Claude 使用者**：直接使用內建的 **`Claude Design Pro`** 即可產出極具平衡感與商業可用性的頁面。
 > * **安裝原則**：**Skill 不是裝越多越好**，精準掛載與手動觸發（`/` 斜線指令）才是關鍵。
 
 > [!WARNING]
@@ -54,9 +53,9 @@
 
 ---
 
-## 📋 實測參賽選手總覽（共 10 位）
+## 📋 實測參賽選手總覽（共 9 位）
 
-本次實測共集結 **8 款熱門網頁設計相關資源**，搭配 **不用 Skill 的免費版 Claude** 與 **Pro 版 Claude Design** 作為對照：
+本次實測共集結 **8 款熱門網頁設計相關資源**，搭配 **不用 Skill 的免費版 Claude** 作為對照：
 
 | 選手名稱 | 類別 / 來源連結 | 參賽輪次 |
 | :--- | :--- | :--- |
@@ -69,7 +68,6 @@
 | **elaya landing-page-design** | [GitHub (elayadesign/ai-design-skills)](https://github.com/elayadesign/ai-design-skills) | 第一輪 |
 | **Taste** | [GitHub (Leonxlnx/taste-skill)](https://github.com/Leonxlnx/taste-skill)（不適合免費版，直接保送） | 第二輪 |
 | **Impeccable** | [GitHub (pbakaus/impeccable)](https://github.com/pbakaus/impeccable)（不適合免費版，直接保送） | 第二輪 |
-| **Claude Design Pro** | [claude.ai/design](https://claude.ai/design)（付費版專屬，直接保送） | 第二輪 |
 
 ---
 
@@ -108,9 +106,9 @@
 
 ---
 
-### 第二輪：極簡提示詞自主設計決賽（4 位選手）
+### 第二輪：極簡提示詞自主設計決賽（3 位選手）
 
-本輪改在 **Claude 桌面版（Claude Code）** 與 **網頁版 Claude Design Pro** 執行（同樣維持 `Sonnet 5.5`、中等 effort，且**一次生成完畢不追加修改**）。故意採用極短的開放式 Prompt，將文案規劃與版面設計完全交由選手自由發揮。
+本輪改在 **Claude 桌面版（Claude Code）** 執行（同樣維持 `Sonnet 5.5`、中等 effort，且**一次生成完畢不追加修改**）。故意採用極短的開放式 Prompt，將文案規劃與版面設計完全交由選手自由發揮。
 
 <details>
 <summary>📝 點此展開：第二輪完整測試 Prompt（一週年活動網站）</summary>
@@ -125,8 +123,7 @@
 
 | 選手名稱 | 生成耗時 | 評比總分 | 實測表現與優缺點分析 |
 | :--- | :--- | :--- | :--- |
-| **Claude Design Pro** 🥇 | 約 **4 分鐘** | **20 分（並列第一）** | 四組中耗時最短；**第一幕展示區表現最佳**，精準且克制地傳達活動資訊，不刻意炫技，商業實用度高。 |
-| **UI UX Pro Max** 🥇 | 約 **6 分鐘** | **20 分（並列第一）** | 動效恰到好處、視覺舒服；小瑕疵為「第二杯半價」卡片中的「價」字未完全顯示，且整體頁面略長。 |
+| **UI UX Pro Max** 🥇 | 約 **6 分鐘** | **20 分（第一）** | 動效恰到好處、視覺舒服；小瑕疵為「第二杯半價」卡片中的「價」字未完全顯示，且整體頁面略長。 |
 | **Taste** | 約 **73 分鐘** | **9 分** | 因反覆執行自我檢查導致耗時極長；雖較少「AI 感」，但整體設計中規中矩、缺乏記憶點。 |
 | **Impeccable** | 約 **9 分鐘** | **6 分** | 門上貼紅紙條的視覺顯得突兀；在 Claude Desktop 預覽正常，但**用 Chrome 開啟時出現嚴重翻車**（照片載入失敗，全黑畫面僅剩一行字）。 |
 

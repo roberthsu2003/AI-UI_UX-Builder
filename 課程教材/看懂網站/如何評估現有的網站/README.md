@@ -97,7 +97,7 @@
 2. **確認為誰改版**：
    把評估報告的痛點帶進 [建立自己的 `DESIGN.md` 與創意發想](../../定義風格/建立自己的DESIGN_md/README.md) 與原型設計，確認改版優先處理哪些問題。
 3. **送入原型生成工具**：
-   依線框圖與設計特徵撰寫 Prompt，送入 [Google Stitch × Antigravity 整合實戰](../../用AI做出原型/Google_Stitch實戰與AI設計畫布/README.md) 或 [Claude Design 實戰](../../用AI做出原型/Claude_Design實戰_Artifact設計畫布/README.md)，快速生成新版的網站視覺原型。
+   依線框圖與設計特徵撰寫 Prompt，送入 [Google Stitch × Antigravity 整合實戰](../../用AI做出原型/Google_Stitch實戰與AI設計畫布/README.md)，快速生成新版的網站視覺原型。
 
 > [!TIP]
 > 善用這個「評估 ➡️ 產生建議 ➡️ 寫成 Prompt ➡️ 快速生成原型」的黃金循環，你能在一天內完成過去需要兩週溝通才能得出的改版初稿！

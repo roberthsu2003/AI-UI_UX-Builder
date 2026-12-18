@@ -53,7 +53,6 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 | 工具 | 類型 | 能做什麼 | 課程位置 |
 | :--- | :---: | :--- | :--- |
 | **Google Stitch** | ⭐ 主線 | Live 串流畫布氛圍發散、語音控制、匯出 `DESIGN.md`，並可透過 `stitch-mcp` 批次生成變體 | [Stitch × MCP 專章](../用AI做出原型/AI設計畫布與MCP整合/03_Google_Stitch與MCP_AI原生無限畫布.md) |
-| **Claude Design** | ⭐ 主線 | 自動萃取規範、對話／局部圈選評論與滑桿即時微調視覺（Artifacts Design 免費可用） | [Claude Design 專章](../用AI做出原型/AI設計畫布與MCP整合/04_Claude_Design_對話式視覺畫布與微調.md) |
 | **Claude Skill**（如 UI UX Pro Max） | ⭐ 主線 | 替 Claude 掛載設計工作手冊，提升生成品質 | [單元 5](../用AI做出原型/網頁設計Skill技能實戰指南/README.md) |
 | **`DESIGN.md` ＋ 任一 AI** | ⭐ 主線 | 用一份設計規範讓多頁生成風格一致 | [單元 7](../定義風格/建立自己的DESIGN_md/README.md) |
 | **Figma × MCP**（Claude.ai／ChatGPT／Antigravity） | ⭐ 主線 | 用 `use_figma` 寫入 Variables／元件，並用 `get_design_context` 讀稿轉網頁 | [Figma × MCP 專章](../用AI做出原型/AI設計畫布與MCP整合/01_Figma與MCP_用AI控制Figma設計.md) |
@@ -87,7 +86,7 @@ AI 工具越來越多，但 **工具不是越多越好**。本頁把課程用到
 | :--- | :--- |
 | **診斷** | Claude、Gemini in Chrome（評估）、Microsoft Clarity（行為數據） |
 | **定義** | Claude（Persona、旅程）、Relume（網站地圖） |
-| **設計** | Google Stitch／Claude Design（原型）、Claude Skill、`DESIGN.md`、Figma × MCP |
+| **設計** | Google Stitch（原型）、Claude Skill、`DESIGN.md`、Figma × MCP |
 | **網站部署** | 從 Cloudflare 控制台上傳與管理網站 |
 
 ---

@@ -6,7 +6,7 @@
   <text x="405" y="87" font-size="15" fill="#111827" font-weight="700" text-anchor="middle">DESIGN.md（設計規格合約）</text>
   <text x="405" y="107" font-size="13" fill="#6B7280" text-anchor="middle">＋ 產品需求／靈感參考</text>
   <path d="M405 120V156" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
-  <text x="420" y="143" font-size="13" fill="#2563EB" font-weight="600">你下達指令：自然語言／MCP／語音／滑桿</text>
+  <text x="420" y="143" font-size="13" fill="#2563EB" font-weight="600">你下達指令：自然語言／MCP／語音</text>
   <rect x="30" y="160" width="750" height="214" rx="14" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
   <text x="50" y="188" font-size="15" fill="#2563EB" font-weight="700">AI 控制設計畫布</text>
   <text x="176" y="188" font-size="13" fill="#6B7280">不再從零手繪，全部由 AI 建立與修改</text>
@@ -16,12 +16,9 @@
   <rect x="410" y="206" width="350" height="66" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
   <text x="428" y="234" font-size="15" fill="#111827" font-weight="700">pen.dev × MCP</text>
   <text x="428" y="256" font-size="12.5" fill="#6B7280">AI 直接操作 .pen 向量畫布、多代理比稿</text>
-  <rect x="50" y="286" width="350" height="66" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="50" y="286" width="710" height="66" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
   <text x="68" y="314" font-size="15" fill="#111827" font-weight="700">Google Stitch</text>
   <text x="68" y="336" font-size="12.5" fill="#6B7280">AI 原生即時串流畫布 + Stitch MCP</text>
-  <rect x="410" y="286" width="350" height="66" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
-  <text x="428" y="314" font-size="15" fill="#111827" font-weight="700">Claude Design</text>
-  <text x="428" y="336" font-size="12.5" fill="#6B7280">對話、局部圈選評論與動態滑桿微調</text>
   <path d="M405 376V412" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
   <text x="420" y="399" font-size="13" fill="#2563EB" font-weight="600">AI 讀取定稿畫布結構（Design-to-Code）</text>
   <rect x="170" y="416" width="470" height="56" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>

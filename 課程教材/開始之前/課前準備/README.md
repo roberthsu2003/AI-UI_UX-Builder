@@ -8,7 +8,7 @@
 | 帳號 | 用途 | 費用 |
 | :--- | :--- | :--- |
 | **Google 帳號** | Gemini、Google Stitch、Antigravity | 免費 |
-| **Claude 帳號** | Claude.ai、Claude Artifacts（含 Design 模式）、Skill、Claude Code | 免費版即可使用 Artifacts 內的 Design 模式進行網頁設計與預覽；Claude Code 需付費方案 |
+| **Claude 帳號** | Claude.ai、Skill、Claude Code | 免費版即可使用 Claude.ai；Claude Code 需付費方案 |
 | **Figma 帳號** | 設計稿、MCP 連線 | 免費版可練基本功；MCP 寫入功能建議申請教育方案或付費方案 |
 | **GitHub 帳號** | 存放程式碼、GitHub Pages 部署 | 免費 |
 | **Relume 帳號**（選用） | 網站地圖與線框圖 | 有免費方案，限制較多 |

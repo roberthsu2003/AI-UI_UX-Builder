@@ -25,7 +25,6 @@
 
 - [AI 設計畫布與 MCP 整合](./用AI做出原型/AI設計畫布與MCP整合/README.md)
 - [Google Stitch × Antigravity 整合實戰](./用AI做出原型/Google_Stitch實戰與AI設計畫布/README.md)
-- [Claude Design 實戰](./用AI做出原型/Claude_Design實戰_Artifact設計畫布/README.md)
 - [pen.dev 實戰](./用AI做出原型/pen_dev實戰與AI設計畫布/README.md)
 - [網頁設計 Skill 技能](./用AI做出原型/網頁設計Skill技能實戰指南/README.md)
 - [產品需求範例庫](./用AI做出原型/產品需求實戰範例庫/README.md)

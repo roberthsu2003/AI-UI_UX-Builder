@@ -25,7 +25,7 @@ PM 寫需求文件 → 設計師畫 Figma → 來回修改 → 工程師切版 �
 
 現在 AI 讓「做出來」這件事變得非常便宜：
 
-- **原型**：Google Stitch、Claude Design 幾分鐘就能生出多個視覺方向。
+- **原型**：Google Stitch 幾分鐘就能生出多個視覺方向。
 - **設計稿**：透過 Figma × MCP，AI 可以讀懂設計稿，也可以直接動手畫。
 - **程式**：用 Claude Code 這類 AI 程式助手 Vibe Coding，不太會寫程式的人也能把網站做出來並部署上線。
 

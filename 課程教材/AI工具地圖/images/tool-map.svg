@@ -46,17 +46,15 @@
   <circle cx="462" cy="163" r="5" fill="#D97706"/>
   <text x="474" y="168" font-size="13" fill="#111827" font-weight="600">Google Stitch</text>
   <circle cx="462" cy="195" r="5" fill="#D97706"/>
-  <text x="474" y="200" font-size="13" fill="#111827" font-weight="600">Claude Design</text>
+  <text x="474" y="200" font-size="13" fill="#111827" font-weight="600">網頁設計 Skill 技能</text>
   <circle cx="462" cy="227" r="5" fill="#D97706"/>
-  <text x="474" y="232" font-size="13" fill="#111827" font-weight="600">網頁設計 Skill 技能</text>
-  <circle cx="462" cy="259" r="5" fill="#D97706"/>
-  <text x="474" y="264" font-size="13" fill="#111827" font-weight="600">Figma × MCP</text>
+  <text x="474" y="232" font-size="13" fill="#111827" font-weight="600">Figma × MCP</text>
+  <circle cx="462" cy="259" r="4.5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+  <text x="474" y="264" font-size="13" fill="#6B7280">Figma Make</text>
   <circle cx="462" cy="291" r="4.5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
-  <text x="474" y="296" font-size="13" fill="#6B7280">Figma Make</text>
+  <text x="474" y="296" font-size="13" fill="#6B7280">v0 / Lovable / Bolt</text>
   <circle cx="462" cy="323" r="4.5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
-  <text x="474" y="328" font-size="13" fill="#6B7280">v0 / Lovable / Bolt</text>
-  <circle cx="462" cy="355" r="4.5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
-  <text x="474" y="360" font-size="13" fill="#6B7280">圖片生成 AI</text>
+  <text x="474" y="328" font-size="13" fill="#6B7280">圖片生成 AI</text>
   <path d="M628 104H645" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#m)"/>
   <rect x="648" y="64" width="186" height="336" rx="12" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.5"/>
   <path d="M648 76a12 12 0 0 1 12 -12h162a12 12 0 0 1 12 12v66h-186z" fill="#DCFCE7"/>
