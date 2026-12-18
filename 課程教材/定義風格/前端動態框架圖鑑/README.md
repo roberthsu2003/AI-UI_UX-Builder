@@ -4,11 +4,7 @@
 
 在 [Skill 技能實測](../../用AI做出原型/網頁設計Skill技能實戰指南/README.md) 中我們看到，同一個 Prompt 裡只要多寫一句「用 WebGL 做液態背景」，AI 產出的網頁質感就會完全不同。但很多剛開始用 AI 做網站的人並不知道：**網頁上那些粒子、3D、流動背景、捲動動畫，幾乎都有一個專門負責的 JavaScript 框架**。
 
-本單元用設計師聽得懂的語言，把這些框架整理成四大類圖鑑。每一個框架都附上**可以直接操作的線上 demo** 與**可直接複製給 AI 的 Prompt 範本**。
-
-> [!TIP]
-> **👉 [開啟線上互動圖鑑（12 個即時 demo）](https://roberthsu2003.github.io/UI_UX_Prototype/frameworks.html)**
-> 建議一邊閱讀本章節，一邊在圖鑑網站上實際拖曳、點擊、捲動每個 demo，親身感受各框架的「手感」差異。
+本單元將框架分成四類。先選想做的效果，再用該章的提示詞（Prompt）範本做出原型，對照練習描述測試互動效果。
 
 ---
 
@@ -48,20 +44,12 @@
 
 ### 1. [第一章 🖌️：Canvas 2D 繪圖 — p5.js / PixiJS / Fabric.js](./01_Canvas_2D繪圖.md)
 * **學什麼**：認識「畫布」的概念，以及生成藝術、大量粒子、可編輯畫布三種典型用途。
-* **線上 demo**：[流場生成藝術](https://roberthsu2003.github.io/UI_UX_Prototype/demos/canvas-p5.html) ・ [3000 顆粒子](https://roberthsu2003.github.io/UI_UX_Prototype/demos/canvas-pixi.html) ・ [海報編輯器](https://roberthsu2003.github.io/UI_UX_Prototype/demos/canvas-fabric.html)
-
 ### 2. [第二章 🧊：3D 與 WebGL — Three.js / Babylon.js / Shader](./02_3D與WebGL.md)
 * **學什麼**：3D 場景的五大元素（場景、相機、燈光、模型、材質），以及 Shader 液態背景的原理。
-* **線上 demo**：[產品 3D 換色](https://roberthsu2003.github.io/UI_UX_Prototype/demos/3d-three.html) ・ [3D 互動方塊陣列](https://roberthsu2003.github.io/UI_UX_Prototype/demos/3d-babylon.html) ・ [液態咖啡背景](https://roberthsu2003.github.io/UI_UX_Prototype/demos/3d-shader.html)
-
 ### 3. [第三章 🎬：動畫與動態影片感 — GSAP / Anime.js / Lottie](./03_動畫與動態影片感.md)
 * **學什麼**：時間軸、緩動曲線、交錯延遲等動態設計概念，以及設計師與工程師如何用 Lottie 交接 AE 動畫。延伸認識 Rive 與 Remotion。
-* **線上 demo**：[新品上市時間軸](https://roberthsu2003.github.io/UI_UX_Prototype/demos/motion-gsap.html) ・ [格狀波紋](https://roberthsu2003.github.io/UI_UX_Prototype/demos/motion-anime.html) ・ [Lottie 彈跳球](https://roberthsu2003.github.io/UI_UX_Prototype/demos/motion-lottie.html)
-
 ### 4. [第四章 📊：資料視覺化與捲動互動 — D3.js / Chart.js / ScrollTrigger + Lenis](./04_資料視覺化與捲動互動.md)
 * **學什麼**：標準圖表與客製化視覺化的選擇，以及「捲動敘事（Scroll-telling）」的常見手法。
-* **線上 demo**：[網站架構力導向圖](https://roberthsu2003.github.io/UI_UX_Prototype/demos/data-d3.html) ・ [流量儀表板](https://roberthsu2003.github.io/UI_UX_Prototype/demos/data-chartjs.html) ・ [捲動敘事單頁](https://roberthsu2003.github.io/UI_UX_Prototype/demos/scroll-gsap.html)
-
 ---
 
 ## ✅ 通用 Prompt 公式

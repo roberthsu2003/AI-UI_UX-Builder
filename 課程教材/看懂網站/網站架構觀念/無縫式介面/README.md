@@ -1,15 +1,8 @@
 # 無縫式介面
 
-> 每個觀念後面都有「🤖 用 AI 實作這個觀念」：把 Prompt 貼給 AI 做出可以操作的原型，再和互動圖鑑的 demo 比較。
-
-> [!TIP]
-> **🎮 互動圖鑑**：本章 9 種介面都有可以直接操作的 demo，邊讀邊玩更容易理解 👉 **[無縫式介面圖鑑](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html)**
->
-> 每個 demo 上方都有切換按鈕（例如「傳統換頁 vs 無縫」「一次只開一個 vs 可同時展開」），請實際操作並比較差異。
+> 用各節的提示詞（Prompt）做出原型，再試著操作，觀察哪些內容會更新、哪些內容會保留。
 
 ## 01 什麼是不切換畫面的介面？
-
-> 🎮 **互動 demo**：[全頁更新 vs 局部更新 對照](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html#compare)
 
 ### 更自然、更直覺的操作
 
@@ -51,8 +44,6 @@
 
 ## 02 覆蓋式介面
 
-> 🎮 **互動 demo**：[中央彈窗 / 底部抽屜](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html#overlay)
-
 ### 用途廣泛的簡易彈出介面
 
 所謂 **「覆蓋式介面」（Overlay）**，是指不重新載入畫面，直接在目前的畫面上顯示一個 **彈出式介面（Pop-up）**。它可以用 JavaScript 等前端技術製作，內容可以在背景即時載入，也可以直接寫在 HTML 中。由於檔案量很小，從電腦到智慧型手機，各種裝置都能使用。
@@ -80,8 +71,6 @@
 ---
 
 ## 03 嵌入式介面
-
-> 🎮 **互動 demo**：[FAQ 手風琴](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html#accordion)
 
 ### 節省空間的折疊功能
 
@@ -112,8 +101,6 @@ B. 一次只能展開一個，打開新的會自動關閉舊的
 
 ## 04 滑動式介面
 
-> 🎮 **互動 demo**：[手機側邊選單：覆蓋 / 推開](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html#slide)
-
 ### 從螢幕左右展開的選單區塊
 
 **「滑動式介面」（Slide）** 是從螢幕左側或右側展開的介面，主要有兩種顯示方式：一種是讓原本隱藏的區塊 **覆蓋** 在畫面上；另一種是把原本的畫面 **推開**，讓新區塊從側邊滑入。使用滑動式介面，可以做出「虛擬」的雙欄式或三欄式版型，在螢幕較小的智慧型手機或平板電腦上特別好用。
@@ -143,8 +130,6 @@ B. 推開：整個頁面往右推，選單從左側出現
 ---
 
 ## 05 增量捲動介面
-
-> 🎮 **互動 demo**：[評論牆無限捲動與「上一頁」問題](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html#infinite-scroll)
 
 ### 不分段、連續顯示內容
 
@@ -179,8 +164,6 @@ B. 推開：整個頁面往右推，選單從左側出現
 
 ## 06 增量翻頁介面
 
-> 🎮 **互動 demo**：[無縫分頁與網址同步](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html#paging)
-
 ### 不切換畫面的翻頁瀏覽
 
 **「增量翻頁介面」（Incremental Paging）** 是以「翻頁」方式持續顯示內容的介面。和一般分頁不同的是，它 **不會切換整個頁面**，所以使用者會覺得自己一直停留在同一個頁面或功能裡。
@@ -209,8 +192,6 @@ B. 推開：整個頁面往右推，選單從左側出現
 
 ## 07 增量平移介面
 
-> 🎮 **互動 demo**：[可拖曳的門市地圖](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html#panning)
-
 ### 在畫面中上下左右移動
 
 **「增量平移介面」（Incremental Panning）** 是可以把畫面上下左右拖曳的介面。因為能在螢幕中自由移動，常用在資料往四面八方延伸的地圖服務，Google Maps 就是最具代表性的例子。它同樣是在背景透過網路取得資料，因此無法離線使用。
@@ -236,8 +217,6 @@ B. 推開：整個頁面往右推，選單從左側出現
 ---
 
 ## 08 輪播式介面
-
-> 🎮 **互動 demo**：[商品輪播與滑動提示](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html#carousel)
 
 ### 節省空間的水平捲動
 
@@ -272,8 +251,6 @@ B. 推開：整個頁面往右推，選單從左側出現
 ---
 
 ## 09 無縫式步驟
-
-> 🎮 **互動 demo**：[包場預約三步驟](https://roberthsu2003.github.io/UI_UX_Prototype/seamless.html#steps)
 
 ### 輕快的連續流程
 

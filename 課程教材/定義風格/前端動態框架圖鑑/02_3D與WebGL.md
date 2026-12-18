@@ -1,8 +1,5 @@
 # 第二章 🧊：3D 與 WebGL — Three.js / Babylon.js / Shader
 
-> [!TIP]
-> **線上 demo**：[開啟 3D / WebGL 分類](https://roberthsu2003.github.io/UI_UX_Prototype/frameworks.html#3d)
-
 ## 🧠 先懂一個概念：3D 場景的五大元素
 
 不論使用哪個 3D 框架，畫面都由這五樣東西組成。下 Prompt 時把它們講清楚，AI 就能做出接近你想像的畫面：
@@ -28,7 +25,7 @@
   * 首頁的 3D 互動主視覺
   * 載入設計師做好的 3D 模型（glTF / GLB）
 * **不適合**：手機效能有限，要控制模型面數與特效，並準備靜態圖片作為降級方案。
-* **Demo**：[產品 3D 換色](https://roberthsu2003.github.io/UI_UX_Prototype/demos/3d-three.html)：拖曳旋轉保溫瓶、滾輪縮放，下方按鈕可以平滑切換 5 種配色。
+* **練習目標**（產品 3D 換色）　拖曳旋轉保溫瓶、滾輪縮放，下方按鈕可以平滑切換 5 種配色。
 * **關鍵字**：`OrbitControls`、`GLTFLoader`、`MeshPhysicalMaterial`、`環境光反射`、`陰影`
 
 ```text
@@ -50,7 +47,7 @@
   * 遊戲化行銷活動（3D 尋寶、闖關）
   * 需要大量互動邏輯的 3D 場景
 * **不適合**：只是放一個會轉的模型時，Three.js 更輕量、範例更多。
-* **Demo**：[3D 互動方塊陣列](https://roberthsu2003.github.io/UI_UX_Prototype/demos/3d-babylon.html)：5×5 方塊帶有陰影與霓虹發光，點擊方塊會讓它跳起來並換色。
+* **練習目標**（3D 互動方塊陣列）　5×5 方塊帶有陰影與霓虹發光，點擊方塊會讓它跳起來並換色。
 * **關鍵字**：`ArcRotateCamera`、`GlowLayer`、`Picking 點選`、`PBR 材質`
 
 ```text
@@ -68,7 +65,7 @@
   * 圖片 hover 時的扭曲、溶解轉場
   * 品牌主視覺的光影質感
 * **不適合**：Shader 程式碼可讀性低、除錯困難。建議請 AI 生成後只調整顏色、速度等參數。
-* **Demo**：[液態咖啡背景](https://roberthsu2003.github.io/UI_UX_Prototype/demos/3d-shader.html)：用 fbm 雜訊做出拿鐵般流動的液體，滑鼠移動會產生漣漪，可以切換 4 種主題色。
+* **練習目標**（液態咖啡背景）　用 fbm 雜訊做出拿鐵般流動的液體，滑鼠移動會產生漣漪，可以切換 4 種主題色。
 * **關鍵字**：`ShaderMaterial`、`fragment shader`、`fbm noise`、`uniforms`、`mouse ripple`
 
 ```text

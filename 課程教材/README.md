@@ -1,7 +1,6 @@
 # 課程教材
 
 - [第一次上課，從這裡開始](./開始之前/README.md)
-- [查閱各階段的人工智慧工具](./AI工具地圖/README.md)
 
 ## [開始之前](./開始之前/README.md)
 
@@ -33,4 +32,4 @@
 
 - [用 Cloudflare Workers 發布與管理網站](./網站部署/部署Landing_Page/README.md)
 
-[⬅️ 回課程首頁](../README.md) ｜ [補充教材](../補充教材/README.md)
+[⬅️ 回課程首頁](../README.md)

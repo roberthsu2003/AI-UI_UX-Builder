@@ -1,8 +1,5 @@
 # 第一章 🖌️：Canvas 2D 繪圖 — p5.js / PixiJS / Fabric.js
 
-> [!TIP]
-> **線上 demo**：[開啟 Canvas 2D 分類](https://roberthsu2003.github.io/UI_UX_Prototype/frameworks.html#canvas)
-
 ## 🧠 先懂一個概念：DOM 與 Canvas 的差別
 
 | | 一般網頁元素（DOM：HTML + CSS） | Canvas 畫布 |
@@ -24,7 +21,7 @@
   * 展覽、活動的互動海報與裝置藝術
   * 跟著滑鼠移動的筆刷、粒子、線條效果
 * **不適合**：需要上萬個物件同時流暢運作的場景（請改用 PixiJS）。
-* **Demo**：[流場生成藝術](https://roberthsu2003.github.io/UI_UX_Prototype/demos/canvas-p5.html)：上千條細線沿著「雜訊流場」流動，滑鼠附近會產生漩渦，點擊可以換配色。
+* **練習目標**（流場生成藝術）　上千條細線沿著「雜訊流場」流動，滑鼠附近會產生漩渦，點擊可以換配色。
 * **關鍵字**：`Perlin noise`、`flow field`、`generative art`、`拖尾效果`
 
 ```text
@@ -42,7 +39,7 @@
   * 2D 網頁小遊戲（抽獎轉盤、接金幣、刮刮樂）
   * 互動式插畫、角色動畫（可搭配 Spine 骨架動畫）
 * **不適合**：只有幾個簡單圖形時，用 CSS 或 SVG 就夠了，不需要載入整個引擎。
-* **Demo**：[3000 顆粒子](https://roberthsu2003.github.io/UI_UX_Prototype/demos/canvas-pixi.html)：滑鼠靠近會推開粒子，點擊會爆炸擴散，還可以一直往上加數量，同時觀察 FPS（每秒畫面數）。
+* **練習目標**（3000 顆粒子）　滑鼠靠近會推開粒子，點擊會爆炸擴散，還可以一直往上加數量，同時觀察 FPS（每秒畫面數）。
 * **關鍵字**：`ParticleContainer`、`Sprite`、`高效能`、`60fps`
 
 ```text
@@ -60,7 +57,7 @@
   * 白板、截圖標註工具
   * 活動海報 / 社群圖卡產生器（最後可匯出 PNG）
 * **不適合**：純展示、不需要讓使用者編輯的動畫。
-* **Demo**：[海報編輯器](https://roberthsu2003.github.io/UI_UX_Prototype/demos/canvas-fabric.html)：拖曳、縮放、旋轉圖形，雙擊文字可以編輯，還能新增圖形與匯出 PNG。
+* **練習目標**（海報編輯器）　拖曳、縮放、旋轉圖形，雙擊文字可以編輯，還能新增圖形與匯出 PNG。
 * **關鍵字**：`可編輯畫布`、`物件選取控制點`、`IText`、`toDataURL 匯出`
 
 ```text
