@@ -1,4 +1,4 @@
-# 08. 填色、特效與 AI 生圖
+# 09. 填色、特效與 AI 生圖
 
 > 讓網頁有質感的細節：漸層背景、照片、陰影、毛玻璃，以及用 AI 產生或處理圖片。這章也提醒你「什麼時候不要加特效」。
 
@@ -119,7 +119,7 @@
 1. 把 shadow-md 的 blur 改成 0，看陰影變成生硬的色塊；再改回 16。陰影要「大模糊、低透明」才自然。
 2. 選導覽列，把 `background_blur` 半徑改成 0、再改成 40，比較差異。
 3. 把導覽列的填色改成完全不透明的白色 `#FFFFFF`，毛玻璃效果是不是消失了？這就是為什麼一定要半透明。
-4. 在你第 06 章的 CourseCard 主元件加上 shadow-sm，作為預設狀態；思考 hover 時要不要換成 shadow-md。
+4. 在你第 07 章的 CourseCard 主元件加上 shadow-sm，作為預設狀態；思考 hover 時要不要換成 shadow-md。
 
 ---
 
@@ -129,7 +129,7 @@
 <summary>📋 Prompt</summary>
 
 ```text
-（開啟你的 ch06_learnhub.pen 練習檔副本）
+（開啟你的 ch07_learnhub.pen 練習檔副本）
 1. 為「活動頁 - Desktop」三張 CourseCard 的 Image 區域，分別用 Generate stock 找照片：「ui design」、「web code」、「team meeting」。
 2. 新增一個 240x300 的講師照片框，用 Generate stock 找「portrait woman」，等照片出現後，
    用 remove-background 去背，並把照片框的底色改成 $primary-soft。
@@ -142,7 +142,7 @@
 **換你動手：**
 
 1. Logo 產生後，選取裡面的 path，按 `Enter` 進入編輯模式，微調一兩個錨點。這是 `svg` 模式的好處：產生的是可以編輯的向量。
-2. 把 Logo 的顏色改成綁定 `$primary`，再切換第 07 章的品牌主題，Logo 顏色也會跟著換。
+2. 把 Logo 的顏色改成綁定 `$primary`，再切換第 08 章的品牌主題，Logo 顏色也會跟著換。
 3. 比較三張課程照片的色調是否一致。不一致的話，請 AI 用 `replace-background` 把它們統一成相同的淺色背景，或改用同一種漸層覆蓋。
 
 ---
@@ -194,4 +194,4 @@
 
 ---
 
-[下一章：09. 從設計稿到 RWD 網頁程式碼 →](../09_從設計稿到RWD網頁程式碼/README.md)
+[下一章：10. 從設計稿到 RWD 網頁程式碼 →](../10_從設計稿到RWD網頁程式碼/README.md)
