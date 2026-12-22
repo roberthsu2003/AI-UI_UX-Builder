@@ -2,13 +2,8 @@
 
 課程分成兩部分。**第一部** 把 Stitch 做好的首頁搬進 pen.dev，接上自己的設計庫，修正字型與圖示，再輸出成網頁。**第二部** 用 LearnHub 練習 pen.dev 的基本操作，並把設計稿轉成能適應手機與桌機的響應式網頁（Responsive Web Design，RWD）。
 
-**[從第 01 章開始｜下載桌面版、存到本機、用 Antigravity 設定全域連線](./01_認識pen.dev/README.md)**
-
-**[下載網頁原型練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/01_認識pen.dev/files/ch01.zip)**　解壓縮後，用 pen.dev 桌面版開啟 `ch01.pen`。
-
 - **必備**　請在電腦下載並安裝 pen.dev 桌面應用程式，準備一個本機資料夾，依各章說明儲存 `.pen` 設計稿。
 - **免費起步**　先手動修改登入按鈕，再決定是否使用人工智慧（AI）協助設計。後續章節的生成練習會用到代理（Agent）額度。
-- **課前準備**　需要設定其他工具時，請參考[課前準備](../../開始之前/課前準備/README.md)。
 
 ## 第一部　實戰流程：從 Stitch 到 HTML
 
