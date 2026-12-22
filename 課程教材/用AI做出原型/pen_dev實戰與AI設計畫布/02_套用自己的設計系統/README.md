@@ -13,7 +13,7 @@
 ## 開始前
 
 1. 在電腦建立「山城小旅行」資料夾。
-2. 開啟[山城小旅行設計規範（DESIGN.md）](./files/DESIGN.md)，在 GitHub 按右上角的下載原始檔案（`Download raw file`），將 `DESIGN.md` 存到這個資料夾。已有前面課程的同一份規範，也可以直接複製過來。
+2. **[下載山城小旅行設計規範（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/02_套用自己的設計系統/files/ch02.zip)**，解壓縮後將 `DESIGN.md` 放到這個資料夾（也可先線上預覽 [DESIGN.md](./files/DESIGN.md)）。已有前面課程的同一份規範，也可以直接複製過來。
 3. 沿用第 1 章已連線的 Antigravity 和 pen.dev 桌面版。接下來會逐步建立自己的設計稿，所有檔案都放在這個資料夾裡。
 
 ---
