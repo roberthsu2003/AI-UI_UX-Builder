@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>看到連字號，試著拆成兩段</title><desc>這是晨光咖啡的命名習慣。先看中文用途，再對照英文。即使不記得拼法，也能選取樣本請代理修改。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">看到連字號，試著拆成兩段</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">這是晨光咖啡的命名習慣。先看中文用途，再對照英文。即使不記得拼法，也能選取樣本請代理修改。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">變數小字典  /  命名</text>
+<rect x="32" y="166" width="1136" height="123" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="69" y="184" width="218" height="87" rx="12" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="178" y="219" font-size="25" font-weight="750" fill="#2F6B4F" text-anchor="middle">color</text>
+<text x="178" y="254" font-size="20" font-weight="500" fill="#51665F" text-anchor="middle">顏色</text>
+<rect x="367" y="184" width="218" height="87" rx="12" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="476" y="219" font-size="25" font-weight="750" fill="#2F6B4F" text-anchor="middle">primary</text>
+<text x="476" y="254" font-size="20" font-weight="500" fill="#51665F" text-anchor="middle">主要</text>
+<text x="327" y="238" font-size="35" font-weight="500" fill="#1F2A24" text-anchor="middle">-</text>
+<path d="M617 228h85" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="735" y="203" width="82" height="50" rx="9" fill="#2F6B4F" stroke="#D8E2DD" stroke-width="1"/>
+<text x="862" y="217" font-size="25" font-weight="750" fill="#1F2A24" text-anchor="start">品牌主色</text>
+<text x="862" y="254" font-size="21" font-weight="500" fill="#51665F" text-anchor="start">color-primary</text>
+<rect x="32" y="305" width="1136" height="123" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="69" y="323" width="218" height="87" rx="12" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="178" y="358" font-size="25" font-weight="750" fill="#2F6B4F" text-anchor="middle">space</text>
+<text x="178" y="393" font-size="20" font-weight="500" fill="#51665F" text-anchor="middle">間距</text>
+<rect x="367" y="323" width="218" height="87" rx="12" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="476" y="358" font-size="25" font-weight="750" fill="#2F6B4F" text-anchor="middle">card</text>
+<text x="476" y="393" font-size="20" font-weight="500" fill="#51665F" text-anchor="middle">卡片</text>
+<text x="327" y="377" font-size="35" font-weight="500" fill="#1F2A24" text-anchor="middle">-</text>
+<path d="M617 367h85" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="766" y="361" width="20" height="12" rx="0" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="862" y="356" font-size="25" font-weight="750" fill="#1F2A24" text-anchor="start">卡片內距</text>
+<text x="862" y="393" font-size="21" font-weight="500" fill="#51665F" text-anchor="start">space-card</text>
+<rect x="32" y="444" width="1136" height="123" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="69" y="462" width="218" height="87" rx="12" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="178" y="497" font-size="25" font-weight="750" fill="#2F6B4F" text-anchor="middle">show</text>
+<text x="178" y="532" font-size="20" font-weight="500" fill="#51665F" text-anchor="middle">顯示</text>
+<rect x="367" y="462" width="218" height="87" rx="12" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="476" y="497" font-size="25" font-weight="750" fill="#2F6B4F" text-anchor="middle">tag</text>
+<text x="476" y="532" font-size="20" font-weight="500" fill="#51665F" text-anchor="middle">標記</text>
+<text x="327" y="516" font-size="35" font-weight="500" fill="#1F2A24" text-anchor="middle">-</text>
+<path d="M617 506h85" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<text x="776" y="514" font-size="17" font-weight="500" fill="#A8601E" text-anchor="middle">店長推薦</text>
+<text x="862" y="495" font-size="25" font-weight="750" fill="#1F2A24" text-anchor="start">顯示飲品標記</text>
+<text x="862" y="532" font-size="21" font-weight="500" fill="#51665F" text-anchor="start">show-tag</text>
+<rect x="32" y="615" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="654" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="654" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">取名時先說用途。把「品牌主色」從綠色改成紅色後，名稱仍然適用，原來的連結也可以保留。</text>
+</g>
+</svg>

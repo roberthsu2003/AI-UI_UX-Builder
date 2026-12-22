@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 785" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>同一顆按鈕，六種使用情境</title><desc>在 cafe.lib.pen 找到「06 元件狀態」。照著兩排樣本讀，先看顧客做了什麼，再看按鈕有什麼不同。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">同一顆按鈕，六種使用情境</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">在 cafe.lib.pen 找到「06 元件狀態」。照著兩排樣本讀，先看顧客做了什麼，再看按鈕有什麼不同。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">元件狀態  /  06</text>
+<rect x="32" y="162" width="360" height="244" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="52" y="180" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="69" y="205" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="99" y="207" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">預設</text>
+<text x="364" y="206" font-size="19" font-weight="600" fill="#51665F" text-anchor="end">default</text>
+<rect x="69" y="240" width="286" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="212.0" y="275.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<text x="212" y="341" font-size="20" font-weight="650" fill="#1F2A24" text-anchor="middle">已選好杯型，還沒操作</text>
+<text x="212" y="378" font-size="18" font-weight="500" fill="#51665F" text-anchor="middle">綠底白字，可以開始</text>
+<rect x="420" y="162" width="360" height="244" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="440" y="180" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="457" y="205" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="487" y="207" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">滑鼠懸停</text>
+<text x="752" y="206" font-size="19" font-weight="600" fill="#51665F" text-anchor="end">hover</text>
+<rect x="457" y="240" width="286" height="56" rx="12" fill="#24553F" stroke="none" stroke-width="1"/>
+<text x="600.0" y="275.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<path d="M693 270l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
+<text x="600" y="341" font-size="20" font-weight="650" fill="#1F2A24" text-anchor="middle">滑鼠移到按鈕上</text>
+<text x="600" y="378" font-size="18" font-weight="500" fill="#51665F" text-anchor="middle">底色稍微加深</text>
+<rect x="808" y="162" width="360" height="244" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="828" y="180" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="845" y="205" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="875" y="207" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">按下</text>
+<text x="1140" y="206" font-size="19" font-weight="600" fill="#51665F" text-anchor="end">active</text>
+<rect x="845" y="240" width="286" height="56" rx="12" fill="#183D2C" stroke="none" stroke-width="1"/>
+<text x="988.0" y="275.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<path d="M1077 272l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
+<path d="M1059 263l-8 -5" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1075 257v-10" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1089 263l8 -6" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="988" y="341" font-size="20" font-weight="650" fill="#1F2A24" text-anchor="middle">按住滑鼠左鍵</text>
+<text x="988" y="378" font-size="18" font-weight="500" fill="#51665F" text-anchor="middle">按住期間，底色最深</text>
+<rect x="32" y="424" width="360" height="244" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="52" y="442" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="69" y="467" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="99" y="469" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">焦點</text>
+<text x="364" y="468" font-size="19" font-weight="600" fill="#51665F" text-anchor="end">focus</text>
+<rect x="65" y="498" width="294" height="64" rx="16" fill="#235CB4" stroke="none" stroke-width="1"/>
+<rect x="69" y="502" width="286" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="212.0" y="537.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<text x="212" y="603" font-size="20" font-weight="650" fill="#1F2A24" text-anchor="middle">按 Tab 鍵移到按鈕</text>
+<text x="212" y="640" font-size="18" font-weight="500" fill="#51665F" text-anchor="middle">藍框標出鍵盤操作位置</text>
+<rect x="420" y="424" width="360" height="244" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="440" y="442" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="457" y="467" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="487" y="469" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">停用</text>
+<text x="752" y="468" font-size="19" font-weight="600" fill="#51665F" text-anchor="end">disabled</text>
+<rect x="457" y="502" width="286" height="56" rx="12" fill="#DFE4E2" stroke="none" stroke-width="1"/>
+<text x="600.0" y="537" font-size="20" font-weight="700" fill="#46554F" text-anchor="middle">加入購物車</text>
+<text x="600" y="603" font-size="20" font-weight="650" fill="#1F2A24" text-anchor="middle">還沒選杯型</text>
+<text x="600" y="640" font-size="18" font-weight="500" fill="#51665F" text-anchor="middle">按鈕仍可見，暫時不能按</text>
+<rect x="808" y="424" width="360" height="244" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="828" y="442" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="845" y="467" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="875" y="469" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">載入中</text>
+<text x="1140" y="468" font-size="19" font-weight="600" fill="#51665F" text-anchor="end">loading</text>
+<rect x="845" y="502" width="286" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="988.0" y="537.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">處理中…</text>
+<text x="988" y="603" font-size="20" font-weight="650" fill="#1F2A24" text-anchor="middle">剛送出，正在等回應</text>
+<text x="988" y="640" font-size="18" font-weight="500" fill="#51665F" text-anchor="middle">文字改為「處理中…」</text>
+<rect x="32" y="700" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="739" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="739" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">這裡是六個靜態樣本。移動滑鼠不會讓它們自動換色。請選第二排中間的灰色按鈕做練習。</text>
+</g>
+</svg>
