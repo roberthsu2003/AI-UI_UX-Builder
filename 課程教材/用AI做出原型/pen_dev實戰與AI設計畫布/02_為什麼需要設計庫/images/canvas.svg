@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 616" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#FAF8F3"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="32" y="29" width="7" height="32" rx="3" fill="#2F6B4F"/>
+<text x="56" y="54" text-anchor="start" font-weight="750" font-size="27" fill="#1F2A24">山城小旅行  ／  設計庫畫布導覽</text>
+<rect x="32" y="88" width="300" height="496" rx="16" fill="#DFEEE5"/>
+<text x="52" y="127" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">01   色票</text>
+<rect x="350" y="88" width="300" height="238" rx="16" fill="#DFEEE5"/>
+<text x="370" y="127" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">02   字型與字級</text>
+<rect x="350" y="346" width="300" height="238" rx="16" fill="#DFEEE5"/>
+<text x="370" y="385" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">03   間距與圓角</text>
+<rect x="668" y="88" width="300" height="128" rx="16" fill="#DFEEE5"/>
+<text x="688" y="127" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">04   顯示控制</text>
+<rect x="668" y="236" width="300" height="348" rx="16" fill="#DFEEE5"/>
+<text x="688" y="275" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">05   共用元件</text>
+<rect x="53" y="154" width="66" height="50" rx="8" fill="#2F6B4F"/>
+<text x="134" y="173" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">品牌主色</text>
+<text x="134" y="200" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-primary</text>
+<rect x="53" y="236" width="66" height="50" rx="8" fill="#1F2A24"/>
+<text x="134" y="255" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">主要文字</text>
+<text x="134" y="282" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-ink</text>
+<rect x="53" y="318" width="66" height="50" rx="8" fill="#FAF8F3"/>
+<text x="134" y="337" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">頁面背景</text>
+<text x="134" y="364" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-paper</text>
+<rect x="53" y="400" width="66" height="50" rx="8" fill="#FFFFFF"/>
+<text x="134" y="419" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">卡片與反白文字</text>
+<text x="134" y="446" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-white</text>
+<rect x="53" y="482" width="66" height="50" rx="8" fill="#A8601E"/>
+<text x="134" y="501" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">行程標記</text>
+<text x="134" y="528" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-accent</text>
+<text x="466" y="179" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">內文字型</text>
+<text x="466" y="206" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">font-body</text>
+<text x="466" y="257" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">標題字級</text>
+<text x="466" y="284" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">size-title</text>
+<text x="466" y="437" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">卡片內距</text>
+<text x="466" y="464" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">space-card</text>
+<text x="466" y="515" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">按鈕圓角</text>
+<text x="466" y="542" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">radius-button</text>
+<text x="413" y="196" text-anchor="middle" font-weight="500" font-size="22" fill="#1F2A24">山城</text>
+<text x="413" y="278" text-anchor="middle" font-weight="500" font-size="34" fill="#1F2A24">旅</text>
+<rect x="397" y="437" width="32" height="14" rx="0" fill="#2F6B4F"/>
+<rect x="379" y="499" width="68" height="44" rx="12" fill="#2F6B4F"/>
+<text x="690" y="183" text-anchor="start" font-weight="500" font-size="20" fill="#A8601E">一日遊</text>
+<text x="788" y="183" text-anchor="start" font-weight="500" font-size="19" fill="#1F2A24">show-tag</text>
+<text x="690" y="320" text-anchor="start" font-weight="800" font-size="22" fill="#2F6B4F">山城小旅行</text>
+<text x="843" y="320" text-anchor="start" font-weight="500" font-size="18" fill="#1F2A24">新竹 / 苗栗</text>
+<rect x="688" y="340" width="260" height="142" rx="16" fill="#FFFFFF"/>
+<text x="706" y="374" text-anchor="start" font-weight="500" font-size="18" fill="#A8601E">一日遊</text>
+<text x="706" y="417" text-anchor="start" font-weight="750" font-size="28" fill="#1F2A24">走進山城</text>
+<text x="706" y="454" text-anchor="start" font-weight="500" font-size="17" fill="#1F2A24">選一條喜歡的山路，慢慢走。</text>
+<rect x="688" y="499" width="260" height="56" rx="12" fill="#2F6B4F"/>
+<text x="818.0" y="535.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">查看行程</text>
+</g>
+</svg>

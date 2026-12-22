@@ -1,0 +1,850 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "name": "山城小旅行｜設計庫",
+      "id": "m0070",
+      "children": [
+        {
+          "type": "frame",
+          "name": "01   色票",
+          "id": "board1",
+          "width": 388,
+          "children": [
+            {
+              "type": "text",
+              "name": "01   色票",
+              "id": "heading1",
+              "content": "01   色票",
+              "fontSize": 23,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "800",
+              "fill": "#183C33"
+            },
+            {
+              "type": "frame",
+              "name": "品牌主色 / color-primary",
+              "id": "m0004",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "color-primary",
+                  "id": "m0000",
+                  "width": 82,
+                  "children": [],
+                  "height": 40,
+                  "fill": "$color-primary",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "name": "color-primary",
+                  "id": "m0003",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "品牌主色",
+                      "id": "m0001",
+                      "content": "品牌主色",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "color-primary",
+                      "id": "m0002",
+                      "content": "color-primary",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            },
+            {
+              "type": "frame",
+              "name": "主要文字 / color-ink",
+              "id": "m0009",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "color-ink",
+                  "id": "m0005",
+                  "width": 82,
+                  "children": [],
+                  "height": 40,
+                  "fill": "$color-ink",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "name": "color-ink",
+                  "id": "m0008",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "主要文字",
+                      "id": "m0006",
+                      "content": "主要文字",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "color-ink",
+                      "id": "m0007",
+                      "content": "color-ink",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            },
+            {
+              "type": "frame",
+              "name": "頁面背景 / color-paper",
+              "id": "m0014",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "color-paper",
+                  "id": "m0010",
+                  "width": 82,
+                  "children": [],
+                  "height": 40,
+                  "fill": "$color-paper",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "name": "color-paper",
+                  "id": "m0013",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "頁面背景",
+                      "id": "m0011",
+                      "content": "頁面背景",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "color-paper",
+                      "id": "m0012",
+                      "content": "color-paper",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            },
+            {
+              "type": "frame",
+              "name": "卡片與反白文字 / color-white",
+              "id": "m0019",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "color-white",
+                  "id": "m0015",
+                  "width": 82,
+                  "children": [],
+                  "height": 40,
+                  "fill": "$color-white",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "name": "color-white",
+                  "id": "m0018",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "卡片與反白文字",
+                      "id": "m0016",
+                      "content": "卡片與反白文字",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "color-white",
+                      "id": "m0017",
+                      "content": "color-white",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            },
+            {
+              "type": "frame",
+              "name": "行程標記 / color-accent",
+              "id": "m0024",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "color-accent",
+                  "id": "m0020",
+                  "width": 82,
+                  "children": [],
+                  "height": 40,
+                  "fill": "$color-accent",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "name": "color-accent",
+                  "id": "m0023",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "行程標記",
+                      "id": "m0021",
+                      "content": "行程標記",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "color-accent",
+                      "id": "m0022",
+                      "content": "color-accent",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "layout": "vertical",
+          "padding": 24,
+          "gap": 14,
+          "height": 658,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20
+        },
+        {
+          "type": "frame",
+          "name": "02   字型與字級",
+          "id": "board2",
+          "width": 388,
+          "children": [
+            {
+              "type": "text",
+              "name": "02   字型與字級",
+              "id": "heading2",
+              "content": "02   字型與字級",
+              "fontSize": 23,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "800",
+              "fill": "#183C33"
+            },
+            {
+              "type": "frame",
+              "name": "內文字型 / font-body",
+              "id": "m0030",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "效果",
+                  "id": "m0026",
+                  "width": 82,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "山城",
+                      "id": "m0025",
+                      "content": "山城",
+                      "fontSize": 19,
+                      "fontFamily": "$font-body",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    }
+                  ],
+                  "height": 52,
+                  "alignItems": "center",
+                  "justifyContent": "center"
+                },
+                {
+                  "type": "frame",
+                  "name": "font-body",
+                  "id": "m0029",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "內文字型",
+                      "id": "m0027",
+                      "content": "內文字型",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "font-body",
+                      "id": "m0028",
+                      "content": "font-body",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            },
+            {
+              "type": "frame",
+              "name": "標題字級 / size-title",
+              "id": "m0036",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "效果",
+                  "id": "m0032",
+                  "width": 82,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "旅",
+                      "id": "m0031",
+                      "content": "旅",
+                      "fontSize": "$size-title",
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    }
+                  ],
+                  "height": 52,
+                  "alignItems": "center",
+                  "justifyContent": "center"
+                },
+                {
+                  "type": "frame",
+                  "name": "size-title",
+                  "id": "m0035",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "標題字級",
+                      "id": "m0033",
+                      "content": "標題字級",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "size-title",
+                      "id": "m0034",
+                      "content": "size-title",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            }
+          ],
+          "x": 412,
+          "y": 0,
+          "layout": "vertical",
+          "padding": 24,
+          "gap": 14,
+          "height": 317,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20
+        },
+        {
+          "type": "frame",
+          "name": "03   間距與圓角",
+          "id": "board3",
+          "width": 388,
+          "children": [
+            {
+              "type": "text",
+              "name": "03   間距與圓角",
+              "id": "heading3",
+              "content": "03   間距與圓角",
+              "fontSize": 23,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "800",
+              "fill": "#183C33"
+            },
+            {
+              "type": "frame",
+              "name": "卡片內距 / space-card",
+              "id": "m0042",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "效果",
+                  "id": "m0038",
+                  "width": 82,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "name": "color-primary",
+                      "id": "m0037",
+                      "width": "$space-card",
+                      "children": [],
+                      "height": 12,
+                      "fill": "$color-primary"
+                    }
+                  ],
+                  "height": 52,
+                  "alignItems": "center",
+                  "justifyContent": "center"
+                },
+                {
+                  "type": "frame",
+                  "name": "space-card",
+                  "id": "m0041",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "卡片內距",
+                      "id": "m0039",
+                      "content": "卡片內距",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "space-card",
+                      "id": "m0040",
+                      "content": "space-card",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            },
+            {
+              "type": "frame",
+              "name": "按鈕圓角 / radius-button",
+              "id": "m0047",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "color-primary",
+                  "id": "m0043",
+                  "width": 82,
+                  "children": [],
+                  "height": 40,
+                  "fill": "$color-primary",
+                  "cornerRadius": "$radius-button"
+                },
+                {
+                  "type": "frame",
+                  "name": "radius-button",
+                  "id": "m0046",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "按鈕圓角",
+                      "id": "m0044",
+                      "content": "按鈕圓角",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "radius-button",
+                      "id": "m0045",
+                      "content": "radius-button",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            }
+          ],
+          "x": 412,
+          "y": 341,
+          "layout": "vertical",
+          "padding": 24,
+          "gap": 14,
+          "height": 317,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20
+        },
+        {
+          "type": "frame",
+          "name": "04   顯示控制",
+          "id": "board4",
+          "width": 388,
+          "children": [
+            {
+              "type": "text",
+              "name": "04   顯示控制",
+              "id": "heading4",
+              "content": "04   顯示控制",
+              "fontSize": 23,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "800",
+              "fill": "#183C33"
+            },
+            {
+              "type": "frame",
+              "name": "顯示行程標記 / show-tag",
+              "id": "m0053",
+              "width": 340,
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "效果",
+                  "id": "m0049",
+                  "width": 82,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "一日遊",
+                      "id": "m0048",
+                      "content": "一日遊",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "$color-accent",
+                      "enabled": "$show-tag"
+                    }
+                  ],
+                  "height": 52,
+                  "alignItems": "center",
+                  "justifyContent": "center"
+                },
+                {
+                  "type": "frame",
+                  "name": "show-tag",
+                  "id": "m0052",
+                  "width": 225,
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "顯示行程標記",
+                      "id": "m0050",
+                      "content": "顯示行程標記",
+                      "fontSize": 16,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#263D37"
+                    },
+                    {
+                      "type": "text",
+                      "name": "show-tag",
+                      "id": "m0051",
+                      "content": "show-tag",
+                      "fontSize": 13,
+                      "fontFamily": "Noto Sans TC",
+                      "fontWeight": "500",
+                      "fill": "#546963"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 3
+                }
+              ],
+              "height": 60,
+              "gap": 16,
+              "alignItems": "center"
+            }
+          ],
+          "x": 824,
+          "y": 0,
+          "layout": "vertical",
+          "padding": 24,
+          "gap": 14,
+          "height": 172,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20
+        },
+        {
+          "type": "frame",
+          "name": "05   共用元件",
+          "id": "board5",
+          "width": 388,
+          "children": [
+            {
+              "type": "text",
+              "name": "05   共用元件",
+              "id": "heading5",
+              "content": "05   共用元件",
+              "fontSize": 23,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "800",
+              "fill": "#183C33"
+            },
+            {
+              "type": "frame",
+              "name": "品牌列",
+              "id": "m0056",
+              "width": 328,
+              "children": [
+                {
+                  "type": "text",
+                  "name": "山城小旅行",
+                  "id": "m0054",
+                  "content": "山城小旅行",
+                  "fontSize": 20,
+                  "fontFamily": "$font-body",
+                  "fontWeight": "800",
+                  "fill": "$color-primary"
+                },
+                {
+                  "type": "text",
+                  "name": "新竹  /  苗栗",
+                  "id": "m0055",
+                  "content": "新竹  /  苗栗",
+                  "fontSize": 14,
+                  "fontFamily": "$font-body",
+                  "fontWeight": "500",
+                  "fill": "$color-ink"
+                }
+              ],
+              "reusable": true,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "height": 56
+            },
+            {
+              "type": "frame",
+              "name": "行程卡片",
+              "id": "m0060",
+              "width": 328,
+              "children": [
+                {
+                  "type": "text",
+                  "name": "一日遊",
+                  "id": "m0059",
+                  "content": "一日遊",
+                  "fontSize": 14,
+                  "fontFamily": "$font-body",
+                  "fontWeight": "700",
+                  "fill": "$color-accent",
+                  "enabled": "$show-tag"
+                },
+                {
+                  "type": "text",
+                  "name": "走進山城",
+                  "id": "m0057",
+                  "content": "走進山城",
+                  "fontSize": "$size-title",
+                  "fontFamily": "$font-body",
+                  "fontWeight": "700",
+                  "fill": "$color-ink"
+                },
+                {
+                  "type": "text",
+                  "name": "選一條喜歡的山路，慢慢走。",
+                  "id": "m0058",
+                  "content": "選一條喜歡的山路，慢慢走。",
+                  "fontSize": 16,
+                  "fontFamily": "$font-body",
+                  "fontWeight": "500",
+                  "fill": "$color-ink"
+                }
+              ],
+              "reusable": true,
+              "layout": "vertical",
+              "padding": "$space-card",
+              "gap": 12,
+              "fill": "$color-white",
+              "cornerRadius": 18
+            },
+            {
+              "type": "frame",
+              "name": "主要按鈕",
+              "id": "m0062",
+              "width": 328,
+              "children": [
+                {
+                  "type": "text",
+                  "name": "查看行程",
+                  "id": "m0061",
+                  "content": "查看行程",
+                  "fontSize": 17,
+                  "fontFamily": "$font-body",
+                  "fontWeight": "700",
+                  "fill": "$color-white"
+                }
+              ],
+              "reusable": true,
+              "height": 56,
+              "fill": "$color-primary",
+              "cornerRadius": "$radius-button",
+              "justifyContent": "center",
+              "alignItems": "center"
+            },
+            {
+              "type": "text",
+              "name": "品牌列   /   行程卡片   /   主要按鈕",
+              "id": "m0067",
+              "content": "品牌列   /   行程卡片   /   主要按鈕",
+              "fontSize": 14,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "500",
+              "fill": "#263D37"
+            }
+          ],
+          "x": 824,
+          "y": 196,
+          "layout": "vertical",
+          "padding": 24,
+          "gap": 14,
+          "height": 462,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20
+        }
+      ]
+    }
+  ],
+  "fileToken": "bb117061-ddf7-439d-aec2-e4419a1818e4",
+  "variables": {
+    "color-primary": {
+      "type": "color",
+      "value": "#2F6B4F"
+    },
+    "color-ink": {
+      "type": "color",
+      "value": "#1F2A24"
+    },
+    "color-paper": {
+      "type": "color",
+      "value": "#FAF8F3"
+    },
+    "color-white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "color-accent": {
+      "type": "color",
+      "value": "#A8601E"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Noto Sans TC"
+    },
+    "size-title": {
+      "type": "number",
+      "value": 28
+    },
+    "space-card": {
+      "type": "number",
+      "value": 20
+    },
+    "radius-button": {
+      "type": "number",
+      "value": 12
+    },
+    "show-tag": {
+      "type": "boolean",
+      "value": true
+    }
+  }
+}

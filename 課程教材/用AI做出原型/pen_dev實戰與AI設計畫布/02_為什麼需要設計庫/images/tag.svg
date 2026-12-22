@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 368" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#FAF8F3"/>
+<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect x="32" y="29" width="7" height="32" rx="3" fill="#2F6B4F"/>
+<text x="56" y="54" text-anchor="start" font-weight="750" font-size="27" fill="#1F2A24">顯示控制  ／  同一張卡片的兩種狀態</text>
+<rect x="32" y="88" width="448" height="248" rx="16" fill="#DFEEE5"/>
+<text x="62" y="130" text-anchor="start" font-weight="700" font-size="23" fill="#2F6B4F">show-tag   true</text>
+<rect x="92" y="153" width="328" height="148" rx="16" fill="#FFFFFF"/>
+<text x="112" y="189" text-anchor="start" font-weight="700" font-size="16" fill="#A8601E">一日遊</text>
+<text x="112" y="230" text-anchor="start" font-weight="750" font-size="28" fill="#1F2A24">南庄桂花巷</text>
+<text x="112" y="265" text-anchor="start" font-weight="500" font-size="16" fill="#1F2A24">老街散步，品嚐客家茶點。</text>
+<rect x="520" y="88" width="448" height="248" rx="16" fill="#DFEEE5"/>
+<text x="550" y="130" text-anchor="start" font-weight="700" font-size="23" fill="#2F6B4F">show-tag   false</text>
+<rect x="580" y="153" width="328" height="114" rx="16" fill="#FFFFFF"/>
+<text x="600" y="196" text-anchor="start" font-weight="750" font-size="28" fill="#1F2A24">南庄桂花巷</text>
+<text x="600" y="231" text-anchor="start" font-weight="500" font-size="16" fill="#1F2A24">老街散步，品嚐客家茶點。</text>
+</g>
+</svg>

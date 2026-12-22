@@ -15,7 +15,7 @@
 
 ## 開始前
 
-- **建議先完成**：[第 05 章　預覽與輸出 HTML](../05_預覽與輸出HTML/README.md)，以及 [B3](../B3_網頁元件庫實戰/README.md)～B5 的 LearnHub 設計稿。
+- **建議先完成**：[第 06 章　預覽與輸出 HTML](../06_預覽與輸出HTML/README.md)，以及 [B3](../B3_網頁元件庫實戰/README.md)～B5 的 LearnHub 設計稿。
 - **練習檔**：把 B5 的 `b5_learnhub.pen` 另存一份 `b6_learnhub.pen`。B3 貼的便利貼會一起帶過來。
 - **工具**：瀏覽器節點只有 pen.dev 桌面版才有。
 
