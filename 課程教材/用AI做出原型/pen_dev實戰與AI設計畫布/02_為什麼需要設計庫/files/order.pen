@@ -3,12 +3,12 @@
   "children": [
     {
       "type": "page",
-      "name": "01  首頁",
+      "name": "01  菜單頁",
       "id": "m0076",
       "children": [
         {
           "type": "frame",
-          "name": "01  首頁",
+          "name": "01  菜單頁",
           "id": "m0075",
           "width": 376,
           "children": [
@@ -20,9 +20,9 @@
             },
             {
               "type": "text",
-              "name": "01  首頁",
+              "name": "01  菜單頁",
               "id": "m0072",
-              "content": "01  首頁",
+              "content": "01  菜單頁",
               "fontSize": 14,
               "fontFamily": "$v:font-body",
               "fontWeight": "700",
@@ -30,15 +30,15 @@
             },
             {
               "type": "ref",
-              "name": "行程卡片",
+              "name": "飲品卡片",
               "id": "m0073",
               "ref": "v:m0060",
               "descendants": {
                 "v:m0057": {
-                  "content": "走進山城"
+                  "content": "今日特選"
                 },
                 "v:m0058": {
-                  "content": "選一條喜歡的山路，慢慢走。"
+                  "content": "燕麥拿鐵　每杯 120 元"
                 }
               }
             },
@@ -49,7 +49,7 @@
               "ref": "v:m0062",
               "descendants": {
                 "v:m0061": {
-                  "content": "探索行程"
+                  "content": "選擇飲品"
                 }
               }
             }
@@ -65,12 +65,12 @@
     },
     {
       "type": "page",
-      "name": "02  行程頁",
+      "name": "02  飲品詳情頁",
       "id": "m0082",
       "children": [
         {
           "type": "frame",
-          "name": "02  行程頁",
+          "name": "02  飲品詳情頁",
           "id": "m0081",
           "width": 376,
           "children": [
@@ -82,9 +82,9 @@
             },
             {
               "type": "text",
-              "name": "02  行程頁",
+              "name": "02  飲品詳情頁",
               "id": "m0078",
-              "content": "02  行程頁",
+              "content": "02  飲品詳情頁",
               "fontSize": 14,
               "fontFamily": "$v:font-body",
               "fontWeight": "700",
@@ -92,15 +92,15 @@
             },
             {
               "type": "ref",
-              "name": "行程卡片",
+              "name": "飲品卡片",
               "id": "m0079",
               "ref": "v:m0060",
               "descendants": {
                 "v:m0057": {
-                  "content": "南庄桂花巷"
+                  "content": "燕麥拿鐵"
                 },
                 "v:m0058": {
-                  "content": "老街散步，品嚐客家茶點。"
+                  "content": "中杯　微冰　無糖"
                 }
               }
             },
@@ -111,7 +111,7 @@
               "ref": "v:m0062",
               "descendants": {
                 "v:m0061": {
-                  "content": "預約這條路線"
+                  "content": "加入購物車"
                 }
               }
             }
@@ -127,12 +127,12 @@
     },
     {
       "type": "page",
-      "name": "03  預約頁",
+      "name": "03  訂單確認頁",
       "id": "m0088",
       "children": [
         {
           "type": "frame",
-          "name": "03  預約頁",
+          "name": "03  訂單確認頁",
           "id": "m0087",
           "width": 376,
           "children": [
@@ -144,9 +144,9 @@
             },
             {
               "type": "text",
-              "name": "03  預約頁",
+              "name": "03  訂單確認頁",
               "id": "m0084",
-              "content": "03  預約頁",
+              "content": "03  訂單確認頁",
               "fontSize": 14,
               "fontFamily": "$v:font-body",
               "fontWeight": "700",
@@ -154,15 +154,15 @@
             },
             {
               "type": "ref",
-              "name": "行程卡片",
+              "name": "飲品卡片",
               "id": "m0085",
               "ref": "v:m0060",
               "descendants": {
                 "v:m0057": {
-                  "content": "確認預約"
+                  "content": "核對餐點"
                 },
                 "v:m0058": {
-                  "content": "南庄桂花巷　／　成人 2 位"
+                  "content": "燕麥拿鐵 1 杯　共 120 元"
                 }
               }
             },
@@ -173,7 +173,7 @@
               "ref": "v:m0062",
               "descendants": {
                 "v:m0061": {
-                  "content": "送出預約"
+                  "content": "送出訂單"
                 }
               }
             }
@@ -188,8 +188,8 @@
       ]
     }
   ],
-  "fileToken": "75cfe747-c8f7-4306-952f-f3c3e8d4722f",
+  "fileToken": "aa6939c3-3137-4396-b7a9-9e52266b160a",
   "imports": {
-    "v": "hills.lib.pen"
+    "v": "cafe.lib.pen"
   }
 }

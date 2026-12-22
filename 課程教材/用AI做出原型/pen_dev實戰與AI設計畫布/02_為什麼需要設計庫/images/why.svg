@@ -1,32 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 345" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-<rect width="100%" height="100%" fill="#FAF8F3"/>
-<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
-<rect x="32" y="29" width="7" height="32" rx="3" fill="#2F6B4F"/>
-<text x="56" y="54" text-anchor="start" font-weight="750" font-size="27" fill="#1F2A24">同樣是三頁，改色時要找幾個地方？</text>
-<rect x="32" y="86" width="454" height="228" rx="16" fill="#FFFFFF"/>
-<text x="54" y="127" text-anchor="start" font-weight="700" font-size="24" fill="#1F2A24">各頁自行設定</text>
-<rect x="53" y="232" width="130" height="54" rx="12" fill="#A4442D"/>
-<text x="118.0" y="267.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">首頁</text>
-<text x="118" y="190" text-anchor="middle" font-weight="500" font-size="20" fill="#52645C">已改</text>
-<rect x="194" y="232" width="130" height="54" rx="12" fill="#2F6B4F"/>
-<text x="259.0" y="267.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">行程頁</text>
-<text x="259" y="190" text-anchor="middle" font-weight="500" font-size="20" fill="#52645C">待改</text>
-<rect x="335" y="232" width="130" height="54" rx="12" fill="#2F6B4F"/>
-<text x="400.0" y="267.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">預約頁</text>
-<text x="400" y="190" text-anchor="middle" font-weight="500" font-size="20" fill="#52645C">待改</text>
-<rect x="514" y="86" width="454" height="228" rx="16" fill="#FFFFFF"/>
-<text x="536" y="127" text-anchor="start" font-weight="700" font-size="24" fill="#1F2A24">三頁共用品牌主色</text>
-<rect x="535" y="232" width="130" height="54" rx="12" fill="#A4442D"/>
-<text x="600.0" y="267.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">首頁</text>
-<path d="M600 199L600 232" stroke="#2F6B4F" stroke-width="3"/>
-<rect x="676" y="232" width="130" height="54" rx="12" fill="#A4442D"/>
-<text x="741.0" y="267.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">行程頁</text>
-<path d="M741 199L741 232" stroke="#2F6B4F" stroke-width="3"/>
-<rect x="817" y="232" width="130" height="54" rx="12" fill="#A4442D"/>
-<text x="882.0" y="267.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">預約頁</text>
-<path d="M882 199L882 232" stroke="#2F6B4F" stroke-width="3"/>
-<path d="M600 199L882 199" stroke="#2F6B4F" stroke-width="3"/>
-<rect x="627" y="148" width="228" height="54" rx="12" fill="#A4442D"/>
-<text x="741.0" y="183.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">color-primary</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>三頁都要換色，怎麼避免漏改？</title><desc>店長希望把綠色換成陶土紅。先看三頁的品牌名稱、頁面名稱和按鈕。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">三頁都要換色，怎麼避免漏改？</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">店長希望把綠色換成陶土紅。先看三頁的品牌名稱、頁面名稱和按鈕。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">晨光咖啡  /  任務</text>
+<rect x="32" y="165" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="52" y="209" font-size="24" font-weight="800" fill="#2F6B4F" text-anchor="start">晨光咖啡</text>
+<text x="372" y="208" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="52" y="256" font-size="19" font-weight="700" fill="#2F6B4F" text-anchor="start">01   菜單頁</text>
+<rect x="48" y="280" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="68" y="320" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="68" y="369" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">今日特選</text>
+<text x="68" y="409" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵　每杯 120 元</text>
+<rect x="48" y="464" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="212.0" y="499.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<rect x="420" y="165" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="440" y="209" font-size="24" font-weight="800" fill="#2F6B4F" text-anchor="start">晨光咖啡</text>
+<text x="760" y="208" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="440" y="256" font-size="19" font-weight="700" fill="#2F6B4F" text-anchor="start">02   飲品詳情頁</text>
+<rect x="436" y="280" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="456" y="320" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="456" y="369" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">燕麥拿鐵</text>
+<text x="456" y="409" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中杯　微冰　無糖</text>
+<rect x="436" y="464" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="600.0" y="499.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<rect x="808" y="165" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="828" y="209" font-size="24" font-weight="800" fill="#2F6B4F" text-anchor="start">晨光咖啡</text>
+<text x="1148" y="208" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="828" y="256" font-size="19" font-weight="700" fill="#2F6B4F" text-anchor="start">03   訂單確認頁</text>
+<rect x="824" y="280" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="844" y="320" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="844" y="369" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">核對餐點</text>
+<text x="844" y="409" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵 1 杯　共 120 元</text>
+<rect x="824" y="464" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="988.0" y="499.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">送出訂單</text>
+<rect x="75" y="578" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="92" y="603" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="122" y="605" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">先選今天的飲品</text>
+<rect x="463" y="578" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="480" y="603" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="510" y="605" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">確認甜度與冰量</text>
+<rect x="851" y="578" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="868" y="603" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="898" y="605" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">核對數量與金額</text>
+<rect x="32" y="645" width="554" height="122" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="614" y="645" width="554" height="122" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="54" y="687" font-size="24" font-weight="700" fill="#1F2A24" text-anchor="start">逐頁填色</text>
+<text x="54" y="731" font-size="22" font-weight="500" fill="#1F2A24" text-anchor="start">每頁要找 3 處，總共要檢查 9 處。</text>
+<text x="638" y="687" font-size="24" font-weight="700" fill="#2F6B4F" text-anchor="start">共用品牌主色</text>
+<text x="638" y="731" font-size="22" font-weight="500" fill="#1F2A24" text-anchor="start">讓這 9 處都讀取同一個顏色，改一次即可。</text>
+<rect x="32" y="795" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="834" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="834" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">三顆按鈕的用途不同。這次只換顏色，文字仍要各自保留。</text>
 </g>
 </svg>

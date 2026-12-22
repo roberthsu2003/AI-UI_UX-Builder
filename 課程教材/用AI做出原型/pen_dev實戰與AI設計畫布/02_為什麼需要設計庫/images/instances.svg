@@ -1,26 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 405" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-<rect width="100%" height="100%" fill="#FAF8F3"/>
-<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
-<rect x="32" y="29" width="7" height="32" rx="3" fill="#2F6B4F"/>
-<text x="56" y="54" text-anchor="start" font-weight="750" font-size="27" fill="#1F2A24">一個原件，三份實例</text>
-<rect x="323" y="90" width="354" height="64" rx="12" fill="#2F6B4F"/>
-<text x="500.0" y="130.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">查看行程</text>
-<path d="M500 154L500 232" stroke="#2F6B4F" stroke-width="3"/>
-<path d="M180 196L820 196" stroke="#2F6B4F" stroke-width="3"/>
-<path d="M180 196L180 232" stroke="#2F6B4F" stroke-width="3"/>
-<rect x="32" y="232" width="296" height="143" rx="16" fill="#DFEEE5"/>
-<text x="180" y="275" text-anchor="middle" font-weight="500" font-size="22" fill="#1F2A24">首頁</text>
-<rect x="56" y="294" width="248" height="56" rx="12" fill="#2F6B4F"/>
-<text x="180.0" y="330.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">探索行程</text>
-<path d="M500 196L500 232" stroke="#2F6B4F" stroke-width="3"/>
-<rect x="352" y="232" width="296" height="143" rx="16" fill="#DFEEE5"/>
-<text x="500" y="275" text-anchor="middle" font-weight="500" font-size="22" fill="#1F2A24">行程頁</text>
-<rect x="376" y="294" width="248" height="56" rx="12" fill="#2F6B4F"/>
-<text x="500.0" y="330.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">預約這條路線</text>
-<path d="M820 196L820 232" stroke="#2F6B4F" stroke-width="3"/>
-<rect x="672" y="232" width="296" height="143" rx="16" fill="#DFEEE5"/>
-<text x="820" y="275" text-anchor="middle" font-weight="500" font-size="22" fill="#1F2A24">預約頁</text>
-<rect x="696" y="294" width="248" height="56" rx="12" fill="#2F6B4F"/>
-<text x="820.0" y="330.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">送出預約</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 835" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>三顆按鈕為什麼能寫不同的字？</title><desc>原件負責外觀，每一頁放入一份實例。實例可以自己指定文字，同時繼續使用原件的外觀。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">三顆按鈕為什麼能寫不同的字？</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">原件負責外觀，每一頁放入一份實例。實例可以自己指定文字，同時繼續使用原件的外觀。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">共用元件  /  局部修改</text>
+<rect x="32" y="162" width="1136" height="208" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="58" y="184" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="75" y="209" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="105" y="211" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">設計庫的原件</text>
+<text x="60" y="266" font-size="23" font-weight="700" fill="#235CB4" text-anchor="start">cafe.lib.pen</text>
+<text x="60" y="318" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">05   共用元件</text>
+<rect x="372" y="228" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="536.0" y="263.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">下一步</text>
+<rect x="367" y="223" width="338" height="66" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
+<rect x="363" y="219" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="363" y="285" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="701" y="219" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="701" y="285" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<path d="M656 269l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
+<text x="775" y="219" font-size="22" font-weight="750" fill="#1F2A24" text-anchor="start">三頁共用的外觀</text>
+<text x="775" y="263" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">底色  ·  color-primary</text>
+<text x="775" y="301" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">圓角  ·  radius-button</text>
+<text x="775" y="339" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">高度  ·  原件上的 56</text>
+<rect x="36" y="401" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="53" y="426" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="83" y="428" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">點餐稿的實例</text>
+<path d="M536 370V453M212 453H988" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M212 453v35" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="32" y="500" width="360" height="220" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="212" y="547" font-size="23" font-weight="750" fill="#1F2A24" text-anchor="middle">菜單頁</text>
+<rect x="48" y="574" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="212.0" y="609.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<text x="212" y="679" font-size="19" font-weight="500" fill="#51665F" text-anchor="middle">這頁的文字是「選擇飲品」</text>
+<path d="M600 453v35" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="420" y="500" width="360" height="220" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="600" y="547" font-size="23" font-weight="750" fill="#1F2A24" text-anchor="middle">飲品詳情頁</text>
+<rect x="436" y="574" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="600.0" y="609.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<text x="600" y="679" font-size="19" font-weight="500" fill="#51665F" text-anchor="middle">這頁的文字是「加入購物車」</text>
+<path d="M988 453v35" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="808" y="500" width="360" height="220" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="988" y="547" font-size="23" font-weight="750" fill="#1F2A24" text-anchor="middle">訂單確認頁</text>
+<rect x="824" y="574" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="988.0" y="609.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">送出訂單</text>
+<text x="988" y="679" font-size="19" font-weight="500" fill="#51665F" text-anchor="middle">這頁的文字是「送出訂單」</text>
+<rect x="32" y="750" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="789" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="789" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">只換菜單頁的文字，就改該頁實例。若要三頁的按鈕一起變高，就回設計庫改原件。</text>
 </g>
 </svg>

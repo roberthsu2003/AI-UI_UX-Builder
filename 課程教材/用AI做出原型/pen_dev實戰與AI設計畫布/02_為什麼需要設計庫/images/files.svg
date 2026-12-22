@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 753" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>兩個檔案，哪一個可以改？</title><desc>先解壓縮 cafe.zip。把兩個檔案留在同一個資料夾，保留原來的檔名。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">兩個檔案，哪一個可以改？</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">先解壓縮 cafe.zip。把兩個檔案留在同一個資料夾，保留原來的檔名。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">開檔  /  操作順序</text>
+<rect x="32" y="167" width="360" height="464" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="56" y="187" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="73" y="212" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="103" y="214" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">先看點餐畫面</text>
+<text x="56" y="265" font-size="27" font-weight="750" fill="#235CB4" text-anchor="start">order.pen</text>
+<text x="56" y="307" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">切換三頁，記住原來的顏色。</text>
+<rect x="52" y="341" width="320" height="58" rx="9" fill="#FAF8F3" stroke="none" stroke-width="1"/>
+<text x="62" y="377" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">菜單頁</text>
+<rect x="185" y="346" width="175" height="48" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="272.5" y="377.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<rect x="52" y="409" width="320" height="58" rx="9" fill="#FAF8F3" stroke="none" stroke-width="1"/>
+<text x="62" y="445" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">飲品詳情頁</text>
+<rect x="185" y="414" width="175" height="48" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="272.5" y="445.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<rect x="52" y="477" width="320" height="58" rx="9" fill="#FAF8F3" stroke="none" stroke-width="1"/>
+<text x="62" y="513" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">訂單確認頁</text>
+<rect x="185" y="482" width="175" height="48" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="272.5" y="513.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">送出訂單</text>
+<text x="212" y="594" font-size="22" font-weight="650" fill="#51665F" text-anchor="middle">記錄原樣</text>
+<rect x="420" y="167" width="360" height="464" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="444" y="187" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="461" y="212" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="491" y="214" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">回設計庫修改</text>
+<text x="444" y="265" font-size="27" font-weight="750" fill="#235CB4" text-anchor="start">cafe.lib.pen</text>
+<text x="444" y="307" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">選取樣本，請代理改共用值。</text>
+<rect x="440" y="338" width="320" height="206" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="460" y="378" font-size="22" font-weight="750" fill="#1F2A24" text-anchor="start">01  色票</text>
+<rect x="459" y="400" width="80" height="49" rx="8" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<rect x="455" y="396" width="88" height="57" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
+<rect x="451" y="392" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="451" y="449" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="539" y="392" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="539" y="449" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<path d="M501 430l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
+<text x="565" y="419" font-size="19" font-weight="500" fill="#1F2A24" text-anchor="start">品牌主色</text>
+<text x="565" y="447" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">color-primary</text>
+<text x="460" y="508" font-size="21" font-weight="750" fill="#2F6B4F" text-anchor="start">儲存設計庫</text>
+<text x="600" y="594" font-size="22" font-weight="650" fill="#51665F" text-anchor="middle">修改來源</text>
+<rect x="808" y="167" width="360" height="464" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="832" y="187" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="849" y="212" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="879" y="214" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">重開點餐畫面</text>
+<text x="832" y="265" font-size="27" font-weight="750" fill="#235CB4" text-anchor="start">order.pen</text>
+<text x="832" y="307" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">切換三頁，核對修改結果。</text>
+<rect x="828" y="341" width="320" height="58" rx="9" fill="#FAF8F3" stroke="none" stroke-width="1"/>
+<text x="838" y="377" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">菜單頁</text>
+<rect x="961" y="346" width="175" height="48" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="1048.5" y="377.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<rect x="828" y="409" width="320" height="58" rx="9" fill="#FAF8F3" stroke="none" stroke-width="1"/>
+<text x="838" y="445" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">飲品詳情頁</text>
+<rect x="961" y="414" width="175" height="48" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="1048.5" y="445.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<rect x="828" y="477" width="320" height="58" rx="9" fill="#FAF8F3" stroke="none" stroke-width="1"/>
+<text x="838" y="513" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">訂單確認頁</text>
+<rect x="961" y="482" width="175" height="48" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="1048.5" y="513.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">送出訂單</text>
+<text x="988" y="594" font-size="22" font-weight="650" fill="#51665F" text-anchor="middle">確認效果</text>
+<path d="M376 475h54" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M764 475h54" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="32" y="668" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="707" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="707" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">若左上角顯示 order.pen，先切回 cafe.lib.pen 再請代理修改。儲存後，關閉再開啟 order.pen。</text>
+</g>
+</svg>

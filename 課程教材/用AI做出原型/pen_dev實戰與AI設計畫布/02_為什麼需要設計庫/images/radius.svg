@@ -1,17 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 368" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-<rect width="100%" height="100%" fill="#FAF8F3"/>
-<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
-<rect x="32" y="29" width="7" height="32" rx="3" fill="#2F6B4F"/>
-<text x="56" y="54" text-anchor="start" font-weight="750" font-size="27" fill="#1F2A24">圓角  ／  只改按鈕邊角的弧度</text>
-<rect x="32" y="88" width="448" height="248" rx="16" fill="#DFEEE5"/>
-<text x="62" y="130" text-anchor="start" font-weight="700" font-size="23" fill="#2F6B4F">radius-button   12</text>
-<rect x="92" y="191" width="328" height="56" rx="12" fill="#2F6B4F"/>
-<text x="256.0" y="227.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">探索行程</text>
-<text x="256" y="303" text-anchor="middle" font-weight="500" font-size="19" fill="#52645C">寬度 328　／　高度 56</text>
-<rect x="520" y="88" width="448" height="248" rx="16" fill="#DFEEE5"/>
-<text x="550" y="130" text-anchor="start" font-weight="700" font-size="23" fill="#2F6B4F">radius-button   28</text>
-<rect x="580" y="191" width="328" height="56" rx="28" fill="#2F6B4F"/>
-<text x="744.0" y="227.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">探索行程</text>
-<text x="744" y="303" text-anchor="middle" font-weight="500" font-size="19" fill="#52645C">寬度 328　／　高度 56</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>圓角變大，按鈕也會變高嗎？</title><desc>操作示意  ·  先在 cafe.lib.pen 選取樣本，再請代理修改。下方兩張圖只比較這次的改動。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">圓角變大，按鈕也會變高嗎？</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">操作示意  ·  先在 cafe.lib.pen 選取樣本，再請代理修改。下方兩張圖只比較這次的改動。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">畫布實作  /  03</text>
+<rect x="38" y="172" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="55" y="197" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="85" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">找到「03   間距與圓角」</text>
+<rect x="585" y="172" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="602" y="197" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="632" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">指定要修改的屬性</text>
+<rect x="32" y="222" width="510" height="155" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<rect x="569" y="222" width="599" height="155" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="72" y="259" width="156" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<rect x="64" y="251" width="172" height="72" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
+<rect x="60" y="247" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="60" y="319" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="232" y="247" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="232" y="319" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<path d="M206 296l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
+<text x="314" y="275" font-size="21" font-weight="700" fill="#1F2A24" text-anchor="start">按鈕圓角</text>
+<text x="314" y="312" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">radius-button</text>
+<text x="596" y="274" font-size="23" font-weight="750" fill="#235CB4" text-anchor="start">radius-button</text>
+<rect x="871" y="238" width="106" height="50" rx="12" fill="#51665F" stroke="none" stroke-width="1"/>
+<text x="924.0" y="270.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">12</text>
+<path d="M991 264h38" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="1043" y="238" width="104" height="50" rx="12" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="1095.0" y="270.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">28</text>
+<text x="592" y="341" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">選下方的圓角色塊，保留按鈕原本的高度。</text>
+<rect x="38" y="401" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="55" y="426" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="85" y="428" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">儲存後重開 order.pen，對照菜單頁</text>
+<text x="600" y="427" font-size="21" font-weight="650" fill="#235CB4" text-anchor="start">藍線從圓心量到邊緣，表示半徑。</text>
+<rect x="32" y="456" width="554" height="310" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="58" y="500" font-size="23" font-weight="750" fill="#1F2A24" text-anchor="start">修改前</text>
+<text x="201" y="500" font-size="22" font-weight="500" fill="#51665F" text-anchor="start">radius-button  =  12</text>
+<rect x="117" y="569" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="281.0" y="604.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<path d="M456 569h18m-9 0v56m-9 0h18" stroke="#235CB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="483" y="604.0" font-size="20" font-weight="700" fill="#235CB4" text-anchor="start">56</text>
+<path d="M129 569v12h-12" stroke="#FFE6BE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="126" y="578" width="6" height="6" rx="3" fill="#FFE6BE" stroke="none" stroke-width="1"/>
+<path d="M129 563v-25H207" stroke="#235CB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="216" y="544" font-size="18" font-weight="700" fill="#235CB4" text-anchor="start">半徑 12</text>
+<text x="309" y="714" font-size="20" font-weight="500" fill="#51665F" text-anchor="middle">邊角略圓，左右仍有直邊</text>
+<rect x="614" y="456" width="554" height="310" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="640" y="500" font-size="23" font-weight="750" fill="#1F2A24" text-anchor="start">修改後</text>
+<text x="783" y="500" font-size="22" font-weight="500" fill="#51665F" text-anchor="start">radius-button  =  28</text>
+<rect x="699" y="569" width="328" height="56" rx="28" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="863.0" y="604.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<path d="M1038 569h18m-9 0v56m-9 0h18" stroke="#235CB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="1065" y="604.0" font-size="20" font-weight="700" fill="#235CB4" text-anchor="start">56</text>
+<path d="M727 569v28h-28" stroke="#FFE6BE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="724" y="594" width="6" height="6" rx="3" fill="#FFE6BE" stroke="none" stroke-width="1"/>
+<path d="M727 563v-25H789" stroke="#235CB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="798" y="544" font-size="18" font-weight="700" fill="#235CB4" text-anchor="start">半徑 28</text>
+<text x="891" y="714" font-size="20" font-weight="500" fill="#51665F" text-anchor="middle">半徑增加，左右兩端變成半圓</text>
+<rect x="32" y="795" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="834" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="834" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">高度 56 的一半是 28。此時兩端呈半圓，文字位置和按鈕高度都沒變。</text>
 </g>
 </svg>

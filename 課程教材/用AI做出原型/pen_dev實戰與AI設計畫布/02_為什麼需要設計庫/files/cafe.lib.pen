@@ -3,7 +3,7 @@
   "children": [
     {
       "type": "page",
-      "name": "山城小旅行｜設計庫",
+      "name": "晨光咖啡｜設計庫",
       "id": "m0070",
       "children": [
         {
@@ -228,7 +228,7 @@
             },
             {
               "type": "frame",
-              "name": "行程標記 / color-accent",
+              "name": "飲品標記 / color-accent",
               "id": "m0024",
               "width": 340,
               "children": [
@@ -250,9 +250,9 @@
                   "children": [
                     {
                       "type": "text",
-                      "name": "行程標記",
+                      "name": "飲品標記",
                       "id": "m0021",
-                      "content": "行程標記",
+                      "content": "飲品標記",
                       "fontSize": 16,
                       "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
@@ -283,7 +283,7 @@
           "layout": "vertical",
           "padding": 24,
           "gap": 14,
-          "height": 658,
+          "height": 706,
           "fill": "#E6EEE9",
           "cornerRadius": 20
         },
@@ -317,9 +317,9 @@
                   "children": [
                     {
                       "type": "text",
-                      "name": "山城",
+                      "name": "咖啡",
                       "id": "m0025",
-                      "content": "山城",
+                      "content": "咖啡",
                       "fontSize": 19,
                       "fontFamily": "$font-body",
                       "fontWeight": "500",
@@ -379,9 +379,9 @@
                   "children": [
                     {
                       "type": "text",
-                      "name": "旅",
+                      "name": "醇",
                       "id": "m0031",
-                      "content": "旅",
+                      "content": "醇",
                       "fontSize": "$size-title",
                       "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
@@ -571,7 +571,7 @@
           "layout": "vertical",
           "padding": 24,
           "gap": 14,
-          "height": 317,
+          "height": 365,
           "fill": "#E6EEE9",
           "cornerRadius": 20
         },
@@ -593,7 +593,7 @@
             },
             {
               "type": "frame",
-              "name": "顯示行程標記 / show-tag",
+              "name": "顯示飲品標記 / show-tag",
               "id": "m0053",
               "width": 340,
               "children": [
@@ -605,9 +605,9 @@
                   "children": [
                     {
                       "type": "text",
-                      "name": "一日遊",
+                      "name": "店長推薦",
                       "id": "m0048",
-                      "content": "一日遊",
+                      "content": "店長推薦",
                       "fontSize": 16,
                       "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
@@ -627,9 +627,9 @@
                   "children": [
                     {
                       "type": "text",
-                      "name": "顯示行程標記",
+                      "name": "顯示飲品標記",
                       "id": "m0050",
-                      "content": "顯示行程標記",
+                      "content": "顯示飲品標記",
                       "fontSize": 16,
                       "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
@@ -688,9 +688,9 @@
               "children": [
                 {
                   "type": "text",
-                  "name": "山城小旅行",
+                  "name": "晨光咖啡",
                   "id": "m0054",
-                  "content": "山城小旅行",
+                  "content": "晨光咖啡",
                   "fontSize": 20,
                   "fontFamily": "$font-body",
                   "fontWeight": "800",
@@ -698,9 +698,9 @@
                 },
                 {
                   "type": "text",
-                  "name": "新竹  /  苗栗",
+                  "name": "中山店  /  自取",
                   "id": "m0055",
-                  "content": "新竹  /  苗栗",
+                  "content": "中山店  /  自取",
                   "fontSize": 14,
                   "fontFamily": "$font-body",
                   "fontWeight": "500",
@@ -714,15 +714,15 @@
             },
             {
               "type": "frame",
-              "name": "行程卡片",
+              "name": "飲品卡片",
               "id": "m0060",
               "width": 328,
               "children": [
                 {
                   "type": "text",
-                  "name": "一日遊",
+                  "name": "店長推薦",
                   "id": "m0059",
-                  "content": "一日遊",
+                  "content": "店長推薦",
                   "fontSize": 14,
                   "fontFamily": "$font-body",
                   "fontWeight": "700",
@@ -731,9 +731,9 @@
                 },
                 {
                   "type": "text",
-                  "name": "走進山城",
+                  "name": "今日特選",
                   "id": "m0057",
-                  "content": "走進山城",
+                  "content": "今日特選",
                   "fontSize": "$size-title",
                   "fontFamily": "$font-body",
                   "fontWeight": "700",
@@ -741,9 +741,9 @@
                 },
                 {
                   "type": "text",
-                  "name": "選一條喜歡的山路，慢慢走。",
+                  "name": "燕麥拿鐵　每杯 120 元",
                   "id": "m0058",
-                  "content": "選一條喜歡的山路，慢慢走。",
+                  "content": "燕麥拿鐵　每杯 120 元",
                   "fontSize": 16,
                   "fontFamily": "$font-body",
                   "fontWeight": "500",
@@ -765,9 +765,9 @@
               "children": [
                 {
                   "type": "text",
-                  "name": "查看行程",
+                  "name": "下一步",
                   "id": "m0061",
-                  "content": "查看行程",
+                  "content": "下一步",
                   "fontSize": 17,
                   "fontFamily": "$font-body",
                   "fontWeight": "700",
@@ -783,9 +783,9 @@
             },
             {
               "type": "text",
-              "name": "品牌列   /   行程卡片   /   主要按鈕",
+              "name": "品牌列   /   飲品卡片   /   主要按鈕",
               "id": "m0067",
-              "content": "品牌列   /   行程卡片   /   主要按鈕",
+              "content": "品牌列   /   飲品卡片   /   主要按鈕",
               "fontSize": 14,
               "fontFamily": "Noto Sans TC",
               "fontWeight": "500",
@@ -797,14 +797,14 @@
           "layout": "vertical",
           "padding": 24,
           "gap": 14,
-          "height": 462,
+          "height": 510,
           "fill": "#E6EEE9",
           "cornerRadius": 20
         }
       ]
     }
   ],
-  "fileToken": "bb117061-ddf7-439d-aec2-e4419a1818e4",
+  "fileToken": "285ec24a-5042-40b0-bb5d-d31dd18367b1",
   "variables": {
     "color-primary": {
       "type": "color",

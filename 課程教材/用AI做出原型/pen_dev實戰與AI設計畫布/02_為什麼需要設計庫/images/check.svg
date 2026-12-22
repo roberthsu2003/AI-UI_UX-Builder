@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 855" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>做完全部練習，你的三頁應該像這樣</title><desc>先看共同外觀，再逐頁讀文字。這裡已將 show-tag 改回 true，所以「店長推薦」會再次出現。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">做完全部練習，你的三頁應該像這樣</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">先看共同外觀，再逐頁讀文字。這裡已將 show-tag 改回 true，所以「店長推薦」會再次出現。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">驗收  /  三頁對照</text>
+<rect x="32" y="168" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="52" y="212" font-size="24" font-weight="800" fill="#A4442D" text-anchor="start">晨光咖啡</text>
+<text x="372" y="211" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="52" y="259" font-size="19" font-weight="700" fill="#A4442D" text-anchor="start">01   菜單頁</text>
+<rect x="48" y="283" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="80" y="323" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="80" y="372" font-size="34" font-weight="750" fill="#1F2A24" text-anchor="start">今日特選</text>
+<text x="80" y="412" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵　每杯 120 元</text>
+<rect x="48" y="467" width="328" height="72" rx="28" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="212.0" y="510.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<rect x="420" y="168" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="440" y="212" font-size="24" font-weight="800" fill="#A4442D" text-anchor="start">晨光咖啡</text>
+<text x="760" y="211" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="440" y="259" font-size="19" font-weight="700" fill="#A4442D" text-anchor="start">02   飲品詳情頁</text>
+<rect x="436" y="283" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="468" y="323" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="468" y="372" font-size="34" font-weight="750" fill="#1F2A24" text-anchor="start">燕麥拿鐵</text>
+<text x="468" y="412" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中杯　微冰　無糖</text>
+<rect x="436" y="467" width="328" height="72" rx="28" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="600.0" y="510.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<rect x="808" y="168" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="828" y="212" font-size="24" font-weight="800" fill="#A4442D" text-anchor="start">晨光咖啡</text>
+<text x="1148" y="211" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="828" y="259" font-size="19" font-weight="700" fill="#A4442D" text-anchor="start">03   訂單確認頁</text>
+<rect x="824" y="283" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="856" y="323" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="856" y="372" font-size="34" font-weight="750" fill="#1F2A24" text-anchor="start">核對餐點</text>
+<text x="856" y="412" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵 1 杯　共 120 元</text>
+<rect x="824" y="467" width="328" height="72" rx="28" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="988.0" y="510.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">送出訂單</text>
+<rect x="32" y="586" width="360" height="154" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="49" y="601" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="66" y="626" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="96" y="628" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">品牌與按鈕</text>
+<text x="49" y="677" font-size="19" font-weight="500" fill="#1F2A24" text-anchor="start">品牌名、頁名、按鈕變成陶土紅。</text>
+<text x="49" y="713" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">按鈕高度 72，圓角 28。</text>
+<rect x="420" y="586" width="360" height="154" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="437" y="601" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="454" y="626" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="484" y="628" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">飲品卡片</text>
+<text x="437" y="677" font-size="19" font-weight="500" fill="#1F2A24" text-anchor="start">標題 34，內文保持 16。</text>
+<text x="437" y="713" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">四邊內距都是 32。</text>
+<rect x="808" y="586" width="360" height="154" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="825" y="601" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="842" y="626" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="872" y="628" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">每頁文案</text>
+<text x="825" y="677" font-size="19" font-weight="500" fill="#1F2A24" text-anchor="start">三頁的按鈕文字仍然不同。</text>
+<text x="825" y="713" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">送出訂單只出現在最後一頁。</text>
+<rect x="32" y="770" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="809" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="809" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">如果某一頁的按鈕仍是綠色，先看它有沒有自行指定底色，再確認它是否仍連著主要按鈕原件。</text>
+</g>
+</svg>

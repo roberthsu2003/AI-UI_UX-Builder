@@ -1,54 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 616" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-<rect width="100%" height="100%" fill="#FAF8F3"/>
-<g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
-<rect x="32" y="29" width="7" height="32" rx="3" fill="#2F6B4F"/>
-<text x="56" y="54" text-anchor="start" font-weight="750" font-size="27" fill="#1F2A24">山城小旅行  ／  設計庫畫布導覽</text>
-<rect x="32" y="88" width="300" height="496" rx="16" fill="#DFEEE5"/>
-<text x="52" y="127" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">01   色票</text>
-<rect x="350" y="88" width="300" height="238" rx="16" fill="#DFEEE5"/>
-<text x="370" y="127" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">02   字型與字級</text>
-<rect x="350" y="346" width="300" height="238" rx="16" fill="#DFEEE5"/>
-<text x="370" y="385" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">03   間距與圓角</text>
-<rect x="668" y="88" width="300" height="128" rx="16" fill="#DFEEE5"/>
-<text x="688" y="127" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">04   顯示控制</text>
-<rect x="668" y="236" width="300" height="348" rx="16" fill="#DFEEE5"/>
-<text x="688" y="275" text-anchor="start" font-weight="700" font-size="23" fill="#1F2A24">05   共用元件</text>
-<rect x="53" y="154" width="66" height="50" rx="8" fill="#2F6B4F"/>
-<text x="134" y="173" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">品牌主色</text>
-<text x="134" y="200" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-primary</text>
-<rect x="53" y="236" width="66" height="50" rx="8" fill="#1F2A24"/>
-<text x="134" y="255" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">主要文字</text>
-<text x="134" y="282" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-ink</text>
-<rect x="53" y="318" width="66" height="50" rx="8" fill="#FAF8F3"/>
-<text x="134" y="337" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">頁面背景</text>
-<text x="134" y="364" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-paper</text>
-<rect x="53" y="400" width="66" height="50" rx="8" fill="#FFFFFF"/>
-<text x="134" y="419" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">卡片與反白文字</text>
-<text x="134" y="446" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-white</text>
-<rect x="53" y="482" width="66" height="50" rx="8" fill="#A8601E"/>
-<text x="134" y="501" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">行程標記</text>
-<text x="134" y="528" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">color-accent</text>
-<text x="466" y="179" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">內文字型</text>
-<text x="466" y="206" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">font-body</text>
-<text x="466" y="257" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">標題字級</text>
-<text x="466" y="284" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">size-title</text>
-<text x="466" y="437" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">卡片內距</text>
-<text x="466" y="464" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">space-card</text>
-<text x="466" y="515" text-anchor="start" font-weight="500" font-size="20" fill="#1F2A24">按鈕圓角</text>
-<text x="466" y="542" text-anchor="start" font-weight="500" font-size="17" fill="#52645C">radius-button</text>
-<text x="413" y="196" text-anchor="middle" font-weight="500" font-size="22" fill="#1F2A24">山城</text>
-<text x="413" y="278" text-anchor="middle" font-weight="500" font-size="34" fill="#1F2A24">旅</text>
-<rect x="397" y="437" width="32" height="14" rx="0" fill="#2F6B4F"/>
-<rect x="379" y="499" width="68" height="44" rx="12" fill="#2F6B4F"/>
-<text x="690" y="183" text-anchor="start" font-weight="500" font-size="20" fill="#A8601E">一日遊</text>
-<text x="788" y="183" text-anchor="start" font-weight="500" font-size="19" fill="#1F2A24">show-tag</text>
-<text x="690" y="320" text-anchor="start" font-weight="800" font-size="22" fill="#2F6B4F">山城小旅行</text>
-<text x="843" y="320" text-anchor="start" font-weight="500" font-size="18" fill="#1F2A24">新竹 / 苗栗</text>
-<rect x="688" y="340" width="260" height="142" rx="16" fill="#FFFFFF"/>
-<text x="706" y="374" text-anchor="start" font-weight="500" font-size="18" fill="#A8601E">一日遊</text>
-<text x="706" y="417" text-anchor="start" font-weight="750" font-size="28" fill="#1F2A24">走進山城</text>
-<text x="706" y="454" text-anchor="start" font-weight="500" font-size="17" fill="#1F2A24">選一條喜歡的山路，慢慢走。</text>
-<rect x="688" y="499" width="260" height="56" rx="12" fill="#2F6B4F"/>
-<text x="818.0" y="535.0" text-anchor="middle" font-weight="650" font-size="22" fill="#FFFFFF">查看行程</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 940" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>在設計庫裡，該選哪個物件？</title><desc>這是 cafe.lib.pen 的位置示意。先看區名，再選左邊的圖形或文字，右邊的英文是變數名稱。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">在設計庫裡，該選哪個物件？</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">這是 cafe.lib.pen 的位置示意。先看區名，再選左邊的圖形或文字，右邊的英文是變數名稱。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">畫布  /  找到樣本</text>
+<rect x="32" y="162" width="360" height="664" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="52" y="205" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">01   色票</text>
+<rect x="420" y="162" width="360" height="292" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="440" y="205" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">02   字型與字級</text>
+<rect x="420" y="470" width="360" height="356" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="440" y="513" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">03   間距與圓角</text>
+<rect x="808" y="162" width="360" height="184" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="828" y="205" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">04   顯示控制</text>
+<rect x="808" y="362" width="360" height="464" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="828" y="405" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">05   共用元件</text>
+<rect x="57" y="235" width="90" height="54" rx="9" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="175" y="255" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">品牌主色</text>
+<text x="175" y="285" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">color-primary</text>
+<rect x="57" y="329" width="90" height="54" rx="9" fill="#1F2A24" stroke="none" stroke-width="1"/>
+<text x="175" y="349" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">主要文字</text>
+<text x="175" y="379" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">color-ink</text>
+<rect x="57" y="423" width="90" height="54" rx="9" fill="#FAF8F3" stroke="none" stroke-width="1"/>
+<text x="175" y="443" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">頁面背景</text>
+<text x="175" y="473" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">color-paper</text>
+<rect x="57" y="517" width="90" height="54" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="175" y="537" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">卡片與反白文字</text>
+<text x="175" y="567" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">color-white</text>
+<rect x="57" y="611" width="90" height="54" rx="9" fill="#A8601E" stroke="none" stroke-width="1"/>
+<text x="175" y="631" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">飲品標記</text>
+<text x="175" y="661" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">color-accent</text>
+<rect x="52" y="230" width="100" height="64" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
+<rect x="48" y="226" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="48" y="290" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="148" y="226" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="148" y="290" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<path d="M108 267l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
+<text x="55" y="731" font-size="21" font-weight="700" fill="#235CB4" text-anchor="start">示範：選第一個綠色色塊</text>
+<text x="55" y="773" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">對照右邊的 color-primary。</text>
+<text x="566" y="259" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">內文字型</text>
+<text x="566" y="290" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">font-body</text>
+<text x="566" y="353" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">標題字級</text>
+<text x="566" y="384" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">size-title</text>
+<text x="566" y="570" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">卡片內距</text>
+<text x="566" y="601" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">space-card</text>
+<text x="566" y="675" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">按鈕圓角</text>
+<text x="566" y="706" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">radius-button</text>
+<text x="491" y="275" font-size="22" font-weight="500" fill="#1F2A24" text-anchor="middle">咖啡</text>
+<text x="491" y="376" font-size="32" font-weight="500" fill="#1F2A24" text-anchor="middle">醇</text>
+<rect x="481" y="566" width="20" height="14" rx="0" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<rect x="447" y="661" width="88" height="47" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="442" y="772" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">短橫條看長度，色塊看邊角。</text>
+<text x="827" y="272" font-size="19" font-weight="700" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="932" y="258" font-size="19" font-weight="500" fill="#1F2A24" text-anchor="start">顯示飲品標記</text>
+<text x="932" y="290" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">show-tag</text>
+<text x="829" y="456" font-size="22" font-weight="750" fill="#2F6B4F" text-anchor="start">晨光咖啡</text>
+<text x="1020" y="455" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中山店 / 自取</text>
+<rect x="824" y="481" width="328" height="155" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="846" y="517" font-size="16" font-weight="500" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="846" y="564" font-size="28" font-weight="700" fill="#1F2A24" text-anchor="start">今日特選</text>
+<text x="846" y="606" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵　每杯 120 元</text>
+<rect x="824" y="660" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="988.0" y="695.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">下一步</text>
+<text x="988" y="778" font-size="19" font-weight="500" fill="#51665F" text-anchor="middle">品牌列、飲品卡片、主要按鈕</text>
+<rect x="32" y="855" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="894" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="894" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">想改顏色、字級或圓角，找 01～04 的變數。想改整顆按鈕的高度，選 05 裡的按鈕外框。</text>
 </g>
 </svg>

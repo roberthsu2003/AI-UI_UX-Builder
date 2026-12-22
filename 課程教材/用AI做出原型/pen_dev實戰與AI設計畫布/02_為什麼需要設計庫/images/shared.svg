@@ -1,17 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
-<rect width="100%" height="100%" fill="#FAF8F3"/>
-<g font-family="system-ui, -apple-system, Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif" text-anchor="middle" font-size="21" fill="#1F2A24">
-<text x="480" y="40" font-weight="700">設計庫　／　修改品牌主色</text>
-<rect x="307" y="58" width="130" height="44" rx="12" fill="#2F6B4F"/>
-<text x="480" y="88">→</text><rect x="523" y="58" width="130" height="44" rx="12" fill="#A4442D"/>
-<path d="M480 102V168M180 168V135H780V168" stroke="#688578" stroke-width="3" fill="none"/>
-<g transform="translate(180 168)"><rect x="-130" width="260" height="140" rx="16" fill="#FFF" stroke="#DEDACF"/>
-<text y="44" fill="#A4442D">首頁</text><rect x="-105" y="66" width="210" height="52" rx="12" fill="#A4442D"/>
-<text y="100" fill="#FFF">探索行程</text></g>
-<g transform="translate(480 168)"><rect x="-130" width="260" height="140" rx="16" fill="#FFF" stroke="#DEDACF"/>
-<text y="44" fill="#A4442D">行程頁</text><rect x="-105" y="66" width="210" height="52" rx="12" fill="#A4442D"/>
-<text y="100" fill="#FFF">預約這條路線</text></g>
-<g transform="translate(780 168)"><rect x="-130" width="260" height="140" rx="16" fill="#FFF" stroke="#DEDACF"/>
-<text y="44" fill="#A4442D">預約頁</text><rect x="-105" y="66" width="210" height="52" rx="12" fill="#A4442D"/>
-<text y="100" fill="#FFF">送出預約</text></g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 920" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>品牌色怎麼傳到三個頁面？</title><desc>藍色箭頭表示「下方使用上方的設定」。只要沿著箭頭看，就能找出受影響的地方。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">品牌色怎麼傳到三個頁面？</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">藍色箭頭表示「下方使用上方的設定」。只要沿著箭頭看，就能找出受影響的地方。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">共用原理  /  顏色</text>
+<rect x="32" y="156" width="1136" height="137" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="58" y="177" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="75" y="202" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="105" y="204" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">修改設計庫  ·  cafe.lib.pen</text>
+<text x="58" y="255" font-size="23" font-weight="500" fill="#51665F" text-anchor="start">品牌主色   color-primary</text>
+<rect x="551" y="185" width="238" height="78" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="670" y="233" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">#2F6B4F</text>
+<rect x="893" y="185" width="238" height="78" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="1012" y="233" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">#A4442D</text>
+<path d="M810 224H871" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="36" y="326" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="53" y="351" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="83" y="353" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">儲存後重開 order.pen</text>
+<path d="M1012 294V344H600V375M212 375H988" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M212 375v29" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M600 375v29" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M988 375v29" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="32" y="414" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="52" y="458" font-size="24" font-weight="800" fill="#A4442D" text-anchor="start">晨光咖啡</text>
+<text x="372" y="457" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="52" y="505" font-size="19" font-weight="700" fill="#A4442D" text-anchor="start">01   菜單頁</text>
+<rect x="48" y="529" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="68" y="569" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="68" y="618" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">今日特選</text>
+<text x="68" y="658" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵　每杯 120 元</text>
+<rect x="48" y="713" width="328" height="56" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="212.0" y="748.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<rect x="420" y="414" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="440" y="458" font-size="24" font-weight="800" fill="#A4442D" text-anchor="start">晨光咖啡</text>
+<text x="760" y="457" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="440" y="505" font-size="19" font-weight="700" fill="#A4442D" text-anchor="start">02   飲品詳情頁</text>
+<rect x="436" y="529" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="456" y="569" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="456" y="618" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">燕麥拿鐵</text>
+<text x="456" y="658" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中杯　微冰　無糖</text>
+<rect x="436" y="713" width="328" height="56" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="600.0" y="748.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<rect x="808" y="414" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="828" y="458" font-size="24" font-weight="800" fill="#A4442D" text-anchor="start">晨光咖啡</text>
+<text x="1148" y="457" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="828" y="505" font-size="19" font-weight="700" fill="#A4442D" text-anchor="start">03   訂單確認頁</text>
+<rect x="824" y="529" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="844" y="569" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="844" y="618" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">核對餐點</text>
+<text x="844" y="658" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵 1 杯　共 120 元</text>
+<rect x="824" y="713" width="328" height="56" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="988.0" y="748.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">送出訂單</text>
+<rect x="32" y="835" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="874" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="874" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">看每頁最下面的按鈕。底色相同，文字各自保留。「店長推薦」用另一個顏色，所以不會變紅。</text>
+</g>
+</svg>
