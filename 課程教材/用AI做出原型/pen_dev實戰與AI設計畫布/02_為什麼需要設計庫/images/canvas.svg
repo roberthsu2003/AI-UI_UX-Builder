@@ -20,7 +20,7 @@
 <rect x="420" y="590" width="360" height="404" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
 <text x="440" y="633" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">03   間距與圓角</text>
 <rect x="808" y="164" width="360" height="224" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
-<text x="828" y="207" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">04   元素可見性</text>
+<text x="828" y="207" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">04   可見度</text>
 <rect x="808" y="410" width="360" height="584" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
 <text x="828" y="453" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">05   共用元件</text>
 <rect x="48" y="270" width="82" height="50" rx="9" fill="#2F6B4F" stroke="#D8E2DD" stroke-width="1"/>
@@ -79,15 +79,20 @@
 <rect x="130" y="262" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
 <rect x="130" y="320" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
 <path d="M91 303l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
-<text x="829" y="516" font-size="23" font-weight="750" fill="#2F6B4F" text-anchor="start">晨光咖啡</text>
-<text x="1020" y="515" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中山店 / 自取</text>
-<rect x="824" y="549" width="328" height="169" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
-<text x="846" y="591" font-size="16" font-weight="500" fill="#A8601E" text-anchor="start">店長推薦</text>
-<text x="846" y="643" font-size="28" font-weight="700" fill="#1F2A24" text-anchor="start">今日特選</text>
-<text x="846" y="687" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵　每杯 120 元</text>
-<rect x="824" y="759" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
-<text x="988.0" y="794.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">下一步</text>
-<text x="988" y="878" font-size="19" font-weight="500" fill="#51665F" text-anchor="middle">品牌列、飲品卡片、主要按鈕</text>
+<text x="829" y="499" font-size="20" font-weight="750" fill="#1F2A24" text-anchor="start">品牌列（Brand Bar）</text>
+<text x="829" y="527" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">品牌與取餐門市，三頁都沿用</text>
+<text x="829" y="623" font-size="20" font-weight="750" fill="#1F2A24" text-anchor="start">飲品卡片（Card）</text>
+<text x="829" y="651" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">共用外框，標題與說明各頁自訂</text>
+<text x="829" y="843" font-size="20" font-weight="750" fill="#1F2A24" text-anchor="start">主要按鈕（Button）</text>
+<text x="829" y="871" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">共用高度與底色，各頁自訂文字</text>
+<text x="829" y="574" font-size="22" font-weight="750" fill="#2F6B4F" text-anchor="start">晨光咖啡</text>
+<text x="1020" y="574" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中山店 / 自取</text>
+<rect x="824" y="669" width="328" height="135" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="845" y="701" font-size="16" font-weight="500" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="845" y="743" font-size="27" font-weight="750" fill="#1F2A24" text-anchor="start">今日特選</text>
+<text x="845" y="782" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵　每杯 120 元</text>
+<rect x="824" y="896" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="988.0" y="931.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">下一步</text>
 <g transform="translate(0 170)"><rect x="32" y="846" width="1136" height="275" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
 <text x="56" y="886" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">06   元件狀態</text>
 <text x="360" y="885" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">獨立練習區  /  比較六種按鈕外觀</text>

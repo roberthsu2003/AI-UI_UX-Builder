@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 846" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>一張點餐畫面，有幾個共用元件？</title><desc>左邊是 order.pen 的飲品詳情頁。順著藍線看，右邊說明每個區塊由哪些圖層組成。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">一張點餐畫面，有幾個共用元件？</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">左邊是 order.pen 的飲品詳情頁。順著藍線看，右邊說明每個區塊由哪些圖層組成。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">共用元件  /  先找位置</text>
+<rect x="86" y="225" width="360" height="392" rx="22" fill="#FAF8F3" stroke="#C9D7D0" stroke-width="2"/>
+<text x="106" y="269" font-size="24" font-weight="800" fill="#2F6B4F" text-anchor="start">晨光咖啡</text>
+<text x="426" y="268" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
+<text x="106" y="316" font-size="19" font-weight="700" fill="#2F6B4F" text-anchor="start">02   飲品詳情頁</text>
+<rect x="102" y="340" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="122" y="380" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
+<text x="122" y="429" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">燕麥拿鐵</text>
+<text x="122" y="469" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中杯　微冰　無糖</text>
+<rect x="102" y="524" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="266.0" y="559.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<rect x="100" y="240" width="332" height="43" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
+<rect x="96" y="236" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="96" y="279" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="428" y="236" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="428" y="279" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="587" y="179" width="572" height="163" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="610" y="195" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="627" y="220" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="657" y="222" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">品牌列（Brand Bar）</text>
+<text x="611" y="270" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">店名與取餐門市排在同一列。</text>
+<text x="611" y="308" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">三頁都使用相同文字。</text>
+<path d="M438 261.5H501V255H575" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="100" y="342" width="332" height="164" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
+<rect x="96" y="338" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="96" y="502" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="428" y="338" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="428" y="502" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="587" y="374" width="572" height="163" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="610" y="390" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="627" y="415" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="657" y="417" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">飲品卡片（Card）</text>
+<text x="611" y="465" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">白色外框裡有標記、標題和說明。</text>
+<text x="611" y="503" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">每頁有不同的標題和說明。</text>
+<path d="M438 424.0H501V450H575" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="100" y="524" width="332" height="56" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
+<rect x="96" y="520" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="96" y="576" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="428" y="520" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="428" y="576" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="587" y="569" width="572" height="163" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="610" y="585" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="627" y="610" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="657" y="612" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">主要按鈕（Button）</text>
+<text x="611" y="660" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">有底色的外框裡放一段動作文字。</text>
+<text x="611" y="698" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">按鈕在卡片外，能獨立改高度。</text>
+<path d="M438 552.0H501V645H575" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<text x="88" y="671" font-size="22" font-weight="700" fill="#235CB4" text-anchor="start">再找找「02 飲品詳情頁」</text>
+<text x="88" y="710" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">它是單獨的頁名文字，沒有藍框。</text>
+<rect x="32" y="761" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="800" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="800" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">在設計庫第 05 區找這三個原件。即使一個元件裡有好幾行文字，它仍可以整組重複使用。</text>
+</g>
+</svg>

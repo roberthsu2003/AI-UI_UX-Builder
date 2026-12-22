@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 745" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>同一顆按鈕，三種改法</title><desc>先問自己「哪些地方也要一起變？」再決定開哪一份檔案。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">同一顆按鈕，三種改法</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">先問自己「哪些地方也要一起變？」再決定開哪一份檔案。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">修改範圍  /  三選一</text>
+<rect x="32" y="165" width="360" height="468" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="50" y="183" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="67" y="208" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="97" y="210" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">改共用變數</text>
+<text x="52" y="260" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">品牌和三顆按鈕都要換色</text>
+<text x="52" y="309" font-size="22" font-weight="700" fill="#235CB4" text-anchor="start">cafe.lib.pen</text>
+<text x="52" y="346" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">01 色彩  /  品牌主色</text>
+<rect x="65" y="370" width="294" height="42" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="212.0" y="398.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<rect x="65" y="436" width="294" height="42" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="212.0" y="464.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<rect x="65" y="502" width="294" height="42" rx="12" fill="#A4442D" stroke="none" stroke-width="1"/>
+<text x="212.0" y="530.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">送出訂單</text>
+<text x="212" y="601" font-size="19" font-weight="650" fill="#2F6B4F" text-anchor="middle">品牌名稱和頁名也變色</text>
+<rect x="420" y="165" width="360" height="468" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="438" y="183" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="455" y="208" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="485" y="210" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">改元件原件</text>
+<text x="440" y="260" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">三顆按鈕都要變高</text>
+<text x="440" y="309" font-size="22" font-weight="700" fill="#235CB4" text-anchor="start">cafe.lib.pen</text>
+<text x="440" y="346" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">05 共用元件  /  主要按鈕</text>
+<rect x="453" y="370" width="294" height="57" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="600.0" y="405.5" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<rect x="453" y="436" width="294" height="57" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="600.0" y="471.5" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<rect x="453" y="502" width="294" height="57" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="600.0" y="537.5" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">送出訂單</text>
+<text x="600" y="601" font-size="19" font-weight="650" fill="#2F6B4F" text-anchor="middle">文字沿用各頁原有的設定</text>
+<rect x="808" y="165" width="360" height="468" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="826" y="183" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="843" y="208" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="873" y="210" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">改一份實例</text>
+<text x="828" y="260" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">只想換菜單頁的文字</text>
+<text x="828" y="309" font-size="22" font-weight="700" fill="#235CB4" text-anchor="start">order.pen</text>
+<text x="828" y="346" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">菜單頁  /  按鈕文字</text>
+<rect x="841" y="370" width="294" height="42" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="988.0" y="398.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">看看菜單</text>
+<rect x="841" y="436" width="294" height="42" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="988.0" y="464.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
+<rect x="841" y="502" width="294" height="42" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="988.0" y="530.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">送出訂單</text>
+<text x="988" y="601" font-size="19" font-weight="650" fill="#2F6B4F" text-anchor="middle">另外兩頁的按鈕保持原樣</text>
+<rect x="32" y="660" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="699" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="699" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">想改一頁時先選那頁的實例。想改三頁時，先找共用原件，再確認屬性是否綁定變數。</text>
+</g>
+</svg>

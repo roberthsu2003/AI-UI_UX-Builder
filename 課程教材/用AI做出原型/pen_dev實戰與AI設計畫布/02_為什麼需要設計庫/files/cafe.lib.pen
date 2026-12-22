@@ -766,15 +766,15 @@
         },
         {
           "type": "frame",
-          "name": "04   元素可見性",
+          "name": "04   可見度",
           "id": "board4",
           "width": 388,
           "children": [
             {
               "type": "text",
-              "name": "04   元素可見性",
+              "name": "04   可見度",
               "id": "heading4",
-              "content": "04   元素可見性",
+              "content": "04   可見度",
               "fontSize": 23,
               "fontFamily": "Noto Sans TC",
               "fontWeight": "800",
@@ -891,6 +891,26 @@
               "fill": "#183C33"
             },
             {
+              "type": "text",
+              "name": "品牌列（Brand Bar）",
+              "id": "descm00560",
+              "content": "品牌列（Brand Bar）",
+              "fontSize": 18,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "700",
+              "fill": "#1F2A24"
+            },
+            {
+              "type": "text",
+              "name": "品牌與取餐門市，三頁都沿用",
+              "id": "descm00561",
+              "content": "品牌與取餐門市，三頁都沿用",
+              "fontSize": 14,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "500",
+              "fill": "#51665F"
+            },
+            {
               "type": "frame",
               "name": "品牌列",
               "id": "m0056",
@@ -921,6 +941,26 @@
               "justifyContent": "space_between",
               "alignItems": "center",
               "height": 56
+            },
+            {
+              "type": "text",
+              "name": "飲品卡片（Card）",
+              "id": "descm00600",
+              "content": "飲品卡片（Card）",
+              "fontSize": 18,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "700",
+              "fill": "#1F2A24"
+            },
+            {
+              "type": "text",
+              "name": "共用外框，標題與說明各頁自訂",
+              "id": "descm00601",
+              "content": "共用外框，標題與說明各頁自訂",
+              "fontSize": 14,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "500",
+              "fill": "#51665F"
             },
             {
               "type": "frame",
@@ -968,6 +1008,26 @@
               "cornerRadius": 18
             },
             {
+              "type": "text",
+              "name": "主要按鈕（Button）",
+              "id": "descm00620",
+              "content": "主要按鈕（Button）",
+              "fontSize": 18,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "700",
+              "fill": "#1F2A24"
+            },
+            {
+              "type": "text",
+              "name": "共用高度與底色，各頁自訂文字",
+              "id": "descm00621",
+              "content": "共用高度與底色，各頁自訂文字",
+              "fontSize": 14,
+              "fontFamily": "Noto Sans TC",
+              "fontWeight": "500",
+              "fill": "#51665F"
+            },
+            {
               "type": "frame",
               "name": "主要按鈕",
               "id": "m0062",
@@ -990,24 +1050,14 @@
               "cornerRadius": "$radius-button",
               "justifyContent": "center",
               "alignItems": "center"
-            },
-            {
-              "type": "text",
-              "name": "品牌列   /   飲品卡片   /   主要按鈕",
-              "id": "m0067",
-              "content": "品牌列   /   飲品卡片   /   主要按鈕",
-              "fontSize": 14,
-              "fontFamily": "Noto Sans TC",
-              "fontWeight": "500",
-              "fill": "#263D37"
             }
           ],
           "x": 824,
           "y": 266,
           "layout": "vertical",
           "padding": 24,
-          "gap": 14,
-          "height": 574,
+          "gap": 10,
+          "height": 696,
           "fill": "#E6EEE9",
           "cornerRadius": 20
         },
@@ -1349,7 +1399,7 @@
             }
           ],
           "x": 0,
-          "y": 864,
+          "y": 986,
           "layout": "vertical",
           "padding": 32,
           "gap": 14,

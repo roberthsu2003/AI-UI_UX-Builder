@@ -15,7 +15,7 @@
 <text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">畫布實作  /  04</text>
 <rect x="38" y="172" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="55" y="197" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
-<text x="85" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">找到「04   元素可見性」</text>
+<text x="85" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">找到「04   可見度」</text>
 <rect x="585" y="172" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="602" y="197" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
 <text x="632" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">指定要修改的屬性</text>

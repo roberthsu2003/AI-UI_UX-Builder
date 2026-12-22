@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>要改整顆按鈕，還是裡面的文字？</title><desc>以下用菜單頁的按鈕示範。藍框代表選取範圍，兩種選法能改的內容不同。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">要改整顆按鈕，還是裡面的文字？</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">以下用菜單頁的按鈕示範。藍框代表選取範圍，兩種選法能改的內容不同。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">主要按鈕  /  Button</text>
+<rect x="32" y="164" width="554" height="450" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="56" y="187" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="73" y="212" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="103" y="214" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">選取外框</text>
+<text x="56" y="265" font-size="22" font-weight="500" fill="#51665F" text-anchor="start">設計庫  /  第 05 區</text>
+<rect x="94" y="310" width="430" height="76" rx="16" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="309.0" y="355.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">下一步</text>
+<rect x="89" y="305" width="440" height="86" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
+<rect x="85" y="301" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="85" y="387" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="525" y="301" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="525" y="387" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<path d="M131 351l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
+<text x="76" y="464" font-size="22" font-weight="500" fill="#1F2A24" text-anchor="start">高度　原件設定為 56</text>
+<text x="76" y="516" font-size="22" font-weight="500" fill="#1F2A24" text-anchor="start">底色　綁定品牌主色</text>
+<text x="76" y="568" font-size="22" font-weight="500" fill="#1F2A24" text-anchor="start">圓角　綁定按鈕圓角</text>
+<rect x="614" y="164" width="554" height="450" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="638" y="187" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="655" y="212" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="685" y="214" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">選取文字</text>
+<text x="638" y="265" font-size="22" font-weight="500" fill="#51665F" text-anchor="start">點餐稿  /  菜單頁</text>
+<rect x="676" y="310" width="430" height="76" rx="16" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="891.0" y="355.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
+<rect x="836" y="329" width="110" height="39" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
+<rect x="832" y="325" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="832" y="364" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="942" y="325" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<rect x="942" y="364" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
+<path d="M918 350l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
+<text x="658" y="464" font-size="22" font-weight="500" fill="#1F2A24" text-anchor="start">文字　菜單頁指定為「選擇飲品」</text>
+<text x="658" y="516" font-size="22" font-weight="500" fill="#1F2A24" text-anchor="start">位置　繼承原件的置中排列</text>
+<text x="658" y="568" font-size="22" font-weight="500" fill="#1F2A24" text-anchor="start">範圍　只修改這一頁的文字</text>
+<rect x="32" y="645" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="684" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="684" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">這次請選左圖的外框，把高度改成 72。若藍框只包住文字，就在圖層清單往上一層。</text>
+</g>
+</svg>
