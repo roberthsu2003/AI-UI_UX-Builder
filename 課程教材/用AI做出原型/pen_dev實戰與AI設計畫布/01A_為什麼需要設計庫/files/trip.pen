@@ -1,0 +1,195 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "name": "01  首頁",
+      "id": "m0076",
+      "children": [
+        {
+          "type": "frame",
+          "name": "01  首頁",
+          "id": "m0075",
+          "width": 376,
+          "children": [
+            {
+              "type": "ref",
+              "name": "品牌列",
+              "id": "m0071",
+              "ref": "v:m0056"
+            },
+            {
+              "type": "text",
+              "name": "01  首頁",
+              "id": "m0072",
+              "content": "01  首頁",
+              "fontSize": 14,
+              "fontFamily": "$v:font-body",
+              "fontWeight": "700",
+              "fill": "$v:color-primary"
+            },
+            {
+              "type": "ref",
+              "name": "行程卡片",
+              "id": "m0073",
+              "ref": "v:m0060",
+              "descendants": {
+                "v:m0057": {
+                  "content": "走進山城"
+                },
+                "v:m0058": {
+                  "content": "選一條喜歡的山路，慢慢走。"
+                }
+              }
+            },
+            {
+              "type": "ref",
+              "name": "主要按鈕",
+              "id": "m0074",
+              "ref": "v:m0062",
+              "descendants": {
+                "v:m0061": {
+                  "content": "探索行程"
+                }
+              }
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "fill": "$v:color-paper",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 24
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "name": "02  行程頁",
+      "id": "m0082",
+      "children": [
+        {
+          "type": "frame",
+          "name": "02  行程頁",
+          "id": "m0081",
+          "width": 376,
+          "children": [
+            {
+              "type": "ref",
+              "name": "品牌列",
+              "id": "m0077",
+              "ref": "v:m0056"
+            },
+            {
+              "type": "text",
+              "name": "02  行程頁",
+              "id": "m0078",
+              "content": "02  行程頁",
+              "fontSize": 14,
+              "fontFamily": "$v:font-body",
+              "fontWeight": "700",
+              "fill": "$v:color-primary"
+            },
+            {
+              "type": "ref",
+              "name": "行程卡片",
+              "id": "m0079",
+              "ref": "v:m0060",
+              "descendants": {
+                "v:m0057": {
+                  "content": "南庄桂花巷"
+                },
+                "v:m0058": {
+                  "content": "老街散步，品嚐客家茶點。"
+                }
+              }
+            },
+            {
+              "type": "ref",
+              "name": "主要按鈕",
+              "id": "m0080",
+              "ref": "v:m0062",
+              "descendants": {
+                "v:m0061": {
+                  "content": "預約這條路線"
+                }
+              }
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "fill": "$v:color-paper",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 24
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "name": "03  預約頁",
+      "id": "m0088",
+      "children": [
+        {
+          "type": "frame",
+          "name": "03  預約頁",
+          "id": "m0087",
+          "width": 376,
+          "children": [
+            {
+              "type": "ref",
+              "name": "品牌列",
+              "id": "m0083",
+              "ref": "v:m0056"
+            },
+            {
+              "type": "text",
+              "name": "03  預約頁",
+              "id": "m0084",
+              "content": "03  預約頁",
+              "fontSize": 14,
+              "fontFamily": "$v:font-body",
+              "fontWeight": "700",
+              "fill": "$v:color-primary"
+            },
+            {
+              "type": "ref",
+              "name": "行程卡片",
+              "id": "m0085",
+              "ref": "v:m0060",
+              "descendants": {
+                "v:m0057": {
+                  "content": "確認預約"
+                },
+                "v:m0058": {
+                  "content": "南庄桂花巷　／　成人 2 位"
+                }
+              }
+            },
+            {
+              "type": "ref",
+              "name": "主要按鈕",
+              "id": "m0086",
+              "ref": "v:m0062",
+              "descendants": {
+                "v:m0061": {
+                  "content": "送出預約"
+                }
+              }
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "fill": "$v:color-paper",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 24
+        }
+      ]
+    }
+  ],
+  "fileToken": "75cfe747-c8f7-4306-952f-f3c3e8d4722f",
+  "imports": {
+    "v": "hills.lib.pen"
+  }
+}

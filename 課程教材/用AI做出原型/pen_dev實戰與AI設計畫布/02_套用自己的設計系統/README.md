@@ -18,4 +18,4 @@
 
 ---
 
-[⬅️ 第 01 章](../01_認識pen.dev/README.md) ｜ [🏠 課程總覽](../README.md) ｜ [無套用 DESIGN.md ➔](./01_無套用DESIGN_md.md)
+[⬅️ 第 01A 章](../01A_為什麼需要設計庫/README.md) ｜ [🏠 課程總覽](../README.md) ｜ [無套用 DESIGN.md ➔](./01_無套用DESIGN_md.md)
