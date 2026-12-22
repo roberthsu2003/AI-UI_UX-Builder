@@ -28,8 +28,8 @@
 <rect x="701" y="285" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
 <path d="M656 269l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
 <text x="775" y="219" font-size="22" font-weight="750" fill="#1F2A24" text-anchor="start">三頁共用的外觀</text>
-<text x="775" y="263" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">底色  ·  color-primary</text>
-<text x="775" y="301" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">圓角  ·  radius-button</text>
+<text x="775" y="263" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">底色  ·  品牌主色</text>
+<text x="775" y="301" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">圓角  ·  按鈕圓角</text>
 <text x="775" y="339" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">高度  ·  原件上的 56</text>
 <rect x="36" y="401" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="53" y="426" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>

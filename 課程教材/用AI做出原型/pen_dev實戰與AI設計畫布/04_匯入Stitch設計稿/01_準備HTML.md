@@ -42,7 +42,7 @@
 | --- | --- |
 | 區塊（`header`、`section`、`div`） | 外框（Frame），用彈性排版（Flex Layout）排列 |
 | 標題、段落、按鈕文字 | 可編輯的文字（Text） |
-| 顏色，例如 `bg-[#2F6B4F]` | 綁定設計庫的變數，例如 `primary` |
+| 顏色，例如 `bg-[#2F6B4F]` | 綁定設計庫的變數，例如 `品牌主色` |
 | 圖示，例如 `<span class="material-symbols-outlined">` | pen.dev 的圖示（Icon）節點 |
 | 圖片（`<img>`） | 圖片填色，或先用灰色佔位框代替 |
 | 按鈕、行程卡片 | 設計庫的 `button-primary`、`route-card` 實例 |

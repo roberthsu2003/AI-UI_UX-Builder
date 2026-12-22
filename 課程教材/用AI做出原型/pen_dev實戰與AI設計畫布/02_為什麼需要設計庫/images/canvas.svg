@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#F3F6F4"/>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
 <g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
-<title>找中文名稱，再選左側樣本</title><desc>這是剛開啟 cafe.lib.pen 時的示意。藍字標示目前值，英文名稱供查找。請放大查看各區。</desc>
+<title>找中文名稱，再選左側樣本</title><desc>這是剛開啟 cafe.lib.pen 時的示意。藍字標示目前值，英文僅供對照。請放大查看各區。</desc>
 <rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
 <path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
 <path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
@@ -10,7 +10,7 @@
 <path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">找中文名稱，再選左側樣本</text>
-<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">這是剛開啟 cafe.lib.pen 時的示意。藍字標示目前值，英文名稱供查找。請放大查看各區。</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">這是剛開啟 cafe.lib.pen 時的示意。藍字標示目前值，英文僅供對照。請放大查看各區。</text>
 <rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
 <text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">設計庫  /  六個區域</text>
 <rect x="32" y="164" width="360" height="830" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
@@ -25,52 +25,52 @@
 <text x="828" y="453" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">05   共用元件</text>
 <rect x="48" y="270" width="82" height="50" rx="9" fill="#2F6B4F" stroke="#D8E2DD" stroke-width="1"/>
 <text x="148" y="258" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">品牌主色</text>
-<text x="148" y="287" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">color-primary</text>
+<text x="148" y="287" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　color-primary</text>
 <text x="148" y="319" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　#2F6B4F</text>
 <text x="148" y="350" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">品牌名稱、頁名與按鈕底色</text>
 <rect x="48" y="418" width="82" height="50" rx="9" fill="#1F2A24" stroke="#D8E2DD" stroke-width="1"/>
 <text x="148" y="406" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">主要文字</text>
-<text x="148" y="435" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">color-ink</text>
+<text x="148" y="435" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　color-ink</text>
 <text x="148" y="467" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　#1F2A24</text>
 <text x="148" y="498" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">門市名稱、卡片標題與內文</text>
 <rect x="48" y="566" width="82" height="50" rx="9" fill="#FAF8F3" stroke="#D8E2DD" stroke-width="1"/>
 <text x="148" y="554" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">頁面背景</text>
-<text x="148" y="583" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">color-paper</text>
+<text x="148" y="583" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　color-paper</text>
 <text x="148" y="615" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　#FAF8F3</text>
 <text x="148" y="646" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">三頁最外層的米白底色</text>
 <rect x="48" y="714" width="82" height="50" rx="9" fill="#FFFFFF" stroke="#D8E2DD" stroke-width="1"/>
 <text x="148" y="702" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">卡片與反白文字</text>
-<text x="148" y="731" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">color-white</text>
+<text x="148" y="731" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　color-white</text>
 <text x="148" y="763" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　#FFFFFF</text>
 <text x="148" y="794" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">卡片底色與按鈕上的白字</text>
 <rect x="48" y="862" width="82" height="50" rx="9" fill="#A8601E" stroke="#D8E2DD" stroke-width="1"/>
 <text x="148" y="850" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">飲品標記</text>
-<text x="148" y="879" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">color-accent</text>
+<text x="148" y="879" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　color-accent</text>
 <text x="148" y="911" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　#A8601E</text>
 <text x="148" y="942" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">「店長推薦」的文字顏色</text>
 <text x="477" y="303" font-size="23" font-weight="500" fill="#1F2A24" text-anchor="middle">咖啡</text>
 <text x="536" y="258" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">內文字型</text>
-<text x="536" y="287" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">font-body</text>
+<text x="536" y="287" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　font-body</text>
 <text x="536" y="319" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　Noto Sans TC</text>
 <text x="536" y="350" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">三頁共用的文字字型</text>
 <text x="477" y="454" font-size="28" font-weight="500" fill="#1F2A24" text-anchor="middle">醇</text>
 <text x="536" y="406" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">標題字級</text>
-<text x="536" y="435" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">size-title</text>
+<text x="536" y="435" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　size-title</text>
 <text x="536" y="467" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　28</text>
 <text x="536" y="498" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">控制飲品卡片的大標題</text>
 <rect x="467" y="715" width="20" height="12" rx="0" fill="#2F6B4F" stroke="none" stroke-width="1"/>
 <text x="536" y="684" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">卡片內距</text>
-<text x="536" y="713" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">space-card</text>
+<text x="536" y="713" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　space-card</text>
 <text x="536" y="745" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　20</text>
 <text x="536" y="776" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">卡片四邊到內容的距離</text>
 <rect x="436" y="844" width="82" height="50" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
 <text x="536" y="832" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">按鈕圓角</text>
-<text x="536" y="861" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">radius-button</text>
+<text x="536" y="861" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　radius-button</text>
 <text x="536" y="893" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　12</text>
 <text x="536" y="924" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">主要按鈕四個角的弧度</text>
 <text x="865" y="303" font-size="17" font-weight="500" fill="#A8601E" text-anchor="middle">店長推薦</text>
 <text x="924" y="258" font-size="21" font-weight="750" fill="#1F2A24" text-anchor="start">顯示飲品標記</text>
-<text x="924" y="287" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">show-tag</text>
+<text x="924" y="287" font-size="16" font-weight="500" fill="#51665F" text-anchor="start">英文　show-tag</text>
 <text x="924" y="319" font-size="17" font-weight="650" fill="#235CB4" text-anchor="start">目前值　顯示（true）</text>
 <text x="924" y="350" font-size="16" font-weight="500" fill="#1F2A24" text-anchor="start">決定是否顯示「店長推薦」</text>
 <rect x="44" y="266" width="90" height="58" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>

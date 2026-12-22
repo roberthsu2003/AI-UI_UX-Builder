@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
   <rect width="800" height="400" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
   <text x="40" y="42" font-size="18" font-weight="700" fill="#111827">主題軸：同一個變數，依主題給不同的值</text>
 
@@ -10,7 +10,7 @@
     <text x="180" y="110" font-weight="700" fill="#374151">light</text>
     <text x="280" y="110" font-weight="700" fill="#374151">dark</text>
     <g font-family="Menlo,monospace" fill="#111827">
-      <text x="52" y="142">surface</text><text x="52" y="172">text</text><text x="52" y="202">border</text>
+      <text x="52" y="142">頁面背景</text><text x="52" y="172">主要文字</text><text x="52" y="202">邊框色</text>
     </g>
     <rect x="180" y="130" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#D1D5DB"/><text x="202" y="142" fill="#374151">#FFFFFF</text>
     <rect x="280" y="130" width="16" height="16" rx="3" fill="#0F172A"/><text x="302" y="142" fill="#374151">#0F172A</text>
@@ -29,7 +29,7 @@
     <text x="635" y="110" font-weight="700" fill="#374151">tablet</text>
     <text x="705" y="110" font-weight="700" fill="#374151">phone</text>
     <g font-family="Menlo,monospace" fill="#111827">
-      <text x="432" y="142">size-h1</text><text x="432" y="172">space-section</text><text x="432" y="202">space-x</text>
+      <text x="432" y="142">主標題字級</text><text x="432" y="172">區塊間距</text><text x="432" y="202">水平內距</text>
     </g>
     <g fill="#374151">
       <text x="560" y="142">56</text><text x="635" y="142">44</text><text x="705" y="142">32</text>

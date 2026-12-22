@@ -48,7 +48,7 @@
 <rect x="539" y="449" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
 <path d="M501 430l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
 <text x="565" y="419" font-size="19" font-weight="500" fill="#1F2A24" text-anchor="start">品牌主色</text>
-<text x="565" y="447" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">color-primary</text>
+<text x="565" y="447" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="start">品牌主色</text>
 <text x="460" y="508" font-size="21" font-weight="750" fill="#2F6B4F" text-anchor="start">儲存設計庫</text>
 <text x="600" y="594" font-size="22" font-weight="650" fill="#51665F" text-anchor="middle">修改來源</text>
 <rect x="808" y="167" width="360" height="464" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>

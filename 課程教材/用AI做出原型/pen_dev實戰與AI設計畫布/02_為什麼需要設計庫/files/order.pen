@@ -24,9 +24,9 @@
               "id": "m0072",
               "content": "01  菜單頁",
               "fontSize": 14,
-              "fontFamily": "$v:font-body",
+              "fontFamily": "$v:內文字型",
               "fontWeight": "700",
-              "fill": "$v:color-primary"
+              "fill": "$v:品牌主色"
             },
             {
               "type": "ref",
@@ -56,7 +56,7 @@
           ],
           "x": 0,
           "y": 0,
-          "fill": "$v:color-paper",
+          "fill": "$v:頁面背景",
           "layout": "vertical",
           "gap": 24,
           "padding": 24
@@ -86,9 +86,9 @@
               "id": "m0078",
               "content": "02  飲品詳情頁",
               "fontSize": 14,
-              "fontFamily": "$v:font-body",
+              "fontFamily": "$v:內文字型",
               "fontWeight": "700",
-              "fill": "$v:color-primary"
+              "fill": "$v:品牌主色"
             },
             {
               "type": "ref",
@@ -118,7 +118,7 @@
           ],
           "x": 0,
           "y": 0,
-          "fill": "$v:color-paper",
+          "fill": "$v:頁面背景",
           "layout": "vertical",
           "gap": 24,
           "padding": 24
@@ -148,9 +148,9 @@
               "id": "m0084",
               "content": "03  訂單確認頁",
               "fontSize": 14,
-              "fontFamily": "$v:font-body",
+              "fontFamily": "$v:內文字型",
               "fontWeight": "700",
-              "fill": "$v:color-primary"
+              "fill": "$v:品牌主色"
             },
             {
               "type": "ref",
@@ -180,7 +180,7 @@
           ],
           "x": 0,
           "y": 0,
-          "fill": "$v:color-paper",
+          "fill": "$v:頁面背景",
           "layout": "vertical",
           "gap": 24,
           "padding": 24

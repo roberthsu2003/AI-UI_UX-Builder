@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 739" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<rect width="100%" height="100%" fill="#F3F6F4"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
+<g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>都是 14，為什麼要分成兩個變數？</title><desc>從左邊的物件開始，沿箭頭找中文變數。內距控制留白，圓角控制外框弧度。</desc>
+<rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
+<path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
+<path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">都是 14，為什麼要分成兩個變數？</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">從左邊的物件開始，沿箭頭找中文變數。內距控制留白，圓角控制外框弧度。</text>
+<rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">山城小旅行  /  綁定示意</text>
+<rect x="32" y="164" width="1136" height="218" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="58" y="183" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="75" y="208" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="105" y="210" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">預約按鈕</text>
+<rect x="76" y="251" width="312" height="76" rx="38" fill="#2F6B4F" stroke="none" stroke-width="1"/>
+<text x="232.0" y="296.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">預約行程</text>
+<rect x="116" y="251" width="232" height="14" rx="0" fill="#FFE6BE" stroke="none" stroke-width="1"/>
+<rect x="116" y="313" width="232" height="14" rx="0" fill="#FFE6BE" stroke="none" stroke-width="1"/>
+<text x="232" y="360" font-size="18" font-weight="500" fill="#51665F" text-anchor="middle">橘色帶標示上下內距</text>
+<path d="M412 284H485" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="507" y="224" width="262" height="116" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="638" y="271" font-size="26" font-weight="700" fill="#2F6B4F" text-anchor="middle">按鈕內距   14</text>
+<text x="638" y="314" font-size="17" font-weight="500" fill="#51665F" text-anchor="middle">button-primary.padding</text>
+<text x="799" y="267" font-size="21" font-weight="650" fill="#1F2A24" text-anchor="start">改成 18，按鈕的內距改變。</text>
+<text x="799" y="311" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">選取按鈕外框，檢查內距。</text>
+<rect x="32" y="403" width="1136" height="218" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="58" y="422" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
+<text x="75" y="447" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="105" y="449" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">行程卡片</text>
+<rect x="75" y="479" width="316" height="112" rx="14" fill="#FAF8F3" stroke="#D8E2DD" stroke-width="2"/>
+<text x="100" y="525" font-size="22" font-weight="700" fill="#1F2A24" text-anchor="start">北埔  /  老街擂茶散步</text>
+<text x="100" y="565" font-size="18" font-weight="500" fill="#51665F" text-anchor="start">4 小時　輕鬆　親子同行</text>
+<path d="M375 479q16 0 16 16" stroke="#235CB4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M412 523H485" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<rect x="507" y="463" width="262" height="116" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
+<text x="638" y="510" font-size="26" font-weight="700" fill="#2F6B4F" text-anchor="middle">中圓角   14</text>
+<text x="638" y="553" font-size="17" font-weight="500" fill="#51665F" text-anchor="middle">rounded.md</text>
+<text x="799" y="506" font-size="21" font-weight="650" fill="#1F2A24" text-anchor="start">保留 14，卡片弧度維持原樣。</text>
+<text x="799" y="550" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">選取卡片外框，檢查圓角。</text>
+<rect x="32" y="654" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
+<text x="55" y="693" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
+<text x="128" y="693" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">同樣地，卡片內距與卡片標題字級都是 20。請先看屬性用途，再確認綁定的變數名稱。</text>
+</g>
+</svg>
