@@ -1,12 +1,12 @@
 # 先用一段提示詞完成首頁
 
-第 02 章　[本章導覽](./README.md) ｜ **提示詞初稿** ｜ [建立設計庫](./02_建立設計庫.md) ｜ [套用與驗證](./03_套用與驗證.md)
+第 02 章　[本章導覽](./README.md) ｜ **無套用 DESIGN.md** ｜ [建立設計庫](./02_建立設計庫.md) ｜ [套用與驗證](./03_套用與驗證.md)
 
 ## 1　準備 A 版
 
 1. 在 Antigravity 開啟剛建立的「山城小旅行」資料夾。
 2. 在 pen.dev 選 `File → New File`，再選 `File → Save As…`，存成 **`website-A.pen`**。保留這個分頁開啟。
-3. 在 Antigravity 開新對話，貼上整段提示詞。初稿先讓代理自己選配色和字型。
+3. 在 Antigravity 開新對話，貼上整段提示詞。A 版不套用 `DESIGN.md`，先讓代理自己選配色和字型。
 
 ```text
 請用 pencil MCP 確認目前開啟的是 website-A.pen，檔名不符就停止。
