@@ -1,0 +1,106 @@
+.標題元件 {
+  font-family: var(--內文字型);
+  font-size: var(--標題字級);
+  font-weight: var(--標題字重);
+  letter-spacing: var(--標題字距);
+  line-height: var(--標題行高);
+  color: var(--主要文字);
+}
+
+.內文元件 {
+  font-family: var(--內文字型);
+  font-size: var(--內文字級);
+  font-weight: var(--內文字重);
+  letter-spacing: var(--內文字距);
+  line-height: var(--內文行高);
+  color: var(--主要文字);
+}
+
+.輔助文字元件 {
+  font-family: var(--內文字型);
+  font-size: var(--輔助文字字級);
+  font-weight: var(--輔助文字字重);
+  letter-spacing: var(--輔助文字字距);
+  line-height: var(--輔助文字行高);
+  color: var(--飲品標記);
+}
+
+.品牌文字元件 {
+  font-family: var(--內文字型);
+  font-size: var(--品牌文字字級);
+  font-weight: var(--品牌文字字重);
+  letter-spacing: var(--品牌文字字距);
+  line-height: var(--品牌文字行高);
+  color: var(--品牌主色);
+}
+
+.門市文字元件 {
+  font-family: var(--內文字型);
+  font-size: var(--門市文字字級);
+  font-weight: var(--門市文字字重);
+  letter-spacing: var(--門市文字字距);
+  line-height: var(--門市文字行高);
+  color: var(--主要文字);
+}
+
+.頁面名稱元件 {
+  font-family: var(--內文字型);
+  font-size: var(--頁面名稱字級);
+  font-weight: var(--頁面名稱字重);
+  letter-spacing: var(--頁面名稱字距);
+  line-height: var(--頁面名稱行高);
+  color: var(--品牌主色);
+}
+
+.按鈕文字元件 {
+  font-family: var(--內文字型);
+  font-size: var(--按鈕文字字級);
+  font-weight: var(--按鈕文字字重);
+  letter-spacing: var(--按鈕文字字距);
+  line-height: var(--按鈕文字行高);
+  color: var(--卡片與反白文字);
+}
+
+
+.品牌列 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 56px;
+}
+.飲品卡片 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: var(--卡片內距);
+  background: var(--卡片與反白文字);
+  border-radius: 18px;
+}
+.店長推薦標籤 {
+  display: grid;
+  place-items: center;
+  min-width: 96px;
+  min-height: 32px;
+  background: #FFF0D6;
+  border-radius: 16px;
+}
+.店長推薦標籤[hidden] { display: none; }
+.主要按鈕 {
+  display: grid;
+  place-items: center;
+  padding: 8px 16px;
+  min-height: 56px;
+  background: var(--品牌主色);
+  border-radius: var(--按鈕圓角);
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+}
+.主要按鈕:hover { background: #24553F; }
+.主要按鈕:active { background: #183D2C; }
+.主要按鈕:focus-visible { outline: 3px solid var(--飲品標記); outline-offset: 4px; }
+.主要按鈕:disabled { background: #DFE4E2; color: #46554F; cursor: not-allowed; }
+.主要按鈕[aria-busy="true"] { cursor: wait; }

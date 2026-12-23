@@ -31,7 +31,7 @@
   <path d="M280,320 L380,420" stroke="#7A847E" stroke-width="2.5" fill="none" marker-end="url(#arrow)" />
   <rect x="385" y="330" width="380" height="170" rx="16" fill="#FAF8F3" stroke="#E3DED3" stroke-width="2" />
   <text x="575" y="366" text-anchor="middle" font-size="18" font-weight="700" fill="#1F2A24">02　請代理輸出網頁</text>
-  <text x="575" y="400" text-anchor="middle" font-size="14" fill="#1F2A24">讀設計稿＋DESIGN.md → site/index.html</text>
+  <text x="575" y="400" text-anchor="middle" font-size="14" fill="#1F2A24">讀設計庫、首頁與 DESIGN.md → 首頁與三份樣式表</text>
   <text x="575" y="432" text-anchor="middle" font-size="14" fill="#2F6B4F">✓ 指定網頁字型、圖示與手機版排法</text>
   <text x="575" y="460" text-anchor="middle" font-size="14" fill="#B3261E">△ 代理是轉寫，要逐區比對</text>
   <text x="575" y="484" text-anchor="middle" font-size="13" fill="#5B665F">適合當成正式網頁的起點</text>
@@ -47,5 +47,5 @@
   <text x="1020" y="362" text-anchor="middle" font-size="13" fill="#5B665F">有差異 → 回設計稿或請代理修</text>
 
   <rect x="40" y="530" width="1120" height="46" rx="12" fill="#F6F4EE" />
-  <text x="600" y="559" text-anchor="middle" font-size="16" fill="#1F2A24">先用內建輸出看清楚轉換的限制，再請代理補齊，兩份結果都用同一套方法驗收</text>
+  <text x="600" y="559" text-anchor="middle" font-size="16" fill="#1F2A24">內建匯出供快速預覽。正式交付時，請代理讀取設計庫並驗證共用樣式。</text>
 </svg>

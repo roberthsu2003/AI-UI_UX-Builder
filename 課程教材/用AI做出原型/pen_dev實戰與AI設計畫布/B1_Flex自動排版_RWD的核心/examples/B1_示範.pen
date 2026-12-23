@@ -1,0 +1,719 @@
+{
+  "version": "2.28",
+  "variables": {
+    "品牌主色": {
+      "type": "color",
+      "value": "#2563EB"
+    },
+    "主要文字": {
+      "type": "color",
+      "value": "#111827"
+    },
+    "頁面背景": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "次要背景": {
+      "type": "color",
+      "value": "#F1F5F9"
+    },
+    "淺品牌色": {
+      "type": "color",
+      "value": "#DBEAFE"
+    },
+    "內文字型": {
+      "type": "string",
+      "value": "Noto Sans TC"
+    },
+    "卡片間距": {
+      "type": "number",
+      "value": 24
+    }
+  },
+  "children": [
+    {
+      "type": "page",
+      "name": "LearnHub  /  B1",
+      "id": "page",
+      "children": [
+        {
+          "type": "frame",
+          "name": "示範區",
+          "id": "stage",
+          "children": [
+            {
+              "type": "text",
+              "name": "章名",
+              "id": "n54",
+              "content": "LearnHub    /    B1",
+              "fontFamily": "$內文字型",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "fill": "$品牌主色",
+              "lineHeight": 1.4
+            },
+            {
+              "type": "text",
+              "name": "主題",
+              "id": "n55",
+              "content": "導覽列的兩端對齊與課程列的固定間距",
+              "fontFamily": "$內文字型",
+              "fontSize": 31,
+              "fontWeight": "600",
+              "fill": "$主要文字",
+              "lineHeight": 1.4
+            },
+            {
+              "type": "frame",
+              "name": "Navbar - Desktop",
+              "id": "n12",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "Logo",
+                  "id": "n1",
+                  "content": "LearnHub",
+                  "fontFamily": "$內文字型",
+                  "fontSize": 22,
+                  "fontWeight": "600",
+                  "fill": "$品牌主色",
+                  "lineHeight": 1.4
+                },
+                {
+                  "type": "frame",
+                  "name": "連結群組",
+                  "id": "n6",
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "課程",
+                      "id": "n2",
+                      "content": "課程",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "fill": "$主要文字",
+                      "lineHeight": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "name": "講師",
+                      "id": "n3",
+                      "content": "講師",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "fill": "$主要文字",
+                      "lineHeight": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "name": "價格",
+                      "id": "n4",
+                      "content": "價格",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "fill": "$主要文字",
+                      "lineHeight": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "name": "部落格",
+                      "id": "n5",
+                      "content": "部落格",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "fill": "$主要文字",
+                      "lineHeight": 1.4
+                    }
+                  ],
+                  "width": "fit_content",
+                  "layout": "horizontal",
+                  "gap": 32,
+                  "padding": 0,
+                  "alignItems": "center"
+                },
+                {
+                  "type": "frame",
+                  "name": "按鈕群組",
+                  "id": "n11",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "name": "登入",
+                      "id": "n8",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "Label",
+                          "id": "n7",
+                          "content": "登入",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fit_content",
+                      "layout": "horizontal",
+                      "gap": 12,
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "cornerRadius": 8,
+                      "fill": "$淺品牌色"
+                    },
+                    {
+                      "type": "frame",
+                      "name": "免費試用",
+                      "id": "n10",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "Label",
+                          "id": "n9",
+                          "content": "免費試用",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "fill": "#FFFFFF",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fit_content",
+                      "layout": "horizontal",
+                      "gap": 12,
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "cornerRadius": 8,
+                      "fill": "$品牌主色"
+                    }
+                  ],
+                  "width": "fit_content",
+                  "layout": "horizontal",
+                  "gap": 12,
+                  "padding": 0,
+                  "alignItems": "center"
+                }
+              ],
+              "width": 1440,
+              "layout": "horizontal",
+              "gap": 12,
+              "padding": [
+                0,
+                48
+              ],
+              "alignItems": "center",
+              "height": 72,
+              "justifyContent": "space_between",
+              "fill": "$頁面背景"
+            },
+            {
+              "type": "frame",
+              "name": "Navbar - Phone",
+              "id": "n15",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "Logo",
+                  "id": "n13",
+                  "content": "LearnHub",
+                  "fontFamily": "$內文字型",
+                  "fontSize": 22,
+                  "fontWeight": "600",
+                  "fill": "$品牌主色",
+                  "lineHeight": 1.4
+                },
+                {
+                  "type": "text",
+                  "name": "Menu",
+                  "id": "n14",
+                  "content": "☰",
+                  "fontFamily": "$內文字型",
+                  "fontSize": 22,
+                  "fontWeight": "600",
+                  "fill": "$主要文字",
+                  "lineHeight": 1.4
+                }
+              ],
+              "width": 390,
+              "layout": "horizontal",
+              "gap": 12,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "height": 64,
+              "justifyContent": "space_between",
+              "fill": "$頁面背景"
+            },
+            {
+              "type": "frame",
+              "name": "1440 課程區",
+              "id": "n27",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "區塊標題",
+                  "id": "n26",
+                  "content": "1440  /  精選課程",
+                  "fontFamily": "$內文字型",
+                  "fontSize": 22,
+                  "fontWeight": "600",
+                  "fill": "$主要文字",
+                  "lineHeight": 1.4
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Row",
+                  "id": "n25",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "name": "介面設計基礎",
+                      "id": "n18",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "課程名稱",
+                          "id": "n16",
+                          "content": "介面設計基礎",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 19,
+                          "fontWeight": "600",
+                          "fill": "$主要文字",
+                          "lineHeight": 1.4
+                        },
+                        {
+                          "type": "text",
+                          "name": "分類",
+                          "id": "n17",
+                          "content": "設計學院",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "fill": "$頁面背景",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "name": "網頁排版實作",
+                      "id": "n21",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "課程名稱",
+                          "id": "n19",
+                          "content": "網頁排版實作",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 19,
+                          "fontWeight": "600",
+                          "fill": "$主要文字",
+                          "lineHeight": 1.4
+                        },
+                        {
+                          "type": "text",
+                          "name": "分類",
+                          "id": "n20",
+                          "content": "設計學院",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "fill": "$頁面背景",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "name": "設計系統入門",
+                      "id": "n24",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "課程名稱",
+                          "id": "n22",
+                          "content": "設計系統入門",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 19,
+                          "fontWeight": "600",
+                          "fill": "$主要文字",
+                          "lineHeight": 1.4
+                        },
+                        {
+                          "type": "text",
+                          "name": "分類",
+                          "id": "n23",
+                          "content": "設計學院",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "fill": "$頁面背景",
+                      "cornerRadius": 12
+                    }
+                  ],
+                  "width": "fill_container",
+                  "layout": "horizontal",
+                  "gap": "$卡片間距",
+                  "padding": 0,
+                  "alignItems": "center"
+                }
+              ],
+              "width": 1440,
+              "layout": "vertical",
+              "gap": "$卡片間距",
+              "padding": [
+                16,
+                80
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "768 課程區",
+              "id": "n41",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "區塊標題",
+                  "id": "n40",
+                  "content": "768  /  精選課程",
+                  "fontFamily": "$內文字型",
+                  "fontSize": 22,
+                  "fontWeight": "600",
+                  "fill": "$主要文字",
+                  "lineHeight": 1.4
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Row",
+                  "id": "n38",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "name": "介面設計基礎",
+                      "id": "n30",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "課程名稱",
+                          "id": "n28",
+                          "content": "介面設計基礎",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 19,
+                          "fontWeight": "600",
+                          "fill": "$主要文字",
+                          "lineHeight": 1.4
+                        },
+                        {
+                          "type": "text",
+                          "name": "分類",
+                          "id": "n29",
+                          "content": "設計學院",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "fill": "$頁面背景",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "name": "網頁排版實作",
+                      "id": "n33",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "課程名稱",
+                          "id": "n31",
+                          "content": "網頁排版實作",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 19,
+                          "fontWeight": "600",
+                          "fill": "$主要文字",
+                          "lineHeight": 1.4
+                        },
+                        {
+                          "type": "text",
+                          "name": "分類",
+                          "id": "n32",
+                          "content": "設計學院",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "fill": "$頁面背景",
+                      "cornerRadius": 12
+                    }
+                  ],
+                  "width": "fill_container",
+                  "layout": "horizontal",
+                  "gap": "$卡片間距",
+                  "padding": 0,
+                  "alignItems": "center"
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Row",
+                  "id": "n39",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "name": "設計系統入門",
+                      "id": "n36",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "課程名稱",
+                          "id": "n34",
+                          "content": "設計系統入門",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 19,
+                          "fontWeight": "600",
+                          "fill": "$主要文字",
+                          "lineHeight": 1.4
+                        },
+                        {
+                          "type": "text",
+                          "name": "分類",
+                          "id": "n35",
+                          "content": "設計學院",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "fill": "$頁面背景",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "name": "空白欄",
+                      "id": "n37",
+                      "children": [],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 0,
+                      "height": 1
+                    }
+                  ],
+                  "width": "fill_container",
+                  "layout": "horizontal",
+                  "gap": "$卡片間距",
+                  "padding": 0,
+                  "alignItems": "center"
+                }
+              ],
+              "width": 768,
+              "layout": "vertical",
+              "gap": "$卡片間距",
+              "padding": [
+                16,
+                40
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "390 課程區",
+              "id": "n53",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "區塊標題",
+                  "id": "n52",
+                  "content": "390  /  精選課程",
+                  "fontFamily": "$內文字型",
+                  "fontSize": 22,
+                  "fontWeight": "600",
+                  "fill": "$主要文字",
+                  "lineHeight": 1.4
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Row",
+                  "id": "n51",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "name": "介面設計基礎",
+                      "id": "n44",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "課程名稱",
+                          "id": "n42",
+                          "content": "介面設計基礎",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 19,
+                          "fontWeight": "600",
+                          "fill": "$主要文字",
+                          "lineHeight": 1.4
+                        },
+                        {
+                          "type": "text",
+                          "name": "分類",
+                          "id": "n43",
+                          "content": "設計學院",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "fill": "$頁面背景",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "name": "網頁排版實作",
+                      "id": "n47",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "課程名稱",
+                          "id": "n45",
+                          "content": "網頁排版實作",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 19,
+                          "fontWeight": "600",
+                          "fill": "$主要文字",
+                          "lineHeight": 1.4
+                        },
+                        {
+                          "type": "text",
+                          "name": "分類",
+                          "id": "n46",
+                          "content": "設計學院",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "fill": "$頁面背景",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "name": "設計系統入門",
+                      "id": "n50",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "課程名稱",
+                          "id": "n48",
+                          "content": "設計系統入門",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 19,
+                          "fontWeight": "600",
+                          "fill": "$主要文字",
+                          "lineHeight": 1.4
+                        },
+                        {
+                          "type": "text",
+                          "name": "分類",
+                          "id": "n49",
+                          "content": "設計學院",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "fill": "$品牌主色",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "fill": "$頁面背景",
+                      "cornerRadius": 12
+                    }
+                  ],
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$卡片間距",
+                  "padding": 0
+                }
+              ],
+              "width": 390,
+              "layout": "vertical",
+              "gap": "$卡片間距",
+              "padding": [
+                16,
+                20
+              ]
+            }
+          ],
+          "width": 1520,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 40,
+          "fill": "$次要背景",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    }
+  ]
+}

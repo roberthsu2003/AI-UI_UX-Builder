@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4171BA"/></marker></defs>
+<title id="title">從按鈕追到共用樣式表</title><desc id="desc">由畫面往回找設定。先看元素使用的類別，再查樣式從哪裡取得顏色。測試品牌色時先把滑鼠移開。懸停狀態讀取另一個變數「主色懸停」。</desc>
+<rect x="36" y="28" width="78" height="48" rx="10" fill="#2563EB" />
+<text x="75.0" y="60" text-anchor="middle" fill="white" font-size="20" font-weight="650">B6</text>
+<text x="136" y="63" text-anchor="start" fill="#142B4B" font-size="31" font-weight="750">從按鈕追到共用樣式表</text>
+<text x="38" y="111" text-anchor="start" fill="#435673" font-size="22" font-weight="500">由畫面往回找設定。先看元素使用的類別，再查樣式從哪裡取得顏色。</text>
+<rect x="32" y="140" width="1056" height="368" rx="20" fill="#F2F6FC" />
+<rect x="64" y="164" width="990" height="85" rx="14" fill="#FFFFFF" />
+<text x="94" y="199" text-anchor="start" fill="#1E40AF" font-size="21" font-weight="700">網頁元素</text>
+<text x="94" y="229" text-anchor="start" fill="#475569" font-size="18" font-weight="500">index.html</text>
+<text x="322" y="216" text-anchor="start" fill="#172B49" font-size="21" font-weight="600">class=&quot;按鈕 按鈕--主要&quot;</text>
+<rect x="864" y="182" width="158" height="48" rx="10" fill="#2563EB" />
+<text x="943.0" y="214" text-anchor="middle" fill="white" font-size="20" font-weight="650">立即報名</text>
+<path d="M295 236 v48" fill="none" stroke="#4171BA" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="64" y="279" width="990" height="85" rx="14" fill="#FFFFFF" />
+<text x="94" y="314" text-anchor="start" fill="#1E40AF" font-size="21" font-weight="700">元件樣式</text>
+<text x="94" y="344" text-anchor="start" fill="#475569" font-size="18" font-weight="500">components.css</text>
+<text x="322" y="331" text-anchor="start" fill="#172B49" font-size="21" font-weight="600">.按鈕--主要 { background: var(--品牌主色); }</text>
+<path d="M295 351 v48" fill="none" stroke="#4171BA" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="64" y="394" width="990" height="85" rx="14" fill="#FFFFFF" />
+<text x="94" y="429" text-anchor="start" fill="#1E40AF" font-size="21" font-weight="700">共用變數</text>
+<text x="94" y="459" text-anchor="start" fill="#475569" font-size="18" font-weight="500">variables.css</text>
+<text x="322" y="446" text-anchor="start" fill="#172B49" font-size="21" font-weight="600">:root { --品牌主色: #2563EB; }</text>
+<rect x="32" y="532" width="1056" height="64" rx="14" fill="#E5F6F0" />
+<text x="560" y="572" text-anchor="middle" fill="#115E50" font-size="20" font-weight="650">測試品牌色時先把滑鼠移開。懸停狀態讀取另一個變數「主色懸停」。</text>
+</svg>

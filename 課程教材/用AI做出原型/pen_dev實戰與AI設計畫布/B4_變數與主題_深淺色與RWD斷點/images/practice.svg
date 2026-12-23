@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4171BA"/></marker></defs>
+<title id="title">同一個元件，三條主題軸</title><desc id="desc">每次只切換一條軸。先預測哪個屬性會變，再對照畫面。主題會換值，排列方向仍由框架控制。深色模式和綠色品牌可以同時使用。</desc>
+<rect x="36" y="28" width="78" height="48" rx="10" fill="#2563EB" />
+<text x="75.0" y="60" text-anchor="middle" fill="white" font-size="20" font-weight="650">B4</text>
+<text x="136" y="63" text-anchor="start" fill="#142B4B" font-size="31" font-weight="750">同一個元件，三條主題軸</text>
+<text x="38" y="111" text-anchor="start" fill="#435673" font-size="22" font-weight="500">每次只切換一條軸。先預測哪個屬性會變，再對照畫面。</text>
+<rect x="32" y="140" width="1056" height="368" rx="20" fill="#F2F6FC" />
+<text x="64" y="196" text-anchor="start" fill="#1E40AF" font-size="21" font-weight="700">裝置（device）</text>
+<text x="64" y="231" text-anchor="start" fill="#475569" font-size="19" font-weight="500">$主標題字級</text>
+<rect x="310.0" y="161" width="233.0" height="85" rx="14" fill="#DBEAFE" />
+<text x="426.5" y="213" text-anchor="middle" fill="#111827" font-size="32" font-weight="650">桌機 56</text>
+<rect x="555.0" y="161" width="233.0" height="85" rx="14" fill="#DBEAFE" />
+<text x="671.5" y="213" text-anchor="middle" fill="#111827" font-size="26" font-weight="650">平板 44</text>
+<rect x="800.0" y="161" width="233.0" height="85" rx="14" fill="#DBEAFE" />
+<text x="916.5" y="213" text-anchor="middle" fill="#111827" font-size="21" font-weight="650">手機 32</text>
+<text x="64" y="309" text-anchor="start" fill="#1E40AF" font-size="21" font-weight="700">模式（mode）</text>
+<text x="64" y="344" text-anchor="start" fill="#475569" font-size="19" font-weight="500">$主要文字</text>
+<rect x="310.0" y="274" width="355.5" height="85" rx="14" fill="#FFFFFF" />
+<text x="487.75" y="326" text-anchor="middle" fill="#111827" font-size="20" font-weight="650">淺色模式　#111827</text>
+<rect x="677.5" y="274" width="355.5" height="85" rx="14" fill="#0F172A" />
+<text x="855.25" y="326" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="650">深色模式　#F1F5F9</text>
+<text x="64" y="422" text-anchor="start" fill="#1E40AF" font-size="21" font-weight="700">品牌（brand）</text>
+<text x="64" y="457" text-anchor="start" fill="#475569" font-size="19" font-weight="500">$品牌主色</text>
+<rect x="310.0" y="387" width="355.5" height="85" rx="14" fill="#2563EB" />
+<text x="487.75" y="439" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="650">藍色品牌</text>
+<rect x="677.5" y="387" width="355.5" height="85" rx="14" fill="#047857" />
+<text x="855.25" y="439" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="650">綠色品牌</text>
+<rect x="32" y="532" width="1056" height="64" rx="14" fill="#E5F6F0" />
+<text x="560" y="572" text-anchor="middle" fill="#115E50" font-size="20" font-weight="650">主題會換值，排列方向仍由框架控制。深色模式和綠色品牌可以同時使用。</text>
+</svg>

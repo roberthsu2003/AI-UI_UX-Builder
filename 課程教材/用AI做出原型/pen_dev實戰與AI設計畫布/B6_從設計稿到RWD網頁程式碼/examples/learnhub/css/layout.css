@@ -1,0 +1,43 @@
+/* ---------- 基本設定 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--內文字型);
+  font-size: var(--內文字級);
+  line-height: 1.6;
+  color: var(--主要文字);
+  background: var(--頁面背景);
+}
+img { display: block; max-width: 100%; }
+h1, h2, h3, p { margin: 0; }
+.容器 { max-width: 1440px; margin: 0 auto; padding: 0 var(--水平內距); }
+.區塊 { padding: var(--區塊間距) 0; }
+.區塊--次要 { background: var(--次要背景); }
+.區塊__標題 { font-size: var(--區塊標題字級); line-height: 1.25; margin-bottom: 40px; }
+
+/* ---------- 區塊：Hero（horizontal → vertical） ---------- */
+.主視覺__內容區 { display: flex; align-items: center; gap: 64px; }
+.主視覺__內容, .主視覺__圖片 { flex: 1; min-width: 0; }   /* fill_container */
+.主視覺__內容 { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.主視覺__標題 { font-size: var(--主標題字級); line-height: 1.15; letter-spacing: -0.5px; }
+.主視覺__說明 { color: var(--次要文字); }
+.主視覺__操作區 { display: flex; gap: 12px; flex-wrap: wrap; }
+.主視覺__圖片 { height: 460px; border-radius: var(--大圓角); background: var(--邊框色); }
+
+@media (max-width: 1023px) {
+  .主視覺__內容區 { flex-direction: column; align-items: stretch; gap: 40px; }
+  .主視覺__圖片 { flex: none; height: 320px; }
+}
+@media (max-width: 767px) {
+  .主視覺__圖片 { height: 240px; }
+  .主視覺__操作區 { flex-direction: column; align-self: stretch; }
+  .主視覺__操作區 .按鈕 { width: 100%; }
+}
+
+/* ---------- 元件：CourseCard；區塊：Courses（3 → 2 → 1 欄） ---------- */
+.課程格線 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--卡片間距); }
+@media (max-width: 1023px) { .課程格線 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px)  { .課程格線 { grid-template-columns: 1fr; } }
+
+.方案格線 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--卡片間距); align-items: start; }
+@media (max-width: 1023px) { .方案格線 { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; } }

@@ -1,0 +1,413 @@
+{
+  "version": "2.28",
+  "variables": {
+    "品牌主色": {
+      "type": "color",
+      "value": "#2563EB"
+    },
+    "主要文字": {
+      "type": "color",
+      "value": "#111827"
+    },
+    "頁面背景": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "次要背景": {
+      "type": "color",
+      "value": "#F9FAFB"
+    },
+    "淺品牌色": {
+      "type": "color",
+      "value": "#DBEAFE"
+    },
+    "內文字型": {
+      "type": "string",
+      "value": "Noto Sans TC"
+    },
+    "主色懸停": {
+      "type": "color",
+      "value": "#1D4ED8"
+    },
+    "次要文字": {
+      "type": "color",
+      "value": "#6B7280"
+    },
+    "邊框色": {
+      "type": "color",
+      "value": "#E5E7EB"
+    },
+    "小圓角": {
+      "type": "number",
+      "value": 8
+    },
+    "中圓角": {
+      "type": "number",
+      "value": 12
+    },
+    "大圓角": {
+      "type": "number",
+      "value": 20
+    },
+    "警示色": {
+      "type": "color",
+      "value": "#DC2626"
+    },
+    "成功色": {
+      "type": "color",
+      "value": "#16A34A"
+    },
+    "陰影模糊": {
+      "type": "number",
+      "value": 16
+    },
+    "背景模糊": {
+      "type": "number",
+      "value": 12
+    }
+  },
+  "children": [
+    {
+      "type": "page",
+      "name": "LearnHub  /  B5",
+      "id": "page",
+      "children": [
+        {
+          "type": "frame",
+          "name": "示範區",
+          "id": "stage",
+          "children": [
+            {
+              "type": "text",
+              "name": "章名",
+              "id": "n22",
+              "content": "LearnHub    /    B5",
+              "fontFamily": "$內文字型",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "fill": "$品牌主色",
+              "lineHeight": 1.4
+            },
+            {
+              "type": "text",
+              "name": "主題",
+              "id": "n23",
+              "content": "背景填色與卡片陰影",
+              "fontFamily": "$內文字型",
+              "fontSize": 31,
+              "fontWeight": "600",
+              "fill": "$主要文字",
+              "lineHeight": 1.4
+            },
+            {
+              "type": "frame",
+              "name": "Hero - Photo",
+              "id": "n9",
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "Navbar",
+                  "id": "n3",
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "Logo",
+                      "id": "n1",
+                      "content": "LearnHub",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "fill": "#FFFFFF",
+                      "lineHeight": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "name": "Menu",
+                      "id": "n2",
+                      "content": "課程    /    價格",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "fill": "#FFFFFF",
+                      "lineHeight": 1.4
+                    }
+                  ],
+                  "width": "fill_container",
+                  "layout": "horizontal",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "fill": "#FFFFFF22",
+                  "effect": {
+                    "type": "background_blur",
+                    "radius": "$背景模糊"
+                  },
+                  "height": 64,
+                  "justifyContent": "space_between"
+                },
+                {
+                  "type": "frame",
+                  "name": "主視覺文案",
+                  "id": "n8",
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "Title",
+                      "id": "n4",
+                      "content": "讓設計成為你的專長",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 40,
+                      "fontWeight": "600",
+                      "fill": "#FFFFFF",
+                      "lineHeight": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "name": "Subtitle",
+                      "id": "n5",
+                      "content": "秋季班  /  線上課程",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 19,
+                      "fontWeight": "600",
+                      "fill": "#E0E7FF",
+                      "lineHeight": 1.4
+                    },
+                    {
+                      "type": "frame",
+                      "name": "立即報名",
+                      "id": "n7",
+                      "children": [
+                        {
+                          "type": "text",
+                          "name": "Label",
+                          "id": "n6",
+                          "content": "立即報名",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "fill": "#FFFFFF",
+                          "lineHeight": 1.4
+                        }
+                      ],
+                      "width": "fit_content",
+                      "layout": "horizontal",
+                      "gap": 12,
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "cornerRadius": 8,
+                      "fill": "$品牌主色"
+                    }
+                  ],
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 36
+                }
+              ],
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 0,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "rotation": 35,
+                "colors": [
+                  {
+                    "color": "#273878",
+                    "position": 0
+                  },
+                  {
+                    "color": "#0F172A",
+                    "position": 1
+                  }
+                ]
+              },
+              "height": 364,
+              "cornerRadius": 20
+            },
+            {
+              "type": "text",
+              "name": "小標",
+              "id": "n19",
+              "content": "比較陰影層級",
+              "fontFamily": "$內文字型",
+              "fontSize": 22,
+              "fontWeight": "600",
+              "fill": "$主要文字",
+              "lineHeight": 1.4
+            },
+            {
+              "type": "frame",
+              "name": "三種陰影",
+              "id": "n20",
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "shadow-sm",
+                  "id": "n12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "層級",
+                      "id": "n10",
+                      "content": "貼近底面",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "fill": "$主要文字",
+                      "lineHeight": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "name": "對照",
+                      "id": "n11",
+                      "content": "小陰影",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "fill": "$品牌主色",
+                      "lineHeight": 1.4
+                    }
+                  ],
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "fill": "$頁面背景",
+                  "cornerRadius": "$中圓角",
+                  "effect": {
+                    "type": "shadow",
+                    "offset": {
+                      "x": 0,
+                      "y": 2
+                    },
+                    "blur": 4,
+                    "color": "#0F172A14"
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "shadow-md",
+                  "id": "n15",
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "層級",
+                      "id": "n13",
+                      "content": "輕微浮起",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "fill": "$主要文字",
+                      "lineHeight": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "name": "對照",
+                      "id": "n14",
+                      "content": "共用陰影模糊",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "fill": "$品牌主色",
+                      "lineHeight": 1.4
+                    }
+                  ],
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "fill": "$頁面背景",
+                  "cornerRadius": "$中圓角",
+                  "effect": {
+                    "type": "shadow",
+                    "offset": {
+                      "x": 0,
+                      "y": 8
+                    },
+                    "blur": "$陰影模糊",
+                    "color": "#0F172A1F"
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "shadow-lg",
+                  "id": "n18",
+                  "children": [
+                    {
+                      "type": "text",
+                      "name": "層級",
+                      "id": "n16",
+                      "content": "浮在上層",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "fill": "$主要文字",
+                      "lineHeight": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "name": "對照",
+                      "id": "n17",
+                      "content": "大陰影",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "fill": "$品牌主色",
+                      "lineHeight": 1.4
+                    }
+                  ],
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "fill": "$頁面背景",
+                  "cornerRadius": "$中圓角",
+                  "effect": {
+                    "type": "shadow",
+                    "offset": {
+                      "x": 0,
+                      "y": 20
+                    },
+                    "blur": 40,
+                    "color": "#0F172A29"
+                  }
+                }
+              ],
+              "width": "fill_container",
+              "layout": "horizontal",
+              "gap": 32,
+              "padding": 0,
+              "alignItems": "center"
+            },
+            {
+              "type": "text",
+              "name": "提示",
+              "id": "n21",
+              "content": "選取中間卡片，觀察陰影邊緣。",
+              "fontFamily": "$內文字型",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "fill": "$主要文字",
+              "lineHeight": 1.4
+            }
+          ],
+          "width": 1200,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 40,
+          "fill": "$次要背景",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    }
+  ]
+}

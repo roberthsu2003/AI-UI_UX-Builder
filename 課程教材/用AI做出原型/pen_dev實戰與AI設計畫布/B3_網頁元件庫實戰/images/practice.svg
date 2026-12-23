@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4171BA"/></marker></defs>
+<title id="title">沿著課程卡片找到變數</title><desc id="desc">從卡片外框往內找，辨認綁定位置、變數用途和影響範圍。改「中圓角」只影響卡片外框。若要讓按鈕也變圓，另改「小圓角」。</desc>
+<rect x="36" y="28" width="78" height="48" rx="10" fill="#2563EB" />
+<text x="75.0" y="60" text-anchor="middle" fill="white" font-size="20" font-weight="650">B3</text>
+<text x="136" y="63" text-anchor="start" fill="#142B4B" font-size="31" font-weight="750">沿著課程卡片找到變數</text>
+<text x="38" y="111" text-anchor="start" fill="#435673" font-size="22" font-weight="500">從卡片外框往內找，辨認綁定位置、變數用途和影響範圍。</text>
+<rect x="32" y="140" width="1056" height="368" rx="20" fill="#F2F6FC" />
+<rect x="66" y="166" width="398" height="318" rx="20" fill="white" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="86" y="186" width="358" height="90" rx="14" fill="#DBEAFE" />
+<text x="265" y="240" text-anchor="middle" fill="#1E40AF" font-size="22" font-weight="700">LearnHub　設計學院</text>
+<text x="96" y="321" text-anchor="start" fill="#111827" font-size="25" font-weight="700">網頁排版實作</text>
+<text x="96" y="360" text-anchor="start" fill="#6B7280" font-size="19" font-weight="500">陳老師</text>
+<text x="96" y="435" text-anchor="start" fill="#2563EB" font-size="22" font-weight="700">NT$ 1,600</text>
+<rect x="280" y="403" width="162" height="48" rx="10" fill="#2563EB" />
+<text x="361.0" y="435" text-anchor="middle" fill="white" font-size="20" font-weight="650">查看課程</text>
+<path d="M453 172 H485 V182 H590" fill="none" stroke="#4171BA" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="612" y="189" text-anchor="start" fill="#1E40AF" font-size="19" font-weight="700">卡片外框</text>
+<text x="760" y="189" text-anchor="start" fill="#172B49" font-size="20" font-weight="500">圓角 → $中圓角（12）</text>
+<path d="M437 235 H498 V250 H590" fill="none" stroke="#4171BA" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="612" y="257" text-anchor="start" fill="#1E40AF" font-size="19" font-weight="700">封面底色</text>
+<text x="760" y="257" text-anchor="start" fill="#172B49" font-size="20" font-weight="500">填色 → $淺品牌色</text>
+<path d="M262 314 H511 V318 H590" fill="none" stroke="#4171BA" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="612" y="325" text-anchor="start" fill="#1E40AF" font-size="19" font-weight="700">課程名稱</text>
+<text x="760" y="325" text-anchor="start" fill="#172B49" font-size="20" font-weight="500">填色 → $主要文字</text>
+<path d="M170 354 H524 V386 H590" fill="none" stroke="#4171BA" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="612" y="393" text-anchor="start" fill="#1E40AF" font-size="19" font-weight="700">講師名稱</text>
+<text x="760" y="393" text-anchor="start" fill="#172B49" font-size="20" font-weight="500">填色 → $次要文字</text>
+<path d="M442 428 H537 V454 H590" fill="none" stroke="#4171BA" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="612" y="461" text-anchor="start" fill="#1E40AF" font-size="19" font-weight="700">按鈕原件</text>
+<text x="760" y="461" text-anchor="start" fill="#172B49" font-size="20" font-weight="500">圓角 → $小圓角（8）</text>
+<rect x="32" y="532" width="1056" height="64" rx="14" fill="#E5F6F0" />
+<text x="560" y="572" text-anchor="middle" fill="#115E50" font-size="20" font-weight="650">改「中圓角」只影響卡片外框。若要讓按鈕也變圓，另改「小圓角」。</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4171BA"/></marker></defs>
+<title id="title">同樣三門課，換一種排列</title><desc id="desc">先扣掉左右內距與欄間距，再把剩餘寬度平均分給各欄。手機改用垂直排列。卡片間距仍是 24，只是方向改為上下。</desc>
+<rect x="36" y="28" width="78" height="48" rx="10" fill="#2563EB" />
+<text x="75.0" y="60" text-anchor="middle" fill="white" font-size="20" font-weight="650">B1</text>
+<text x="136" y="63" text-anchor="start" fill="#142B4B" font-size="31" font-weight="750">同樣三門課，換一種排列</text>
+<text x="38" y="111" text-anchor="start" fill="#435673" font-size="22" font-weight="500">先扣掉左右內距與欄間距，再把剩餘寬度平均分給各欄。</text>
+<rect x="32" y="140" width="1056" height="368" rx="20" fill="#F2F6FC" />
+<text x="58" y="202" text-anchor="start" fill="#183D75" font-size="21" font-weight="650">桌機 1440</text>
+<rect x="200" y="168" width="560" height="54" rx="6" fill="#FBD7A6" />
+<rect x="230.0" y="168" width="156.0" height="54" rx="5" fill="#2563EB" />
+<text x="308.0" y="203" text-anchor="middle" fill="white" font-size="20" font-weight="500">第 1 欄</text>
+<rect x="402.0" y="168" width="156.0" height="54" rx="5" fill="#2563EB" />
+<text x="480.0" y="203" text-anchor="middle" fill="white" font-size="20" font-weight="500">第 2 欄</text>
+<rect x="574.0" y="168" width="156.0" height="54" rx="5" fill="#2563EB" />
+<text x="652.0" y="203" text-anchor="middle" fill="white" font-size="20" font-weight="500">第 3 欄</text>
+<text x="480" y="251" text-anchor="middle" fill="#172B49" font-size="20" font-weight="500">(1440 − 160 − 48) ÷ 3 ≈ 411</text>
+<text x="910" y="191" text-anchor="middle" fill="#91440E" font-size="20" font-weight="650">每側內距 80</text>
+<text x="910" y="224" text-anchor="middle" fill="#172B49" font-size="18" font-weight="500">兩道間距，各 24</text>
+<text x="58" y="314" text-anchor="start" fill="#183D75" font-size="21" font-weight="650">平板 768</text>
+<rect x="200" y="280" width="560" height="54" rx="6" fill="#FBD7A6" />
+<rect x="230.0" y="280" width="242.0" height="54" rx="5" fill="#2563EB" />
+<text x="351.0" y="315" text-anchor="middle" fill="white" font-size="20" font-weight="500">第 1 欄</text>
+<rect x="488.0" y="280" width="242.0" height="54" rx="5" fill="#2563EB" />
+<text x="609.0" y="315" text-anchor="middle" fill="white" font-size="20" font-weight="500">第 2 欄</text>
+<text x="480" y="363" text-anchor="middle" fill="#172B49" font-size="20" font-weight="500">(768 − 80 − 24) ÷ 2 = 332</text>
+<text x="910" y="303" text-anchor="middle" fill="#91440E" font-size="20" font-weight="650">每側內距 40</text>
+<text x="910" y="336" text-anchor="middle" fill="#172B49" font-size="18" font-weight="500">一道間距，寬 24</text>
+<text x="58" y="426" text-anchor="start" fill="#183D75" font-size="21" font-weight="650">手機 390</text>
+<rect x="200" y="392" width="560" height="54" rx="6" fill="#FBD7A6" />
+<rect x="230.0" y="392" width="500.0" height="54" rx="5" fill="#2563EB" />
+<text x="480.0" y="427" text-anchor="middle" fill="white" font-size="20" font-weight="500">第 1 欄</text>
+<text x="480" y="475" text-anchor="middle" fill="#172B49" font-size="20" font-weight="500">390 − 40 = 350</text>
+<text x="910" y="415" text-anchor="middle" fill="#91440E" font-size="20" font-weight="650">每側內距 20</text>
+<text x="910" y="448" text-anchor="middle" fill="#172B49" font-size="18" font-weight="500">同一列沒有欄間距</text>
+<rect x="32" y="532" width="1056" height="64" rx="14" fill="#E5F6F0" />
+<text x="560" y="572" text-anchor="middle" fill="#115E50" font-size="20" font-weight="650">手機改用垂直排列。卡片間距仍是 24，只是方向改為上下。</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4171BA"/></marker></defs>
+<title id="title">陰影和背景模糊控制不同的地方</title><desc id="desc">先選中間卡片，看外框下方的陰影。再選導覽列，看背後的色塊。調整背景模糊前，先確認導覽列有半透明填色，且下方有可辨識的圖案。</desc>
+<rect x="36" y="28" width="78" height="48" rx="10" fill="#2563EB" />
+<text x="75.0" y="60" text-anchor="middle" fill="white" font-size="20" font-weight="650">B5</text>
+<text x="136" y="63" text-anchor="start" fill="#142B4B" font-size="31" font-weight="750">陰影和背景模糊控制不同的地方</text>
+<text x="38" y="111" text-anchor="start" fill="#435673" font-size="22" font-weight="500">先選中間卡片，看外框下方的陰影。再選導覽列，看背後的色塊。</text>
+<rect x="32" y="140" width="1056" height="368" rx="20" fill="#F2F6FC" />
+<defs><filter id="s0" x="-60%" y="-100%" width="220%" height="340%"><feDropShadow dx="0" dy="2" stdDeviation="2.0" flood-color="#0F172A" flood-opacity=".23"/></filter></defs>
+<rect x="74" y="180" width="298" height="102" rx="14" fill="white" filter="url(#s0)"/>
+<text x="223" y="222" text-anchor="middle" fill="#172B49" font-size="22" font-weight="700">小陰影</text>
+<text x="223" y="259" text-anchor="middle" fill="#172B49" font-size="19" font-weight="500">位移 2　模糊 4</text>
+<defs><filter id="s1" x="-60%" y="-100%" width="220%" height="340%"><feDropShadow dx="0" dy="8" stdDeviation="8.0" flood-color="#0F172A" flood-opacity=".23"/></filter></defs>
+<rect x="410" y="180" width="298" height="102" rx="14" fill="white" filter="url(#s1)"/>
+<text x="559" y="222" text-anchor="middle" fill="#172B49" font-size="22" font-weight="700">中陰影</text>
+<text x="559" y="259" text-anchor="middle" fill="#172B49" font-size="19" font-weight="500">位移 8　模糊 16</text>
+<defs><filter id="s2" x="-60%" y="-100%" width="220%" height="340%"><feDropShadow dx="0" dy="20" stdDeviation="20.0" flood-color="#0F172A" flood-opacity=".23"/></filter></defs>
+<rect x="746" y="180" width="298" height="102" rx="14" fill="white" filter="url(#s2)"/>
+<text x="895" y="222" text-anchor="middle" fill="#172B49" font-size="22" font-weight="700">大陰影</text>
+<text x="895" y="259" text-anchor="middle" fill="#172B49" font-size="19" font-weight="500">位移 20　模糊 40</text>
+<defs><filter id="blur"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<rect x="74" y="357" width="464" height="96" rx="14" fill="#17386A" />
+<g><circle cx="144" cy="405" r="35" fill="#53DAEB"/><circle cx="198" cy="405" r="26" fill="#FBBF24"/></g>
+<rect x="74" y="357" width="464" height="96" rx="14" fill="white" opacity=".12"/>
+<text x="383" y="413" text-anchor="middle" fill="white" font-size="22" font-weight="700">背景模糊 0</text>
+<rect x="579" y="357" width="464" height="96" rx="14" fill="#17386A" />
+<g filter="url(#blur)"><circle cx="649" cy="405" r="35" fill="#53DAEB"/><circle cx="703" cy="405" r="26" fill="#FBBF24"/></g>
+<rect x="579" y="357" width="464" height="96" rx="14" fill="white" opacity=".12"/>
+<text x="888" y="413" text-anchor="middle" fill="white" font-size="22" font-weight="700">背景模糊 12</text>
+<rect x="32" y="532" width="1056" height="64" rx="14" fill="#E5F6F0" />
+<text x="560" y="572" text-anchor="middle" fill="#115E50" font-size="20" font-weight="650">調整背景模糊前，先確認導覽列有半透明填色，且下方有可辨識的圖案。</text>
+</svg>
