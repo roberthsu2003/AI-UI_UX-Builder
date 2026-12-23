@@ -18,6 +18,7 @@
 <text x="1102" y="302" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
 <text x="782" y="350" font-size="19" font-weight="700" fill="#2F6B4F" text-anchor="start">02   飲品詳情頁</text>
 <rect x="778" y="374" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="790" y="394" width="88" height="29" rx="16" fill="#FFF0D6"/>
 <text x="798" y="414" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
 <text x="798" y="463" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">燕麥拿鐵</text>
 <text x="798" y="503" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中杯　微冰　無糖</text>

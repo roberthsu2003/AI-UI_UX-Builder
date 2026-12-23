@@ -18,6 +18,7 @@
 <text x="426" y="268" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
 <text x="106" y="316" font-size="19" font-weight="700" fill="#2F6B4F" text-anchor="start">02   飲品詳情頁</text>
 <rect x="102" y="340" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="114" y="360" width="88" height="29" rx="16" fill="#FFF0D6"/>
 <text x="122" y="380" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
 <text x="122" y="429" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">燕麥拿鐵</text>
 <text x="122" y="469" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中杯　微冰　無糖</text>
@@ -63,6 +64,6 @@
 <text x="88" y="710" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">它是單獨的頁名文字，沒有藍框。</text>
 <rect x="32" y="761" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
 <text x="55" y="800" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
-<text x="128" y="800" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">在設計庫第 05 區找這三個原件。即使一個元件裡有好幾行文字，它仍可以整組重複使用。</text>
+<text x="128" y="800" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">在設計庫第 04 區找這三個原件。即使一個元件裡有好幾行文字，它仍可以整組重複使用。</text>
 </g>
 </svg>

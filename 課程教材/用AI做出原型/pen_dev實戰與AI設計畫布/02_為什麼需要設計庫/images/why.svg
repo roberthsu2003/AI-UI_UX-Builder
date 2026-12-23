@@ -18,6 +18,7 @@
 <text x="372" y="208" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
 <text x="52" y="256" font-size="19" font-weight="700" fill="#2F6B4F" text-anchor="start">01   菜單頁</text>
 <rect x="48" y="280" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="60" y="300" width="88" height="29" rx="16" fill="#FFF0D6"/>
 <text x="68" y="320" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
 <text x="68" y="369" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">今日特選</text>
 <text x="68" y="409" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵　每杯 120 元</text>
@@ -28,6 +29,7 @@
 <text x="760" y="208" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
 <text x="440" y="256" font-size="19" font-weight="700" fill="#2F6B4F" text-anchor="start">02   飲品詳情頁</text>
 <rect x="436" y="280" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="448" y="300" width="88" height="29" rx="16" fill="#FFF0D6"/>
 <text x="456" y="320" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
 <text x="456" y="369" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">燕麥拿鐵</text>
 <text x="456" y="409" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">中杯　微冰　無糖</text>
@@ -38,6 +40,7 @@
 <text x="1148" y="208" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="end">中山店  /  自取</text>
 <text x="828" y="256" font-size="19" font-weight="700" fill="#2F6B4F" text-anchor="start">03   訂單確認頁</text>
 <rect x="824" y="280" width="328" height="164" rx="18" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="836" y="300" width="88" height="29" rx="16" fill="#FFF0D6"/>
 <text x="844" y="320" font-size="17" font-weight="650" fill="#A8601E" text-anchor="start">店長推薦</text>
 <text x="844" y="369" font-size="28" font-weight="750" fill="#1F2A24" text-anchor="start">核對餐點</text>
 <text x="844" y="409" font-size="17" font-weight="500" fill="#1F2A24" text-anchor="start">燕麥拿鐵 1 杯　共 120 元</text>

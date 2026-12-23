@@ -24,7 +24,7 @@
             },
             {
               "type": "frame",
-              "name": "品牌主色",
+              "name": "品牌主色展示列（請展開）",
               "id": "m0004",
               "width": 340,
               "children": [
@@ -96,7 +96,7 @@
             },
             {
               "type": "frame",
-              "name": "主要文字",
+              "name": "主要文字展示列（請展開）",
               "id": "m0009",
               "width": 340,
               "children": [
@@ -168,7 +168,7 @@
             },
             {
               "type": "frame",
-              "name": "頁面背景",
+              "name": "頁面背景展示列（請展開）",
               "id": "m0014",
               "width": 340,
               "children": [
@@ -240,7 +240,7 @@
             },
             {
               "type": "frame",
-              "name": "卡片與反白文字",
+              "name": "卡片與反白文字展示列（請展開）",
               "id": "m0019",
               "width": 340,
               "children": [
@@ -312,7 +312,7 @@
             },
             {
               "type": "frame",
-              "name": "飲品標記",
+              "name": "飲品標記展示列（請展開）",
               "id": "m0024",
               "width": 340,
               "children": [
@@ -410,7 +410,7 @@
             },
             {
               "type": "frame",
-              "name": "內文字型",
+              "name": "內文字型展示列（請展開）",
               "id": "m0030",
               "width": 340,
               "children": [
@@ -493,7 +493,7 @@
             },
             {
               "type": "frame",
-              "name": "標題字級",
+              "name": "標題字級展示列（請展開）",
               "id": "m0036",
               "width": 340,
               "children": [
@@ -866,7 +866,7 @@
             },
             {
               "type": "frame",
-              "name": "卡片內距",
+              "name": "卡片內距展示列（請展開）",
               "id": "m0042",
               "width": 340,
               "children": [
@@ -878,17 +878,21 @@
                   "children": [
                     {
                       "type": "frame",
-                      "name": "color-primary",
+                      "name": "內容區",
                       "id": "m0037",
-                      "width": "$卡片內距",
+                      "width": "fill_container",
                       "children": [],
-                      "height": 12,
-                      "fill": "$品牌主色"
+                      "height": "fill_container",
+                      "fill": "$品牌主色",
+                      "cornerRadius": 3
                     }
                   ],
-                  "height": 52,
+                  "height": 82,
                   "alignItems": "center",
-                  "justifyContent": "center"
+                  "justifyContent": "center",
+                  "padding": "$卡片內距",
+                  "fill": "#FFD9AE",
+                  "cornerRadius": 8
                 },
                 {
                   "type": "frame",
@@ -930,7 +934,7 @@
                       "type": "text",
                       "name": "卡片內距用途",
                       "id": "tc7Use",
-                      "content": "卡片四邊到內容的距離",
+                      "content": "選橘色外框，觀察四邊留白",
                       "fontSize": 15,
                       "fontFamily": "Noto Sans TC",
                       "fontWeight": "600",
@@ -948,7 +952,7 @@
             },
             {
               "type": "frame",
-              "name": "按鈕圓角",
+              "name": "按鈕圓角展示列（請展開）",
               "id": "m0047",
               "width": 340,
               "children": [
@@ -958,7 +962,7 @@
                   "id": "m0043",
                   "width": 82,
                   "children": [],
-                  "height": 40,
+                  "height": 56,
                   "fill": "$品牌主色",
                   "cornerRadius": "$按鈕圓角"
                 },
@@ -1030,125 +1034,15 @@
         },
         {
           "type": "frame",
-          "name": "04   可見度",
-          "id": "board4",
-          "width": 388,
-          "children": [
-            {
-              "type": "text",
-              "name": "04   可見度",
-              "id": "heading4",
-              "content": "04   可見度",
-              "fontSize": 23,
-              "fontFamily": "Noto Sans TC",
-              "fontWeight": "800",
-              "fill": "#183C33"
-            },
-            {
-              "type": "frame",
-              "name": "顯示飲品標記",
-              "id": "m0053",
-              "width": 340,
-              "children": [
-                {
-                  "type": "frame",
-                  "name": "顯示飲品標記樣本",
-                  "id": "m0049",
-                  "width": 82,
-                  "children": [
-                    {
-                      "type": "text",
-                      "name": "店長推薦",
-                      "id": "m0048",
-                      "content": "店長推薦",
-                      "fontSize": 16,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "500",
-                      "fill": "$飲品標記",
-                      "enabled": "$顯示飲品標記"
-                    }
-                  ],
-                  "height": 52,
-                  "alignItems": "center",
-                  "justifyContent": "center"
-                },
-                {
-                  "type": "frame",
-                  "name": "顯示飲品標記說明",
-                  "id": "m0052",
-                  "width": 242,
-                  "children": [
-                    {
-                      "type": "text",
-                      "name": "顯示飲品標記",
-                      "id": "m0050",
-                      "content": "顯示飲品標記",
-                      "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "800",
-                      "fill": "#263D37"
-                    },
-                    {
-                      "type": "text",
-                      "name": "英文說明",
-                      "id": "m0051",
-                      "content": "英文　show-tag",
-                      "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "500",
-                      "fill": "#546963"
-                    },
-                    {
-                      "type": "text",
-                      "name": "顯示飲品標記目前值",
-                      "id": "tc9Value",
-                      "content": "目前值　顯示（true）",
-                      "fontSize": 15,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "600",
-                      "fill": "#235CB4"
-                    },
-                    {
-                      "type": "text",
-                      "name": "顯示飲品標記用途",
-                      "id": "tc9Use",
-                      "content": "決定是否顯示「店長推薦」",
-                      "fontSize": 15,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "600",
-                      "fill": "#263D37"
-                    }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
-                }
-              ],
-              "height": 130,
-              "gap": 16,
-              "alignItems": "center",
-              "layout": "horizontal"
-            }
-          ],
-          "x": 824,
-          "y": 0,
-          "layout": "vertical",
-          "padding": 24,
-          "gap": 14,
-          "height": 242,
-          "fill": "#E6EEE9",
-          "cornerRadius": 20
-        },
-        {
-          "type": "frame",
-          "name": "05   共用元件",
+          "name": "04   共用元件",
           "id": "board5",
           "width": 388,
           "children": [
             {
               "type": "text",
-              "name": "05   共用元件",
+              "name": "04   共用元件",
               "id": "heading5",
-              "content": "05   共用元件",
+              "content": "04   共用元件",
               "fontSize": 23,
               "fontFamily": "Noto Sans TC",
               "fontWeight": "800",
@@ -1184,15 +1078,13 @@
                   "type": "ref",
                   "id": "m0054",
                   "name": "品牌文字實例",
-                  "ref": "typeBrand",
-                  "content": "晨光咖啡"
+                  "ref": "typeBrand"
                 },
                 {
                   "type": "ref",
                   "id": "m0055",
                   "name": "門市文字實例",
-                  "ref": "typeStore",
-                  "content": "中山店  /  自取"
+                  "ref": "typeStore"
                 }
               ],
               "reusable": true,
@@ -1227,11 +1119,23 @@
               "width": 328,
               "children": [
                 {
-                  "type": "ref",
-                  "id": "m0059",
-                  "name": "輔助文字元件實例",
-                  "ref": "typeCaption",
-                  "enabled": "$顯示飲品標記"
+                  "type": "frame",
+                  "id": "cardTag",
+                  "children": [
+                    {
+                      "type": "ref",
+                      "id": "m0059",
+                      "name": "輔助文字元件實例",
+                      "ref": "typeCaption"
+                    }
+                  ],
+                  "name": "店長推薦標籤",
+                  "width": 96,
+                  "height": 32,
+                  "cornerRadius": 16,
+                  "fill": "#FFF0D6",
+                  "alignItems": "center",
+                  "justifyContent": "center"
                 },
                 {
                   "type": "ref",
@@ -1283,8 +1187,7 @@
                   "type": "ref",
                   "id": "m0061",
                   "name": "按鈕文字實例",
-                  "ref": "typeButton",
-                  "content": "下一步"
+                  "ref": "typeButton"
                 }
               ],
               "reusable": true,
@@ -1296,7 +1199,7 @@
             }
           ],
           "x": 824,
-          "y": 266,
+          "y": 0,
           "layout": "vertical",
           "padding": 24,
           "gap": 10,
@@ -1306,16 +1209,16 @@
         },
         {
           "id": "board6",
-          "name": "06   元件狀態",
+          "name": "05   元件狀態",
           "type": "frame",
           "width": 1212,
           "height": 432,
           "children": [
             {
               "id": "stateHeading",
-              "name": "06   元件狀態",
+              "name": "05   元件狀態",
               "type": "text",
-              "content": "06   元件狀態",
+              "content": "05   元件狀態",
               "fontFamily": "$內文字型",
               "fontSize": 23,
               "fontWeight": "600",
@@ -1689,10 +1592,6 @@
     "按鈕圓角": {
       "type": "number",
       "value": 12
-    },
-    "顯示飲品標記": {
-      "type": "boolean",
-      "value": true
     },
     "內文字級": {
       "type": "number",

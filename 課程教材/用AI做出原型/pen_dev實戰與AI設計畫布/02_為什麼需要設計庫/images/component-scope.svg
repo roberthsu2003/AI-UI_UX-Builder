@@ -33,7 +33,7 @@
 <text x="485" y="210" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">改元件原件</text>
 <text x="440" y="260" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">三顆按鈕都要變高</text>
 <text x="440" y="309" font-size="22" font-weight="700" fill="#235CB4" text-anchor="start">cafe.lib.pen</text>
-<text x="440" y="346" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">05 共用元件  /  主要按鈕</text>
+<text x="440" y="346" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">04 共用元件  /  主要按鈕</text>
 <rect x="453" y="370" width="294" height="57" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
 <text x="600.0" y="405.5" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">選擇飲品</text>
 <rect x="453" y="436" width="294" height="57" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>

@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#F3F6F4"/>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
 <g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
-<title>改右邊的門市，保留左邊的店名</title><desc>先在 cafe.lib.pen 的第 05 區展開「品牌列」，選取右側文字。這裡只修改取餐地點。</desc>
+<title>改右邊的門市，保留左邊的店名</title><desc>先在 cafe.lib.pen 的第 04 區展開「品牌列」，選取右側文字。這裡只修改取餐地點。</desc>
 <rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
 <path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
 <path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
@@ -10,7 +10,7 @@
 <path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">改右邊的門市，保留左邊的店名</text>
-<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">先在 cafe.lib.pen 的第 05 區展開「品牌列」，選取右側文字。這裡只修改取餐地點。</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">先在 cafe.lib.pen 的第 04 區展開「品牌列」，選取右側文字。這裡只修改取餐地點。</text>
 <rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
 <text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">品牌列  /  Brand Bar</text>
 <rect x="32" y="164" width="1136" height="219" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>

@@ -18,7 +18,7 @@
 <text x="75" y="209" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
 <text x="105" y="211" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">設計庫的原件</text>
 <text x="60" y="266" font-size="23" font-weight="700" fill="#235CB4" text-anchor="start">cafe.lib.pen</text>
-<text x="60" y="318" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">05   共用元件</text>
+<text x="60" y="318" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">04   共用元件</text>
 <rect x="372" y="228" width="328" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
 <text x="536.0" y="263.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">下一步</text>
 <rect x="367" y="223" width="338" height="66" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>

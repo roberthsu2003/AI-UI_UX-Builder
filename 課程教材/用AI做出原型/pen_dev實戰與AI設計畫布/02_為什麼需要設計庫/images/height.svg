@@ -12,10 +12,10 @@
 <text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">選到按鈕外框，還是只選到文字？</text>
 <text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">操作示意  ·  先在 cafe.lib.pen 選取樣本，再請代理修改。下方兩張圖只比較這次的改動。</text>
 <rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
-<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">畫布實作  /  05</text>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">畫布實作  /  04</text>
 <rect x="38" y="172" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="55" y="197" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
-<text x="85" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">找到「05   共用元件」</text>
+<text x="85" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">找到「04   共用元件」</text>
 <rect x="585" y="172" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="602" y="197" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
 <text x="632" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">指定要修改的屬性</text>
