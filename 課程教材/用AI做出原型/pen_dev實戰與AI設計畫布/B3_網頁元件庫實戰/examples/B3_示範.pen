@@ -1,5 +1,1149 @@
 {
   "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "LearnHub  /  B3",
+      "children": [
+        {
+          "type": "frame",
+          "id": "stage",
+          "x": 0,
+          "y": 0,
+          "name": "示範區",
+          "width": 1300,
+          "fill": "$次要背景",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 40,
+          "children": [
+            {
+              "type": "text",
+              "id": "n55",
+              "name": "章名",
+              "fill": "$品牌主色",
+              "fontFamily": "$內文字型",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "lineHeight": 1.4,
+              "content": "LearnHub    /    B3"
+            },
+            {
+              "type": "text",
+              "id": "n56",
+              "name": "主題",
+              "fill": "$主要文字",
+              "fontFamily": "$內文字型",
+              "fontSize": 31,
+              "fontWeight": "600",
+              "lineHeight": 1.4,
+              "content": "按鈕、卡片與表單  /  找到共用的設定"
+            },
+            {
+              "type": "frame",
+              "id": "n43",
+              "name": "元件區",
+              "width": "fill_container",
+              "gap": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "variants",
+                  "id": "buttons",
+                  "name": "Button",
+                  "width": 800,
+                  "fill": "$頁面背景",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 20,
+                  "reusable": {
+                    "style": [
+                      "primary",
+                      "secondary",
+                      "ghost"
+                    ],
+                    "state": [
+                      "default",
+                      "hover",
+                      "disabled"
+                    ],
+                    "size": [
+                      "md",
+                      "lg"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "n5",
+                      "name": "狀態標題",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n1",
+                          "name": "欄名",
+                          "width": 155,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "樣式 / 尺寸",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "n2",
+                          "name": "欄名",
+                          "width": 96,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "預設",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "n3",
+                          "name": "欄名",
+                          "width": 96,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "滑鼠懸停",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "n4",
+                          "name": "欄名",
+                          "width": 96,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "停用",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n10",
+                      "name": "primary md",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n9",
+                          "name": "樣式",
+                          "width": 155,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "primary / md",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n6",
+                          "name": "primary / default / md",
+                          "fill": "$品牌主色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "primary",
+                            "state": "default",
+                            "size": "md"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelprimarydefaultmd",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n7",
+                          "name": "primary / hover / md",
+                          "fill": "$主色懸停",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "primary",
+                            "state": "hover",
+                            "size": "md"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelprimaryhovermd",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n8",
+                          "name": "primary / disabled / md",
+                          "fill": "$淺品牌色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "primary",
+                            "state": "disabled",
+                            "size": "md"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelprimarydisabledmd",
+                              "name": "Label",
+                              "fill": "#475569",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n15",
+                      "name": "secondary md",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n14",
+                          "name": "樣式",
+                          "width": 155,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "secondary / md",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n11",
+                          "name": "secondary / default / md",
+                          "stroke": "$品牌主色",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$頁面背景",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "secondary",
+                            "state": "default",
+                            "size": "md"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelsecondarydefaultmd",
+                              "name": "Label",
+                              "fill": "$品牌主色",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n12",
+                          "name": "secondary / hover / md",
+                          "stroke": "$品牌主色",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$淺品牌色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "secondary",
+                            "state": "hover",
+                            "size": "md"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelsecondaryhovermd",
+                              "name": "Label",
+                              "fill": "$品牌主色",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n13",
+                          "name": "secondary / disabled / md",
+                          "stroke": "$品牌主色",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$淺品牌色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "secondary",
+                            "state": "disabled",
+                            "size": "md"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelsecondarydisabledmd",
+                              "name": "Label",
+                              "fill": "#475569",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n20",
+                      "name": "ghost md",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n19",
+                          "name": "樣式",
+                          "width": 155,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "ghost / md",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n16",
+                          "name": "ghost / default / md",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "ghost",
+                            "state": "default",
+                            "size": "md"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelghostdefaultmd",
+                              "name": "Label",
+                              "fill": "$品牌主色",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n17",
+                          "name": "ghost / hover / md",
+                          "fill": "$次要背景",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "ghost",
+                            "state": "hover",
+                            "size": "md"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelghosthovermd",
+                              "name": "Label",
+                              "fill": "$品牌主色",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n18",
+                          "name": "ghost / disabled / md",
+                          "fill": "$淺品牌色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "ghost",
+                            "state": "disabled",
+                            "size": "md"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelghostdisabledmd",
+                              "name": "Label",
+                              "fill": "#475569",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n25",
+                      "name": "primary lg",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n24",
+                          "name": "樣式",
+                          "width": 155,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "primary / lg",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n21",
+                          "name": "primary / default / lg",
+                          "fill": "$品牌主色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "primary",
+                            "state": "default",
+                            "size": "lg"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            14,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelprimarydefaultlg",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n22",
+                          "name": "primary / hover / lg",
+                          "fill": "$主色懸停",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "primary",
+                            "state": "hover",
+                            "size": "lg"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            14,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelprimaryhoverlg",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n23",
+                          "name": "primary / disabled / lg",
+                          "fill": "$淺品牌色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "primary",
+                            "state": "disabled",
+                            "size": "lg"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            14,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelprimarydisabledlg",
+                              "name": "Label",
+                              "fill": "#475569",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n30",
+                      "name": "secondary lg",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n29",
+                          "name": "樣式",
+                          "width": 155,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "secondary / lg",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n26",
+                          "name": "secondary / default / lg",
+                          "stroke": "$品牌主色",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$頁面背景",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "secondary",
+                            "state": "default",
+                            "size": "lg"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            14,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelsecondarydefaultlg",
+                              "name": "Label",
+                              "fill": "$品牌主色",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n27",
+                          "name": "secondary / hover / lg",
+                          "stroke": "$品牌主色",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$淺品牌色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "secondary",
+                            "state": "hover",
+                            "size": "lg"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            14,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelsecondaryhoverlg",
+                              "name": "Label",
+                              "fill": "$品牌主色",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n28",
+                          "name": "secondary / disabled / lg",
+                          "stroke": "$品牌主色",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$淺品牌色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "secondary",
+                            "state": "disabled",
+                            "size": "lg"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            14,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelsecondarydisabledlg",
+                              "name": "Label",
+                              "fill": "#475569",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n35",
+                      "name": "ghost lg",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n34",
+                          "name": "樣式",
+                          "width": 155,
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "ghost / lg",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n31",
+                          "name": "ghost / default / lg",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "ghost",
+                            "state": "default",
+                            "size": "lg"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            14,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelghostdefaultlg",
+                              "name": "Label",
+                              "fill": "$品牌主色",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n32",
+                          "name": "ghost / hover / lg",
+                          "fill": "$次要背景",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "ghost",
+                            "state": "hover",
+                            "size": "lg"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            14,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelghosthoverlg",
+                              "name": "Label",
+                              "fill": "$品牌主色",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n33",
+                          "name": "ghost / disabled / lg",
+                          "fill": "$淺品牌色",
+                          "cornerRadius": "$小圓角",
+                          "reusable": {
+                            "style": "ghost",
+                            "state": "disabled",
+                            "size": "lg"
+                          },
+                          "gap": 12,
+                          "padding": [
+                            14,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "labelghostdisabledlg",
+                              "name": "Label",
+                              "fill": "#475569",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "立即報名"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "course",
+                  "name": "CourseCard",
+                  "width": 360,
+                  "stroke": "$邊框色",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$頁面背景",
+                  "cornerRadius": "$中圓角",
+                  "reusable": true,
+                  "layout": "vertical",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "n37",
+                      "name": "Image",
+                      "width": "fill_container",
+                      "height": 110,
+                      "fill": "$淺品牌色",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 18,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n36",
+                          "name": "封面標題",
+                          "fill": "#1E40AF",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 17,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "LearnHub    /    設計學院"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n42",
+                      "name": "Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "n39",
+                          "name": "設計入門",
+                          "fill": "$淺品牌色",
+                          "cornerRadius": 8,
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            18
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "n38",
+                              "name": "Label",
+                              "fill": "#1E40AF",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "設計入門"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "courseTitle",
+                          "name": "Title",
+                          "fill": "$主要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 20,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "介面設計基礎"
+                        },
+                        {
+                          "type": "text",
+                          "id": "teacher",
+                          "name": "Meta",
+                          "fill": "$次要文字",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "林老師"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n41",
+                          "name": "Footer",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "price",
+                              "name": "Price",
+                              "fill": "$品牌主色",
+                              "fontFamily": "$內文字型",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "NT$ 1,200"
+                            },
+                            {
+                              "id": "n40",
+                              "type": "ref",
+                              "ref": "buttons",
+                              "name": "查看課程",
+                              "variant": {
+                                "style": "secondary",
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "labelsecondarydefaultmd": {
+                                  "content": "查看課程"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "n50",
+              "name": "表單示範",
+              "width": "fill_container",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "n46",
+                  "name": "TextField",
+                  "width": "fill_container",
+                  "stroke": "$警示色",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$頁面背景",
+                  "cornerRadius": "$小圓角",
+                  "reusable": true,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "n44",
+                      "name": "Label",
+                      "fill": "$主要文字",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4,
+                      "content": "電子信箱"
+                    },
+                    {
+                      "type": "text",
+                      "id": "n45",
+                      "name": "Helper",
+                      "fill": "$警示色",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4,
+                      "content": "此欄位為必填"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "n49",
+                  "name": "PricingCard",
+                  "width": "fill_container",
+                  "stroke": "$品牌主色",
+                  "strokeWidth": 2,
+                  "strokeAlignment": "inner",
+                  "fill": "$頁面背景",
+                  "cornerRadius": "$大圓角",
+                  "reusable": true,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "n47",
+                      "name": "Title",
+                      "fill": "$主要文字",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4,
+                      "content": "進階方案"
+                    },
+                    {
+                      "type": "text",
+                      "id": "n48",
+                      "name": "Status",
+                      "fill": "$成功色",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4,
+                      "content": "已開放報名"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "n54",
+              "name": "實例區",
+              "width": "fill_container",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "n51",
+                  "type": "ref",
+                  "ref": "course",
+                  "name": "課程 1",
+                  "descendants": {
+                    "courseTitle": {
+                      "content": "介面設計基礎"
+                    },
+                    "teacher": {
+                      "content": "林老師"
+                    },
+                    "price": {
+                      "content": "NT$ 1,200"
+                    }
+                  }
+                },
+                {
+                  "id": "n52",
+                  "type": "ref",
+                  "ref": "course",
+                  "name": "課程 2",
+                  "descendants": {
+                    "courseTitle": {
+                      "content": "網頁排版實作"
+                    },
+                    "teacher": {
+                      "content": "陳老師"
+                    },
+                    "price": {
+                      "content": "NT$ 1,600"
+                    }
+                  }
+                },
+                {
+                  "id": "n53",
+                  "type": "ref",
+                  "ref": "course",
+                  "name": "課程 3",
+                  "descendants": {
+                    "courseTitle": {
+                      "content": "設計系統入門"
+                    },
+                    "teacher": {
+                      "content": "王老師"
+                    },
+                    "price": {
+                      "content": "NT$ 1,800"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "variables": {
     "品牌主色": {
       "type": "color",
@@ -58,1219 +1202,5 @@
       "value": "#16A34A"
     }
   },
-  "children": [
-    {
-      "type": "page",
-      "name": "LearnHub  /  B3",
-      "id": "page",
-      "children": [
-        {
-          "type": "frame",
-          "name": "示範區",
-          "id": "stage",
-          "children": [
-            {
-              "type": "text",
-              "name": "章名",
-              "id": "n55",
-              "content": "LearnHub    /    B3",
-              "fontFamily": "$內文字型",
-              "fontSize": 16,
-              "fontWeight": "600",
-              "fill": "$品牌主色",
-              "lineHeight": 1.4
-            },
-            {
-              "type": "text",
-              "name": "主題",
-              "id": "n56",
-              "content": "按鈕、卡片與表單  /  找到共用的設定",
-              "fontFamily": "$內文字型",
-              "fontSize": 31,
-              "fontWeight": "600",
-              "fill": "$主要文字",
-              "lineHeight": 1.4
-            },
-            {
-              "type": "frame",
-              "name": "元件區",
-              "id": "n43",
-              "children": [
-                {
-                  "type": "variants",
-                  "name": "Button",
-                  "id": "buttons",
-                  "width": 800,
-                  "layout": "vertical",
-                  "children": [
-                    {
-                      "type": "frame",
-                      "name": "狀態標題",
-                      "id": "n5",
-                      "children": [
-                        {
-                          "type": "text",
-                          "name": "欄名",
-                          "id": "n1",
-                          "content": "樣式 / 尺寸",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 155,
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "name": "欄名",
-                          "id": "n2",
-                          "content": "預設",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 14,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 96,
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "name": "欄名",
-                          "id": "n3",
-                          "content": "滑鼠懸停",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 14,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 96,
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "name": "欄名",
-                          "id": "n4",
-                          "content": "停用",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 14,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 96,
-                          "textGrowth": "fixed-width"
-                        }
-                      ],
-                      "width": "fill_container",
-                      "layout": "horizontal",
-                      "gap": 32,
-                      "padding": 0,
-                      "alignItems": "center"
-                    },
-                    {
-                      "type": "frame",
-                      "name": "primary md",
-                      "id": "n10",
-                      "children": [
-                        {
-                          "type": "text",
-                          "name": "樣式",
-                          "id": "n9",
-                          "content": "primary / md",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 155,
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "frame",
-                          "name": "primary / default / md",
-                          "id": "n6",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelprimarydefaultmd",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "#FFFFFF",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$品牌主色",
-                          "reusable": {
-                            "style": "primary",
-                            "state": "default",
-                            "size": "md"
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "primary / hover / md",
-                          "id": "n7",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelprimaryhovermd",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "#FFFFFF",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$主色懸停",
-                          "reusable": {
-                            "style": "primary",
-                            "state": "hover",
-                            "size": "md"
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "primary / disabled / md",
-                          "id": "n8",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelprimarydisabledmd",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "#475569",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$淺品牌色",
-                          "reusable": {
-                            "style": "primary",
-                            "state": "disabled",
-                            "size": "md"
-                          }
-                        }
-                      ],
-                      "width": "fill_container",
-                      "layout": "horizontal",
-                      "gap": 32,
-                      "padding": 0,
-                      "alignItems": "center"
-                    },
-                    {
-                      "type": "frame",
-                      "name": "secondary md",
-                      "id": "n15",
-                      "children": [
-                        {
-                          "type": "text",
-                          "name": "樣式",
-                          "id": "n14",
-                          "content": "secondary / md",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 155,
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "frame",
-                          "name": "secondary / default / md",
-                          "id": "n11",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelsecondarydefaultmd",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "$品牌主色",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$頁面背景",
-                          "reusable": {
-                            "style": "secondary",
-                            "state": "default",
-                            "size": "md"
-                          },
-                          "stroke": {
-                            "fill": "$品牌主色",
-                            "thickness": 1
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "secondary / hover / md",
-                          "id": "n12",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelsecondaryhovermd",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "$品牌主色",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$淺品牌色",
-                          "reusable": {
-                            "style": "secondary",
-                            "state": "hover",
-                            "size": "md"
-                          },
-                          "stroke": {
-                            "fill": "$品牌主色",
-                            "thickness": 1
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "secondary / disabled / md",
-                          "id": "n13",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelsecondarydisabledmd",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "#475569",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$淺品牌色",
-                          "reusable": {
-                            "style": "secondary",
-                            "state": "disabled",
-                            "size": "md"
-                          },
-                          "stroke": {
-                            "fill": "$品牌主色",
-                            "thickness": 1
-                          }
-                        }
-                      ],
-                      "width": "fill_container",
-                      "layout": "horizontal",
-                      "gap": 32,
-                      "padding": 0,
-                      "alignItems": "center"
-                    },
-                    {
-                      "type": "frame",
-                      "name": "ghost md",
-                      "id": "n20",
-                      "children": [
-                        {
-                          "type": "text",
-                          "name": "樣式",
-                          "id": "n19",
-                          "content": "ghost / md",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 155,
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "frame",
-                          "name": "ghost / default / md",
-                          "id": "n16",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelghostdefaultmd",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "$品牌主色",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "reusable": {
-                            "style": "ghost",
-                            "state": "default",
-                            "size": "md"
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "ghost / hover / md",
-                          "id": "n17",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelghosthovermd",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "$品牌主色",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$次要背景",
-                          "reusable": {
-                            "style": "ghost",
-                            "state": "hover",
-                            "size": "md"
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "ghost / disabled / md",
-                          "id": "n18",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelghostdisabledmd",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "#475569",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$淺品牌色",
-                          "reusable": {
-                            "style": "ghost",
-                            "state": "disabled",
-                            "size": "md"
-                          }
-                        }
-                      ],
-                      "width": "fill_container",
-                      "layout": "horizontal",
-                      "gap": 32,
-                      "padding": 0,
-                      "alignItems": "center"
-                    },
-                    {
-                      "type": "frame",
-                      "name": "primary lg",
-                      "id": "n25",
-                      "children": [
-                        {
-                          "type": "text",
-                          "name": "樣式",
-                          "id": "n24",
-                          "content": "primary / lg",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 155,
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "frame",
-                          "name": "primary / default / lg",
-                          "id": "n21",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelprimarydefaultlg",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 17,
-                              "fontWeight": "600",
-                              "fill": "#FFFFFF",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            14,
-                            24
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$品牌主色",
-                          "reusable": {
-                            "style": "primary",
-                            "state": "default",
-                            "size": "lg"
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "primary / hover / lg",
-                          "id": "n22",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelprimaryhoverlg",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 17,
-                              "fontWeight": "600",
-                              "fill": "#FFFFFF",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            14,
-                            24
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$主色懸停",
-                          "reusable": {
-                            "style": "primary",
-                            "state": "hover",
-                            "size": "lg"
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "primary / disabled / lg",
-                          "id": "n23",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelprimarydisabledlg",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 17,
-                              "fontWeight": "600",
-                              "fill": "#475569",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            14,
-                            24
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$淺品牌色",
-                          "reusable": {
-                            "style": "primary",
-                            "state": "disabled",
-                            "size": "lg"
-                          }
-                        }
-                      ],
-                      "width": "fill_container",
-                      "layout": "horizontal",
-                      "gap": 32,
-                      "padding": 0,
-                      "alignItems": "center"
-                    },
-                    {
-                      "type": "frame",
-                      "name": "secondary lg",
-                      "id": "n30",
-                      "children": [
-                        {
-                          "type": "text",
-                          "name": "樣式",
-                          "id": "n29",
-                          "content": "secondary / lg",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 155,
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "frame",
-                          "name": "secondary / default / lg",
-                          "id": "n26",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelsecondarydefaultlg",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 17,
-                              "fontWeight": "600",
-                              "fill": "$品牌主色",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            14,
-                            24
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$頁面背景",
-                          "reusable": {
-                            "style": "secondary",
-                            "state": "default",
-                            "size": "lg"
-                          },
-                          "stroke": {
-                            "fill": "$品牌主色",
-                            "thickness": 1
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "secondary / hover / lg",
-                          "id": "n27",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelsecondaryhoverlg",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 17,
-                              "fontWeight": "600",
-                              "fill": "$品牌主色",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            14,
-                            24
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$淺品牌色",
-                          "reusable": {
-                            "style": "secondary",
-                            "state": "hover",
-                            "size": "lg"
-                          },
-                          "stroke": {
-                            "fill": "$品牌主色",
-                            "thickness": 1
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "secondary / disabled / lg",
-                          "id": "n28",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelsecondarydisabledlg",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 17,
-                              "fontWeight": "600",
-                              "fill": "#475569",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            14,
-                            24
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$淺品牌色",
-                          "reusable": {
-                            "style": "secondary",
-                            "state": "disabled",
-                            "size": "lg"
-                          },
-                          "stroke": {
-                            "fill": "$品牌主色",
-                            "thickness": 1
-                          }
-                        }
-                      ],
-                      "width": "fill_container",
-                      "layout": "horizontal",
-                      "gap": 32,
-                      "padding": 0,
-                      "alignItems": "center"
-                    },
-                    {
-                      "type": "frame",
-                      "name": "ghost lg",
-                      "id": "n35",
-                      "children": [
-                        {
-                          "type": "text",
-                          "name": "樣式",
-                          "id": "n34",
-                          "content": "ghost / lg",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4,
-                          "width": 155,
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "frame",
-                          "name": "ghost / default / lg",
-                          "id": "n31",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelghostdefaultlg",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 17,
-                              "fontWeight": "600",
-                              "fill": "$品牌主色",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            14,
-                            24
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "reusable": {
-                            "style": "ghost",
-                            "state": "default",
-                            "size": "lg"
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "ghost / hover / lg",
-                          "id": "n32",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelghosthoverlg",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 17,
-                              "fontWeight": "600",
-                              "fill": "$品牌主色",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            14,
-                            24
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$次要背景",
-                          "reusable": {
-                            "style": "ghost",
-                            "state": "hover",
-                            "size": "lg"
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "name": "ghost / disabled / lg",
-                          "id": "n33",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "labelghostdisabledlg",
-                              "content": "立即報名",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 17,
-                              "fontWeight": "600",
-                              "fill": "#475569",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            14,
-                            24
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": "$小圓角",
-                          "fill": "$淺品牌色",
-                          "reusable": {
-                            "style": "ghost",
-                            "state": "disabled",
-                            "size": "lg"
-                          }
-                        }
-                      ],
-                      "width": "fill_container",
-                      "layout": "horizontal",
-                      "gap": 32,
-                      "padding": 0,
-                      "alignItems": "center"
-                    }
-                  ],
-                  "reusable": {
-                    "style": [
-                      "primary",
-                      "secondary",
-                      "ghost"
-                    ],
-                    "state": [
-                      "default",
-                      "hover",
-                      "disabled"
-                    ],
-                    "size": [
-                      "md",
-                      "lg"
-                    ]
-                  },
-                  "padding": 20,
-                  "gap": 12,
-                  "fill": "$頁面背景",
-                  "cornerRadius": 12
-                },
-                {
-                  "type": "frame",
-                  "name": "CourseCard",
-                  "id": "course",
-                  "children": [
-                    {
-                      "type": "frame",
-                      "name": "Image",
-                      "id": "n37",
-                      "children": [
-                        {
-                          "type": "text",
-                          "name": "封面標題",
-                          "id": "n36",
-                          "content": "LearnHub    /    設計學院",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 17,
-                          "fontWeight": "600",
-                          "fill": "#1E40AF",
-                          "lineHeight": 1.4
-                        }
-                      ],
-                      "width": "fill_container",
-                      "layout": "vertical",
-                      "gap": 12,
-                      "padding": 18,
-                      "height": 110,
-                      "fill": "$淺品牌色",
-                      "justifyContent": "end"
-                    },
-                    {
-                      "type": "frame",
-                      "name": "Body",
-                      "id": "n42",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "name": "設計入門",
-                          "id": "n39",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Label",
-                              "id": "n38",
-                              "content": "設計入門",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "fill": "#1E40AF",
-                              "lineHeight": 1.4
-                            }
-                          ],
-                          "width": "fit_content",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": [
-                            10,
-                            18
-                          ],
-                          "alignItems": "center",
-                          "cornerRadius": 8,
-                          "fill": "$淺品牌色"
-                        },
-                        {
-                          "type": "text",
-                          "name": "Title",
-                          "id": "courseTitle",
-                          "content": "介面設計基礎",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 20,
-                          "fontWeight": "600",
-                          "fill": "$主要文字",
-                          "lineHeight": 1.4
-                        },
-                        {
-                          "type": "text",
-                          "name": "Meta",
-                          "id": "teacher",
-                          "content": "林老師",
-                          "fontFamily": "$內文字型",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "fill": "$次要文字",
-                          "lineHeight": 1.4
-                        },
-                        {
-                          "type": "frame",
-                          "name": "Footer",
-                          "id": "n41",
-                          "children": [
-                            {
-                              "type": "text",
-                              "name": "Price",
-                              "id": "price",
-                              "content": "NT$ 1,200",
-                              "fontFamily": "$內文字型",
-                              "fontSize": 18,
-                              "fontWeight": "600",
-                              "fill": "$品牌主色",
-                              "lineHeight": 1.4
-                            },
-                            {
-                              "type": "ref",
-                              "name": "查看課程",
-                              "id": "n40",
-                              "ref": "buttons",
-                              "descendants": {
-                                "labelsecondarydefaultmd": {
-                                  "content": "查看課程"
-                                }
-                              },
-                              "variant": {
-                                "style": "secondary",
-                                "state": "default"
-                              }
-                            }
-                          ],
-                          "width": "fill_container",
-                          "layout": "horizontal",
-                          "gap": 12,
-                          "padding": 0,
-                          "alignItems": "center",
-                          "justifyContent": "space_between"
-                        }
-                      ],
-                      "width": "fill_container",
-                      "layout": "vertical",
-                      "gap": 12,
-                      "padding": 20
-                    }
-                  ],
-                  "width": 360,
-                  "layout": "vertical",
-                  "gap": 0,
-                  "padding": 0,
-                  "fill": "$頁面背景",
-                  "clip": true,
-                  "cornerRadius": "$中圓角",
-                  "stroke": {
-                    "fill": "$邊框色",
-                    "thickness": 1
-                  },
-                  "reusable": true
-                }
-              ],
-              "width": "fill_container",
-              "layout": "horizontal",
-              "gap": 28,
-              "padding": 0,
-              "alignItems": "center"
-            },
-            {
-              "type": "frame",
-              "name": "表單示範",
-              "id": "n50",
-              "children": [
-                {
-                  "type": "frame",
-                  "name": "TextField",
-                  "id": "n46",
-                  "children": [
-                    {
-                      "type": "text",
-                      "name": "Label",
-                      "id": "n44",
-                      "content": "電子信箱",
-                      "fontFamily": "$內文字型",
-                      "fontSize": 16,
-                      "fontWeight": "600",
-                      "fill": "$主要文字",
-                      "lineHeight": 1.4
-                    },
-                    {
-                      "type": "text",
-                      "name": "Helper",
-                      "id": "n45",
-                      "content": "此欄位為必填",
-                      "fontFamily": "$內文字型",
-                      "fontSize": 15,
-                      "fontWeight": "600",
-                      "fill": "$警示色",
-                      "lineHeight": 1.4
-                    }
-                  ],
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 12,
-                  "padding": 18,
-                  "fill": "$頁面背景",
-                  "cornerRadius": "$小圓角",
-                  "stroke": {
-                    "fill": "$警示色",
-                    "thickness": 1
-                  },
-                  "reusable": true
-                },
-                {
-                  "type": "frame",
-                  "name": "PricingCard",
-                  "id": "n49",
-                  "children": [
-                    {
-                      "type": "text",
-                      "name": "Title",
-                      "id": "n47",
-                      "content": "進階方案",
-                      "fontFamily": "$內文字型",
-                      "fontSize": 20,
-                      "fontWeight": "600",
-                      "fill": "$主要文字",
-                      "lineHeight": 1.4
-                    },
-                    {
-                      "type": "text",
-                      "name": "Status",
-                      "id": "n48",
-                      "content": "已開放報名",
-                      "fontFamily": "$內文字型",
-                      "fontSize": 16,
-                      "fontWeight": "600",
-                      "fill": "$成功色",
-                      "lineHeight": 1.4
-                    }
-                  ],
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 12,
-                  "padding": 18,
-                  "fill": "$頁面背景",
-                  "cornerRadius": "$大圓角",
-                  "stroke": {
-                    "fill": "$品牌主色",
-                    "thickness": 2
-                  },
-                  "reusable": true
-                }
-              ],
-              "width": "fill_container",
-              "layout": "horizontal",
-              "gap": 12,
-              "padding": 0,
-              "alignItems": "center"
-            },
-            {
-              "type": "frame",
-              "name": "實例區",
-              "id": "n54",
-              "children": [
-                {
-                  "type": "ref",
-                  "name": "課程 1",
-                  "id": "n51",
-                  "ref": "course",
-                  "descendants": {
-                    "courseTitle": {
-                      "content": "介面設計基礎"
-                    },
-                    "teacher": {
-                      "content": "林老師"
-                    },
-                    "price": {
-                      "content": "NT$ 1,200"
-                    }
-                  }
-                },
-                {
-                  "type": "ref",
-                  "name": "課程 2",
-                  "id": "n52",
-                  "ref": "course",
-                  "descendants": {
-                    "courseTitle": {
-                      "content": "網頁排版實作"
-                    },
-                    "teacher": {
-                      "content": "陳老師"
-                    },
-                    "price": {
-                      "content": "NT$ 1,600"
-                    }
-                  }
-                },
-                {
-                  "type": "ref",
-                  "name": "課程 3",
-                  "id": "n53",
-                  "ref": "course",
-                  "descendants": {
-                    "courseTitle": {
-                      "content": "設計系統入門"
-                    },
-                    "teacher": {
-                      "content": "王老師"
-                    },
-                    "price": {
-                      "content": "NT$ 1,800"
-                    }
-                  }
-                }
-              ],
-              "width": "fill_container",
-              "layout": "horizontal",
-              "gap": 24,
-              "padding": 0,
-              "alignItems": "center"
-            }
-          ],
-          "width": 1300,
-          "layout": "vertical",
-          "gap": 24,
-          "padding": 40,
-          "fill": "$次要背景",
-          "x": 0,
-          "y": 0
-        }
-      ]
-    }
-  ]
+  "fileToken": "ebd17473-b004-45ad-9f80-b9ddbdc2c02a"
 }
