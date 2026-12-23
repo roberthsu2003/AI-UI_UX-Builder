@@ -24,7 +24,8 @@
 
 ## 開始前
 
-- **第 05 章的成果**：「山城小旅行」資料夾裡的 `website-stitch.pen` 和 `mountain.lib.pen`，字型、圖示、元件與版面都已完成。
+- **[下載本章練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/06_預覽與輸出HTML/files/ch06.zip)**。沒有做完前面章節時，把「練習檔」資料夾改名為「山城小旅行」，再用 Antigravity 開啟。晨光咖啡的練習檔在 [第 04 篇](./04_晨光咖啡三頁實作.md) 下載。
+- **也可以沿用第 05 章的成果**：「山城小旅行」資料夾裡的 `website-stitch.pen` 和 `mountain.lib.pen`，字型、圖示、元件與版面都已完成。
 - **參考原稿**：`stitch/home.html` 與 `stitch/home.png`，驗收時用來比對。
 - **工具**：pen.dev 桌面版、已連線的 Antigravity，以及 Chrome 或 Edge 瀏覽器。
 

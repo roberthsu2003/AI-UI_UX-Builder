@@ -4,7 +4,7 @@
 
 > **中文查找**　重建畫面時，可請代理用中文列出各區的底色、文字顏色和綁定來源。　[色彩變數](../02_為什麼需要設計庫/02_色彩.md#本篇小字典)
 
-你已經在 Google Stitch 做好山城小旅行的首頁。這一篇請代理讀取它的 HTML，在 pen.dev 重新搭建，並直接使用設計庫的變數和元件。
+這一篇請代理讀取 Stitch 首頁的 HTML，在 pen.dev 重新搭建，並直接使用設計庫的變數和元件。
 
 ![Stitch 匯出的 HTML、DESIGN.md 和設計庫一起交給 Antigravity 代理，在 pen.dev 重建成可編輯的設計稿](./images/stitch-to-pen.svg)
 
@@ -23,6 +23,10 @@
 
 ## 1　準備 Stitch 的 HTML
 
+**沒有做過 Stitch 課程？** 把 [本章練習檔](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/03_套用自己的設計系統/files/ch03.zip) 裡的 `stitch` 資料夾放進「山城小旅行」，再做下面的第 4 步。它是仿照 Stitch 匯出寫法製作的練習首頁。
+
+**想用自己的 Stitch 首頁：**
+
 1. 在 Stitch 開啟山城小旅行的 **首頁桌機版**。
 2. 點右側 `...` → `Export`（`⌘⇧E`），選擇 `.zip` 下載並解壓縮。
 3. 在「山城小旅行」資料夾裡新增 `stitch` 資料夾，放入 HTML 檔並改名為 `home.html`。若有截圖，改名為 `home.png` 一起放入。
@@ -35,7 +39,7 @@
 - `stitch/home.html`
 - `stitch/home.png`（若有）
 
-> 不熟悉匯出方式，可以回頭看〈[預覽、匯出與交棒](../../Google_Stitch實戰與AI設計畫布/05_預覽匯出與交棒/README.md)〉。還沒有首頁，可以用該章的 [需求書（PRD.md）](../../Google_Stitch實戰與AI設計畫布/05_預覽匯出與交棒/examples/PRD.md) 先在 Stitch 產生一頁。
+> 不熟悉 Stitch 的匯出方式，可以回頭看〈[預覽、匯出與交棒](../../Google_Stitch實戰與AI設計畫布/05_預覽匯出與交棒/README.md)〉。使用自己的首頁時，區塊和行程內容會和教材圖片不同。
 
 ## 2　建立網頁檔並匯入設計庫
 

@@ -4,11 +4,17 @@
 
 ## 先下載晨光咖啡範例
 
-**[下載完整練習包（ZIP）](./files/cafe.zip)**　｜　[單獨下載設計庫（cafe.lib.pen）](./files/cafe.lib.pen)　｜　[單獨下載點餐稿（order.pen）](./files/order.pen)
+**[下載練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/02_為什麼需要設計庫/files/cafe.zip)**　｜　[下載完成檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/02_為什麼需要設計庫/files/cafe-done.zip)
 
-1. 在 GitHub 檔案頁按 `Download raw file`。解壓縮後，把兩個檔案放進 `晨光咖啡/設計/`，保留原檔名。
-2. 用 pen.dev 開啟 **`cafe.lib.pen`**，找到「01 色彩」的「品牌主色」和「04 共用元件」的「主要按鈕」。
-3. 開啟 **`order.pen`**，切換菜單頁、飲品詳情頁和訂單確認頁。看看三顆按鈕，哪些地方相同？哪些地方不同？
+1. 建立 `晨光咖啡/設計/` 資料夾。解壓縮練習檔，把 `cafe.lib.pen` 和 `order.pen` 放進去，保留原檔名。
+2. 在 Antigravity 開啟「晨光咖啡」資料夾，並確認已完成 [第 01 章的連線](../01_認識pen.dev/02_連線與驗證.md)。
+3. 用 pen.dev 開啟 **`cafe.lib.pen`**，找到「01 色彩」的「品牌主色」和「04 共用元件」的「主要按鈕」。
+4. 開啟 **`order.pen`**，切換菜單頁、飲品詳情頁和訂單確認頁。看看三顆按鈕，哪些地方相同？哪些地方不同？
+
+> **自學時這樣用**
+> - 請依 02 到 07 的順序練習。後面的提示詞會沿用前面的結果。
+> - 完成檔是做完全章的樣子，解壓縮到另一個資料夾對照，不要覆蓋練習檔。
+> - 代理回報「原值不同」時，代表這個值已經改過。想重新開始，就重新解壓縮練習檔。
 
 ## 未來的專案如何整理檔案？
 
