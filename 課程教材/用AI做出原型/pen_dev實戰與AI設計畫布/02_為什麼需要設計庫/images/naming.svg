@@ -12,7 +12,7 @@
 <text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">中文是變數名，英文怎麼讀？</text>
 <text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">右側粗體是變數面板中的名稱。左側拆解英文說明，方便閱讀其他設計稿。</text>
 <rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
-<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">變數小字典  /  命名</text>
+<text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">共用原理  /  命名</text>
 <rect x="32" y="166" width="1136" height="123" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
 <rect x="69" y="184" width="218" height="87" rx="12" fill="#E3EFE8" stroke="none" stroke-width="1"/>
 <text x="178" y="219" font-size="25" font-weight="750" fill="#2F6B4F" text-anchor="middle">color</text>
