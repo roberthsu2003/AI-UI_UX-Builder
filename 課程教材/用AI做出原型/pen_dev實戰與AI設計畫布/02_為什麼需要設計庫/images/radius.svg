@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#F3F6F4"/>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
 <g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
-<title>圓角變大，按鈕也會變高嗎？</title><desc>操作示意  ·  先在 cafe.lib.pen 選取樣本，再請代理修改。下方兩張圖只比較這次的改動。</desc>
+<title>圓角變大，按鈕也會變高嗎？</title><desc>操作示意  ·  請代理修改 cafe.lib.pen 的共用設定。下方兩張圖只比較這次的改動。</desc>
 <rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
 <path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
 <path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
@@ -10,7 +10,7 @@
 <path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">圓角變大，按鈕也會變高嗎？</text>
-<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">操作示意  ·  先在 cafe.lib.pen 選取樣本，再請代理修改。下方兩張圖只比較這次的改動。</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">操作示意  ·  請代理修改 cafe.lib.pen 的共用設定。下方兩張圖只比較這次的改動。</text>
 <rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
 <text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">畫布實作  /  03</text>
 <rect x="38" y="172" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
@@ -18,16 +18,10 @@
 <text x="85" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">找到「03   間距與圓角」</text>
 <rect x="585" y="172" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="602" y="197" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
-<text x="632" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">指定要修改的屬性</text>
+<text x="632" y="199" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">告訴代理名稱和新值</text>
 <rect x="32" y="222" width="510" height="155" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
 <rect x="569" y="222" width="599" height="155" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
 <rect x="72" y="259" width="156" height="56" rx="12" fill="#2F6B4F" stroke="none" stroke-width="1"/>
-<rect x="64" y="251" width="172" height="72" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
-<rect x="60" y="247" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
-<rect x="60" y="319" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
-<rect x="232" y="247" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
-<rect x="232" y="319" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
-<path d="M206 296l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
 <text x="314" y="275" font-size="21" font-weight="700" fill="#1F2A24" text-anchor="start">按鈕圓角</text>
 <text x="314" y="312" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">radius-button</text>
 <text x="596" y="274" font-size="23" font-weight="750" fill="#235CB4" text-anchor="start">按鈕圓角</text>
@@ -36,7 +30,7 @@
 <path d="M991 264h38" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
 <rect x="1043" y="238" width="104" height="50" rx="12" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="1095.0" y="270.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">28</text>
-<text x="592" y="341" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">選下方的圓角色塊，保留按鈕原本的高度。</text>
+<text x="592" y="341" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">說出變數「按鈕圓角」，保留按鈕原本的高度。</text>
 <rect x="38" y="401" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="55" y="426" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">3</text>
 <text x="85" y="428" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">儲存後重開 order.pen，對照菜單頁</text>

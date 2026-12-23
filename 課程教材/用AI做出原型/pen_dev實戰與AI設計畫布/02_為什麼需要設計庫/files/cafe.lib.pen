@@ -3,814 +3,810 @@
   "children": [
     {
       "type": "page",
-      "name": "晨光咖啡｜設計庫",
       "id": "m0070",
+      "name": "晨光咖啡｜設計庫",
       "children": [
         {
           "type": "frame",
-          "name": "01   色彩",
           "id": "board1",
+          "x": 0,
+          "y": 0,
+          "name": "01   色彩",
           "width": 388,
+          "height": 840,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 14,
+          "padding": 24,
           "children": [
             {
               "type": "text",
-              "name": "01   色彩",
               "id": "heading1",
-              "content": "01   色彩",
-              "fontSize": 23,
+              "name": "01   色彩",
+              "fill": "#183C33",
               "fontFamily": "Noto Sans TC",
+              "fontSize": 23,
               "fontWeight": "800",
-              "fill": "#183C33"
+              "content": "01   色彩"
             },
             {
               "type": "frame",
-              "name": "品牌主色展示列（請展開）",
               "id": "m0004",
+              "name": "品牌主色展示列（請展開）",
               "width": 340,
+              "height": 130,
+              "gap": 16,
+              "alignItems": "center",
               "children": [
                 {
                   "type": "frame",
-                  "name": "品牌主色樣本",
                   "id": "m0000",
+                  "name": "品牌主色樣本",
                   "width": 82,
-                  "children": [],
                   "height": 40,
                   "fill": "$品牌主色",
                   "cornerRadius": 8
                 },
                 {
                   "type": "frame",
-                  "name": "品牌主色說明",
                   "id": "m0003",
+                  "name": "品牌主色說明",
                   "width": 242,
+                  "layout": "vertical",
+                  "gap": 5,
                   "children": [
                     {
                       "type": "text",
-                      "name": "品牌主色",
                       "id": "m0001",
-                      "content": "品牌主色",
+                      "name": "品牌主色",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "800",
-                      "fill": "#263D37"
+                      "content": "品牌主色"
                     },
                     {
                       "type": "text",
-                      "name": "英文說明",
                       "id": "m0002",
-                      "content": "英文　color-primary",
+                      "name": "英文說明",
+                      "fill": "#546963",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
-                      "fill": "#546963"
+                      "content": "英文　color-primary"
                     },
                     {
                       "type": "text",
-                      "name": "品牌主色目前值",
                       "id": "tc0Value",
-                      "content": "目前值　#2F6B4F",
-                      "fontSize": 15,
+                      "name": "品牌主色目前值",
+                      "fill": "#235CB4",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#235CB4"
+                      "content": "目前值　#2F6B4F"
                     },
                     {
                       "type": "text",
-                      "name": "品牌主色用途",
                       "id": "tc0Use",
-                      "content": "品牌名稱、頁名與按鈕底色",
-                      "fontSize": 15,
+                      "name": "品牌主色用途",
+                      "fill": "#263D37",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#263D37"
+                      "content": "品牌名稱、頁名與按鈕底色"
                     }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
+                  ]
                 }
-              ],
-              "height": 130,
-              "gap": 16,
-              "alignItems": "center",
-              "layout": "horizontal"
+              ]
             },
             {
               "type": "frame",
-              "name": "主要文字展示列（請展開）",
               "id": "m0009",
+              "name": "主要文字展示列（請展開）",
               "width": 340,
+              "height": 130,
+              "gap": 16,
+              "alignItems": "center",
               "children": [
                 {
                   "type": "frame",
-                  "name": "主要文字樣本",
                   "id": "m0005",
+                  "name": "主要文字樣本",
                   "width": 82,
-                  "children": [],
                   "height": 40,
                   "fill": "$主要文字",
                   "cornerRadius": 8
                 },
                 {
                   "type": "frame",
-                  "name": "主要文字說明",
                   "id": "m0008",
+                  "name": "主要文字說明",
                   "width": 242,
+                  "layout": "vertical",
+                  "gap": 5,
                   "children": [
                     {
                       "type": "text",
-                      "name": "主要文字",
                       "id": "m0006",
-                      "content": "主要文字",
+                      "name": "主要文字",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "800",
-                      "fill": "#263D37"
+                      "content": "主要文字"
                     },
                     {
                       "type": "text",
-                      "name": "英文說明",
                       "id": "m0007",
-                      "content": "英文　color-ink",
+                      "name": "英文說明",
+                      "fill": "#546963",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
-                      "fill": "#546963"
+                      "content": "英文　color-ink"
                     },
                     {
                       "type": "text",
-                      "name": "主要文字目前值",
                       "id": "tc1Value",
-                      "content": "目前值　#1F2A24",
-                      "fontSize": 15,
+                      "name": "主要文字目前值",
+                      "fill": "#235CB4",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#235CB4"
+                      "content": "目前值　#1F2A24"
                     },
                     {
                       "type": "text",
-                      "name": "主要文字用途",
                       "id": "tc1Use",
-                      "content": "門市名稱、卡片標題與內文",
-                      "fontSize": 15,
+                      "name": "主要文字用途",
+                      "fill": "#263D37",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#263D37"
+                      "content": "門市名稱、卡片標題與內文"
                     }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
+                  ]
                 }
-              ],
-              "height": 130,
-              "gap": 16,
-              "alignItems": "center",
-              "layout": "horizontal"
+              ]
             },
             {
               "type": "frame",
-              "name": "頁面背景展示列（請展開）",
               "id": "m0014",
+              "name": "頁面背景展示列（請展開）",
               "width": 340,
+              "height": 130,
+              "gap": 16,
+              "alignItems": "center",
               "children": [
                 {
                   "type": "frame",
-                  "name": "頁面背景樣本",
                   "id": "m0010",
+                  "name": "頁面背景樣本",
                   "width": 82,
-                  "children": [],
                   "height": 40,
                   "fill": "$頁面背景",
                   "cornerRadius": 8
                 },
                 {
                   "type": "frame",
-                  "name": "頁面背景說明",
                   "id": "m0013",
+                  "name": "頁面背景說明",
                   "width": 242,
+                  "layout": "vertical",
+                  "gap": 5,
                   "children": [
                     {
                       "type": "text",
-                      "name": "頁面背景",
                       "id": "m0011",
-                      "content": "頁面背景",
+                      "name": "頁面背景",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "800",
-                      "fill": "#263D37"
+                      "content": "頁面背景"
                     },
                     {
                       "type": "text",
-                      "name": "英文說明",
                       "id": "m0012",
-                      "content": "英文　color-paper",
+                      "name": "英文說明",
+                      "fill": "#546963",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
-                      "fill": "#546963"
+                      "content": "英文　color-paper"
                     },
                     {
                       "type": "text",
-                      "name": "頁面背景目前值",
                       "id": "tc2Value",
-                      "content": "目前值　#FAF8F3",
-                      "fontSize": 15,
+                      "name": "頁面背景目前值",
+                      "fill": "#235CB4",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#235CB4"
+                      "content": "目前值　#FAF8F3"
                     },
                     {
                       "type": "text",
-                      "name": "頁面背景用途",
                       "id": "tc2Use",
-                      "content": "三頁最外層的米白底色",
-                      "fontSize": 15,
+                      "name": "頁面背景用途",
+                      "fill": "#263D37",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#263D37"
+                      "content": "三頁最外層的米白底色"
                     }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
+                  ]
                 }
-              ],
-              "height": 130,
-              "gap": 16,
-              "alignItems": "center",
-              "layout": "horizontal"
+              ]
             },
             {
               "type": "frame",
-              "name": "卡片與反白文字展示列（請展開）",
               "id": "m0019",
+              "name": "卡片與反白文字展示列（請展開）",
               "width": 340,
+              "height": 130,
+              "gap": 16,
+              "alignItems": "center",
               "children": [
                 {
                   "type": "frame",
-                  "name": "卡片與反白文字樣本",
                   "id": "m0015",
+                  "name": "卡片與反白文字樣本",
                   "width": 82,
-                  "children": [],
                   "height": 40,
                   "fill": "$卡片與反白文字",
                   "cornerRadius": 8
                 },
                 {
                   "type": "frame",
-                  "name": "卡片與反白文字說明",
                   "id": "m0018",
+                  "name": "卡片與反白文字說明",
                   "width": 242,
+                  "layout": "vertical",
+                  "gap": 5,
                   "children": [
                     {
                       "type": "text",
-                      "name": "卡片與反白文字",
                       "id": "m0016",
-                      "content": "卡片與反白文字",
+                      "name": "卡片與反白文字",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "800",
-                      "fill": "#263D37"
+                      "content": "卡片與反白文字"
                     },
                     {
                       "type": "text",
-                      "name": "英文說明",
                       "id": "m0017",
-                      "content": "英文　color-white",
+                      "name": "英文說明",
+                      "fill": "#546963",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
-                      "fill": "#546963"
+                      "content": "英文　color-white"
                     },
                     {
                       "type": "text",
-                      "name": "卡片與反白文字目前值",
                       "id": "tc3Value",
-                      "content": "目前值　#FFFFFF",
-                      "fontSize": 15,
+                      "name": "卡片與反白文字目前值",
+                      "fill": "#235CB4",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#235CB4"
+                      "content": "目前值　#FFFFFF"
                     },
                     {
                       "type": "text",
-                      "name": "卡片與反白文字用途",
                       "id": "tc3Use",
-                      "content": "卡片底色與按鈕上的白字",
-                      "fontSize": 15,
+                      "name": "卡片與反白文字用途",
+                      "fill": "#263D37",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#263D37"
+                      "content": "卡片底色與按鈕上的白字"
                     }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
+                  ]
                 }
-              ],
-              "height": 130,
-              "gap": 16,
-              "alignItems": "center",
-              "layout": "horizontal"
+              ]
             },
             {
               "type": "frame",
-              "name": "飲品標記展示列（請展開）",
               "id": "m0024",
+              "name": "飲品標記展示列（請展開）",
               "width": 340,
+              "height": 130,
+              "gap": 16,
+              "alignItems": "center",
               "children": [
                 {
                   "type": "frame",
-                  "name": "飲品標記樣本",
                   "id": "m0020",
+                  "name": "飲品標記樣本",
                   "width": 82,
-                  "children": [],
                   "height": 40,
                   "fill": "$飲品標記",
                   "cornerRadius": 8
                 },
                 {
                   "type": "frame",
-                  "name": "飲品標記說明",
                   "id": "m0023",
+                  "name": "飲品標記說明",
                   "width": 242,
+                  "layout": "vertical",
+                  "gap": 5,
                   "children": [
                     {
                       "type": "text",
-                      "name": "飲品標記",
                       "id": "m0021",
-                      "content": "飲品標記",
+                      "name": "飲品標記",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "800",
-                      "fill": "#263D37"
+                      "content": "飲品標記"
                     },
                     {
                       "type": "text",
-                      "name": "英文說明",
                       "id": "m0022",
-                      "content": "英文　color-accent",
+                      "name": "英文說明",
+                      "fill": "#546963",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
-                      "fill": "#546963"
+                      "content": "英文　color-accent"
                     },
                     {
                       "type": "text",
-                      "name": "飲品標記目前值",
                       "id": "tc4Value",
-                      "content": "目前值　#A8601E",
-                      "fontSize": 15,
+                      "name": "飲品標記目前值",
+                      "fill": "#235CB4",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#235CB4"
+                      "content": "目前值　#A8601E"
                     },
                     {
                       "type": "text",
-                      "name": "飲品標記用途",
                       "id": "tc4Use",
-                      "content": "「店長推薦」的文字顏色",
-                      "fontSize": 15,
+                      "name": "飲品標記用途",
+                      "fill": "#263D37",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#263D37"
+                      "content": "「店長推薦」的文字顏色"
                     }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
+                  ]
                 }
-              ],
-              "height": 130,
-              "gap": 16,
-              "alignItems": "center",
-              "layout": "horizontal"
+              ]
             }
-          ],
-          "x": 0,
-          "y": 0,
-          "layout": "vertical",
-          "padding": 24,
-          "gap": 14,
-          "height": 840,
-          "fill": "#E6EEE9",
-          "cornerRadius": 20
+          ]
         },
         {
           "type": "frame",
-          "name": "02   文字樣式",
           "id": "board2",
+          "x": 412,
+          "y": 0,
+          "name": "02   文字樣式",
           "width": 388,
+          "height": 1420,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 14,
+          "padding": 24,
           "children": [
             {
               "type": "text",
-              "name": "02   文字樣式",
               "id": "heading2",
-              "content": "02   文字樣式",
-              "fontSize": 23,
+              "name": "02   文字樣式",
+              "fill": "#183C33",
               "fontFamily": "Noto Sans TC",
+              "fontSize": 23,
               "fontWeight": "800",
-              "fill": "#183C33"
+              "content": "02   文字樣式"
             },
             {
               "type": "frame",
-              "name": "內文字型展示列（請展開）",
               "id": "m0030",
+              "name": "內文字型展示列（請展開）",
               "width": 340,
-              "children": [
-                {
-                  "type": "frame",
-                  "name": "內文字型樣本",
-                  "id": "m0026",
-                  "width": 82,
-                  "children": [
-                    {
-                      "type": "text",
-                      "name": "咖啡",
-                      "id": "m0025",
-                      "content": "咖啡",
-                      "fontSize": 19,
-                      "fontFamily": "$內文字型",
-                      "fontWeight": "500",
-                      "fill": "#263D37"
-                    }
-                  ],
-                  "height": 52,
-                  "alignItems": "center",
-                  "justifyContent": "center"
-                },
-                {
-                  "type": "frame",
-                  "name": "內文字型說明",
-                  "id": "m0029",
-                  "width": 242,
-                  "children": [
-                    {
-                      "type": "text",
-                      "name": "內文字型",
-                      "id": "m0027",
-                      "content": "內文字型",
-                      "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "800",
-                      "fill": "#263D37"
-                    },
-                    {
-                      "type": "text",
-                      "name": "英文說明",
-                      "id": "m0028",
-                      "content": "英文　font-body",
-                      "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "500",
-                      "fill": "#546963"
-                    },
-                    {
-                      "type": "text",
-                      "name": "內文字型目前值",
-                      "id": "tc5Value",
-                      "content": "目前值　Noto Sans TC",
-                      "fontSize": 15,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "600",
-                      "fill": "#235CB4"
-                    },
-                    {
-                      "type": "text",
-                      "name": "內文字型用途",
-                      "id": "tc5Use",
-                      "content": "三頁共用的文字字型",
-                      "fontSize": 15,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "600",
-                      "fill": "#263D37"
-                    }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
-                }
-              ],
               "height": 130,
               "gap": 16,
               "alignItems": "center",
-              "layout": "horizontal"
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "m0026",
+                  "name": "內文字型樣本",
+                  "width": 82,
+                  "height": 52,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m0025",
+                      "name": "咖啡",
+                      "fill": "#263D37",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 19,
+                      "fontWeight": "500",
+                      "content": "咖啡"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m0029",
+                  "name": "內文字型說明",
+                  "width": 242,
+                  "layout": "vertical",
+                  "gap": 5,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m0027",
+                      "name": "內文字型",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 20,
+                      "fontWeight": "800",
+                      "content": "內文字型"
+                    },
+                    {
+                      "type": "text",
+                      "id": "m0028",
+                      "name": "英文說明",
+                      "fill": "#546963",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "content": "英文　font-body"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tc5Value",
+                      "name": "內文字型目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "content": "目前值　Noto Sans TC"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tc5Use",
+                      "name": "內文字型用途",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "content": "三頁共用的文字字型"
+                    }
+                  ]
+                }
+              ]
             },
             {
               "type": "frame",
-              "name": "標題字級展示列（請展開）",
               "id": "m0036",
+              "name": "標題字級展示列（請展開）",
               "width": 340,
-              "children": [
-                {
-                  "type": "frame",
-                  "name": "標題字級樣本",
-                  "id": "m0032",
-                  "width": 82,
-                  "children": [
-                    {
-                      "type": "text",
-                      "name": "醇",
-                      "id": "m0031",
-                      "content": "醇",
-                      "fontSize": "$標題字級",
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "500",
-                      "fill": "#263D37"
-                    }
-                  ],
-                  "height": 52,
-                  "alignItems": "center",
-                  "justifyContent": "center"
-                },
-                {
-                  "type": "frame",
-                  "name": "標題字級說明",
-                  "id": "m0035",
-                  "width": 242,
-                  "children": [
-                    {
-                      "type": "text",
-                      "name": "標題字級",
-                      "id": "m0033",
-                      "content": "標題字級",
-                      "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "800",
-                      "fill": "#263D37"
-                    },
-                    {
-                      "type": "text",
-                      "name": "英文說明",
-                      "id": "m0034",
-                      "content": "英文　size-title",
-                      "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "500",
-                      "fill": "#546963"
-                    },
-                    {
-                      "type": "text",
-                      "name": "標題字級目前值",
-                      "id": "tc6Value",
-                      "content": "目前值　28",
-                      "fontSize": 15,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "600",
-                      "fill": "#235CB4"
-                    },
-                    {
-                      "type": "text",
-                      "name": "標題字級用途",
-                      "id": "tc6Use",
-                      "content": "控制飲品卡片的大標題",
-                      "fontSize": 15,
-                      "fontFamily": "Noto Sans TC",
-                      "fontWeight": "600",
-                      "fill": "#263D37"
-                    }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
-                }
-              ],
               "height": 130,
               "gap": 16,
               "alignItems": "center",
-              "layout": "horizontal"
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "m0032",
+                  "name": "標題字級樣本",
+                  "width": 82,
+                  "height": 52,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m0031",
+                      "name": "醇",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": "$標題字級",
+                      "fontWeight": "500",
+                      "content": "醇"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m0035",
+                  "name": "標題字級說明",
+                  "width": 242,
+                  "layout": "vertical",
+                  "gap": 5,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m0033",
+                      "name": "標題字級",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 20,
+                      "fontWeight": "800",
+                      "content": "標題字級"
+                    },
+                    {
+                      "type": "text",
+                      "id": "m0034",
+                      "name": "英文說明",
+                      "fill": "#546963",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "content": "英文　size-title"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tc6Value",
+                      "name": "標題字級目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "content": "目前值　28"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tc6Use",
+                      "name": "標題字級用途",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "content": "控制飲品卡片的大標題"
+                    }
+                  ]
+                }
+              ]
             },
             {
               "type": "text",
               "id": "settingKeys",
               "name": "數值順序",
-              "content": "依序為字級、字重、字距、行高",
+              "fill": "#183C33",
               "fontFamily": "Noto Sans TC",
               "fontSize": 16,
               "fontWeight": "700",
-              "fill": "#183C33"
+              "content": "依序為字級、字重、字距、行高"
             },
             {
               "type": "text",
               "id": "settingsBody",
               "name": "內文變數　16  /  500  /  0.5  /  1.5",
-              "content": "內文變數　16  /  500  /  0.5  /  1.5",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "內文變數　16  /  500  /  0.5  /  1.5"
             },
             {
               "type": "text",
               "id": "settingsHeading",
               "name": "標題變數　28  /  700  /  0  /  1.3",
-              "content": "標題變數　28  /  700  /  0  /  1.3",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "標題變數　28  /  700  /  0  /  1.3"
             },
             {
               "type": "text",
               "id": "settingsCaption",
               "name": "輔助文字變數　12  /  400  /  0.5  /  1.5",
-              "content": "輔助文字變數　12  /  400  /  0.5  /  1.5",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "輔助文字變數　12  /  400  /  0.5  /  1.5"
             },
             {
               "type": "text",
               "id": "settingsBrand",
               "name": "品牌文字變數　20  /  800  /  0  /  1.4",
-              "content": "品牌文字變數　20  /  800  /  0  /  1.4",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "品牌文字變數　20  /  800  /  0  /  1.4"
             },
             {
               "type": "text",
               "id": "settingsStore",
               "name": "門市文字變數　14  /  500  /  0  /  1.4",
-              "content": "門市文字變數　14  /  500  /  0  /  1.4",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "門市文字變數　14  /  500  /  0  /  1.4"
             },
             {
               "type": "text",
               "id": "settingsPage",
               "name": "頁面名稱變數　14  /  700  /  0  /  1.4",
-              "content": "頁面名稱變數　14  /  700  /  0  /  1.4",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "頁面名稱變數　14  /  700  /  0  /  1.4"
             },
             {
               "type": "text",
               "id": "settingsButton",
               "name": "按鈕文字變數　17  /  700  /  0  /  1.4",
-              "content": "按鈕文字變數　17  /  700  /  0  /  1.4",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "按鈕文字變數　17  /  700  /  0  /  1.4"
             },
             {
               "type": "text",
               "id": "typeHeadingLabel",
               "name": "文字元件（Components）",
-              "content": "文字元件（Components）",
+              "fill": "#183C33",
               "fontFamily": "Noto Sans TC",
               "fontSize": 20,
               "fontWeight": "600",
-              "fill": "#183C33"
+              "content": "文字元件（Components）"
             },
             {
               "type": "text",
               "id": "labelHeading",
               "name": "標題元件",
-              "content": "標題元件",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "標題元件"
             },
             {
               "type": "text",
               "id": "typeHeading",
               "name": "標題元件",
-              "content": "今日特選",
               "reusable": true,
-              "fontFamily": "$內文字型",
               "fill": "$主要文字",
+              "fontFamily": "$內文字型",
               "fontSize": "$標題字級",
               "fontWeight": "$標題字重",
               "letterSpacing": "$標題字距",
-              "lineHeight": "$標題行高"
+              "lineHeight": "$標題行高",
+              "content": "今日特選"
             },
             {
               "type": "text",
               "id": "labelBody",
               "name": "內文元件",
-              "content": "內文元件",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "內文元件"
             },
             {
               "type": "text",
               "id": "typeBody",
               "name": "內文元件",
-              "content": "燕麥拿鐵　每杯 120 元\n可選甜度與冰量",
               "reusable": true,
-              "fontFamily": "$內文字型",
               "fill": "$主要文字",
+              "fontFamily": "$內文字型",
               "fontSize": "$內文字級",
               "fontWeight": "$內文字重",
               "letterSpacing": "$內文字距",
-              "lineHeight": "$內文行高"
+              "lineHeight": "$內文行高",
+              "content": "燕麥拿鐵　每杯 120 元\n可選甜度與冰量"
             },
             {
               "type": "text",
               "id": "labelCaption",
               "name": "輔助文字元件",
-              "content": "輔助文字元件",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "輔助文字元件"
             },
             {
               "type": "text",
               "id": "typeCaption",
               "name": "輔助文字元件",
-              "content": "店長推薦",
               "reusable": true,
-              "fontFamily": "$內文字型",
               "fill": "$飲品標記",
+              "fontFamily": "$內文字型",
               "fontSize": "$輔助文字字級",
               "fontWeight": "$輔助文字字重",
               "letterSpacing": "$輔助文字字距",
-              "lineHeight": "$輔助文字行高"
+              "lineHeight": "$輔助文字行高",
+              "content": "店長推薦"
             },
             {
               "type": "text",
               "id": "labelBrand",
               "name": "品牌文字元件",
-              "content": "品牌文字元件",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "品牌文字元件"
             },
             {
               "type": "text",
               "id": "typeBrand",
               "name": "品牌文字元件",
-              "content": "晨光咖啡",
               "reusable": true,
-              "fontFamily": "$內文字型",
               "fill": "$品牌主色",
+              "fontFamily": "$內文字型",
               "fontSize": "$品牌文字字級",
               "fontWeight": "$品牌文字字重",
               "letterSpacing": "$品牌文字字距",
-              "lineHeight": "$品牌文字行高"
+              "lineHeight": "$品牌文字行高",
+              "content": "晨光咖啡"
             },
             {
               "type": "text",
               "id": "labelStore",
               "name": "門市文字元件",
-              "content": "門市文字元件",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "門市文字元件"
             },
             {
               "type": "text",
               "id": "typeStore",
               "name": "門市文字元件",
-              "content": "中山店  /  自取",
               "reusable": true,
-              "fontFamily": "$內文字型",
               "fill": "$主要文字",
+              "fontFamily": "$內文字型",
               "fontSize": "$門市文字字級",
               "fontWeight": "$門市文字字重",
               "letterSpacing": "$門市文字字距",
-              "lineHeight": "$門市文字行高"
+              "lineHeight": "$門市文字行高",
+              "content": "中山店  /  自取"
             },
             {
               "type": "text",
               "id": "labelPage",
               "name": "頁面名稱元件",
-              "content": "頁面名稱元件",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "頁面名稱元件"
             },
             {
               "type": "text",
               "id": "typePage",
               "name": "頁面名稱元件",
-              "content": "菜單頁",
               "reusable": true,
-              "fontFamily": "$內文字型",
               "fill": "$品牌主色",
+              "fontFamily": "$內文字型",
               "fontSize": "$頁面名稱字級",
               "fontWeight": "$頁面名稱字重",
               "letterSpacing": "$頁面名稱字距",
-              "lineHeight": "$頁面名稱行高"
+              "lineHeight": "$頁面名稱行高",
+              "content": "菜單頁"
             },
             {
               "type": "text",
               "id": "labelButton",
               "name": "按鈕文字元件",
-              "content": "按鈕文字元件",
+              "fill": "#235CB4",
               "fontFamily": "Noto Sans TC",
               "fontSize": 15,
               "fontWeight": "600",
-              "fill": "#235CB4"
+              "content": "按鈕文字元件"
             },
             {
               "type": "frame",
@@ -820,742 +816,723 @@
               "height": 44,
               "fill": "$品牌主色",
               "cornerRadius": 10,
-              "alignItems": "center",
               "justifyContent": "center",
+              "alignItems": "center",
               "children": [
                 {
                   "type": "text",
                   "id": "typeButton",
                   "name": "按鈕文字元件",
-                  "content": "下一步",
                   "reusable": true,
-                  "fontFamily": "$內文字型",
                   "fill": "$卡片與反白文字",
+                  "fontFamily": "$內文字型",
                   "fontSize": "$按鈕文字字級",
                   "fontWeight": "$按鈕文字字重",
                   "letterSpacing": "$按鈕文字字距",
-                  "lineHeight": "$按鈕文字行高"
+                  "lineHeight": "$按鈕文字行高",
+                  "content": "下一步"
                 }
               ]
             }
-          ],
-          "x": 412,
-          "y": 0,
-          "layout": "vertical",
-          "padding": 24,
-          "gap": 14,
-          "height": 1420,
-          "fill": "#E6EEE9",
-          "cornerRadius": 20
+          ]
         },
         {
           "type": "frame",
-          "name": "03   間距與圓角",
           "id": "board3",
+          "x": 412,
+          "y": 1444,
+          "name": "03   間距與圓角",
           "width": 388,
+          "height": 408,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 14,
+          "padding": 24,
           "children": [
             {
               "type": "text",
-              "name": "03   間距與圓角",
               "id": "heading3",
-              "content": "03   間距與圓角",
-              "fontSize": 23,
+              "name": "03   間距與圓角",
+              "fill": "#183C33",
               "fontFamily": "Noto Sans TC",
+              "fontSize": 23,
               "fontWeight": "800",
-              "fill": "#183C33"
+              "content": "03   間距與圓角"
             },
             {
               "type": "frame",
-              "name": "卡片內距展示列（請展開）",
               "id": "m0042",
+              "name": "卡片內距展示列（請展開）",
               "width": 340,
+              "height": 130,
+              "gap": 16,
+              "alignItems": "center",
               "children": [
                 {
                   "type": "frame",
-                  "name": "卡片內距樣本",
                   "id": "m0038",
+                  "name": "卡片內距樣本",
                   "width": 82,
+                  "height": 82,
+                  "fill": "#FFD9AE",
+                  "cornerRadius": 8,
+                  "padding": "$卡片內距",
+                  "justifyContent": "center",
+                  "alignItems": "center",
                   "children": [
                     {
                       "type": "frame",
-                      "name": "內容區",
                       "id": "m0037",
+                      "name": "內容區",
                       "width": "fill_container",
-                      "children": [],
                       "height": "fill_container",
                       "fill": "$品牌主色",
                       "cornerRadius": 3
                     }
-                  ],
-                  "height": 82,
-                  "alignItems": "center",
-                  "justifyContent": "center",
-                  "padding": "$卡片內距",
-                  "fill": "#FFD9AE",
-                  "cornerRadius": 8
+                  ]
                 },
                 {
                   "type": "frame",
-                  "name": "卡片內距說明",
                   "id": "m0041",
+                  "name": "卡片內距說明",
                   "width": 242,
+                  "layout": "vertical",
+                  "gap": 5,
                   "children": [
                     {
                       "type": "text",
-                      "name": "卡片內距",
                       "id": "m0039",
-                      "content": "卡片內距",
+                      "name": "卡片內距",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "800",
-                      "fill": "#263D37"
+                      "content": "卡片內距"
                     },
                     {
                       "type": "text",
-                      "name": "英文說明",
                       "id": "m0040",
-                      "content": "英文　space-card",
+                      "name": "英文說明",
+                      "fill": "#546963",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
-                      "fill": "#546963"
+                      "content": "英文　space-card"
                     },
                     {
                       "type": "text",
-                      "name": "卡片內距目前值",
                       "id": "tc7Value",
-                      "content": "目前值　20",
-                      "fontSize": 15,
+                      "name": "卡片內距目前值",
+                      "fill": "#235CB4",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#235CB4"
+                      "content": "目前值　20"
                     },
                     {
                       "type": "text",
-                      "name": "卡片內距用途",
                       "id": "tc7Use",
-                      "content": "選橘色外框，觀察四邊留白",
-                      "fontSize": 15,
+                      "name": "卡片內距用途",
+                      "fill": "#263D37",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#263D37"
+                      "content": "橘色留白就是內距"
                     }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
+                  ]
                 }
-              ],
-              "height": 130,
-              "gap": 16,
-              "alignItems": "center",
-              "layout": "horizontal"
+              ]
             },
             {
               "type": "frame",
-              "name": "按鈕圓角展示列（請展開）",
               "id": "m0047",
+              "name": "按鈕圓角展示列（請展開）",
               "width": 340,
+              "height": 130,
+              "gap": 16,
+              "alignItems": "center",
               "children": [
                 {
                   "type": "frame",
-                  "name": "按鈕圓角樣本",
                   "id": "m0043",
+                  "name": "按鈕圓角樣本",
                   "width": 82,
-                  "children": [],
                   "height": 56,
                   "fill": "$品牌主色",
                   "cornerRadius": "$按鈕圓角"
                 },
                 {
                   "type": "frame",
-                  "name": "按鈕圓角說明",
                   "id": "m0046",
+                  "name": "按鈕圓角說明",
                   "width": 242,
+                  "layout": "vertical",
+                  "gap": 5,
                   "children": [
                     {
                       "type": "text",
-                      "name": "按鈕圓角",
                       "id": "m0044",
-                      "content": "按鈕圓角",
+                      "name": "按鈕圓角",
+                      "fill": "#263D37",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 20,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "800",
-                      "fill": "#263D37"
+                      "content": "按鈕圓角"
                     },
                     {
                       "type": "text",
-                      "name": "英文說明",
                       "id": "m0045",
-                      "content": "英文　radius-button",
+                      "name": "英文說明",
+                      "fill": "#546963",
+                      "fontFamily": "Noto Sans TC",
                       "fontSize": 14,
-                      "fontFamily": "Noto Sans TC",
                       "fontWeight": "500",
-                      "fill": "#546963"
+                      "content": "英文　radius-button"
                     },
                     {
                       "type": "text",
-                      "name": "按鈕圓角目前值",
                       "id": "tc8Value",
-                      "content": "目前值　12",
-                      "fontSize": 15,
+                      "name": "按鈕圓角目前值",
+                      "fill": "#235CB4",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#235CB4"
+                      "content": "目前值　12"
                     },
                     {
                       "type": "text",
-                      "name": "按鈕圓角用途",
                       "id": "tc8Use",
-                      "content": "主要按鈕四個角的弧度",
-                      "fontSize": 15,
+                      "name": "按鈕圓角用途",
+                      "fill": "#263D37",
                       "fontFamily": "Noto Sans TC",
+                      "fontSize": 15,
                       "fontWeight": "600",
-                      "fill": "#263D37"
+                      "content": "主要按鈕四個角的弧度"
                     }
-                  ],
-                  "layout": "vertical",
-                  "gap": 5
+                  ]
                 }
-              ],
-              "height": 130,
-              "gap": 16,
-              "alignItems": "center",
-              "layout": "horizontal"
+              ]
             }
-          ],
-          "x": 412,
-          "y": 1444,
-          "layout": "vertical",
-          "padding": 24,
-          "gap": 14,
-          "height": 408,
-          "fill": "#E6EEE9",
-          "cornerRadius": 20
+          ]
         },
         {
           "type": "frame",
-          "name": "04   共用元件",
           "id": "board5",
+          "x": 824,
+          "y": 0,
+          "name": "04   共用元件",
           "width": 388,
+          "height": 696,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 10,
+          "padding": 24,
           "children": [
             {
               "type": "text",
-              "name": "04   共用元件",
               "id": "heading5",
-              "content": "04   共用元件",
+              "name": "04   共用元件",
+              "fill": "#183C33",
+              "fontFamily": "Noto Sans TC",
               "fontSize": 23,
-              "fontFamily": "Noto Sans TC",
               "fontWeight": "800",
-              "fill": "#183C33"
+              "content": "04   共用元件"
             },
             {
               "type": "text",
-              "name": "品牌列（Brand Bar）",
               "id": "descm00560",
-              "content": "品牌列（Brand Bar）",
-              "fontSize": 18,
+              "name": "品牌列（Brand Bar）",
+              "fill": "#1F2A24",
               "fontFamily": "Noto Sans TC",
+              "fontSize": 18,
               "fontWeight": "700",
-              "fill": "#1F2A24"
+              "content": "品牌列（Brand Bar）"
             },
             {
               "type": "text",
-              "name": "品牌與取餐門市，三頁都沿用",
               "id": "descm00561",
-              "content": "品牌與取餐門市，三頁都沿用",
-              "fontSize": 14,
+              "name": "品牌與取餐門市，三頁都沿用",
+              "fill": "#51665F",
               "fontFamily": "Noto Sans TC",
+              "fontSize": 14,
               "fontWeight": "500",
-              "fill": "#51665F"
+              "content": "品牌與取餐門市，三頁都沿用"
             },
             {
               "type": "frame",
-              "name": "品牌列",
               "id": "m0056",
+              "name": "品牌列",
               "width": 328,
-              "children": [
-                {
-                  "type": "ref",
-                  "id": "m0054",
-                  "name": "品牌文字實例",
-                  "ref": "typeBrand"
-                },
-                {
-                  "type": "ref",
-                  "id": "m0055",
-                  "name": "門市文字實例",
-                  "ref": "typeStore"
-                }
-              ],
+              "height": 56,
               "reusable": true,
               "justifyContent": "space_between",
               "alignItems": "center",
-              "height": 56
+              "children": [
+                {
+                  "id": "m0054",
+                  "type": "ref",
+                  "ref": "typeBrand",
+                  "name": "品牌文字實例"
+                },
+                {
+                  "id": "m0055",
+                  "type": "ref",
+                  "ref": "typeStore",
+                  "name": "門市文字實例"
+                }
+              ]
             },
             {
               "type": "text",
-              "name": "飲品卡片（Card）",
               "id": "descm00600",
-              "content": "飲品卡片（Card）",
-              "fontSize": 18,
+              "name": "飲品卡片（Card）",
+              "fill": "#1F2A24",
               "fontFamily": "Noto Sans TC",
+              "fontSize": 18,
               "fontWeight": "700",
-              "fill": "#1F2A24"
+              "content": "飲品卡片（Card）"
             },
             {
               "type": "text",
-              "name": "共用外框，標題與說明各頁自訂",
               "id": "descm00601",
-              "content": "共用外框，標題與說明各頁自訂",
-              "fontSize": 14,
+              "name": "共用外框，標題與說明各頁自訂",
+              "fill": "#51665F",
               "fontFamily": "Noto Sans TC",
+              "fontSize": 14,
               "fontWeight": "500",
-              "fill": "#51665F"
+              "content": "共用外框，標題與說明各頁自訂"
             },
             {
               "type": "frame",
-              "name": "飲品卡片",
               "id": "m0060",
+              "name": "飲品卡片",
               "width": 328,
+              "fill": "$卡片與反白文字",
+              "cornerRadius": 18,
+              "reusable": true,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": "$卡片內距",
               "children": [
                 {
                   "type": "frame",
                   "id": "cardTag",
-                  "children": [
-                    {
-                      "type": "ref",
-                      "id": "m0059",
-                      "name": "輔助文字元件實例",
-                      "ref": "typeCaption"
-                    }
-                  ],
                   "name": "店長推薦標籤",
                   "width": 96,
                   "height": 32,
-                  "cornerRadius": 16,
                   "fill": "#FFF0D6",
+                  "cornerRadius": 16,
+                  "justifyContent": "center",
                   "alignItems": "center",
-                  "justifyContent": "center"
+                  "children": [
+                    {
+                      "id": "m0059",
+                      "type": "ref",
+                      "ref": "typeCaption",
+                      "name": "輔助文字元件實例"
+                    }
+                  ]
                 },
                 {
-                  "type": "ref",
                   "id": "m0057",
-                  "name": "標題元件實例",
-                  "ref": "typeHeading"
+                  "type": "ref",
+                  "ref": "typeHeading",
+                  "name": "標題元件實例"
                 },
                 {
-                  "type": "ref",
                   "id": "m0058",
-                  "name": "內文元件實例",
-                  "ref": "typeBody"
+                  "type": "ref",
+                  "ref": "typeBody",
+                  "name": "內文元件實例"
                 }
-              ],
-              "reusable": true,
-              "layout": "vertical",
-              "padding": "$卡片內距",
-              "gap": 12,
-              "fill": "$卡片與反白文字",
-              "cornerRadius": 18
+              ]
             },
             {
               "type": "text",
-              "name": "主要按鈕（Button）",
               "id": "descm00620",
-              "content": "主要按鈕（Button）",
-              "fontSize": 18,
+              "name": "主要按鈕（Button）",
+              "fill": "#1F2A24",
               "fontFamily": "Noto Sans TC",
+              "fontSize": 18,
               "fontWeight": "700",
-              "fill": "#1F2A24"
+              "content": "主要按鈕（Button）"
             },
             {
               "type": "text",
-              "name": "共用高度與底色，各頁自訂文字",
               "id": "descm00621",
-              "content": "共用高度與底色，各頁自訂文字",
-              "fontSize": 14,
+              "name": "共用高度與底色，各頁自訂文字",
+              "fill": "#51665F",
               "fontFamily": "Noto Sans TC",
+              "fontSize": 14,
               "fontWeight": "500",
-              "fill": "#51665F"
+              "content": "共用高度與底色，各頁自訂文字"
             },
             {
               "type": "frame",
-              "name": "主要按鈕",
               "id": "m0062",
+              "name": "主要按鈕",
               "width": 328,
-              "children": [
-                {
-                  "type": "ref",
-                  "id": "m0061",
-                  "name": "按鈕文字實例",
-                  "ref": "typeButton"
-                }
-              ],
-              "reusable": true,
               "height": 56,
               "fill": "$品牌主色",
               "cornerRadius": "$按鈕圓角",
+              "reusable": true,
               "justifyContent": "center",
-              "alignItems": "center"
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "m0061",
+                  "type": "ref",
+                  "ref": "typeButton",
+                  "name": "按鈕文字實例"
+                }
+              ]
             }
-          ],
-          "x": 824,
-          "y": 0,
-          "layout": "vertical",
-          "padding": 24,
-          "gap": 10,
-          "height": 696,
-          "fill": "#E6EEE9",
-          "cornerRadius": 20
+          ]
         },
         {
-          "id": "board6",
-          "name": "05   元件狀態",
           "type": "frame",
+          "id": "board6",
+          "x": 0,
+          "y": 1876,
+          "name": "05   元件狀態",
           "width": 1212,
           "height": 432,
+          "fill": "#E6EEE9",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 14,
+          "padding": 32,
           "children": [
             {
+              "type": "text",
               "id": "stateHeading",
               "name": "05   元件狀態",
-              "type": "text",
-              "content": "05   元件狀態",
+              "fill": "#1F2A24",
               "fontFamily": "$內文字型",
               "fontSize": 23,
               "fontWeight": "600",
-              "fill": "#1F2A24"
+              "content": "05   元件狀態"
             },
             {
+              "type": "text",
               "id": "stateNote",
               "name": "六個獨立練習原件  /  固定配色，供比較與建立變體使用",
-              "type": "text",
-              "content": "六個獨立練習原件  /  固定配色，供比較與建立變體使用",
+              "fill": "#1F2A24",
               "fontFamily": "$內文字型",
               "fontSize": 16,
               "fontWeight": "600",
-              "fill": "#1F2A24"
+              "content": "六個獨立練習原件  /  固定配色，供比較與建立變體使用"
             },
             {
+              "type": "frame",
               "id": "stNames0",
               "name": "狀態名稱",
-              "type": "frame",
               "width": 1096,
               "height": 32,
+              "gap": 56,
               "children": [
                 {
+                  "type": "frame",
                   "id": "capkeydefault",
                   "name": "說明",
-                  "type": "frame",
                   "width": 328,
                   "height": 32,
                   "children": [
                     {
+                      "type": "text",
                       "id": "keydefault",
                       "name": "預設  /  default",
-                      "type": "text",
-                      "content": "預設  /  default",
+                      "fill": "#1F2A24",
                       "fontFamily": "$內文字型",
                       "fontSize": 18,
                       "fontWeight": "600",
-                      "fill": "#1F2A24"
+                      "content": "預設  /  default"
                     }
                   ]
                 },
                 {
+                  "type": "frame",
                   "id": "capkeyhover",
                   "name": "說明",
-                  "type": "frame",
                   "width": 328,
                   "height": 32,
                   "children": [
                     {
+                      "type": "text",
                       "id": "keyhover",
                       "name": "滑鼠懸停  /  hover",
-                      "type": "text",
-                      "content": "滑鼠懸停  /  hover",
+                      "fill": "#1F2A24",
                       "fontFamily": "$內文字型",
                       "fontSize": 18,
                       "fontWeight": "600",
-                      "fill": "#1F2A24"
+                      "content": "滑鼠懸停  /  hover"
                     }
                   ]
                 },
                 {
+                  "type": "frame",
                   "id": "capkeyactive",
                   "name": "說明",
-                  "type": "frame",
                   "width": 328,
                   "height": 32,
                   "children": [
                     {
+                      "type": "text",
                       "id": "keyactive",
                       "name": "按下  /  active",
-                      "type": "text",
-                      "content": "按下  /  active",
+                      "fill": "#1F2A24",
                       "fontFamily": "$內文字型",
                       "fontSize": 18,
                       "fontWeight": "600",
-                      "fill": "#1F2A24"
+                      "content": "按下  /  active"
                     }
                   ]
                 }
-              ],
-              "layout": "horizontal",
-              "gap": 56
+              ]
             },
             {
+              "type": "frame",
               "id": "stRow0",
               "name": "按鈕樣本",
-              "type": "frame",
               "width": 1096,
               "height": 64,
+              "gap": 56,
+              "alignItems": "center",
               "children": [
                 {
+                  "type": "frame",
                   "id": "btndefault",
                   "name": "預設 / default",
-                  "type": "frame",
                   "width": 328,
                   "height": 56,
+                  "fill": "#2F6B4F",
+                  "cornerRadius": 12,
+                  "reusable": true,
+                  "justifyContent": "center",
+                  "alignItems": "center",
                   "children": [
                     {
+                      "type": "text",
                       "id": "labeldefault",
                       "name": "按鈕文字",
-                      "type": "text",
-                      "content": "加入購物車",
+                      "fill": "#FFFFFF",
                       "fontFamily": "$內文字型",
                       "fontSize": 17,
                       "fontWeight": "600",
-                      "fill": "#FFFFFF"
+                      "content": "加入購物車"
                     }
-                  ],
-                  "fill": "#2F6B4F",
-                  "cornerRadius": 12,
-                  "alignItems": "center",
-                  "justifyContent": "center",
-                  "reusable": true
+                  ]
                 },
                 {
+                  "type": "frame",
                   "id": "btnhover",
                   "name": "滑鼠懸停 / hover",
-                  "type": "frame",
                   "width": 328,
                   "height": 56,
-                  "children": [
-                    {
-                      "id": "labelhover",
-                      "name": "按鈕文字",
-                      "type": "text",
-                      "content": "加入購物車",
-                      "fontFamily": "$內文字型",
-                      "fontSize": 17,
-                      "fontWeight": "600",
-                      "fill": "#FFFFFF"
-                    }
-                  ],
                   "fill": "#24553F",
                   "cornerRadius": 12,
-                  "alignItems": "center",
+                  "reusable": true,
                   "justifyContent": "center",
-                  "reusable": true
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "labelhover",
+                      "name": "按鈕文字",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 17,
+                      "fontWeight": "600",
+                      "content": "加入購物車"
+                    }
+                  ]
                 },
                 {
+                  "type": "frame",
                   "id": "btnactive",
                   "name": "按下 / active",
-                  "type": "frame",
                   "width": 328,
                   "height": 56,
-                  "children": [
-                    {
-                      "id": "labelactive",
-                      "name": "按鈕文字",
-                      "type": "text",
-                      "content": "加入購物車",
-                      "fontFamily": "$內文字型",
-                      "fontSize": 17,
-                      "fontWeight": "600",
-                      "fill": "#FFFFFF"
-                    }
-                  ],
                   "fill": "#183D2C",
                   "cornerRadius": 12,
-                  "alignItems": "center",
+                  "reusable": true,
                   "justifyContent": "center",
-                  "reusable": true
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "labelactive",
+                      "name": "按鈕文字",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 17,
+                      "fontWeight": "600",
+                      "content": "加入購物車"
+                    }
+                  ]
                 }
-              ],
-              "layout": "horizontal",
-              "gap": 56,
-              "alignItems": "center"
+              ]
             },
             {
+              "type": "frame",
               "id": "stNames1",
               "name": "狀態名稱",
-              "type": "frame",
               "width": 1096,
               "height": 32,
+              "gap": 56,
               "children": [
                 {
+                  "type": "frame",
                   "id": "capkeyfocus",
                   "name": "說明",
-                  "type": "frame",
                   "width": 328,
                   "height": 32,
                   "children": [
                     {
+                      "type": "text",
                       "id": "keyfocus",
                       "name": "焦點  /  focus",
-                      "type": "text",
-                      "content": "焦點  /  focus",
+                      "fill": "#1F2A24",
                       "fontFamily": "$內文字型",
                       "fontSize": 18,
                       "fontWeight": "600",
-                      "fill": "#1F2A24"
+                      "content": "焦點  /  focus"
                     }
                   ]
                 },
                 {
+                  "type": "frame",
                   "id": "capkeydisabled",
                   "name": "說明",
-                  "type": "frame",
                   "width": 328,
                   "height": 32,
                   "children": [
                     {
+                      "type": "text",
                       "id": "keydisabled",
                       "name": "停用  /  disabled",
-                      "type": "text",
-                      "content": "停用  /  disabled",
+                      "fill": "#1F2A24",
                       "fontFamily": "$內文字型",
                       "fontSize": 18,
                       "fontWeight": "600",
-                      "fill": "#1F2A24"
+                      "content": "停用  /  disabled"
                     }
                   ]
                 },
                 {
+                  "type": "frame",
                   "id": "capkeyloading",
                   "name": "說明",
-                  "type": "frame",
                   "width": 328,
                   "height": 32,
                   "children": [
                     {
+                      "type": "text",
                       "id": "keyloading",
                       "name": "載入中  /  loading",
-                      "type": "text",
-                      "content": "載入中  /  loading",
+                      "fill": "#1F2A24",
                       "fontFamily": "$內文字型",
                       "fontSize": 18,
                       "fontWeight": "600",
-                      "fill": "#1F2A24"
+                      "content": "載入中  /  loading"
                     }
                   ]
                 }
-              ],
-              "layout": "horizontal",
-              "gap": 56
+              ]
             },
             {
+              "type": "frame",
               "id": "stRow1",
               "name": "按鈕樣本",
-              "type": "frame",
               "width": 1096,
               "height": 64,
+              "gap": 56,
+              "alignItems": "center",
               "children": [
                 {
+                  "type": "frame",
                   "id": "btnfocus",
                   "name": "焦點 / focus",
-                  "type": "frame",
                   "width": 328,
                   "height": 56,
+                  "stroke": "#235CB4",
+                  "strokeWidth": 4,
+                  "strokeAlignment": "outer",
+                  "fill": "#2F6B4F",
+                  "cornerRadius": 12,
+                  "reusable": true,
+                  "justifyContent": "center",
+                  "alignItems": "center",
                   "children": [
                     {
+                      "type": "text",
                       "id": "labelfocus",
                       "name": "按鈕文字",
-                      "type": "text",
-                      "content": "加入購物車",
+                      "fill": "#FFFFFF",
                       "fontFamily": "$內文字型",
                       "fontSize": 17,
                       "fontWeight": "600",
-                      "fill": "#FFFFFF"
+                      "content": "加入購物車"
                     }
-                  ],
-                  "fill": "#2F6B4F",
-                  "cornerRadius": 12,
-                  "alignItems": "center",
-                  "justifyContent": "center",
-                  "reusable": true,
-                  "stroke": {
-                    "align": "outside",
-                    "thickness": 4,
-                    "fill": "#235CB4"
-                  }
+                  ]
                 },
                 {
+                  "type": "frame",
                   "id": "btndisabled",
                   "name": "停用 / disabled",
-                  "type": "frame",
                   "width": 328,
                   "height": 56,
-                  "children": [
-                    {
-                      "id": "labeldisabled",
-                      "name": "按鈕文字",
-                      "type": "text",
-                      "content": "加入購物車",
-                      "fontFamily": "$內文字型",
-                      "fontSize": 17,
-                      "fontWeight": "600",
-                      "fill": "#46554F"
-                    }
-                  ],
                   "fill": "#DFE4E2",
                   "cornerRadius": 12,
-                  "alignItems": "center",
+                  "reusable": true,
                   "justifyContent": "center",
-                  "reusable": true
-                },
-                {
-                  "id": "btnloading",
-                  "name": "載入中 / loading",
-                  "type": "frame",
-                  "width": 328,
-                  "height": 56,
+                  "alignItems": "center",
                   "children": [
                     {
-                      "id": "labelloading",
-                      "name": "按鈕文字",
                       "type": "text",
-                      "content": "處理中…",
+                      "id": "labeldisabled",
+                      "name": "按鈕文字",
+                      "fill": "#46554F",
                       "fontFamily": "$內文字型",
                       "fontSize": 17,
                       "fontWeight": "600",
-                      "fill": "#FFFFFF"
+                      "content": "加入購物車"
                     }
-                  ],
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "btnloading",
+                  "name": "載入中 / loading",
+                  "width": 328,
+                  "height": 56,
                   "fill": "#2F6B4F",
                   "cornerRadius": 12,
-                  "alignItems": "center",
+                  "reusable": true,
                   "justifyContent": "center",
-                  "reusable": true
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "labelloading",
+                      "name": "按鈕文字",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$內文字型",
+                      "fontSize": 17,
+                      "fontWeight": "600",
+                      "content": "處理中…"
+                    }
+                  ]
                 }
-              ],
-              "layout": "horizontal",
-              "gap": 56,
-              "alignItems": "center"
+              ]
             }
-          ],
-          "x": 0,
-          "y": 1876,
-          "layout": "vertical",
-          "padding": 32,
-          "gap": 14,
-          "fill": "#E6EEE9",
-          "cornerRadius": 20
+          ]
         }
       ]
     }
   ],
-  "fileToken": "285ec24a-5042-40b0-bb5d-d31dd18367b1",
   "variables": {
     "品牌主色": {
       "type": "color",
@@ -1701,5 +1678,6 @@
       "type": "number",
       "value": 1.4
     }
-  }
+  },
+  "fileToken": "285ec24a-5042-40b0-bb5d-d31dd18367b1"
 }

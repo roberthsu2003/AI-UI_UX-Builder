@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#F3F6F4"/>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
 <g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
-<title>同一顆按鈕，三種改法</title><desc>先問自己「哪些地方也要一起變？」再決定開哪一份檔案。</desc>
+<title>同一顆按鈕，三種改法</title><desc>先問自己「哪些地方也要一起變？」再告訴代理改哪一份檔案。</desc>
 <rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
 <path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
 <path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
@@ -10,7 +10,7 @@
 <path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">同一顆按鈕，三種改法</text>
-<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">先問自己「哪些地方也要一起變？」再決定開哪一份檔案。</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">先問自己「哪些地方也要一起變？」再告訴代理改哪一份檔案。</text>
 <rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
 <text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">修改範圍  /  三選一</text>
 <rect x="32" y="165" width="360" height="468" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
@@ -57,6 +57,6 @@
 <text x="988" y="601" font-size="19" font-weight="650" fill="#2F6B4F" text-anchor="middle">另外兩頁的按鈕保持原樣</text>
 <rect x="32" y="660" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
 <text x="55" y="699" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
-<text x="128" y="699" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">想改一頁時先選那頁的實例。想改三頁時，先找共用原件，再確認屬性是否綁定變數。</text>
+<text x="128" y="699" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">只改一頁，就指明那一頁的實例。三頁都要改，就請代理先查屬性來自原件還是變數。</text>
 </g>
 </svg>

@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#F3F6F4"/>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
 <g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
-<title>怎麼把六個樣本變成一組？</title><desc>在 states.lib.pen 副本上操作。保留原來兩排展示區，只把複製品放進同一個外框。</desc>
+<title>怎麼把六個樣本變成一組？</title><desc>請代理在 states.lib.pen 副本上操作。保留原來兩排展示區，只整理複製出來的按鈕。</desc>
 <rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
 <path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
 <path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
@@ -10,21 +10,21 @@
 <path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">怎麼把六個樣本變成一組？</text>
-<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">在 states.lib.pen 副本上操作。保留原來兩排展示區，只把複製品放進同一個外框。</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">請代理在 states.lib.pen 副本上操作。保留原來兩排展示區，只整理複製出來的按鈕。</text>
 <rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
 <text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">變體  /  操作示意</text>
 <rect x="32" y="163" width="360" height="452" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
 <rect x="52" y="186" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="69" y="211" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
-<text x="99" y="213" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">複製六個按鈕原件</text>
+<text x="99" y="213" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">請代理複製六個原件</text>
 <rect x="420" y="163" width="360" height="452" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
 <rect x="440" y="186" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="457" y="211" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
-<text x="487" y="213" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">建立變體</text>
+<text x="487" y="213" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">請代理組成變體</text>
 <rect x="808" y="163" width="360" height="452" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
 <rect x="828" y="186" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="845" y="211" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">3</text>
-<text x="875" y="213" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">選取測試實例</text>
+<text x="875" y="213" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">請代理切換狀態</text>
 <rect x="56" y="255" width="312" height="240" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
 <text x="75" y="294" font-size="20" font-weight="700" fill="#2F6B4F" text-anchor="start">共同外框</text>
 <rect x="74" y="321" width="130" height="42" rx="7" fill="#FFFFFF" stroke="none" stroke-width="1"/>
@@ -39,10 +39,10 @@
 <text x="139" y="457" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="middle">disabled</text>
 <rect x="217" y="429" width="130" height="42" rx="7" fill="#FFFFFF" stroke="none" stroke-width="1"/>
 <text x="282" y="457" font-size="18" font-weight="500" fill="#1F2A24" text-anchor="middle">loading</text>
-<text x="212" y="547" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="middle">只選按鈕，略過說明文字。</text>
-<text x="212" y="581" font-size="19" font-weight="500" fill="#51665F" text-anchor="middle">六個原件必須在同一層。</text>
+<text x="212" y="547" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="middle">只複製按鈕，略過說明文字。</text>
+<text x="212" y="581" font-size="19" font-weight="500" fill="#51665F" text-anchor="middle">原來的展示區保持原樣。</text>
 <rect x="451" y="257" width="298" height="56" rx="12" fill="#235CB4" stroke="none" stroke-width="1"/>
-<text x="600.0" y="292.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Create Variants</text>
+<text x="600.0" y="292.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">一組變體（Variants）</text>
 <text x="451" y="362" font-size="20" font-weight="500" fill="#51665F" text-anchor="start">屬性名稱</text>
 <text x="631" y="362" font-size="22" font-weight="750" fill="#235CB4" text-anchor="start">state</text>
 <text x="451" y="404" font-size="19" font-weight="500" fill="#1F2A24" text-anchor="start">預設</text>
@@ -57,16 +57,16 @@
 <text x="989.0" y="287.0" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">加入購物車</text>
 <rect x="846" y="340" width="286" height="47" rx="8" fill="#E9F1FF" stroke="none" stroke-width="1"/>
 <text x="864" y="371" font-size="19" font-weight="500" fill="#235CB4" text-anchor="start">state</text>
-<text x="975" y="371" font-size="19" font-weight="700" fill="#235CB4" text-anchor="start">disabled  ▾</text>
+<text x="975" y="371" font-size="19" font-weight="700" fill="#235CB4" text-anchor="start">disabled</text>
 <path d="M989 397v31" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
 <rect x="846" y="445" width="286" height="56" rx="12" fill="#DFE4E2" stroke="none" stroke-width="1"/>
 <text x="989.0" y="480" font-size="20" font-weight="700" fill="#46554F" text-anchor="middle">加入購物車</text>
-<text x="988" y="547" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="middle">選 disabled，按鈕變灰。</text>
+<text x="988" y="547" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="middle">改成 disabled，按鈕變灰。</text>
 <text x="988" y="581" font-size="19" font-weight="500" fill="#51665F" text-anchor="middle">切回 default，恢復綠色。</text>
 <path d="M373 380h62" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
 <path d="M761 380h62" stroke="#235CB4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
 <rect x="32" y="648" width="1136" height="62" rx="14" fill="#FFF0D9" stroke="none" stroke-width="1"/>
 <text x="55" y="687" font-size="21" font-weight="800" fill="#844420" text-anchor="start">核對</text>
-<text x="128" y="687" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">若找不到 state 選單，先確認選到的是測試實例，再檢查六個原件是否已經組成一組變體。</text>
+<text x="128" y="687" font-size="22" font-weight="550" fill="#64381F" text-anchor="start">若切換後沒有變化，請代理檢查測試實例是否引用整組變體，以及六個 state 值是否齊全。</text>
 </g>
 </svg>

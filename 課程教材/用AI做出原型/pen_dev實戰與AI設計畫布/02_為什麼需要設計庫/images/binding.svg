@@ -2,32 +2,26 @@
 <rect width="100%" height="100%" fill="#F3F6F4"/>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#235CB4"/></marker></defs>
 <g font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
-<title>選中色塊以後，還要說清楚改哪裡</title><desc>同一張色票有兩種改法。請代理先讀出它綁定的變數名稱，再修改該變數。</desc>
+<title>對代理說清楚，改變數還是改色塊</title><desc>只說「把綠色改掉」可能只改到展示色塊。說出變數名稱，三頁才會一起更新。</desc>
 <rect x="0" y="0" width="1200" height="134" rx="0" fill="#153E35" stroke="none" stroke-width="1"/>
 <path d="M44 60H114V76Q114 106 79 106Q44 106 44 76Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF" />
 <path d="M114 65Q142 64 129 85Q125 91 113 89M40 113H121" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <path d="M63 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <path d="M80 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <path d="M97 48q-8 -6 0 -13t0 -12" stroke="#F1BB80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">選中色塊以後，還要說清楚改哪裡</text>
-<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">同一張色票有兩種改法。請代理先讀出它綁定的變數名稱，再修改該變數。</text>
+<text x="165" y="55" font-size="34" font-weight="760" fill="#FFFFFF" text-anchor="start">對代理說清楚，改變數還是改色塊</text>
+<text x="165" y="100" font-size="22" font-weight="500" fill="#D8EEE2" text-anchor="start">只說「把綠色改掉」可能只改到展示色塊。說出變數名稱，三頁才會一起更新。</text>
 <rect x="942" y="29" width="220" height="40" rx="20" fill="#315C50" stroke="none" stroke-width="1"/>
 <text x="1052" y="56" font-size="19" font-weight="650" fill="#FFFFFF" text-anchor="middle">色票  /  操作示意</text>
 <rect x="42" y="182" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="59" y="207" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">1</text>
-<text x="89" y="209" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">在 cafe.lib.pen 選取綠色色票</text>
+<text x="89" y="209" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">找到要改的變數名稱</text>
 <rect x="34" y="242" width="462" height="290" rx="16" fill="#E3EFE8" stroke="none" stroke-width="1"/>
 <text x="68" y="294" font-size="24" font-weight="750" fill="#1F2A24" text-anchor="start">01   色彩</text>
 <rect x="74" y="332" width="125" height="75" rx="10" fill="#2F6B4F" stroke="none" stroke-width="1"/>
-<rect x="69" y="327" width="135" height="85" rx="3" fill="none" stroke="#235CB4" stroke-width="3"/>
-<rect x="65" y="323" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
-<rect x="65" y="408" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
-<rect x="200" y="323" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
-<rect x="200" y="408" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#235CB4" stroke-width="2"/>
-<path d="M141 375l9 38 8 -11 12 15 8 -6 -12 -15 14 -2Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#235CB4" />
 <text x="231" y="358" font-size="24" font-weight="700" fill="#1F2A24" text-anchor="start">品牌主色</text>
 <text x="231" y="396" font-size="17" font-weight="500" fill="#51665F" text-anchor="start">英文　color-primary</text>
-<text x="67" y="482" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">選色塊，旁邊的文字用來核對名稱。</text>
+<text x="67" y="482" font-size="20" font-weight="500" fill="#1F2A24" text-anchor="start">把「品牌主色」寫進提示詞。</text>
 <rect x="561" y="182" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="578" y="207" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
 <text x="608" y="209" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">確認代理修改的對象</text>
