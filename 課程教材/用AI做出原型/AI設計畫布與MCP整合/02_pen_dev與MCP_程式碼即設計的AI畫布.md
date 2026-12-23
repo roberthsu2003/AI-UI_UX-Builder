@@ -45,9 +45,9 @@
 | MCP 工具名稱 | 功能定位 | AI 如何用它控制設計 |
 | :--- | :--- | :--- |
 | **`read_skill`** | 載入畫布操作聖經 | AI 開工前必讀 `SKILL.md`、`execute.md` 或 `guide/web-app.md`，學會正確的 `.pen` 畫布語法與排版最佳實踐 |
-| **`get_app_state`** | 讀取畫布全景與狀態 | 取得目前開啟的 `.pen` 檔案結構、圖層樹、與使用者當前選取的畫框位置 |
-| **`get_style`** | 讀取設計系統 Tokens | 擷取畫布目前的色彩、亮暗色主題變數與全域樣式設定 |
-| **`execute`** | **核心畫布執行引擎** | AI 撰寫 JavaScript 程式直接建立/修改向量元件與版面，並呼叫 `TakeScreenshot()` **拍下畫布截圖自我檢查**；若失敗會透過 `editId` + `edits` 自動修復重跑 |
+| **`get_app_state`** | 找到開啟的檔案 | 列出目前開啟的 `.pen` 檔案與路徑，並確認能否使用 AI 生圖。圖層與選取範圍要用 `execute` 讀取 |
+| **`get_style`** | 載入風格範本 | 提供可參考的字型、色彩與圖像風格，適合還沒有設計規範時使用。畫布現有的變數要用 `execute` 的 `GetVariables()` 讀取 |
+| **`execute`** | **核心畫布執行引擎** | AI 撰寫 JavaScript 程式，用 `Selection()` 讀取選取範圍、`Get()` 讀取圖層結構、`GetVariables()` 讀取變數，再建立/修改向量元件與版面，並呼叫 `TakeScreenshot()` **拍下畫布截圖自我檢查**；若失敗會透過 `editId` + `edits` 自動修復重跑 |
 | **`browser`** | **網頁逆向擷取工具** | （桌面版支援）直接抓取線上網址或 `localhost` 畫面，轉為可編輯向量圖層或參考結構 |
 | **`save`** | 持久化存檔 | 將 AI 在記憶體中修改好的畫布設計正式寫回實體 `.pen` 檔案 |
 | **`spawn_agents`** | **平行多工比稿（Swarm）** | 啟用 `--enable_spawn_agents` 時，可同時派出多個子 Agent 在畫布上平行產出多種設計方案 |
@@ -101,7 +101,8 @@ pen --in hero-v2.pen --export hero-v2.png
 ### 實戰 2-5：把 `.pen` 定稿直接轉為網頁程式碼
 ```text
 我已在畫布上確認好 design.pen 的「首頁定稿」畫框，
-請用 pencil MCP 的 get_app_state 與 get_style 讀取該畫框的完整結構與樣式，
+請先用 pencil MCP 的 get_app_state 找到 design.pen，
+再用 execute 執行 Get() 讀取該畫框的完整結構，用 GetVariables() 讀取變數與主題，
 在專案中產出對應的 index.html（或 React 元件），確保響應式斷點與畫布 100% 一致。
 ```
 
