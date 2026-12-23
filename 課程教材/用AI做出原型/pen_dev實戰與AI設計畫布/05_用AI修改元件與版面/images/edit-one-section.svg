@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7A847E"/></marker></defs>
+<text x="600" y="52" text-anchor="middle" font-size="30" fill="#1F2A24" font-weight="700">只選一個區塊，只改這個區塊</text>
+<rect x="40" y="100" width="250" height="420" rx="14" fill="#F6F4EE" stroke="#E3DED3" stroke-width="2"/>
+<text x="165" y="140" text-anchor="middle" font-size="21" fill="#1F2A24" font-weight="700">圖層面板</text>
+<text x="75" y="185" text-anchor="start" font-size="20" fill="#1F2A24">山城首頁</text>
+<text x="95" y="236" text-anchor="start" font-size="20" fill="#1F2A24">導覽列</text>
+<rect x="65" y="263" width="200" height="46" rx="8" fill="#DCE8FF" stroke="#2F6FED" stroke-width="2"/>
+<text x="95" y="294" text-anchor="start" font-size="20" fill="#235CB4" font-weight="700">主視覺</text>
+<text x="95" y="352" text-anchor="start" font-size="20" fill="#1F2A24">精選路線</text>
+<text x="95" y="410" text-anchor="start" font-size="20" fill="#1F2A24">旅客評價</text>
+<text x="95" y="468" text-anchor="start" font-size="20" fill="#1F2A24">頁尾</text>
+<path d="M296,226 L326,226" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="334" y="100" width="360" height="420" rx="14" fill="#FAF8F3" stroke="#E3DED3" stroke-width="2"/>
+<rect x="354" y="118" width="320" height="26" rx="6" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="348" y="156" width="332" height="140" rx="10" fill="#F1F6FF" stroke="#2F6FED" stroke-width="3"/>
+<text x="368" y="195" text-anchor="start" font-size="19" fill="#1F2A24" font-weight="700">週末，去山裡走走</text>
+<text x="368" y="222" text-anchor="start" font-size="16" fill="#5B665F">副標題</text>
+<rect x="368" y="240" width="96" height="36" rx="18" fill="#2F6B4F" stroke="#2F6B4F" stroke-width="2"/>
+<text x="416" y="264" text-anchor="middle" font-size="15" fill="#FFFFFF" font-weight="700">預約行程</text>
+<rect x="354" y="316" width="100" height="80" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="464" y="316" width="100" height="80" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="574" y="316" width="100" height="80" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="354" y="412" width="100" height="50" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="464" y="412" width="100" height="50" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="574" y="412" width="100" height="50" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="354" y="478" width="320" height="26" rx="6" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<path d="M702,226 L776,226" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<text x="738" y="206" text-anchor="middle" font-size="17" fill="#1F2A24" font-weight="700">改排列</text>
+<rect x="786" y="100" width="360" height="420" rx="14" fill="#FAF8F3" stroke="#E3DED3" stroke-width="2"/>
+<rect x="806" y="118" width="320" height="26" rx="6" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="800" y="156" width="332" height="140" rx="10" fill="#F1F6FF" stroke="#2F6FED" stroke-width="3"/>
+<text x="820" y="195" text-anchor="start" font-size="19" fill="#1F2A24" font-weight="700">週末，去山裡走走</text>
+<text x="820" y="222" text-anchor="start" font-size="16" fill="#5B665F">副標題</text>
+<rect x="820" y="240" width="96" height="36" rx="18" fill="#2F6B4F" stroke="#2F6B4F" stroke-width="2"/>
+<text x="868" y="264" text-anchor="middle" font-size="15" fill="#FFFFFF" font-weight="700">預約行程</text>
+<rect x="996" y="174" width="120" height="104" rx="8" fill="#E3DED3" stroke="#CFC8B8" stroke-width="2"/>
+<text x="1056" y="232" text-anchor="middle" font-size="18" fill="#5B665F">圖片</text>
+<rect x="806" y="316" width="100" height="80" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="916" y="316" width="100" height="80" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="1026" y="316" width="100" height="80" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="806" y="412" width="100" height="50" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="916" y="412" width="100" height="50" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="1026" y="412" width="100" height="50" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="806" y="478" width="320" height="26" rx="6" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<text x="514" y="550" text-anchor="middle" font-size="20" fill="#1F2A24" font-weight="700">修改前：上下排列</text>
+<text x="966" y="550" text-anchor="middle" font-size="20" fill="#1F2A24" font-weight="700">修改後：左文右圖</text>
+<text x="600" y="596" text-anchor="middle" font-size="19" fill="#5B665F">藍框是你選取的範圍，其他區塊維持原樣</text>
+</svg>

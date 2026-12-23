@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7A847E"/></marker></defs>
+<text x="600" y="52" text-anchor="middle" font-size="30" fill="#1F2A24" font-weight="700">這個改變，要影響多少地方？</text>
+<rect x="40" y="150" width="400" height="108" rx="14" fill="#F6F4EE" stroke="#E3DED3" stroke-width="2"/>
+<text x="240" y="196" text-anchor="middle" font-size="22" fill="#1F2A24" font-weight="700">整個網站的顏色、字級、間距</text>
+<text x="240" y="232" text-anchor="middle" font-size="18" fill="#5B665F">例如：品牌色換成深藍</text>
+<path d="M446,204 L510,204" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="518" y="150" width="300" height="108" rx="14" fill="#EEF5F0" stroke="#2F6B4F" stroke-width="2"/>
+<text x="668" y="196" text-anchor="middle" font-size="25" fill="#2F6B4F" font-weight="700">變數</text>
+<text x="668" y="232" text-anchor="middle" font-size="18" fill="#1F2A24">選取 01～03 區的說明卡</text>
+<rect x="40" y="282" width="400" height="108" rx="14" fill="#F6F4EE" stroke="#E3DED3" stroke-width="2"/>
+<text x="240" y="328" text-anchor="middle" font-size="22" fill="#1F2A24" font-weight="700">每一張同類的卡片或按鈕</text>
+<text x="240" y="364" text-anchor="middle" font-size="18" fill="#5B665F">例如：每張卡片多一個連結</text>
+<path d="M446,336 L510,336" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="518" y="282" width="300" height="108" rx="14" fill="#EEF5F0" stroke="#2F6B4F" stroke-width="2"/>
+<text x="668" y="328" text-anchor="middle" font-size="25" fill="#2F6B4F" font-weight="700">元件原件</text>
+<text x="668" y="364" text-anchor="middle" font-size="18" fill="#1F2A24">選取 04 區的元件</text>
+<rect x="40" y="414" width="400" height="108" rx="14" fill="#F6F4EE" stroke="#E3DED3" stroke-width="2"/>
+<text x="240" y="460" text-anchor="middle" font-size="22" fill="#1F2A24" font-weight="700">只有這一張卡片</text>
+<text x="240" y="496" text-anchor="middle" font-size="18" fill="#5B665F">例如：北埔那張換行程名稱</text>
+<path d="M446,468 L510,468" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="518" y="414" width="300" height="108" rx="14" fill="#FFF7ED" stroke="#E0B98F" stroke-width="2"/>
+<text x="668" y="460" text-anchor="middle" font-size="25" fill="#A8601E" font-weight="700">單一實例</text>
+<text x="668" y="496" text-anchor="middle" font-size="18" fill="#1F2A24">選取首頁的那張卡片</text>
+<rect x="40" y="546" width="400" height="108" rx="14" fill="#F6F4EE" stroke="#E3DED3" stroke-width="2"/>
+<text x="240" y="592" text-anchor="middle" font-size="22" fill="#1F2A24" font-weight="700">只有這一區的排列</text>
+<text x="240" y="628" text-anchor="middle" font-size="18" fill="#5B665F">例如：主視覺改成左文右圖</text>
+<path d="M446,600 L510,600" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="518" y="546" width="300" height="108" rx="14" fill="#FFF7ED" stroke="#E0B98F" stroke-width="2"/>
+<text x="668" y="592" text-anchor="middle" font-size="25" fill="#A8601E" font-weight="700">頁面版面</text>
+<text x="668" y="628" text-anchor="middle" font-size="18" fill="#1F2A24">選取區塊的外框</text>
+<text x="240" y="118" text-anchor="middle" font-size="20" fill="#5B665F" font-weight="700">你想影響的範圍</text>
+<text x="668" y="118" text-anchor="middle" font-size="20" fill="#5B665F" font-weight="700">要改哪裡</text>
+<text x="1010" y="118" text-anchor="middle" font-size="20" fill="#5B665F" font-weight="700">開啟的檔案</text>
+<path d="M824,204 L852,204" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<path d="M824,336 L852,336" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="860" y="150" width="300" height="240" rx="14" fill="#EEF5F0" stroke="#2F6B4F" stroke-width="2"/>
+<text x="1010" y="262" text-anchor="middle" font-size="25" fill="#2F6B4F" font-weight="700">mountain.lib.pen</text>
+<text x="1010" y="300" text-anchor="middle" font-size="19" fill="#1F2A24">設計庫：會影響很多地方</text>
+<path d="M824,468 L852,468" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<path d="M824,600 L852,600" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="860" y="414" width="300" height="240" rx="14" fill="#FFF7ED" stroke="#E0B98F" stroke-width="2"/>
+<text x="1010" y="526" text-anchor="middle" font-size="25" fill="#A8601E" font-weight="700">website-stitch.pen</text>
+<text x="1010" y="564" text-anchor="middle" font-size="19" fill="#1F2A24">首頁：只影響這一頁</text>
+</svg>
