@@ -35,7 +35,7 @@
 
   <rect x="325" y="380" width="200" height="90" rx="10" fill="#FFFFFF" stroke="#CFE0D6" stroke-width="1.5" />
   <text x="425" y="416" text-anchor="middle" font-size="16" font-weight="700" fill="#2F6B4F">mountain.lib.pen</text>
-  <text x="425" y="444" text-anchor="middle" font-size="13" fill="#5B665F">變數與元件（第 3 章）</text>
+  <text x="425" y="444" text-anchor="middle" font-size="13" fill="#5B665F">中文變數與元件</text>
 
   <path d="M550,300 L610,300" stroke="#7A847E" stroke-width="2" fill="none" marker-end="url(#arrow)" />
 

@@ -1,0 +1,4573 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "山城小旅行｜設計庫",
+      "children": [
+        {
+          "type": "frame",
+          "id": "uE8jr",
+          "x": 0,
+          "y": 0,
+          "name": "01 色彩",
+          "width": 460,
+          "fill": "#EEF2EE",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 14,
+          "padding": 28,
+          "children": [
+            {
+              "type": "text",
+              "id": "evgb1",
+              "name": "區域標題",
+              "fill": "#1F2A24",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "content": "01 色彩"
+            },
+            {
+              "type": "frame",
+              "id": "Z8Jdud",
+              "name": "變數｜品牌主色",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "sKdqx",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "S61Mzb",
+                      "name": "樣本｜品牌主色",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$品牌主色",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "l3ou87",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "epwAn",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "品牌主色"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XqS7w",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.primary",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "byU8g",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#2F6B4F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X9JJMq",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "主要按鈕、連結與重點標示",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WBosG",
+              "name": "變數｜主色懸停",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VD9Mf",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TDszF",
+                      "name": "樣本｜主色懸停",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$主色懸停",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HqJBP",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zUMtr",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "主色懸停"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tFm1U",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.primary-hover",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "m5Gsf",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#24553F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eKDPi",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "滑鼠移到主要按鈕時的底色",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XQFkj",
+              "name": "變數｜主色上的文字",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "P3D07",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tOiyb",
+                      "name": "樣本｜主色上的文字",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$主色上的文字",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UZZdN",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TgfHj",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "主色上的文字"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TDwFB",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.on-primary",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "E4IMr",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JytNx",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "主要按鈕上的文字",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "y5SFiO",
+              "name": "變數｜強調色",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Tu2vk",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "a2u2s",
+                      "name": "樣本｜強調色",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$強調色",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VnEBx",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rew2h",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "強調色"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JF9aJ",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.accent",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XZc49",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#A8601E"
+                    },
+                    {
+                      "type": "text",
+                      "id": "C8gZO",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "限時優惠標籤，一個畫面最多一處",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "eDs5R",
+              "name": "變數｜強調色上的文字",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "w05jI",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SWEMC",
+                      "name": "樣本｜強調色上的文字",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$強調色上的文字",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kr3RQ",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ucd1x",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "強調色上的文字"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XYSXc",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.on-accent",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "clVIm",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZNgfg",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "優惠按鈕上的文字",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "T7y5Ou",
+              "name": "變數｜頁面背景",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "NqD1i",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "A47iks",
+                      "name": "樣本｜頁面背景",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$頁面背景",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BH96g",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wSbQu",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "頁面背景"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lBnUi",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.surface",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FntFh",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#FAF8F3"
+                    },
+                    {
+                      "type": "text",
+                      "id": "x1kf0",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "整頁的米白底色",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pTxfe",
+              "name": "變數｜卡片背景",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PNhpe",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vG7Xs",
+                      "name": "樣本｜卡片背景",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$卡片背景",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "o9MUFL",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wg3gB",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "卡片背景"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ofBY5",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.surface-card",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Md4xQ",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nSPs3",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "卡片與輸入欄位的底色",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "C6J8x",
+              "name": "變數｜主要文字",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "z9ST8",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iiauQ",
+                      "name": "樣本｜主要文字",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$主要文字",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dBoyc",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ghXFN",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "主要文字"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bnbUR",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.text",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kQSSt",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#1F2A24"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EEvxV",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "標題與內文",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ClrwC",
+              "name": "變數｜次要文字",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "m46dH",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nuI4c",
+                      "name": "樣本｜次要文字",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$次要文字",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "U8MJDo",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "e5FlA1",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "次要文字"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KpT6x",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.text-muted",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kJ3is",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#5B665F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mo6xm",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "時間、地區等輔助資訊",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "C5fvV",
+              "name": "變數｜邊框色",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "kqFl0",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sc6Hj",
+                      "name": "樣本｜邊框色",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$邊框色",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ulbhL",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lHLJ9",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "邊框色"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Z2Vm8",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.border",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CHKCO",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#E3DED3"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sMoDJ",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "卡片框線與分隔線",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "N7yW2",
+              "name": "變數｜警示色",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "h01qGj",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "A06Qk8",
+                      "name": "樣本｜警示色",
+                      "width": 96,
+                      "height": 56,
+                      "stroke": "#C9D2CB",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$警示色",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ReVBq",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fGgB3",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "警示色"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oB2TX",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　colors.danger",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GCcfK",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　#B3261E"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Dy0nW",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "錯誤訊息",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dUgnw",
+          "x": 500,
+          "y": 0,
+          "name": "02 文字樣式",
+          "width": 1560,
+          "fill": "#EEF2EE",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 14,
+          "padding": 28,
+          "children": [
+            {
+              "type": "text",
+              "id": "mPJNw",
+              "name": "區域標題",
+              "fill": "#1F2A24",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "content": "02 文字樣式"
+            },
+            {
+              "type": "text",
+              "id": "MnJOt",
+              "name": "小標題",
+              "fill": "#5B665F",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "content": "字型"
+            },
+            {
+              "type": "frame",
+              "id": "r0Xn9",
+              "name": "層級｜字型",
+              "width": "fill_container",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AUyLO",
+                  "name": "變數｜標題字型",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "QJ1Eu",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Cww44",
+                          "name": "樣本｜標題字型",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$標題字型",
+                          "fontSize": 32,
+                          "fontWeight": "normal",
+                          "content": "山城"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aFpfy",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uQ4rf",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "標題字型"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ytLxp",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.display.fontFamily",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TpSxM",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　Noto Serif TC"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Q5AK1A",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "主視覺與區塊標題",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qzU5K",
+                  "name": "變數｜內文字型",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BjWFR",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YAPCn",
+                          "name": "樣本｜內文字型",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 32,
+                          "fontWeight": "normal",
+                          "content": "山城"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YQvYB",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VdjEA",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "內文字型"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EEUSJ",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.body.fontFamily",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "tLtVO",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　Noto Sans TC"
+                        },
+                        {
+                          "type": "text",
+                          "id": "w9D0At",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "內文、按鈕與標籤",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "F9Np45",
+              "name": "小標題",
+              "fill": "#5B665F",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "content": "主視覺（display）"
+            },
+            {
+              "type": "frame",
+              "id": "T8B3iw",
+              "name": "層級｜主視覺（display）",
+              "width": "fill_container",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "XkQQy",
+                  "name": "變數｜主視覺字級",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Eimo3",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rkuRW",
+                          "name": "樣本｜主視覺字級",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$標題字型",
+                          "fontSize": "$主視覺字級",
+                          "fontWeight": "normal",
+                          "content": "山"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zOlXp",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "C8A0o1",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "主視覺字級"
+                        },
+                        {
+                          "type": "text",
+                          "id": "sfZ3Z",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.display.fontSize",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "L5wH5i",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　56"
+                        },
+                        {
+                          "type": "text",
+                          "id": "A0tlZ",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "首頁大標題",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rhWE3",
+                  "name": "變數｜主視覺字重",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nuDGx",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jPKf8",
+                          "name": "樣本｜主視覺字重",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$標題字型",
+                          "fontSize": 28,
+                          "fontWeight": "$主視覺字重",
+                          "content": "山城"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NTmli",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qiZ9z",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "主視覺字重"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FSnbC",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.display.fontWeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "t9dzm",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "z102c",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "筆畫粗細",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ROOtY",
+                  "name": "變數｜主視覺行高",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JJXTU",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lWQxS",
+                          "name": "樣本｜主視覺行高",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$標題字型",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": "$主視覺行高",
+                          "content": "山城\n散步"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h5yg8G",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cj5r7",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "主視覺行高"
+                        },
+                        {
+                          "type": "text",
+                          "id": "c8H3C",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.display.lineHeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qaIH1",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　1.15"
+                        },
+                        {
+                          "type": "text",
+                          "id": "QwyGE",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "每行高度是字級的幾倍",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "W1KFQi",
+                  "name": "變數｜主視覺字距",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TcrRn",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "U7wlv1",
+                          "name": "樣本｜主視覺字距",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$標題字型",
+                          "fontSize": 22,
+                          "fontWeight": "normal",
+                          "letterSpacing": "$主視覺字距",
+                          "content": "山城散步"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oyz1K",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RkKJF",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "主視覺字距"
+                        },
+                        {
+                          "type": "text",
+                          "id": "E9BgmI",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.display.letterSpacing",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "W9fJ80",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　-0.5"
+                        },
+                        {
+                          "type": "text",
+                          "id": "V0C9zW",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "相鄰字元的距離",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "w3AQPh",
+              "name": "小標題",
+              "fill": "#5B665F",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "content": "區塊標題（headline）"
+            },
+            {
+              "type": "frame",
+              "id": "cgS1q",
+              "name": "層級｜區塊標題（headline）",
+              "width": "fill_container",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SFB8y",
+                  "name": "變數｜區塊標題字級",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Mmxz1",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DKTv7",
+                          "name": "樣本｜區塊標題字級",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$標題字型",
+                          "fontSize": "$區塊標題字級",
+                          "fontWeight": "normal",
+                          "content": "山"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hs8DO",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "x3IBZ",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "區塊標題字級"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xezpA",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.headline.fontSize",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "hSDFy",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　36"
+                        },
+                        {
+                          "type": "text",
+                          "id": "e253U1",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "各區塊標題",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UVtsm",
+                  "name": "變數｜區塊標題字重",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YW4f7",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "v1J6I1",
+                          "name": "樣本｜區塊標題字重",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$標題字型",
+                          "fontSize": 28,
+                          "fontWeight": "$區塊標題字重",
+                          "content": "山城"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hYdb7",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QKH7d",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "區塊標題字重"
+                        },
+                        {
+                          "type": "text",
+                          "id": "colQC",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.headline.fontWeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "duYeZ",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "s6FKIF",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "筆畫粗細",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ieF5b",
+                  "name": "變數｜區塊標題行高",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "O5Ej8",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ytK4w",
+                          "name": "樣本｜區塊標題行高",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$標題字型",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": "$區塊標題行高",
+                          "content": "山城\n散步"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N7BA5",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BsG2H",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "區塊標題行高"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bBC2v",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.headline.lineHeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "i0HXga",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　1.25"
+                        },
+                        {
+                          "type": "text",
+                          "id": "VSXMe",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "每行高度是字級的幾倍",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "G74eR",
+              "name": "小標題",
+              "fill": "#5B665F",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "content": "卡片標題（title）"
+            },
+            {
+              "type": "frame",
+              "id": "tK7Cy",
+              "name": "層級｜卡片標題（title）",
+              "width": "fill_container",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bAAEr",
+                  "name": "變數｜卡片標題字級",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Spn4j",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "z9yi7",
+                          "name": "樣本｜卡片標題字級",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": "$卡片標題字級",
+                          "fontWeight": "normal",
+                          "content": "山"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uiIfz",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qk3Je",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "卡片標題字級"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kNn3n",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.title.fontSize",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dY0O0",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　20"
+                        },
+                        {
+                          "type": "text",
+                          "id": "VclOT",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "行程名稱",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UO8SC",
+                  "name": "變數｜卡片標題字重",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "d6vfe",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "A3d4e3",
+                          "name": "樣本｜卡片標題字重",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 28,
+                          "fontWeight": "$卡片標題字重",
+                          "content": "山城"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "duDK7",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nVYHa",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "卡片標題字重"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cLR2H",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.title.fontWeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HgZNE",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Wg3xI",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "筆畫粗細",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rOqJW",
+                  "name": "變數｜卡片標題行高",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ibaN9",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "k3nWbO",
+                          "name": "樣本｜卡片標題行高",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": "$卡片標題行高",
+                          "content": "山城\n散步"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M5Hos",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IMhfV",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "卡片標題行高"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RPItw",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.title.lineHeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gwEI4",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　1.4"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jN9gJ",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "每行高度是字級的幾倍",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "dewKx",
+              "name": "小標題",
+              "fill": "#5B665F",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "content": "內文（body）"
+            },
+            {
+              "type": "frame",
+              "id": "I1hmXn",
+              "name": "層級｜內文（body）",
+              "width": "fill_container",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "I6JnPu",
+                  "name": "變數｜內文字級",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ee7nQ",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "D6MfTe",
+                          "name": "樣本｜內文字級",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": "$內文字級",
+                          "fontWeight": "normal",
+                          "content": "山"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a2kQY",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tK9rG",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "內文字級"
+                        },
+                        {
+                          "type": "text",
+                          "id": "V7X90",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.body.fontSize",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "p2mCh",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　17"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xcCbX",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "說明文字",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pAUeK",
+                  "name": "變數｜內文字重",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jyurg",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IJBq6",
+                          "name": "樣本｜內文字重",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 28,
+                          "fontWeight": "$內文字重",
+                          "content": "山城"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tbOY7",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dCNW8",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "內文字重"
+                        },
+                        {
+                          "type": "text",
+                          "id": "o4Psb",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.body.fontWeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "c1KVW",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ac4Xn",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "筆畫粗細",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vPPin",
+                  "name": "變數｜內文行高",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vl7rd",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "sw0eV",
+                          "name": "樣本｜內文行高",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": "$內文行高",
+                          "content": "山城\n散步"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Drd1G",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ppV3k",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "內文行高"
+                        },
+                        {
+                          "type": "text",
+                          "id": "JHsPl",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.body.lineHeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "I8yUj",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　1.7"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SUBGB",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "每行高度是字級的幾倍",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "SfFp2",
+              "name": "小標題",
+              "fill": "#5B665F",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "content": "標籤（label）"
+            },
+            {
+              "type": "frame",
+              "id": "B321v",
+              "name": "層級｜標籤（label）",
+              "width": "fill_container",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "uNo8r",
+                  "name": "變數｜標籤字級",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "evflz",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ldFud",
+                          "name": "樣本｜標籤字級",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": "$標籤字級",
+                          "fontWeight": "normal",
+                          "content": "山"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "imwuU",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "oVELE",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "標籤字級"
+                        },
+                        {
+                          "type": "text",
+                          "id": "klKak",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.label.fontSize",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NIxFl",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　14"
+                        },
+                        {
+                          "type": "text",
+                          "id": "N8gkd",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "按鈕與輔助資訊",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AXiah",
+                  "name": "變數｜標籤字重",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "stXd7",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tIkbb",
+                          "name": "樣本｜標籤字重",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 28,
+                          "fontWeight": "$標籤字重",
+                          "content": "山城"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PYWj0",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "c25Jmr",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "標籤字重"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ivk4E",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.label.fontWeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "A8ecAs",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "M35BH6",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "筆畫粗細",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NIQAx",
+                  "name": "變數｜標籤行高",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "gap": 16,
+                  "padding": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oRpZX",
+                      "name": "樣本區",
+                      "width": 112,
+                      "height": 88,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ga3US",
+                          "name": "樣本｜標籤行高",
+                          "fill": "#1F2A24",
+                          "fontFamily": "$內文字型",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": "$標籤行高",
+                          "content": "山城\n散步"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "j2XdcL",
+                      "name": "說明",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y7OXK",
+                          "name": "中文名稱",
+                          "fill": "#1F2A24",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "標籤行高"
+                        },
+                        {
+                          "type": "text",
+                          "id": "w1YaN4",
+                          "name": "英文來源",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "英文　typography.label.lineHeight",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "LZHYV",
+                          "name": "目前值",
+                          "fill": "#235CB4",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "目前值　1.4"
+                        },
+                        {
+                          "type": "text",
+                          "id": "uELYC",
+                          "name": "用途",
+                          "width": "fill_container",
+                          "fill": "#5B665F",
+                          "fontFamily": "Noto Sans TC",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "每行高度是字級的幾倍",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "KJv4X",
+          "x": 2100,
+          "y": 0,
+          "name": "03 間距與圓角",
+          "width": 460,
+          "fill": "#EEF2EE",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 14,
+          "padding": 28,
+          "children": [
+            {
+              "type": "text",
+              "id": "VjIL8",
+              "name": "區域標題",
+              "fill": "#1F2A24",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "content": "03 間距與圓角"
+            },
+            {
+              "type": "text",
+              "id": "LKbBk",
+              "name": "小標題",
+              "fill": "#5B665F",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "content": "間距，看兩條綠線中間的距離"
+            },
+            {
+              "type": "frame",
+              "id": "ILj7q",
+              "name": "變數｜特小間距",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ApomE",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rakef",
+                      "name": "樣本｜特小間距",
+                      "gap": "$特小間距",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "UWhxf",
+                          "name": "左線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fCBy8",
+                          "name": "右線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "okbRI",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DkwCu",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "特小間距"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wLelt",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　spacing.xs",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VF1VB",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　4"
+                    },
+                    {
+                      "type": "text",
+                      "id": "WpGjj",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "圖示旁的留白",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "r6Ndv",
+              "name": "變數｜小間距",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "sQ0Yq",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "r237m",
+                      "name": "樣本｜小間距",
+                      "gap": "$小間距",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MwhJF",
+                          "name": "左線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uBvAH",
+                          "name": "右線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aOSxR",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aOqxE",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "小間距"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eheFi",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　spacing.sm",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Wa1yW",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　8"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eprbn",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "相鄰文字",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BK8uy",
+              "name": "變數｜中間距",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "OBBtq",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "m5IjJA",
+                      "name": "樣本｜中間距",
+                      "gap": "$中間距",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "a3Dt3F",
+                          "name": "左線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rWTmA",
+                          "name": "右線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ciAs0",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VU4yD",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "中間距"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OdPWq",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　spacing.md",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "e53NpA",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　16"
+                    },
+                    {
+                      "type": "text",
+                      "id": "l4pp3",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "同組內容",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UAvhd",
+              "name": "變數｜大間距",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tFamR",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "x8TqrS",
+                      "name": "樣本｜大間距",
+                      "gap": "$大間距",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "laCZJ",
+                          "name": "左線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jCO6R",
+                          "name": "右線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eYmYo",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Cn0fU",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "大間距"
+                    },
+                    {
+                      "type": "text",
+                      "id": "j8BVxW",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　spacing.lg",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AS0nO",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　24"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kCZzs",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "卡片之間",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mVimy",
+              "name": "變數｜特大間距",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Q9bvSr",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "omgm9",
+                      "name": "樣本｜特大間距",
+                      "gap": "$特大間距",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QKnIU",
+                          "name": "左線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k0feFE",
+                          "name": "右線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fPnEY",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "y8Wec",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "特大間距"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qV8OD",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　spacing.xl",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ax1jd",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　48"
+                    },
+                    {
+                      "type": "text",
+                      "id": "J06mbO",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "頁面左右留白",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vwXYC",
+              "name": "變數｜區塊間距",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Poelh",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZdPQi",
+                      "name": "樣本｜區塊間距",
+                      "gap": "$區塊間距",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CGD8o",
+                          "name": "左線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YAJRe",
+                          "name": "右線",
+                          "width": 6,
+                          "height": 40,
+                          "fill": "#2F6B4F"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "R56C1",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LHy7v",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "區塊間距"
+                    },
+                    {
+                      "type": "text",
+                      "id": "El4ui",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　spacing.section",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X87hf",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　96"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JmofV",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "首頁各區塊之間",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "uMEA5",
+              "name": "小標題",
+              "fill": "#5B665F",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "content": "圓角"
+            },
+            {
+              "type": "frame",
+              "id": "rSqJ8",
+              "name": "變數｜小圓角",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "aRjL7",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "P6akZi",
+                      "name": "樣本｜小圓角",
+                      "width": 96,
+                      "height": 64,
+                      "fill": "#2F6B4F",
+                      "cornerRadius": "$小圓角"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z7Skl",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HpZqY",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "小圓角"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FezIY",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　rounded.sm",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vufMa",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　8"
+                    },
+                    {
+                      "type": "text",
+                      "id": "d6YMUq",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "輸入欄位",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "j4x3A",
+              "name": "變數｜中圓角",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GMn5Q",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "F22sY",
+                      "name": "樣本｜中圓角",
+                      "width": 96,
+                      "height": 64,
+                      "fill": "#2F6B4F",
+                      "cornerRadius": "$中圓角"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iKqYR",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "V0D5w",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "中圓角"
+                    },
+                    {
+                      "type": "text",
+                      "id": "heAdG",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　rounded.md",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ca2AV",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　14"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xqyvX",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "行程卡片",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "P5nlku",
+              "name": "變數｜大圓角",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tKg4V",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vbRzo",
+                      "name": "樣本｜大圓角",
+                      "width": 96,
+                      "height": 64,
+                      "fill": "#2F6B4F",
+                      "cornerRadius": "$大圓角"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KHDry",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YCSnF",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "大圓角"
+                    },
+                    {
+                      "type": "text",
+                      "id": "P0aa2a",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　rounded.lg",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pyURc",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　24"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ynuy9",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "大型圖片",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dUyLs",
+              "name": "變數｜全圓角",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "L3AKrX",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "l8SGNL",
+                      "name": "樣本｜全圓角",
+                      "width": 96,
+                      "height": 64,
+                      "fill": "#2F6B4F",
+                      "cornerRadius": "$全圓角"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Xch5A",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IhOw4",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "全圓角"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eFrUY",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　rounded.full",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nWH9n",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　999"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YiD7U",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "膠囊形按鈕",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "oI0jU",
+              "name": "小標題",
+              "fill": "#5B665F",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "content": "元件尺寸"
+            },
+            {
+              "type": "frame",
+              "id": "Co88W",
+              "name": "變數｜按鈕內距",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HgEtg",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TtD6Q",
+                      "name": "樣本｜按鈕內距",
+                      "fill": "#FFD9AE",
+                      "padding": "$按鈕內距",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rWRu4",
+                          "name": "內容區",
+                          "width": 36,
+                          "height": 24,
+                          "fill": "#2F6B4F"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qGydy",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GimQ7",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "按鈕內距"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eRgDZ",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　components.button-primary.padding",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PMVQa",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　14"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dhvme",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "主要與優惠按鈕",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mYub2",
+              "name": "變數｜卡片內距",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "egcQM",
+                  "name": "樣本區",
+                  "width": 112,
+                  "height": 88,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Inqa3",
+                      "name": "樣本｜卡片內距",
+                      "fill": "#FFD9AE",
+                      "padding": "$卡片內距",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ERlCd",
+                          "name": "內容區",
+                          "width": 36,
+                          "height": 24,
+                          "fill": "#2F6B4F"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "q0epcP",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Z8Neo",
+                      "name": "中文名稱",
+                      "fill": "#1F2A24",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "卡片內距"
+                    },
+                    {
+                      "type": "text",
+                      "id": "N7AZt",
+                      "name": "英文來源",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "英文　components.route-card.padding",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "WyGIq",
+                      "name": "目前值",
+                      "fill": "#235CB4",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "目前值　20"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OmAI2",
+                      "name": "用途",
+                      "width": "fill_container",
+                      "fill": "#5B665F",
+                      "fontFamily": "Noto Sans TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "行程卡片四邊留白",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UYZgY",
+          "x": 2600,
+          "y": 0,
+          "name": "04 共用元件",
+          "width": 460,
+          "fill": "#EEF2EE",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 22,
+          "padding": 28,
+          "children": [
+            {
+              "type": "text",
+              "id": "HA1z9",
+              "name": "區域標題",
+              "fill": "#1F2A24",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "content": "04 共用元件"
+            },
+            {
+              "type": "frame",
+              "id": "JDuKh",
+              "name": "元件｜主要按鈕",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Hhj4r",
+                  "name": "中文名稱",
+                  "fill": "#1F2A24",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 17,
+                  "fontWeight": "700",
+                  "content": "主要按鈕"
+                },
+                {
+                  "type": "text",
+                  "id": "jlwtv",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "fill": "#5B665F",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "content": "英文　button-primary　｜　高度 48 直接設在原件",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "JJDPQ",
+                  "name": "主要按鈕",
+                  "height": 48,
+                  "fill": "$品牌主色",
+                  "cornerRadius": "$全圓角",
+                  "reusable": true,
+                  "padding": "$按鈕內距",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "h16Per",
+                      "name": "按鈕文字",
+                      "fill": "$主色上的文字",
+                      "fontFamily": "$內文字型",
+                      "fontSize": "$標籤字級",
+                      "fontWeight": "$標籤字重",
+                      "lineHeight": "$標籤行高",
+                      "content": "預約行程"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pa6DW",
+              "name": "元件｜優惠按鈕",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "paAVo",
+                  "name": "中文名稱",
+                  "fill": "#1F2A24",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 17,
+                  "fontWeight": "700",
+                  "content": "優惠按鈕"
+                },
+                {
+                  "type": "text",
+                  "id": "YBxPh",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "fill": "#5B665F",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "content": "英文　button-accent　｜　規範沒寫高度，沿用 48",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "Y90ue0",
+                  "name": "優惠按鈕",
+                  "height": 48,
+                  "fill": "$強調色",
+                  "cornerRadius": "$全圓角",
+                  "reusable": true,
+                  "padding": "$按鈕內距",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NLBHA",
+                      "name": "按鈕文字",
+                      "fill": "$強調色上的文字",
+                      "fontFamily": "$內文字型",
+                      "fontSize": "$標籤字級",
+                      "fontWeight": "$標籤字重",
+                      "lineHeight": "$標籤行高",
+                      "content": "本週可預約"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZPi3g",
+              "name": "元件｜行程卡片",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WXK5I",
+                  "name": "中文名稱",
+                  "fill": "#1F2A24",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 17,
+                  "fontWeight": "700",
+                  "content": "行程卡片"
+                },
+                {
+                  "type": "text",
+                  "id": "RefKY",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "fill": "#5B665F",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "content": "英文　route-card、route-card-meta　｜　寬度 384 直接設在原件",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "ed38B",
+                  "name": "行程卡片",
+                  "width": 384,
+                  "stroke": "$邊框色",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$卡片背景",
+                  "cornerRadius": "$中圓角",
+                  "reusable": true,
+                  "layout": "vertical",
+                  "gap": "$小間距",
+                  "padding": "$卡片內距",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mgWam",
+                      "name": "地區",
+                      "fill": "$次要文字",
+                      "fontFamily": "$內文字型",
+                      "fontSize": "$標籤字級",
+                      "fontWeight": "$標籤字重",
+                      "lineHeight": "$標籤行高",
+                      "content": "北埔"
+                    },
+                    {
+                      "type": "text",
+                      "id": "je0kh",
+                      "name": "行程名稱",
+                      "fill": "$主要文字",
+                      "fontFamily": "$內文字型",
+                      "fontSize": "$卡片標題字級",
+                      "fontWeight": "$卡片標題字重",
+                      "lineHeight": "$卡片標題行高",
+                      "content": "老街擂茶散步"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Rq3uA",
+                      "name": "行程資訊",
+                      "fill": "$次要文字",
+                      "fontFamily": "$內文字型",
+                      "fontSize": "$標籤字級",
+                      "fontWeight": "$標籤字重",
+                      "lineHeight": "$標籤行高",
+                      "content": "4 小時｜輕鬆｜親子同行"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LPs1P",
+                      "name": "每人價格",
+                      "fill": "$主要文字",
+                      "fontFamily": "$內文字型",
+                      "fontSize": "$內文字級",
+                      "fontWeight": "$內文字重",
+                      "lineHeight": "$內文行高",
+                      "content": "每人 NT$ 980"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VKgIx",
+              "name": "元件｜輸入欄位",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "PRiVB",
+                  "name": "中文名稱",
+                  "fill": "#1F2A24",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 17,
+                  "fontWeight": "700",
+                  "content": "輸入欄位"
+                },
+                {
+                  "type": "text",
+                  "id": "R4v4z",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "fill": "#5B665F",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "content": "英文　input　｜　高度 48 直接設在原件",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "tMx92",
+                  "name": "輸入欄位",
+                  "width": 384,
+                  "height": 48,
+                  "stroke": "$邊框色",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$卡片背景",
+                  "cornerRadius": "$小圓角",
+                  "reusable": true,
+                  "padding": [
+                    0,
+                    "$中間距"
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "D2ETI",
+                      "name": "欄位文字",
+                      "fill": "$主要文字",
+                      "fontFamily": "$內文字型",
+                      "fontSize": "$內文字級",
+                      "fontWeight": "$內文字重",
+                      "lineHeight": "$內文行高",
+                      "content": "請輸入姓名"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vIUpf",
+              "name": "元件｜分隔線",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "d7wO2e",
+                  "name": "中文名稱",
+                  "fill": "#1F2A24",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 17,
+                  "fontWeight": "700",
+                  "content": "分隔線"
+                },
+                {
+                  "type": "text",
+                  "id": "k8zan3",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "fill": "#5B665F",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "content": "英文　divider　｜　高度 1 直接設在原件",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "zoUi8",
+                  "name": "分隔線",
+                  "width": 384,
+                  "height": 1,
+                  "fill": "$邊框色",
+                  "reusable": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "a2st8y",
+          "x": 2600,
+          "y": 860,
+          "name": "05 元件狀態",
+          "width": 460,
+          "fill": "#EEF2EE",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 22,
+          "padding": 28,
+          "children": [
+            {
+              "type": "text",
+              "id": "hzLBb",
+              "name": "區域標題",
+              "fill": "#1F2A24",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "content": "05 元件狀態"
+            },
+            {
+              "type": "frame",
+              "id": "aX9Qx",
+              "name": "元件｜主要按鈕・滑鼠懸停",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xRDFW",
+                  "name": "中文名稱",
+                  "fill": "#1F2A24",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 17,
+                  "fontWeight": "700",
+                  "content": "主要按鈕・滑鼠懸停"
+                },
+                {
+                  "type": "text",
+                  "id": "vr7Rl",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "fill": "#5B665F",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "content": "英文　button-primary-hover　｜　只換底色，其餘跟著主要按鈕",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "id": "Hl58T",
+                  "type": "ref",
+                  "ref": "JJDPQ",
+                  "name": "主要按鈕・滑鼠懸停",
+                  "fill": "$主色懸停"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "z6ji5",
+              "name": "元件｜輸入欄位・錯誤",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rJjDy",
+                  "name": "中文名稱",
+                  "fill": "#1F2A24",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 17,
+                  "fontWeight": "700",
+                  "content": "輸入欄位・錯誤"
+                },
+                {
+                  "type": "text",
+                  "id": "HvIRs",
+                  "name": "說明",
+                  "width": "fill_container",
+                  "fill": "#5B665F",
+                  "fontFamily": "Noto Sans TC",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "content": "英文　input-error　｜　只換文字與框線顏色，其餘跟著輸入欄位",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "id": "DHMqs",
+                  "type": "ref",
+                  "ref": "tMx92",
+                  "name": "輸入欄位・錯誤",
+                  "stroke": "$警示色",
+                  "descendants": {
+                    "D2ETI": {
+                      "fill": "$警示色",
+                      "content": "請填寫姓名"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "品牌主色": {
+      "type": "color",
+      "value": "#2F6B4F"
+    },
+    "主色懸停": {
+      "type": "color",
+      "value": "#24553F"
+    },
+    "主色上的文字": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "強調色": {
+      "type": "color",
+      "value": "#A8601E"
+    },
+    "強調色上的文字": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "頁面背景": {
+      "type": "color",
+      "value": "#FAF8F3"
+    },
+    "卡片背景": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "主要文字": {
+      "type": "color",
+      "value": "#1F2A24"
+    },
+    "次要文字": {
+      "type": "color",
+      "value": "#5B665F"
+    },
+    "邊框色": {
+      "type": "color",
+      "value": "#E3DED3"
+    },
+    "警示色": {
+      "type": "color",
+      "value": "#B3261E"
+    },
+    "標題字型": {
+      "type": "string",
+      "value": "Noto Serif TC"
+    },
+    "內文字型": {
+      "type": "string",
+      "value": "Noto Sans TC"
+    },
+    "主視覺字級": {
+      "type": "number",
+      "value": 56
+    },
+    "主視覺字重": {
+      "type": "string",
+      "value": "700"
+    },
+    "主視覺行高": {
+      "type": "number",
+      "value": 1.15
+    },
+    "區塊標題字級": {
+      "type": "number",
+      "value": 36
+    },
+    "區塊標題字重": {
+      "type": "string",
+      "value": "700"
+    },
+    "區塊標題行高": {
+      "type": "number",
+      "value": 1.25
+    },
+    "卡片標題字級": {
+      "type": "number",
+      "value": 20
+    },
+    "卡片標題字重": {
+      "type": "string",
+      "value": "700"
+    },
+    "卡片標題行高": {
+      "type": "number",
+      "value": 1.4
+    },
+    "內文字級": {
+      "type": "number",
+      "value": 17
+    },
+    "內文字重": {
+      "type": "string",
+      "value": "400"
+    },
+    "內文行高": {
+      "type": "number",
+      "value": 1.7
+    },
+    "標籤字級": {
+      "type": "number",
+      "value": 14
+    },
+    "標籤字重": {
+      "type": "string",
+      "value": "500"
+    },
+    "標籤行高": {
+      "type": "number",
+      "value": 1.4
+    },
+    "主視覺字距": {
+      "type": "number",
+      "value": -0.5
+    },
+    "特小間距": {
+      "type": "number",
+      "value": 4
+    },
+    "小間距": {
+      "type": "number",
+      "value": 8
+    },
+    "中間距": {
+      "type": "number",
+      "value": 16
+    },
+    "大間距": {
+      "type": "number",
+      "value": 24
+    },
+    "特大間距": {
+      "type": "number",
+      "value": 48
+    },
+    "區塊間距": {
+      "type": "number",
+      "value": 96
+    },
+    "小圓角": {
+      "type": "number",
+      "value": 8
+    },
+    "中圓角": {
+      "type": "number",
+      "value": 14
+    },
+    "大圓角": {
+      "type": "number",
+      "value": 24
+    },
+    "全圓角": {
+      "type": "number",
+      "value": 999
+    },
+    "按鈕內距": {
+      "type": "number",
+      "value": 14
+    },
+    "卡片內距": {
+      "type": "number",
+      "value": 20
+    }
+  },
+  "fileToken": "a635b8e3-74e7-47e9-ac13-8f85c3e535d3"
+}

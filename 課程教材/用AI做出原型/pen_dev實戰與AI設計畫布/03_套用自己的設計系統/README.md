@@ -1,33 +1,29 @@
-# 03　在 pen.dev 套用自己的設計系統
+# 03　把 DESIGN.md 變成自己的設計庫
 
-第 03 章　**本章導覽** ｜ [無套用 DESIGN.md](./01_無套用DESIGN_md.md) ｜ [建立設計庫](./02_建立設計庫.md) ｜ [套用與驗證](./03_套用與驗證.md)
+第 03 章　**本章導覽** ｜ [產生設計庫](./01_產生設計庫.md) ｜ [選取後請 AI 修改](./02_選取後請AI修改.md) ｜ [重建 Stitch 首頁](./03_重建Stitch首頁.md) ｜ [比對與驗收](./04_比對與驗收.md)
 
-> **中文查找**　設計庫使用「品牌主色」，規範裡的 `primary` 是對照用的英文鍵名。　[跨專案名稱對照](../02_為什麼需要設計庫/07_跨頁驗收.md#本篇小字典)
+你已經會用人工智慧（AI）寫出 `DESIGN.md`。這一章把它變成 pen.dev 的 **設計庫（Library）**：變數用繁體中文命名，每個樣本都能點選。之後想改顏色或按鈕，只要在畫布上選取它，再告訴代理（Agent）要改成什麼。
 
-這次你要替「山城小旅行」做一張旅遊首頁。先讓 Antigravity 自由設計，再把前面 Google Stitch 課程的 `DESIGN.md` 做成自己的設計庫（Design Library），用它組合同一張首頁。
+![DESIGN.md 經過兩段提示詞變成 mountain.lib.pen，選取樣本或元件請代理修改，再用設計庫重建 Stitch 首頁](./images/design-to-lib.svg)
 
-| A 版・只給提示詞（Prompt） | B 版・套用自己的按鈕與卡片 |
-| --- | --- |
-| ![藍色初稿，三張行程卡片](./images/home-a.png) | ![森林綠預約按鈕、米白底和三個行程卡片實例](./images/home-b.png) |
+## 章節導覽
 
-> **圖片只供參考。** 即使使用相同的提示詞，每個人的版面也可能不同。請比較自己的 A、B 兩版，看看按鈕配色是否符合規範、三張行程卡是否共用同一個元件。
-
-## 這一章怎麼用提示詞？
-
-| 階段 | 操作的檔案 | 要確認的結果 |
+| 篇章 | 操作的檔案 | 你會完成的事 |
 | --- | --- | --- |
-| [01　自由設計](./01_無套用DESIGN_md.md) | `website-A.pen` | 不讀取設計規範，保留原始比較稿 |
-| [02　建立設計庫](./02_建立設計庫.md) | `design-system.pen` | 建立 31 個中文變數和兩個共用元件，再轉成 `mountain.lib.pen` |
-| [03　套用與驗證](./03_套用與驗證.md) | `website-B.pen` | 匯入設計庫，引用中文變數和元件實例，檢查三張卡片 |
-
-**英文只用來核對來源。** 例如規範寫 `colors.primary`，變數面板會看到「品牌主色」。畫布上的英文小字不必輸入。元件代號 `button-primary` 和 `route-card` 沿用原始規範，方便後續匯入。
+| [01　產生設計庫](./01_產生設計庫.md) | `mountain.lib.pen` | 用兩段提示詞建立中文變數、可選取的樣本和元件 |
+| [02　選取後請 AI 修改](./02_選取後請AI修改.md) | `mountain.lib.pen` | 選樣本改變數，選元件改原件 |
+| [03　重建 Stitch 首頁](./03_重建Stitch首頁.md) | `website-stitch.pen` | 把 Stitch 匯出的 HTML 重建成設計稿，並接上設計庫 |
+| [04　比對與驗收](./04_比對與驗收.md) | 兩個檔案 | 修正差異，改一次品牌色，確認首頁跟著變 |
 
 ## 開始前
 
-1. 在電腦建立「山城小旅行」資料夾。
-2. **[下載山城小旅行設計規範（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/03_套用自己的設計系統/files/ch03.zip)**，解壓縮後將 `DESIGN.md` 放到這個資料夾（也可先線上預覽 [DESIGN.md](./files/DESIGN.md)）。已有前面課程的同一份規範，也可以直接複製過來。
-3. 沿用第 1 章已連線的 Antigravity 和 pen.dev 桌面版。接下來會逐步建立自己的設計稿，所有檔案都放在這個資料夾裡。
+1. 在電腦建立「山城小旅行」資料夾，並用 Antigravity 開啟它。
+2. 放入 `DESIGN.md`。可以沿用 Google Stitch 課程做好的那一份，也可以 **[下載本章素材（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/03_套用自己的設計系統/files/ch03.zip)**，或先預覽 [DESIGN.md](./files/DESIGN.md)。
+3. 沿用第 01 章已連線的 Antigravity 和 pen.dev 桌面版。
+4. 第 03 篇會用到 Stitch 課程完成的山城小旅行首頁（桌機版）。
+
+> **素材裡的「參考成果」資料夾** 放了一份做好的 `mountain.lib.pen`，供你對照。練習時請自己產生一份，不要先把它複製到專案資料夾。
 
 ---
 
-[⬅️ 第 02 章](../02_為什麼需要設計庫/README.md) ｜ [🏠 課程總覽](../README.md) ｜ [無套用 DESIGN.md ➔](./01_無套用DESIGN_md.md)
+[⬅️ 第 02 章](../02_為什麼需要設計庫/README.md) ｜ [🏠 課程總覽](../README.md) ｜ [產生設計庫 ➔](./01_產生設計庫.md)

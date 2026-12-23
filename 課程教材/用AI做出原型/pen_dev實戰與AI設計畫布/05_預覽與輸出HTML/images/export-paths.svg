@@ -16,7 +16,7 @@
   <!-- 起點 -->
   <rect x="50" y="230" width="230" height="130" rx="16" fill="#EEF5F0" stroke="#2F6B4F" stroke-width="2" />
   <text x="165" y="282" text-anchor="middle" font-size="19" font-weight="700" fill="#2F6B4F">website-stitch.pen</text>
-  <text x="165" y="312" text-anchor="middle" font-size="14" fill="#1F2A24">第 05 章修好的首頁</text>
+  <text x="165" y="312" text-anchor="middle" font-size="14" fill="#1F2A24">第 04 章修好的首頁</text>
 
   <!-- 路線 A -->
   <path d="M280,270 L380,170" stroke="#7A847E" stroke-width="2.5" fill="none" marker-end="url(#arrow)" />

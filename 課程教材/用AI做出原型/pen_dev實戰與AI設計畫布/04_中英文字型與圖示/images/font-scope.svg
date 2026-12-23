@@ -38,7 +38,7 @@
 
   <!-- 網頁檔 B -->
   <rect x="80" y="336" width="340" height="170" rx="16" fill="#FAF8F3" stroke="#E3DED3" stroke-width="2" />
-  <text x="250" y="372" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2A24">website-B.pen</text>
+  <text x="250" y="372" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2A24">其他頁面的 .pen 檔</text>
   <text x="250" y="402" text-anchor="middle" font-size="14" fill="#1F2A24">變數 ✅　元件 ✅</text>
   <rect x="110" y="422" width="280" height="62" rx="10" fill="#FFFFFF" stroke="#E3DED3" />
   <text x="250" y="448" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2A24">自訂字型清單</text>

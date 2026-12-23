@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7A847E"/></marker></defs>
+<text x="600" y="54" text-anchor="middle" font-size="30" fill="#1F2A24" font-weight="700">DESIGN.md 變成設計庫，再用來做頁面</text>
+<rect x="40" y="150" width="240" height="270" rx="14" fill="#FFF7ED" stroke="#E8D7C4" stroke-width="2"/>
+<text x="160" y="195" text-anchor="middle" font-size="24" fill="#A8601E" font-weight="700">DESIGN.md</text>
+<text x="160" y="240" text-anchor="middle" font-size="18" fill="#1F2A24">primary: #2F6B4F</text>
+<text x="160" y="275" text-anchor="middle" font-size="18" fill="#1F2A24">body: 17px</text>
+<text x="160" y="310" text-anchor="middle" font-size="18" fill="#1F2A24">button-primary</text>
+<text x="160" y="375" text-anchor="middle" font-size="20" fill="#5B665F">文字規範</text>
+<path d="M284,285 L436,285" stroke="#7A847E" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<text x="360" y="222" text-anchor="middle" font-size="19" fill="#1F2A24" font-weight="700">1　先確認</text>
+<text x="360" y="250" text-anchor="middle" font-size="19" fill="#1F2A24" font-weight="700">中文名稱</text>
+<text x="360" y="325" text-anchor="middle" font-size="19" fill="#1F2A24" font-weight="700">2　再建立</text>
+<text x="360" y="353" text-anchor="middle" font-size="19" fill="#1F2A24" font-weight="700">設計庫</text>
+<rect x="442" y="110" width="336" height="350" rx="14" fill="#EEF5F0" stroke="#2F6B4F" stroke-width="2"/>
+<text x="610" y="152" text-anchor="middle" font-size="24" fill="#2F6B4F" font-weight="700">mountain.lib.pen</text>
+<rect x="466" y="176" width="288" height="74" rx="14" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="482" y="190" width="60" height="46" rx="8" fill="#2F6B4F" stroke="#2F6B4F" stroke-width="2"/>
+<text x="560" y="209" text-anchor="start" font-size="20" fill="#1F2A24" font-weight="700">品牌主色</text>
+<text x="560" y="234" text-anchor="start" font-size="16" fill="#235CB4">目前值 #2F6B4F</text>
+<rect x="466" y="262" width="288" height="74" rx="14" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<text x="512" y="308" text-anchor="middle" font-size="24" fill="#1F2A24">山城</text>
+<text x="560" y="295" text-anchor="start" font-size="20" fill="#1F2A24" font-weight="700">內文字級</text>
+<text x="560" y="320" text-anchor="start" font-size="16" fill="#235CB4">目前值 17</text>
+<rect x="466" y="348" width="288" height="88" rx="14" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="482" y="366" width="116" height="50" rx="25" fill="#2F6B4F" stroke="#2F6B4F" stroke-width="2"/>
+<text x="540" y="397" text-anchor="middle" font-size="18" fill="#FFFFFF" font-weight="700">預約行程</text>
+<text x="614" y="398" text-anchor="start" font-size="20" fill="#1F2A24" font-weight="700">主要按鈕</text>
+<path d="M782,285 L914,285" stroke="#7A847E" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<text x="848" y="262" text-anchor="middle" font-size="19" fill="#1F2A24" font-weight="700">匯入並引用</text>
+<rect x="920" y="150" width="240" height="270" rx="14" fill="#FAF8F3" stroke="#E3DED3" stroke-width="2"/>
+<text x="1040" y="195" text-anchor="middle" font-size="21" fill="#1F2A24" font-weight="700">website-stitch.pen</text>
+<text x="1040" y="250" text-anchor="middle" font-size="20" fill="#1F2A24" font-weight="700">週末，去山裡走走</text>
+<rect x="985" y="270" width="110" height="44" rx="22" fill="#2F6B4F" stroke="#2F6B4F" stroke-width="2"/>
+<text x="1040" y="298" text-anchor="middle" font-size="17" fill="#FFFFFF" font-weight="700">預約行程</text>
+<rect x="942" y="334" width="60" height="46" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="1009" y="334" width="60" height="46" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<rect x="1076" y="334" width="60" height="46" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
+<text x="1040" y="406" text-anchor="middle" font-size="18" fill="#5B665F">Stitch 首頁</text>
+<rect x="40" y="500" width="1120" height="80" rx="14" fill="#F6F4EE" stroke="#F6F4EE" stroke-width="2"/>
+<text x="600" y="533" text-anchor="middle" font-size="22" fill="#1F2A24" font-weight="700">之後想修改，就在設計庫選取色塊或按鈕，請代理直接改</text>
+<text x="600" y="563" text-anchor="middle" font-size="19" fill="#5B665F">存檔後，引用它的頁面會一起更新</text>
+</svg>
