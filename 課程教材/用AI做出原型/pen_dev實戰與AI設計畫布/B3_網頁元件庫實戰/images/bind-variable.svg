@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 830" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title id="title">變數綁在哪裡，決定誰會跟著變</title><desc id="desc">綁在原件時，三張卡片一起更新。在一份實例換綁變數，只影響那一張。解除綁定後，改變數不再影響卡片。</desc>
+<rect x="36" y="28" width="78" height="48" rx="10" fill="#2563EB" />
+<text x="75" y="60" text-anchor="middle" fill="white" font-size="20" font-weight="650">B3</text>
+<text x="136" y="63" text-anchor="start" fill="#142B4B" font-size="31" font-weight="750">變數綁在哪裡，決定誰會跟著變</text>
+<text x="38" y="111" text-anchor="start" fill="#435673" font-size="21" font-weight="500">三種做法使用同一個課程卡片。橘色標示內容區的內距，示意圖未按實際比例。</text>
+<rect x="32" y="136" width="1056" height="190" rx="20" fill="#F2F6FC" />
+<rect x="56" y="158" width="36" height="36" rx="18" fill="#2563EB" />
+<text x="74" y="183" text-anchor="middle" fill="white" font-size="20" font-weight="700">1</text>
+<text x="106" y="184" text-anchor="start" fill="#142B4B" font-size="24" font-weight="750">綁在原件</text>
+<text x="58" y="224" text-anchor="start" fill="#1E40AF" font-size="19" font-weight="600">內容區內距 → $卡片內距</text>
+<text x="58" y="258" text-anchor="start" fill="#172B49" font-size="19" font-weight="500">操作　變數從 20 改成 32</text>
+<text x="58" y="292" text-anchor="start" fill="#115E50" font-size="19" font-weight="700">結果　三張卡片一起變</text>
+<rect x="560" y="150" width="144" height="152" rx="10" fill="#FFD9AE" />
+<path d="M560 186V160a10 10 0 0 1 10 -10h124a10 10 0 0 1 10 10v26z" fill="#DBEAFE"/>
+<rect x="580" y="206" width="104" height="76" rx="2" fill="#FFFFFF" />
+<text x="584" y="230" text-anchor="start" fill="#111827" font-size="16" font-weight="700">課程 1</text>
+<text x="584" y="264" text-anchor="start" fill="#2563EB" font-size="16" font-weight="700">NT$ 1,200</text>
+<rect x="560" y="150" width="144" height="152" rx="10" fill="none" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="732" y="150" width="144" height="152" rx="10" fill="#FFD9AE" />
+<path d="M732 186V160a10 10 0 0 1 10 -10h124a10 10 0 0 1 10 10v26z" fill="#DBEAFE"/>
+<rect x="752" y="206" width="104" height="76" rx="2" fill="#FFFFFF" />
+<text x="756" y="230" text-anchor="start" fill="#111827" font-size="16" font-weight="700">課程 2</text>
+<text x="756" y="264" text-anchor="start" fill="#2563EB" font-size="16" font-weight="700">NT$ 1,600</text>
+<rect x="732" y="150" width="144" height="152" rx="10" fill="none" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="904" y="150" width="144" height="152" rx="10" fill="#FFD9AE" />
+<path d="M904 186V160a10 10 0 0 1 10 -10h124a10 10 0 0 1 10 10v26z" fill="#DBEAFE"/>
+<rect x="924" y="206" width="104" height="76" rx="2" fill="#FFFFFF" />
+<text x="928" y="230" text-anchor="start" fill="#111827" font-size="16" font-weight="700">課程 3</text>
+<text x="928" y="264" text-anchor="start" fill="#2563EB" font-size="16" font-weight="700">NT$ 1,800</text>
+<rect x="904" y="150" width="144" height="152" rx="10" fill="none" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="32" y="340" width="1056" height="190" rx="20" fill="#F2F6FC" />
+<rect x="56" y="362" width="36" height="36" rx="18" fill="#2563EB" />
+<text x="74" y="387" text-anchor="middle" fill="white" font-size="20" font-weight="700">2</text>
+<text x="106" y="388" text-anchor="start" fill="#142B4B" font-size="24" font-weight="750">在一份實例換綁</text>
+<text x="58" y="428" text-anchor="start" fill="#1E40AF" font-size="19" font-weight="600">課程 2 的價格 → $成功色</text>
+<text x="58" y="462" text-anchor="start" fill="#172B49" font-size="19" font-weight="500">操作　品牌主色改成紫色</text>
+<text x="58" y="496" text-anchor="start" fill="#115E50" font-size="19" font-weight="700">結果　只有課程 2 維持綠色</text>
+<rect x="560" y="364" width="144" height="136" rx="10" fill="#FFD9AE" />
+<path d="M560 400V374a10 10 0 0 1 10 -10h124a10 10 0 0 1 10 10v26z" fill="#DBEAFE"/>
+<rect x="572" y="412" width="120" height="76" rx="2" fill="#FFFFFF" />
+<text x="576" y="436" text-anchor="start" fill="#111827" font-size="16" font-weight="700">課程 1</text>
+<text x="576" y="470" text-anchor="start" fill="#7C3AED" font-size="16" font-weight="700">NT$ 1,200</text>
+<rect x="560" y="364" width="144" height="136" rx="10" fill="none" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="732" y="364" width="144" height="136" rx="10" fill="#FFD9AE" />
+<path d="M732 400V374a10 10 0 0 1 10 -10h124a10 10 0 0 1 10 10v26z" fill="#DBEAFE"/>
+<rect x="744" y="412" width="120" height="76" rx="2" fill="#FFFFFF" />
+<text x="748" y="436" text-anchor="start" fill="#111827" font-size="16" font-weight="700">課程 2</text>
+<text x="748" y="470" text-anchor="start" fill="#16A34A" font-size="16" font-weight="700">NT$ 1,600</text>
+<rect x="732" y="364" width="144" height="136" rx="10" fill="none" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="904" y="364" width="144" height="136" rx="10" fill="#FFD9AE" />
+<path d="M904 400V374a10 10 0 0 1 10 -10h124a10 10 0 0 1 10 10v26z" fill="#DBEAFE"/>
+<rect x="916" y="412" width="120" height="76" rx="2" fill="#FFFFFF" />
+<text x="920" y="436" text-anchor="start" fill="#111827" font-size="16" font-weight="700">課程 3</text>
+<text x="920" y="470" text-anchor="start" fill="#7C3AED" font-size="16" font-weight="700">NT$ 1,800</text>
+<rect x="904" y="364" width="144" height="136" rx="10" fill="none" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="32" y="544" width="1056" height="190" rx="20" fill="#F2F6FC" />
+<rect x="56" y="566" width="36" height="36" rx="18" fill="#2563EB" />
+<text x="74" y="591" text-anchor="middle" fill="white" font-size="20" font-weight="700">3</text>
+<text x="106" y="592" text-anchor="start" fill="#142B4B" font-size="24" font-weight="750">解除原件的綁定</text>
+<text x="58" y="632" text-anchor="start" fill="#1E40AF" font-size="19" font-weight="600">內容區內距 → 固定值 20</text>
+<text x="58" y="666" text-anchor="start" fill="#172B49" font-size="19" font-weight="500">操作　變數從 20 改成 40</text>
+<text x="58" y="700" text-anchor="start" fill="#115E50" font-size="19" font-weight="700">結果　三張卡片都不變</text>
+<rect x="560" y="568" width="144" height="136" rx="10" fill="#FFD9AE" />
+<path d="M560 604V578a10 10 0 0 1 10 -10h124a10 10 0 0 1 10 10v26z" fill="#DBEAFE"/>
+<rect x="572" y="616" width="120" height="76" rx="2" fill="#FFFFFF" />
+<text x="576" y="640" text-anchor="start" fill="#111827" font-size="16" font-weight="700">課程 1</text>
+<text x="576" y="674" text-anchor="start" fill="#2563EB" font-size="16" font-weight="700">NT$ 1,200</text>
+<rect x="560" y="568" width="144" height="136" rx="10" fill="none" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="732" y="568" width="144" height="136" rx="10" fill="#FFD9AE" />
+<path d="M732 604V578a10 10 0 0 1 10 -10h124a10 10 0 0 1 10 10v26z" fill="#DBEAFE"/>
+<rect x="744" y="616" width="120" height="76" rx="2" fill="#FFFFFF" />
+<text x="748" y="640" text-anchor="start" fill="#111827" font-size="16" font-weight="700">課程 2</text>
+<text x="748" y="674" text-anchor="start" fill="#2563EB" font-size="16" font-weight="700">NT$ 1,600</text>
+<rect x="732" y="568" width="144" height="136" rx="10" fill="none" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="904" y="568" width="144" height="136" rx="10" fill="#FFD9AE" />
+<path d="M904 604V578a10 10 0 0 1 10 -10h124a10 10 0 0 1 10 10v26z" fill="#DBEAFE"/>
+<rect x="916" y="616" width="120" height="76" rx="2" fill="#FFFFFF" />
+<text x="920" y="640" text-anchor="start" fill="#111827" font-size="16" font-weight="700">課程 3</text>
+<text x="920" y="674" text-anchor="start" fill="#2563EB" font-size="16" font-weight="700">NT$ 1,800</text>
+<rect x="904" y="568" width="144" height="136" rx="10" fill="none" stroke="#BDCEEA" stroke-width="2"/>
+<rect x="32" y="752" width="1056" height="56" rx="14" fill="#E5F6F0" />
+<text x="560" y="787" text-anchor="middle" fill="#115E50" font-size="20" font-weight="650">想讓全部一起變，就綁在原件。只想改一張，就在那份實例換綁。</text>
+</svg>
