@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 332" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<title>字距看左右，行高看上下</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;text-anchor:middle;fill:#183c33;font-size:21px}.title{font-size:30px;font-weight:700}.sub{font-weight:650;fill:#27634a}</style>
+<text class="title" x="540" y="50">字距看左右，行高看上下</text>
+<g transform="translate(18 80)">
+<rect width="344" height="226" rx="16" fill="#f3f7f4"/>
+<text x="172" y="38" class="sub">原始設定</text>
+<path d="M32 103H312 M32 151H312" stroke="#89aa98" stroke-dasharray="5 4"/>
+<g style="letter-spacing:1px">
+<text x="172" y="98" style="font-size:32px">燕麥拿鐵</text>
+<text x="172" y="146" style="font-size:32px">可選甜度與冰量</text>
+</g>
+<text x="172" y="206">字距 0.5　行高 1.5 倍</text></g>
+<g transform="translate(368 80)">
+<rect width="344" height="226" rx="16" fill="#f3f7f4"/>
+<text x="172" y="38" class="sub">只增加字距</text>
+<path d="M32 103H312 M32 151H312" stroke="#89aa98" stroke-dasharray="5 4"/>
+<g style="letter-spacing:4px">
+<text x="172" y="98" style="font-size:32px">燕麥拿鐵</text>
+<text x="172" y="146" style="font-size:32px">可選甜度與冰量</text>
+</g>
+<text x="172" y="206">字距 2　行高 1.5 倍</text></g>
+<g transform="translate(718 80)">
+<rect width="344" height="226" rx="16" fill="#f3f7f4"/>
+<text x="172" y="38" class="sub">只增加行高</text>
+<path d="M32 103H312 M32 167H312" stroke="#89aa98" stroke-dasharray="5 4"/>
+<g style="letter-spacing:1px">
+<text x="172" y="98" style="font-size:32px">燕麥拿鐵</text>
+<text x="172" y="162" style="font-size:32px">可選甜度與冰量</text>
+</g>
+<text x="172" y="206">字距 0.5　行高 2 倍</text></g>
+</svg>
