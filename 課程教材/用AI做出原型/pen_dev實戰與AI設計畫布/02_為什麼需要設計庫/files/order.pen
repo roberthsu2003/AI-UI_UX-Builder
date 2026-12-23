@@ -19,14 +19,11 @@
               "ref": "v:m0056"
             },
             {
-              "type": "text",
-              "name": "01  菜單頁",
+              "type": "ref",
               "id": "m0072",
-              "content": "01  菜單頁",
-              "fontSize": 14,
-              "fontFamily": "$v:內文字型",
-              "fontWeight": "700",
-              "fill": "$v:品牌主色"
+              "name": "01  菜單頁",
+              "ref": "v:typePage",
+              "content": "01  菜單頁"
             },
             {
               "type": "ref",
@@ -81,14 +78,11 @@
               "ref": "v:m0056"
             },
             {
-              "type": "text",
-              "name": "02  飲品詳情頁",
+              "type": "ref",
               "id": "m0078",
-              "content": "02  飲品詳情頁",
-              "fontSize": 14,
-              "fontFamily": "$v:內文字型",
-              "fontWeight": "700",
-              "fill": "$v:品牌主色"
+              "name": "02  飲品詳情頁",
+              "ref": "v:typePage",
+              "content": "02  飲品詳情頁"
             },
             {
               "type": "ref",
@@ -143,14 +137,11 @@
               "ref": "v:m0056"
             },
             {
-              "type": "text",
-              "name": "03  訂單確認頁",
+              "type": "ref",
               "id": "m0084",
-              "content": "03  訂單確認頁",
-              "fontSize": 14,
-              "fontFamily": "$v:內文字型",
-              "fontWeight": "700",
-              "fill": "$v:品牌主色"
+              "name": "03  訂單確認頁",
+              "ref": "v:typePage",
+              "content": "03  訂單確認頁"
             },
             {
               "type": "ref",

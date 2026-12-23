@@ -616,6 +616,46 @@
             },
             {
               "type": "text",
+              "id": "settingsBrand",
+              "name": "品牌文字變數　20  /  800  /  0  /  1.4",
+              "content": "品牌文字變數　20  /  800  /  0  /  1.4",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#235CB4"
+            },
+            {
+              "type": "text",
+              "id": "settingsStore",
+              "name": "門市文字變數　14  /  500  /  0  /  1.4",
+              "content": "門市文字變數　14  /  500  /  0  /  1.4",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#235CB4"
+            },
+            {
+              "type": "text",
+              "id": "settingsPage",
+              "name": "頁面名稱變數　14  /  700  /  0  /  1.4",
+              "content": "頁面名稱變數　14  /  700  /  0  /  1.4",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#235CB4"
+            },
+            {
+              "type": "text",
+              "id": "settingsButton",
+              "name": "按鈕文字變數　17  /  700  /  0  /  1.4",
+              "content": "按鈕文字變數　17  /  700  /  0  /  1.4",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#235CB4"
+            },
+            {
+              "type": "text",
               "id": "typeHeadingLabel",
               "name": "文字元件（Components）",
               "content": "文字元件（Components）",
@@ -692,6 +732,111 @@
               "fontWeight": "$輔助文字字重",
               "letterSpacing": "$輔助文字字距",
               "lineHeight": "$輔助文字行高"
+            },
+            {
+              "type": "text",
+              "id": "labelBrand",
+              "name": "品牌文字元件",
+              "content": "品牌文字元件",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#235CB4"
+            },
+            {
+              "type": "text",
+              "id": "typeBrand",
+              "name": "品牌文字元件",
+              "content": "晨光咖啡",
+              "reusable": true,
+              "fontFamily": "$內文字型",
+              "fill": "$品牌主色",
+              "fontSize": "$品牌文字字級",
+              "fontWeight": "$品牌文字字重",
+              "letterSpacing": "$品牌文字字距",
+              "lineHeight": "$品牌文字行高"
+            },
+            {
+              "type": "text",
+              "id": "labelStore",
+              "name": "門市文字元件",
+              "content": "門市文字元件",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#235CB4"
+            },
+            {
+              "type": "text",
+              "id": "typeStore",
+              "name": "門市文字元件",
+              "content": "中山店  /  自取",
+              "reusable": true,
+              "fontFamily": "$內文字型",
+              "fill": "$主要文字",
+              "fontSize": "$門市文字字級",
+              "fontWeight": "$門市文字字重",
+              "letterSpacing": "$門市文字字距",
+              "lineHeight": "$門市文字行高"
+            },
+            {
+              "type": "text",
+              "id": "labelPage",
+              "name": "頁面名稱元件",
+              "content": "頁面名稱元件",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#235CB4"
+            },
+            {
+              "type": "text",
+              "id": "typePage",
+              "name": "頁面名稱元件",
+              "content": "菜單頁",
+              "reusable": true,
+              "fontFamily": "$內文字型",
+              "fill": "$品牌主色",
+              "fontSize": "$頁面名稱字級",
+              "fontWeight": "$頁面名稱字重",
+              "letterSpacing": "$頁面名稱字距",
+              "lineHeight": "$頁面名稱行高"
+            },
+            {
+              "type": "text",
+              "id": "labelButton",
+              "name": "按鈕文字元件",
+              "content": "按鈕文字元件",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#235CB4"
+            },
+            {
+              "type": "frame",
+              "id": "buttonTypePreview",
+              "name": "反白文字預覽",
+              "width": 220,
+              "height": 44,
+              "fill": "$品牌主色",
+              "cornerRadius": 10,
+              "alignItems": "center",
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "typeButton",
+                  "name": "按鈕文字元件",
+                  "content": "下一步",
+                  "reusable": true,
+                  "fontFamily": "$內文字型",
+                  "fill": "$卡片與反白文字",
+                  "fontSize": "$按鈕文字字級",
+                  "fontWeight": "$按鈕文字字重",
+                  "letterSpacing": "$按鈕文字字距",
+                  "lineHeight": "$按鈕文字行高"
+                }
+              ]
             }
           ],
           "x": 412,
@@ -699,7 +844,7 @@
           "layout": "vertical",
           "padding": 24,
           "gap": 14,
-          "height": 906,
+          "height": 1420,
           "fill": "#E6EEE9",
           "cornerRadius": 20
         },
@@ -875,7 +1020,7 @@
             }
           ],
           "x": 412,
-          "y": 930,
+          "y": 1444,
           "layout": "vertical",
           "padding": 24,
           "gap": 14,
@@ -1036,24 +1181,18 @@
               "width": 328,
               "children": [
                 {
-                  "type": "text",
-                  "name": "晨光咖啡",
+                  "type": "ref",
                   "id": "m0054",
-                  "content": "晨光咖啡",
-                  "fontSize": 20,
-                  "fontFamily": "$內文字型",
-                  "fontWeight": "800",
-                  "fill": "$品牌主色"
+                  "name": "品牌文字實例",
+                  "ref": "typeBrand",
+                  "content": "晨光咖啡"
                 },
                 {
-                  "type": "text",
-                  "name": "中山店  /  自取",
+                  "type": "ref",
                   "id": "m0055",
-                  "content": "中山店  /  自取",
-                  "fontSize": 14,
-                  "fontFamily": "$內文字型",
-                  "fontWeight": "500",
-                  "fill": "$主要文字"
+                  "name": "門市文字實例",
+                  "ref": "typeStore",
+                  "content": "中山店  /  自取"
                 }
               ],
               "reusable": true,
@@ -1141,14 +1280,11 @@
               "width": 328,
               "children": [
                 {
-                  "type": "text",
-                  "name": "下一步",
+                  "type": "ref",
                   "id": "m0061",
-                  "content": "下一步",
-                  "fontSize": 17,
-                  "fontFamily": "$內文字型",
-                  "fontWeight": "700",
-                  "fill": "$卡片與反白文字"
+                  "name": "按鈕文字實例",
+                  "ref": "typeButton",
+                  "content": "下一步"
                 }
               ],
               "reusable": true,
@@ -1506,7 +1642,7 @@
             }
           ],
           "x": 0,
-          "y": 1362,
+          "y": 1876,
           "layout": "vertical",
           "padding": 32,
           "gap": 14,
@@ -1601,6 +1737,70 @@
     "輔助文字行高": {
       "type": "number",
       "value": 1.5
+    },
+    "品牌文字字級": {
+      "type": "number",
+      "value": 20
+    },
+    "品牌文字字重": {
+      "type": "string",
+      "value": "800"
+    },
+    "品牌文字字距": {
+      "type": "number",
+      "value": 0
+    },
+    "品牌文字行高": {
+      "type": "number",
+      "value": 1.4
+    },
+    "門市文字字級": {
+      "type": "number",
+      "value": 14
+    },
+    "門市文字字重": {
+      "type": "string",
+      "value": "500"
+    },
+    "門市文字字距": {
+      "type": "number",
+      "value": 0
+    },
+    "門市文字行高": {
+      "type": "number",
+      "value": 1.4
+    },
+    "頁面名稱字級": {
+      "type": "number",
+      "value": 14
+    },
+    "頁面名稱字重": {
+      "type": "string",
+      "value": "700"
+    },
+    "頁面名稱字距": {
+      "type": "number",
+      "value": 0
+    },
+    "頁面名稱行高": {
+      "type": "number",
+      "value": 1.4
+    },
+    "按鈕文字字級": {
+      "type": "number",
+      "value": 17
+    },
+    "按鈕文字字重": {
+      "type": "string",
+      "value": "700"
+    },
+    "按鈕文字字距": {
+      "type": "number",
+      "value": 0
+    },
+    "按鈕文字行高": {
+      "type": "number",
+      "value": 1.4
     }
   }
 }
