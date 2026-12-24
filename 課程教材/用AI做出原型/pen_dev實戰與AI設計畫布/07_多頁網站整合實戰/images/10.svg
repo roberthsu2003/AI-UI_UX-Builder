@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66776F"/></marker></defs>
+<rect x="18" y="18" width="1064" height="614" rx="22" fill="#F7F5EF"/>
+<text x="50" y="69" font-size="29" font-weight="600" text-anchor="start" fill="#23483E">10　延伸練習｜加入互動後再驗收</text>
+<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">從 website/index.html 開始，不用開啟設計稿。請同學照著以下六步走一次。</text>
+<rect x="50" y="155" width="307" height="166" rx="14" fill="white"/>
+<text x="70" y="194" font-size="18" font-weight="600" text-anchor="start" fill="#98652E">01</text>
+<text x="70" y="239" font-size="23" font-weight="600" text-anchor="start" fill="#23483E">開啟首頁</text>
+<text x="70" y="282" font-size="17" font-weight="600" text-anchor="start" fill="#1C5984">照片、字型與導覽可辨識</text>
+<path d="M359 238L393 238" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="395" y="155" width="307" height="166" rx="14" fill="white"/>
+<text x="415" y="194" font-size="18" font-weight="600" text-anchor="start" fill="#98652E">02</text>
+<text x="415" y="239" font-size="23" font-weight="600" text-anchor="start" fill="#23483E">選山嵐景觀房</text>
+<text x="415" y="282" font-size="17" font-weight="600" text-anchor="start" fill="#1C5984">預訂頁保留選擇的房型</text>
+<path d="M704 238L738 238" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="740" y="155" width="307" height="166" rx="14" fill="white"/>
+<text x="760" y="194" font-size="18" font-weight="600" text-anchor="start" fill="#98652E">03</text>
+<text x="760" y="239" font-size="23" font-weight="600" text-anchor="start" fill="#23483E">試錯誤日期</text>
+<text x="760" y="282" font-size="17" font-weight="600" text-anchor="start" fill="#1C5984">不顯示負數或允許確認</text>
+<rect x="50" y="348" width="307" height="166" rx="14" fill="white"/>
+<text x="70" y="387" font-size="18" font-weight="600" text-anchor="start" fill="#98652E">04</text>
+<text x="70" y="432" font-size="23" font-weight="600" text-anchor="start" fill="#23483E">改住兩晚</text>
+<text x="70" y="475" font-size="17" font-weight="600" text-anchor="start" fill="#1C5984">總額為 NT$ 14,960</text>
+<path d="M359 431L393 431" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="395" y="348" width="307" height="166" rx="14" fill="white"/>
+<text x="415" y="387" font-size="18" font-weight="600" text-anchor="start" fill="#98652E">05</text>
+<text x="415" y="432" font-size="23" font-weight="600" text-anchor="start" fill="#23483E">手機填寫資料</text>
+<text x="415" y="475" font-size="17" font-weight="600" text-anchor="start" fill="#1C5984">表單後可看到完整明細</text>
+<path d="M704 431L738 431" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="740" y="348" width="307" height="166" rx="14" fill="white"/>
+<text x="760" y="387" font-size="18" font-weight="600" text-anchor="start" fill="#98652E">06</text>
+<text x="760" y="432" font-size="23" font-weight="600" text-anchor="start" fill="#23483E">確認後按 Esc</text>
+<text x="760" y="475" font-size="17" font-weight="600" text-anchor="start" fill="#1C5984">關閉模擬視窗，沒有扣款</text>
+<rect x="48" y="555" width="1004" height="54" rx="14" fill="#23483E"/>
+<text x="69" y="590" font-size="19" font-weight="600" text-anchor="start" fill="white">測試時只填虛構資料。請記錄畫面寬度、實際結果與失敗步驟，不要把模擬確認當成真實訂單。</text>
+</svg>

@@ -1,0 +1,742 @@
+{
+  "version": "2.28",
+  "fileToken": "075f2157-0d8a-5376-978d-72044453f8c2",
+  "children": [
+    {
+      "type": "page",
+      "name": "首頁",
+      "id": "s92",
+      "children": [
+        {
+          "type": "frame",
+          "name": "首頁｜桌機",
+          "id": "s64",
+          "width": 1280,
+          "children": [
+            {
+              "type": "ref",
+              "name": "共用導覽列",
+              "id": "s38",
+              "ref": "v:nav"
+            },
+            {
+              "type": "frame",
+              "name": "旅宿主視覺",
+              "id": "s42",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "ISLE RETREAT　 ",
+                  "id": "s39",
+                  "content": "ISLE RETREAT　 /　 TAIWAN",
+                  "fontSize": 14,
+                  "fontFamily": "$v:英文字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "text",
+                  "name": "在山裡，\n留一晚給自己。",
+                  "id": "s40",
+                  "content": "在山裡，\n留一晚給自己。",
+                  "fontSize": 64,
+                  "fontFamily": "$v:標題字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "探索房型",
+                  "id": "s41",
+                  "ref": "v:secondary"
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                80
+              ],
+              "height": 520,
+              "justifyContent": "center",
+              "fill": [
+                {
+                  "type": "image",
+                  "url": "../website/images/hero.jpg",
+                  "mode": "cover",
+                  "enabled": true
+                },
+                "#10291F77"
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "品牌故事",
+              "id": "s46",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "OUR STORY",
+                  "id": "s43",
+                  "content": "OUR STORY",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "住進森林的日常",
+                  "id": "s44",
+                  "ref": "v:heading",
+                  "content": "住進森林的日常"
+                },
+                {
+                  "type": "text",
+                  "name": "棲嶼藏在山路最後一個轉彎。沿",
+                  "id": "s45",
+                  "content": "棲嶼藏在山路最後一個轉彎。沿著杉木步道走進旅宿，聽風穿過屋簷。清晨備好一杯熱茶，等雲霧散開，再決定今天要往哪裡走。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                80
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "房型列表",
+              "id": "s53",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "THE ROOMS",
+                  "id": "s47",
+                  "content": "THE ROOMS",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "選一扇喜歡的窗",
+                  "id": "s48",
+                  "ref": "v:heading",
+                  "content": "選一扇喜歡的窗"
+                },
+                {
+                  "type": "frame",
+                  "name": "三款房型",
+                  "id": "s52",
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "ref",
+                      "name": "森景雙人房",
+                      "id": "s49",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/forest.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "01　/　FOREST ROOM"
+                        },
+                        "v:rname": {
+                          "content": "森景雙人房"
+                        },
+                        "v:rspec": {
+                          "content": "2 人　·　12 坪　·　一大床"
+                        },
+                        "v:rintro": {
+                          "content": "在窗邊泡一壺茶，看午後的樹影慢慢爬上床沿。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 4,800 起　　 預訂 ↗"
+                        }
+                      }
+                    },
+                    {
+                      "type": "ref",
+                      "name": "山嵐景觀房",
+                      "id": "s50",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/mountain.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "02　/　MOUNTAIN VIEW"
+                        },
+                        "v:rname": {
+                          "content": "山嵐景觀房"
+                        },
+                        "v:rspec": {
+                          "content": "2 人　·　18 坪　·　一大床"
+                        },
+                        "v:rintro": {
+                          "content": "在房內的木浴池泡湯，抬頭就是遠山與雲海。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 6,800 起　　 預訂 ↗"
+                        }
+                      }
+                    },
+                    {
+                      "type": "ref",
+                      "name": "棲嶼家庭套房",
+                      "id": "s51",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/family.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "03　/　FAMILY SUITE"
+                        },
+                        "v:rname": {
+                          "content": "棲嶼家庭套房"
+                        },
+                        "v:rspec": {
+                          "content": "4 人　·　24 坪　·　兩大床"
+                        },
+                        "v:rintro": {
+                          "content": "推開木格門，讓孩子在榻榻米上攤開喜歡的繪本。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 9,800 起　　 預訂 ↗"
+                        }
+                      }
+                    }
+                  ],
+                  "layout": "horizontal",
+                  "gap": "$v:間距",
+                  "padding": 0
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                80
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "住宿體驗",
+              "id": "s58",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "ref",
+                  "name": "從早到晚，在棲嶼",
+                  "id": "s54",
+                  "ref": "v:heading",
+                  "content": "從早到晚，在棲嶼"
+                },
+                {
+                  "type": "text",
+                  "name": "晨間早餐　以當季蔬果與手作麵",
+                  "id": "s55",
+                  "content": "晨間早餐　以當季蔬果與手作麵包迎接早晨。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "森林步道　從庭院出發，跟著杉",
+                  "id": "s56",
+                  "content": "森林步道　從庭院出發，跟著杉木的香氣散步。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "露天浴池　傍晚到櫃檯預約，享",
+                  "id": "s57",
+                  "content": "露天浴池　傍晚到櫃檯預約，享受山裡的星空。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                80
+              ],
+              "fill": "#E6E9DF"
+            },
+            {
+              "type": "frame",
+              "name": "旅客評價",
+              "id": "s62",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "★★★★★　旅人手記",
+                  "id": "s59",
+                  "content": "★★★★★　旅人手記",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "text",
+                  "name": "「早上叫醒我的是窗邊的鳥聲。",
+                  "id": "s60",
+                  "content": "「早上叫醒我的是窗邊的鳥聲。下回想帶家人來，多住一晚。」",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "林小姐　／　山嵐景觀房 · ",
+                  "id": "s61",
+                  "content": "林小姐　／　山嵐景觀房 · 示範評價",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                80
+              ]
+            },
+            {
+              "type": "ref",
+              "name": "共用頁尾",
+              "id": "s63",
+              "ref": "v:footer",
+              "width": "fill_container"
+            }
+          ],
+          "layout": "vertical",
+          "gap": 0,
+          "padding": 0,
+          "fill": "$v:背景色",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "type": "frame",
+          "name": "首頁｜手機",
+          "id": "s91",
+          "width": 390,
+          "children": [
+            {
+              "type": "ref",
+              "name": "共用導覽列",
+              "id": "s65",
+              "ref": "v:navM"
+            },
+            {
+              "type": "frame",
+              "name": "旅宿主視覺",
+              "id": "s69",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "ISLE RETREAT　 ",
+                  "id": "s66",
+                  "content": "ISLE RETREAT　 /　 TAIWAN",
+                  "fontSize": 14,
+                  "fontFamily": "$v:英文字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "text",
+                  "name": "在山裡，\n留一晚給自己。",
+                  "id": "s67",
+                  "content": "在山裡，\n留一晚給自己。",
+                  "fontSize": 36,
+                  "fontFamily": "$v:標題字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "探索房型",
+                  "id": "s68",
+                  "ref": "v:secondary"
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                20
+              ],
+              "height": 520,
+              "justifyContent": "center",
+              "fill": [
+                {
+                  "type": "image",
+                  "url": "../website/images/hero.jpg",
+                  "mode": "cover",
+                  "enabled": true
+                },
+                "#10291F77"
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "品牌故事",
+              "id": "s73",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "OUR STORY",
+                  "id": "s70",
+                  "content": "OUR STORY",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "住進森林的日常",
+                  "id": "s71",
+                  "ref": "v:heading",
+                  "content": "住進森林的日常"
+                },
+                {
+                  "type": "text",
+                  "name": "棲嶼藏在山路最後一個轉彎。沿",
+                  "id": "s72",
+                  "content": "棲嶼藏在山路最後一個轉彎。沿著杉木步道走進旅宿，聽風穿過屋簷。清晨備好一杯熱茶，等雲霧散開，再決定今天要往哪裡走。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                20
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "房型列表",
+              "id": "s80",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "THE ROOMS",
+                  "id": "s74",
+                  "content": "THE ROOMS",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "選一扇喜歡的窗",
+                  "id": "s75",
+                  "ref": "v:heading",
+                  "content": "選一扇喜歡的窗"
+                },
+                {
+                  "type": "frame",
+                  "name": "三款房型",
+                  "id": "s79",
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "ref",
+                      "name": "森景雙人房",
+                      "id": "s76",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/forest.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "01　/　FOREST ROOM"
+                        },
+                        "v:rname": {
+                          "content": "森景雙人房"
+                        },
+                        "v:rspec": {
+                          "content": "2 人　·　12 坪　·　一大床"
+                        },
+                        "v:rintro": {
+                          "content": "在窗邊泡一壺茶，看午後的樹影慢慢爬上床沿。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 4,800 起　　 預訂 ↗"
+                        }
+                      }
+                    },
+                    {
+                      "type": "ref",
+                      "name": "山嵐景觀房",
+                      "id": "s77",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/mountain.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "02　/　MOUNTAIN VIEW"
+                        },
+                        "v:rname": {
+                          "content": "山嵐景觀房"
+                        },
+                        "v:rspec": {
+                          "content": "2 人　·　18 坪　·　一大床"
+                        },
+                        "v:rintro": {
+                          "content": "在房內的木浴池泡湯，抬頭就是遠山與雲海。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 6,800 起　　 預訂 ↗"
+                        }
+                      }
+                    },
+                    {
+                      "type": "ref",
+                      "name": "棲嶼家庭套房",
+                      "id": "s78",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/family.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "03　/　FAMILY SUITE"
+                        },
+                        "v:rname": {
+                          "content": "棲嶼家庭套房"
+                        },
+                        "v:rspec": {
+                          "content": "4 人　·　24 坪　·　兩大床"
+                        },
+                        "v:rintro": {
+                          "content": "推開木格門，讓孩子在榻榻米上攤開喜歡的繪本。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 9,800 起　　 預訂 ↗"
+                        }
+                      }
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": "$v:間距",
+                  "padding": 0
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                20
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "住宿體驗",
+              "id": "s85",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "ref",
+                  "name": "從早到晚，在棲嶼",
+                  "id": "s81",
+                  "ref": "v:heading",
+                  "content": "從早到晚，在棲嶼"
+                },
+                {
+                  "type": "text",
+                  "name": "晨間早餐　以當季蔬果與手作麵",
+                  "id": "s82",
+                  "content": "晨間早餐　以當季蔬果與手作麵包迎接早晨。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "森林步道　從庭院出發，跟著杉",
+                  "id": "s83",
+                  "content": "森林步道　從庭院出發，跟著杉木的香氣散步。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "露天浴池　傍晚到櫃檯預約，享",
+                  "id": "s84",
+                  "content": "露天浴池　傍晚到櫃檯預約，享受山裡的星空。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                20
+              ],
+              "fill": "#E6E9DF"
+            },
+            {
+              "type": "frame",
+              "name": "旅客評價",
+              "id": "s89",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "★★★★★　旅人手記",
+                  "id": "s86",
+                  "content": "★★★★★　旅人手記",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "text",
+                  "name": "「早上叫醒我的是窗邊的鳥聲。",
+                  "id": "s87",
+                  "content": "「早上叫醒我的是窗邊的鳥聲。下回想帶家人來，多住一晚。」",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "林小姐　／　山嵐景觀房 · ",
+                  "id": "s88",
+                  "content": "林小姐　／　山嵐景觀房 · 示範評價",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                20
+              ]
+            },
+            {
+              "type": "ref",
+              "name": "共用頁尾",
+              "id": "s90",
+              "ref": "v:footer",
+              "width": "fill_container"
+            }
+          ],
+          "layout": "vertical",
+          "gap": 0,
+          "padding": 0,
+          "fill": "$v:背景色",
+          "x": 1400,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "imports": {
+    "v": "isle.lib.pen"
+  }
+}

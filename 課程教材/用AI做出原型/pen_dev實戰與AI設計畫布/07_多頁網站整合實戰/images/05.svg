@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66776F"/></marker></defs>
+<rect x="18" y="18" width="1064" height="614" rx="22" fill="#F7F5EF"/>
+<text x="50" y="69" font-size="29" font-weight="600" text-anchor="start" fill="#23483E">05　拆開預訂明細，找出共用與專屬部分</text>
+<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">暖金色項目由預訂頁負責，綠色項目取自設計庫，藍色項目先顯示示意金額。</text>
+<rect x="55" y="143" width="445" height="391" rx="20" fill="#DAC9AF"/>
+<rect x="58" y="146" width="439" height="385" rx="18" fill="white"/>
+<text x="83" y="184" font-size="23" font-weight="600" text-anchor="start" fill="#23483E">您的住宿明細</text>
+<rect x="83" y="203" width="388" height="70" rx="9" fill="#F8EAD7"/>
+<text x="277.0" y="245.0" font-size="19" font-weight="600" text-anchor="middle" fill="#98652E">山嵐景觀房　／　2 人</text>
+<text x="85" y="317" font-size="21" font-weight="600" text-anchor="start" fill="#1C5984">6,800 × 2 晚　　　　13,600</text>
+<text x="85" y="366" font-size="21" font-weight="600" text-anchor="start" fill="#1C5984">服務費 10%　　　　 1,360</text>
+<text x="85" y="415" font-size="21" font-weight="600" text-anchor="start" fill="#1C5984">總金額　　　 NT$ 14,960</text>
+<rect x="83" y="446" width="388" height="58" rx="9" fill="#23483E"/>
+<text x="277.0" y="482.0" font-size="19" font-weight="600" text-anchor="middle" fill="white">確認預訂　→</text>
+<path d="M505 176L588 176" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="600" y="150" width="445" height="52" rx="9" fill="#F8EAD7"/>
+<text x="822.5" y="183.0" font-size="19" font-weight="600" text-anchor="middle" fill="#98652E">區域原件 bill　／　圓角 18 像素</text>
+<path d="M505 239L588 239" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="600" y="213" width="445" height="52" rx="9" fill="#F8EAD7"/>
+<text x="822.5" y="246.0" font-size="19" font-weight="600" text-anchor="middle" fill="#98652E">房型照片　／　依選擇切換</text>
+<path d="M505 309L588 309" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="600" y="283" width="445" height="52" rx="9" fill="#E8F2FC"/>
+<text x="822.5" y="316.0" font-size="19" font-weight="600" text-anchor="middle" fill="#1C5984">房價 × 晚數　／　先算住宿費</text>
+<path d="M505 394L588 394" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="600" y="368" width="445" height="52" rx="9" fill="#E8F2FC"/>
+<text x="822.5" y="401.0" font-size="19" font-weight="600" text-anchor="middle" fill="#1C5984">再加服務費　／　只計算一次</text>
+<path d="M505 475L588 475" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="600" y="449" width="445" height="52" rx="9" fill="#E6EEE9"/>
+<text x="822.5" y="482.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">共用主要按鈕　／　替換按鈕文字</text>
+<rect x="48" y="555" width="1004" height="54" rx="14" fill="#23483E"/>
+<text x="69" y="590" font-size="19" font-weight="600" text-anchor="start" fill="white">修改明細外框時，主要按鈕的顏色和圓角不應跟著變。按鈕仍引用 isle.lib.pen 的原件。</text>
+</svg>

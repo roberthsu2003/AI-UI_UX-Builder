@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66776F"/></marker></defs>
+<rect x="18" y="18" width="1064" height="614" rx="22" fill="#F7F5EF"/>
+<text x="50" y="69" font-size="29" font-weight="600" text-anchor="start" fill="#23483E">02　從首頁走到住宿預訂頁</text>
+<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">跟著山嵐景觀房走一次。每一步都要檢查網址、房型與金額。</text>
+<rect x="50" y="148" width="310" height="367" rx="14" fill="white"/>
+<text x="72" y="187" font-size="22" font-weight="600" text-anchor="start" fill="#23483E">index.html</text>
+<rect x="70" y="209" width="270" height="96" rx="14" fill="#23483E"/>
+<text x="90" y="268" font-size="21" font-weight="600" text-anchor="start" fill="white">在山裡，留一晚</text>
+<text x="72" y="351" font-size="20" font-weight="600" text-anchor="start" fill="#23483E">主視覺下方</text>
+<text x="72" y="392" font-size="18" font-weight="600" text-anchor="start" fill="#1C5984">先查看所有房型</text>
+<rect x="71" y="430" width="268" height="56" rx="9" fill="#E6EEE9"/>
+<text x="205.0" y="465.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">探索房型 →</text>
+<path d="M361 313L393 313" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="395" y="148" width="310" height="367" rx="14" fill="white"/>
+<text x="417" y="187" font-size="22" font-weight="600" text-anchor="start" fill="#23483E">rooms.html</text>
+<rect x="415" y="209" width="270" height="96" rx="14" fill="#51716B"/>
+<text x="435" y="268" font-size="21" font-weight="600" text-anchor="start" fill="white">山嵐景觀房</text>
+<text x="417" y="351" font-size="20" font-weight="600" text-anchor="start" fill="#23483E">每晚 NT$ 6,800</text>
+<text x="417" y="392" font-size="18" font-weight="600" text-anchor="start" fill="#1C5984">前往預訂頁</text>
+<rect x="416" y="430" width="268" height="56" rx="9" fill="#E6EEE9"/>
+<text x="550.0" y="465.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">預訂 ↗</text>
+<path d="M706 313L738 313" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="740" y="148" width="310" height="367" rx="14" fill="white"/>
+<text x="762" y="187" font-size="22" font-weight="600" text-anchor="start" fill="#23483E">booking.html</text>
+<rect x="760" y="209" width="270" height="96" rx="14" fill="#8D6741"/>
+<text x="780" y="268" font-size="21" font-weight="600" text-anchor="start" fill="white">山嵐景觀房 · 2 人</text>
+<text x="762" y="351" font-size="20" font-weight="600" text-anchor="start" fill="#23483E">兩晚含服務費</text>
+<text x="762" y="392" font-size="18" font-weight="600" text-anchor="start" fill="#1C5984">NT$ 14,960</text>
+<rect x="761" y="430" width="268" height="56" rx="9" fill="#E6EEE9"/>
+<text x="895.0" y="465.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">確認預訂（示意）</text>
+<rect x="48" y="555" width="1004" height="54" rx="14" fill="#23483E"/>
+<text x="69" y="590" font-size="19" font-weight="600" text-anchor="start" fill="white">先確認三頁連結與示意金額。網站輸出後，再請 AI 加入選房和自動計價功能。</text>
+</svg>

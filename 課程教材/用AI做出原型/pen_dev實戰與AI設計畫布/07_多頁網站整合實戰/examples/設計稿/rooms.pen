@@ -1,0 +1,548 @@
+{
+  "version": "2.28",
+  "fileToken": "3cbb8f94-285d-57bc-8101-718bc39775ac",
+  "children": [
+    {
+      "type": "page",
+      "name": "房型介紹",
+      "id": "s129",
+      "children": [
+        {
+          "type": "frame",
+          "name": "房型介紹｜桌機",
+          "id": "s110",
+          "width": 1280,
+          "children": [
+            {
+              "type": "ref",
+              "name": "共用導覽列",
+              "id": "s93",
+              "ref": "v:nav"
+            },
+            {
+              "type": "frame",
+              "name": "旅宿主視覺",
+              "id": "s96",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "STAY WITH US",
+                  "id": "s94",
+                  "content": "STAY WITH US",
+                  "fontSize": 14,
+                  "fontFamily": "$v:英文字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "text",
+                  "name": "房型介紹",
+                  "id": "s95",
+                  "content": "房型介紹",
+                  "fontSize": 64,
+                  "fontFamily": "$v:標題字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                80
+              ],
+              "height": 300,
+              "justifyContent": "center",
+              "fill": [
+                {
+                  "type": "image",
+                  "url": "../website/images/mountain.jpg",
+                  "mode": "cover",
+                  "enabled": true
+                },
+                "#10291F77"
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "房型列表",
+              "id": "s103",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "THE ROOMS",
+                  "id": "s97",
+                  "content": "THE ROOMS",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "三種風景，同一座山",
+                  "id": "s98",
+                  "ref": "v:heading",
+                  "content": "三種風景，同一座山"
+                },
+                {
+                  "type": "frame",
+                  "name": "三款房型",
+                  "id": "s102",
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "ref",
+                      "name": "森景雙人房",
+                      "id": "s99",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/forest.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "01　/　FOREST ROOM"
+                        },
+                        "v:rname": {
+                          "content": "森景雙人房"
+                        },
+                        "v:rspec": {
+                          "content": "2 人　·　12 坪　·　一大床"
+                        },
+                        "v:rintro": {
+                          "content": "在窗邊泡一壺茶，看午後的樹影慢慢爬上床沿。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 4,800 起　　 預訂 ↗"
+                        }
+                      }
+                    },
+                    {
+                      "type": "ref",
+                      "name": "山嵐景觀房",
+                      "id": "s100",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/mountain.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "02　/　MOUNTAIN VIEW"
+                        },
+                        "v:rname": {
+                          "content": "山嵐景觀房"
+                        },
+                        "v:rspec": {
+                          "content": "2 人　·　18 坪　·　一大床"
+                        },
+                        "v:rintro": {
+                          "content": "在房內的木浴池泡湯，抬頭就是遠山與雲海。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 6,800 起　　 預訂 ↗"
+                        }
+                      }
+                    },
+                    {
+                      "type": "ref",
+                      "name": "棲嶼家庭套房",
+                      "id": "s101",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/family.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "03　/　FAMILY SUITE"
+                        },
+                        "v:rname": {
+                          "content": "棲嶼家庭套房"
+                        },
+                        "v:rspec": {
+                          "content": "4 人　·　24 坪　·　兩大床"
+                        },
+                        "v:rintro": {
+                          "content": "推開木格門，讓孩子在榻榻米上攤開喜歡的繪本。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 9,800 起　　 預訂 ↗"
+                        }
+                      }
+                    }
+                  ],
+                  "layout": "horizontal",
+                  "gap": "$v:間距",
+                  "padding": 0
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                80
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "住宿須知",
+              "id": "s108",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "ref",
+                  "name": "住宿須知",
+                  "id": "s104",
+                  "ref": "v:heading",
+                  "content": "住宿須知"
+                },
+                {
+                  "type": "text",
+                  "name": "入住當日 15:00 後辦理",
+                  "id": "s105",
+                  "content": "入住當日 15:00 後辦理入住，退房當日 11:00 前交還鑰匙。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "房價含早餐，另加 10% 服",
+                  "id": "s106",
+                  "content": "房價含早餐，另加 10% 服務費。此為教學網站，沒有實際訂單，無須取消或付款。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "ref",
+                  "name": "主要按鈕",
+                  "id": "s107",
+                  "ref": "v:primary",
+                  "descendants": {
+                    "v:btnLabel": {
+                      "content": "立即預訂　↗"
+                    }
+                  }
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                80
+              ]
+            },
+            {
+              "type": "ref",
+              "name": "共用頁尾",
+              "id": "s109",
+              "ref": "v:footer",
+              "width": "fill_container"
+            }
+          ],
+          "layout": "vertical",
+          "gap": 0,
+          "padding": 0,
+          "fill": "$v:背景色",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "type": "frame",
+          "name": "房型介紹｜手機",
+          "id": "s128",
+          "width": 390,
+          "children": [
+            {
+              "type": "ref",
+              "name": "共用導覽列",
+              "id": "s111",
+              "ref": "v:navM"
+            },
+            {
+              "type": "frame",
+              "name": "旅宿主視覺",
+              "id": "s114",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "STAY WITH US",
+                  "id": "s112",
+                  "content": "STAY WITH US",
+                  "fontSize": 14,
+                  "fontFamily": "$v:英文字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "text",
+                  "name": "房型介紹",
+                  "id": "s113",
+                  "content": "房型介紹",
+                  "fontSize": 36,
+                  "fontFamily": "$v:標題字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                20
+              ],
+              "height": 300,
+              "justifyContent": "center",
+              "fill": [
+                {
+                  "type": "image",
+                  "url": "../website/images/mountain.jpg",
+                  "mode": "cover",
+                  "enabled": true
+                },
+                "#10291F77"
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "房型列表",
+              "id": "s121",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "THE ROOMS",
+                  "id": "s115",
+                  "content": "THE ROOMS",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "三種風景，同一座山",
+                  "id": "s116",
+                  "ref": "v:heading",
+                  "content": "三種風景，同一座山"
+                },
+                {
+                  "type": "frame",
+                  "name": "三款房型",
+                  "id": "s120",
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "ref",
+                      "name": "森景雙人房",
+                      "id": "s117",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/forest.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "01　/　FOREST ROOM"
+                        },
+                        "v:rname": {
+                          "content": "森景雙人房"
+                        },
+                        "v:rspec": {
+                          "content": "2 人　·　12 坪　·　一大床"
+                        },
+                        "v:rintro": {
+                          "content": "在窗邊泡一壺茶，看午後的樹影慢慢爬上床沿。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 4,800 起　　 預訂 ↗"
+                        }
+                      }
+                    },
+                    {
+                      "type": "ref",
+                      "name": "山嵐景觀房",
+                      "id": "s118",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/mountain.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "02　/　MOUNTAIN VIEW"
+                        },
+                        "v:rname": {
+                          "content": "山嵐景觀房"
+                        },
+                        "v:rspec": {
+                          "content": "2 人　·　18 坪　·　一大床"
+                        },
+                        "v:rintro": {
+                          "content": "在房內的木浴池泡湯，抬頭就是遠山與雲海。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 6,800 起　　 預訂 ↗"
+                        }
+                      }
+                    },
+                    {
+                      "type": "ref",
+                      "name": "棲嶼家庭套房",
+                      "id": "s119",
+                      "ref": "v:card",
+                      "width": "fill_container",
+                      "descendants": {
+                        "v:rimage": {
+                          "fill": {
+                            "type": "image",
+                            "url": "../website/images/family.jpg",
+                            "mode": "cover",
+                            "enabled": true
+                          }
+                        },
+                        "v:renglish": {
+                          "content": "03　/　FAMILY SUITE"
+                        },
+                        "v:rname": {
+                          "content": "棲嶼家庭套房"
+                        },
+                        "v:rspec": {
+                          "content": "4 人　·　24 坪　·　兩大床"
+                        },
+                        "v:rintro": {
+                          "content": "推開木格門，讓孩子在榻榻米上攤開喜歡的繪本。"
+                        },
+                        "v:rprice": {
+                          "content": "每晚 NT$ 9,800 起　　 預訂 ↗"
+                        }
+                      }
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": "$v:間距",
+                  "padding": 0
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                20
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "住宿須知",
+              "id": "s126",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "ref",
+                  "name": "住宿須知",
+                  "id": "s122",
+                  "ref": "v:heading",
+                  "content": "住宿須知"
+                },
+                {
+                  "type": "text",
+                  "name": "入住當日 15:00 後辦理",
+                  "id": "s123",
+                  "content": "入住當日 15:00 後辦理入住，退房當日 11:00 前交還鑰匙。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "房價含早餐，另加 10% 服",
+                  "id": "s124",
+                  "content": "房價含早餐，另加 10% 服務費。此為教學網站，沒有實際訂單，無須取消或付款。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "ref",
+                  "name": "主要按鈕",
+                  "id": "s125",
+                  "ref": "v:primary",
+                  "descendants": {
+                    "v:btnLabel": {
+                      "content": "立即預訂　↗"
+                    }
+                  }
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                20
+              ]
+            },
+            {
+              "type": "ref",
+              "name": "共用頁尾",
+              "id": "s127",
+              "ref": "v:footer",
+              "width": "fill_container"
+            }
+          ],
+          "layout": "vertical",
+          "gap": 0,
+          "padding": 0,
+          "fill": "$v:背景色",
+          "x": 1400,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "imports": {
+    "v": "isle.lib.pen"
+  }
+}

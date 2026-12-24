@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66776F"/></marker></defs>
+<rect x="18" y="18" width="1064" height="614" rx="22" fill="#F7F5EF"/>
+<text x="50" y="69" font-size="29" font-weight="600" text-anchor="start" fill="#23483E">09　同一份網頁在不同寬度怎麼排？</text>
+<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">預覽時拖曳視窗。房型卡片從三欄變成兩欄再到單欄，明細在窄螢幕移到表單下方。</text>
+<rect x="50" y="150" width="310" height="382" rx="14" fill="white"/>
+<text x="70" y="185" font-size="22" font-weight="600" text-anchor="start" fill="#23483E">1280 像素</text>
+<rect x="68" y="209" width="274" height="39" rx="9" fill="#23483E"/>
+<text x="205.0" y="235.5" font-size="16" font-weight="600" text-anchor="middle" fill="white">品牌　　導覽　　預訂</text>
+<rect x="68.0" y="265" width="87.33333333333333" height="38" rx="9" fill="#E6EEE9"/>
+<text x="111.66666666666666" y="291.0" font-size="16" font-weight="600" text-anchor="middle" fill="#23483E">森景</text>
+<rect x="159.33333333333331" y="265" width="87.33333333333333" height="38" rx="9" fill="#E6EEE9"/>
+<text x="202.99999999999997" y="291.0" font-size="16" font-weight="600" text-anchor="middle" fill="#23483E">山嵐</text>
+<rect x="250.66666666666666" y="265" width="87.33333333333333" height="38" rx="9" fill="#E6EEE9"/>
+<text x="294.3333333333333" y="291.0" font-size="16" font-weight="600" text-anchor="middle" fill="#23483E">家庭</text>
+<text x="70" y="421" font-size="17" font-weight="600" text-anchor="start" fill="#23483E">預訂頁</text>
+<rect x="68" y="435" width="145" height="78" rx="9" fill="#E8F2FC"/>
+<text x="140.5" y="481.0" font-size="19" font-weight="600" text-anchor="middle" fill="#1C5984">表單</text>
+<rect x="219" y="435" width="123" height="78" rx="9" fill="#F8EAD7"/>
+<text x="280.5" y="481.0" font-size="19" font-weight="600" text-anchor="middle" fill="#98652E">明細</text>
+<rect x="395" y="150" width="310" height="382" rx="14" fill="white"/>
+<text x="415" y="185" font-size="22" font-weight="600" text-anchor="start" fill="#23483E">768 像素</text>
+<rect x="413" y="209" width="274" height="39" rx="9" fill="#23483E"/>
+<text x="550.0" y="235.5" font-size="16" font-weight="600" text-anchor="middle" fill="white">品牌　　導覽　　預訂</text>
+<rect x="413.0" y="265" width="133.0" height="38" rx="9" fill="#E6EEE9"/>
+<text x="479.5" y="291.0" font-size="16" font-weight="600" text-anchor="middle" fill="#23483E">森景</text>
+<rect x="550.0" y="265" width="133.0" height="38" rx="9" fill="#E6EEE9"/>
+<text x="616.5" y="291.0" font-size="16" font-weight="600" text-anchor="middle" fill="#23483E">山嵐</text>
+<rect x="413.0" y="307" width="133.0" height="38" rx="9" fill="#E6EEE9"/>
+<text x="479.5" y="333.0" font-size="16" font-weight="600" text-anchor="middle" fill="#23483E">家庭</text>
+<text x="415" y="421" font-size="17" font-weight="600" text-anchor="start" fill="#23483E">預訂頁</text>
+<rect x="413" y="435" width="274" height="37" rx="9" fill="#E8F2FC"/>
+<text x="550.0" y="460.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1C5984">表單</text>
+<rect x="413" y="478" width="274" height="37" rx="9" fill="#F8EAD7"/>
+<text x="550.0" y="503.5" font-size="16" font-weight="600" text-anchor="middle" fill="#98652E">明細</text>
+<rect x="740" y="150" width="310" height="382" rx="14" fill="white"/>
+<text x="760" y="185" font-size="22" font-weight="600" text-anchor="start" fill="#23483E">390 像素</text>
+<rect x="758" y="209" width="274" height="39" rx="9" fill="#23483E"/>
+<text x="895.0" y="235.5" font-size="16" font-weight="600" text-anchor="middle" fill="white">品牌　 選單　 預訂</text>
+<rect x="758.0" y="265" width="270.0" height="38" rx="9" fill="#E6EEE9"/>
+<text x="893.0" y="291.0" font-size="16" font-weight="600" text-anchor="middle" fill="#23483E">森景</text>
+<rect x="758.0" y="307" width="270.0" height="38" rx="9" fill="#E6EEE9"/>
+<text x="893.0" y="333.0" font-size="16" font-weight="600" text-anchor="middle" fill="#23483E">山嵐</text>
+<rect x="758.0" y="349" width="270.0" height="38" rx="9" fill="#E6EEE9"/>
+<text x="893.0" y="375.0" font-size="16" font-weight="600" text-anchor="middle" fill="#23483E">家庭</text>
+<text x="760" y="421" font-size="17" font-weight="600" text-anchor="start" fill="#23483E">預訂頁</text>
+<rect x="758" y="435" width="274" height="37" rx="9" fill="#E8F2FC"/>
+<text x="895.0" y="460.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1C5984">表單</text>
+<rect x="758" y="478" width="274" height="37" rx="9" fill="#F8EAD7"/>
+<text x="895.0" y="503.5" font-size="16" font-weight="600" text-anchor="middle" fill="#98652E">明細</text>
+<rect x="48" y="555" width="1004" height="54" rx="14" fill="#23483E"/>
+<text x="69" y="590" font-size="19" font-weight="600" text-anchor="start" fill="white">版面切換依據各區塊需要的空間。選單在 760 像素以下收合，預訂明細在 820 像素以下移到下方。</text>
+</svg>

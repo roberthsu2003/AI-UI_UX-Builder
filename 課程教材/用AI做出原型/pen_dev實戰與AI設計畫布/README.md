@@ -15,7 +15,7 @@
 
 ## 第二部　用提示詞（Prompt）請 AI 做設計
 
-在畫布上選取，再告訴 AI 要改成什麼。第 02 章用「晨光咖啡」認識變數與元件，第 03 章起完成「山城小旅行」首頁，請依序學習。
+在畫布上選取，再告訴 AI 要改成什麼。第 02 章用「晨光咖啡」認識變數與元件，第 03～06 章完成「山城小旅行」首頁，第 07 章用全新的「棲嶼旅宿」整合三頁網站。
 
 每章都有練習檔，沒做完前一章也能從中間開始。第 03～05 章的下載檔另附「參考成果」，第 02 章的完成檔在章節頁下載。
 
@@ -25,7 +25,8 @@
 | [03　把 DESIGN.md 變成設計庫](./03_套用自己的設計系統/README.md) | 產生設計庫 | 把 `DESIGN.md` 變成設計庫，選取後請 AI 修改，再重建 Stitch 首頁 | [下載 03](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/03_套用自己的設計系統/files/ch03.zip) |
 | [04　中英文字型與圖示](./04_中英文字型與圖示/README.md) | 修正文字與圖示 | 修正設計稿裡跑掉的中英文字型與圖示 | [下載 04](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/04_中英文字型與圖示/files/ch04.zip) |
 | [05　用 AI 修改元件與版面](./05_用AI修改元件與版面/README.md) | 修改結構 | 修改元件、新增元件，調整首頁的部分版面 | [下載 05](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/05_用AI修改元件與版面/files/ch05.zip) |
-| [06　預覽與輸出 HTML](./06_預覽與輸出HTML/README.md) | 輸出網頁 | 請 AI 輸出山城首頁，再用晨光咖啡驗證三頁共用樣式 | [下載 06](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/06_預覽與輸出HTML/files/ch06.zip) |
+| [06　預覽與輸出 HTML](./06_預覽與輸出HTML/README.md) | 輸出網頁 | 輸出山城小旅行首頁，驗收桌機與手機版面 | [下載 06](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/06_預覽與輸出HTML/files/ch06.zip) |
+| [07　多頁網站整合實戰](./07_多頁網站整合實戰/README.md) | 專案整合 | 整合棲嶼旅宿的三份設計稿與一份設計庫，驗收後再加入訂房互動 | [下載 07](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/07_多頁網站整合實戰/files/isle-starter.zip) |
 
 > **變數一律用中文命名。** 建立「品牌主色」時直接輸入中文，看到 `$品牌主色` 就表示引用它。參考 [查詢與引用變數](./02_為什麼需要設計庫/01_共用原理.md#本篇小字典)。
 

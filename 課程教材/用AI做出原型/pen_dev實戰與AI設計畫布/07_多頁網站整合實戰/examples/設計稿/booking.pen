@@ -1,0 +1,836 @@
+{
+  "version": "2.28",
+  "fileToken": "2bcc72e2-1764-5194-adf2-a72c22e1a003",
+  "children": [
+    {
+      "type": "page",
+      "name": "住宿預訂",
+      "id": "s208",
+      "children": [
+        {
+          "type": "frame",
+          "name": "住宿預訂｜桌機",
+          "id": "s163",
+          "width": 1280,
+          "children": [
+            {
+              "type": "ref",
+              "name": "共用導覽列",
+              "id": "s130",
+              "ref": "v:nav"
+            },
+            {
+              "type": "frame",
+              "name": "預訂流程",
+              "id": "s161",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "YOUR STAY",
+                  "id": "s154",
+                  "content": "YOUR STAY",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "住宿預訂",
+                  "id": "s155",
+                  "ref": "v:heading",
+                  "content": "住宿預訂"
+                },
+                {
+                  "type": "text",
+                  "name": "01 選擇住宿　 ／　 02",
+                  "id": "s156",
+                  "content": "01 選擇住宿　 ／　 02 填寫資料　 ／　 03 確認預訂",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "教學模擬，請填寫虛構資料。本",
+                  "id": "s157",
+                  "content": "教學模擬，請填寫虛構資料。本站不傳送個資、不保留房間，也不收款。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "name": "訂房表單",
+                  "id": "s160",
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "name": "資料欄位",
+                      "id": "s158",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "ref",
+                          "name": "01　選擇住宿",
+                          "id": "s131",
+                          "ref": "v:heading",
+                          "content": "01　選擇住宿"
+                        },
+                        {
+                          "type": "text",
+                          "name": "入住人數",
+                          "id": "s132",
+                          "content": "入住人數",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "入住人數",
+                          "id": "s134",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "2 人",
+                              "id": "s133",
+                              "content": "2 人",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "房型",
+                          "id": "s135",
+                          "content": "房型",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "房型",
+                          "id": "s137",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "山嵐景觀房",
+                              "id": "s136",
+                              "content": "山嵐景觀房",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "入住日期",
+                          "id": "s138",
+                          "content": "入住日期",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "入住日期",
+                          "id": "s140",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "2027-03-12",
+                              "id": "s139",
+                              "content": "2027-03-12",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "退房日期",
+                          "id": "s141",
+                          "content": "退房日期",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "退房日期",
+                          "id": "s143",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "2027-03-14",
+                              "id": "s142",
+                              "content": "2027-03-14",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "ref",
+                          "name": "02　訂房人資料",
+                          "id": "s144",
+                          "ref": "v:heading",
+                          "content": "02　訂房人資料"
+                        },
+                        {
+                          "type": "text",
+                          "name": "姓名",
+                          "id": "s145",
+                          "content": "姓名",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "姓名",
+                          "id": "s147",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "示範旅客",
+                              "id": "s146",
+                              "content": "示範旅客",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "手機號碼",
+                          "id": "s148",
+                          "content": "手機號碼",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "手機號碼",
+                          "id": "s150",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "09 開頭，共 10 碼",
+                              "id": "s149",
+                              "content": "09 開頭，共 10 碼",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "電子郵件",
+                          "id": "s151",
+                          "content": "電子郵件",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "電子郵件",
+                          "id": "s153",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "guest@example.",
+                              "id": "s152",
+                              "content": "guest@example.com",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        }
+                      ],
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 0
+                    },
+                    {
+                      "type": "ref",
+                      "name": "預訂明細實例",
+                      "id": "s159",
+                      "ref": "bill",
+                      "width": 450
+                    }
+                  ],
+                  "layout": "horizontal",
+                  "gap": 36,
+                  "padding": 0
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                80
+              ]
+            },
+            {
+              "type": "ref",
+              "name": "共用頁尾",
+              "id": "s162",
+              "ref": "v:footer",
+              "width": "fill_container"
+            }
+          ],
+          "layout": "vertical",
+          "gap": 0,
+          "padding": 0,
+          "fill": "$v:背景色",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "type": "frame",
+          "name": "住宿預訂｜手機",
+          "id": "s197",
+          "width": 390,
+          "children": [
+            {
+              "type": "ref",
+              "name": "共用導覽列",
+              "id": "s164",
+              "ref": "v:navM"
+            },
+            {
+              "type": "frame",
+              "name": "預訂流程",
+              "id": "s195",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "YOUR STAY",
+                  "id": "s188",
+                  "content": "YOUR STAY",
+                  "fontSize": 14,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "ref",
+                  "name": "住宿預訂",
+                  "id": "s189",
+                  "ref": "v:heading",
+                  "content": "住宿預訂"
+                },
+                {
+                  "type": "text",
+                  "name": "01 選擇住宿　 ／　 02",
+                  "id": "s190",
+                  "content": "01 選擇住宿　 ／　 02 填寫資料　 ／　 03 確認預訂",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "name": "教學模擬，請填寫虛構資料。本",
+                  "id": "s191",
+                  "content": "教學模擬，請填寫虛構資料。本站不傳送個資、不保留房間，也不收款。",
+                  "fontSize": 16,
+                  "fontFamily": "$v:內文字型",
+                  "fill": "$v:品牌主色",
+                  "lineHeight": 1.5,
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "name": "訂房表單",
+                  "id": "s194",
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "name": "資料欄位",
+                      "id": "s192",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "ref",
+                          "name": "01　選擇住宿",
+                          "id": "s165",
+                          "ref": "v:heading",
+                          "content": "01　選擇住宿"
+                        },
+                        {
+                          "type": "text",
+                          "name": "入住人數",
+                          "id": "s166",
+                          "content": "入住人數",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "入住人數",
+                          "id": "s168",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "2 人",
+                              "id": "s167",
+                              "content": "2 人",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "房型",
+                          "id": "s169",
+                          "content": "房型",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "房型",
+                          "id": "s171",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "山嵐景觀房",
+                              "id": "s170",
+                              "content": "山嵐景觀房",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "入住日期",
+                          "id": "s172",
+                          "content": "入住日期",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "入住日期",
+                          "id": "s174",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "2027-03-12",
+                              "id": "s173",
+                              "content": "2027-03-12",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "退房日期",
+                          "id": "s175",
+                          "content": "退房日期",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "退房日期",
+                          "id": "s177",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "2027-03-14",
+                              "id": "s176",
+                              "content": "2027-03-14",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "ref",
+                          "name": "02　訂房人資料",
+                          "id": "s178",
+                          "ref": "v:heading",
+                          "content": "02　訂房人資料"
+                        },
+                        {
+                          "type": "text",
+                          "name": "姓名",
+                          "id": "s179",
+                          "content": "姓名",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "姓名",
+                          "id": "s181",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "示範旅客",
+                              "id": "s180",
+                              "content": "示範旅客",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "手機號碼",
+                          "id": "s182",
+                          "content": "手機號碼",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "手機號碼",
+                          "id": "s184",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "09 開頭，共 10 碼",
+                              "id": "s183",
+                              "content": "09 開頭，共 10 碼",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "name": "電子郵件",
+                          "id": "s185",
+                          "content": "電子郵件",
+                          "fontSize": 15,
+                          "fontFamily": "$v:內文字型",
+                          "fill": "$v:品牌主色",
+                          "lineHeight": 1.5
+                        },
+                        {
+                          "type": "frame",
+                          "name": "電子郵件",
+                          "id": "s187",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "name": "guest@example.",
+                              "id": "s186",
+                              "content": "guest@example.com",
+                              "fontSize": 16,
+                              "fontFamily": "$v:內文字型",
+                              "fill": "$v:品牌主色",
+                              "lineHeight": 1.5
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 12,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6
+                        }
+                      ],
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 0
+                    },
+                    {
+                      "type": "ref",
+                      "name": "預訂明細實例",
+                      "id": "s193",
+                      "ref": "bill",
+                      "width": "fill_container"
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 36,
+                  "padding": 0
+                }
+              ],
+              "layout": "vertical",
+              "gap": "$v:間距",
+              "padding": [
+                42,
+                20
+              ]
+            },
+            {
+              "type": "ref",
+              "name": "共用頁尾",
+              "id": "s196",
+              "ref": "v:footer",
+              "width": "fill_container"
+            }
+          ],
+          "layout": "vertical",
+          "gap": 0,
+          "padding": 0,
+          "fill": "$v:背景色",
+          "x": 1400,
+          "y": 0
+        },
+        {
+          "type": "frame",
+          "name": "預訂明細卡片｜區域元件",
+          "id": "bill",
+          "width": 430,
+          "children": [
+            {
+              "type": "ref",
+              "name": "您的住宿明細",
+              "id": "s198",
+              "ref": "v:heading",
+              "content": "您的住宿明細"
+            },
+            {
+              "type": "rectangle",
+              "name": "房型照片",
+              "id": "s199",
+              "width": "fill_container",
+              "height": 168,
+              "fill": {
+                "type": "image",
+                "url": "../website/images/mountain.jpg",
+                "mode": "cover",
+                "enabled": true
+              }
+            },
+            {
+              "type": "text",
+              "name": "山嵐景觀房 · 2 人",
+              "id": "s200",
+              "content": "山嵐景觀房 · 2 人",
+              "fontSize": 21,
+              "fontFamily": "$v:標題字型",
+              "fill": "$v:品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "text",
+              "name": "2027-03-12 → 2",
+              "id": "s201",
+              "content": "2027-03-12 → 2027-03-14",
+              "fontSize": 15,
+              "fontFamily": "$v:內文字型",
+              "fill": "$v:品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "text",
+              "name": "NT$ 6,800 × 2 ",
+              "id": "s202",
+              "content": "NT$ 6,800 × 2 晚　　NT$ 13,600",
+              "fontSize": 16,
+              "fontFamily": "$v:內文字型",
+              "fill": "$v:品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "text",
+              "name": "服務費 10%　　　　 NT",
+              "id": "s203",
+              "content": "服務費 10%　　　　 NT$ 1,360",
+              "fontSize": 16,
+              "fontFamily": "$v:內文字型",
+              "fill": "$v:品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "rectangle",
+              "name": "分隔線",
+              "id": "s204",
+              "width": "fill_container",
+              "height": 1,
+              "fill": "$v:暖金色"
+            },
+            {
+              "type": "text",
+              "name": "總金額　　 NT$ 14,9",
+              "id": "s205",
+              "content": "總金額　　 NT$ 14,960",
+              "fontSize": 21,
+              "fontFamily": "$v:內文字型",
+              "fill": "$v:品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "ref",
+              "name": "主要按鈕",
+              "id": "s206",
+              "ref": "v:primary",
+              "descendants": {
+                "v:btnLabel": {
+                  "content": "確認預訂　→"
+                }
+              },
+              "width": "fill_container"
+            }
+          ],
+          "layout": "vertical",
+          "gap": 20,
+          "padding": "$v:間距",
+          "fill": "#FFFFFF",
+          "cornerRadius": 18,
+          "stroke": "#DADFD8",
+          "strokeWidth": 1,
+          "reusable": true,
+          "x": 1920,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "imports": {
+    "v": "isle.lib.pen"
+  }
+}

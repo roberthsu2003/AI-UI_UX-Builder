@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66776F"/></marker></defs>
+<rect x="18" y="18" width="1064" height="614" rx="22" fill="#F7F5EF"/>
+<text x="50" y="69" font-size="29" font-weight="600" text-anchor="start" fill="#23483E">03　從設計變數到房型實例</text>
+<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">左側是共用數值，中間是元件原件，右側是放到頁面後替換的內容。</text>
+<rect x="50" y="148" width="310" height="377" rx="14" fill="white"/>
+<text x="68" y="190" font-size="22" font-weight="600" text-anchor="start" fill="#23483E">01　設計變數</text>
+<rect x="395" y="148" width="310" height="377" rx="14" fill="white"/>
+<text x="413" y="190" font-size="22" font-weight="600" text-anchor="start" fill="#23483E">02　房型卡片</text>
+<rect x="740" y="148" width="310" height="377" rx="14" fill="white"/>
+<text x="758" y="190" font-size="22" font-weight="600" text-anchor="start" fill="#23483E">03　六個實例</text>
+<text x="72" y="239" font-size="18" font-weight="600" text-anchor="start" fill="#23483E">品牌主色</text>
+<text x="72" y="265" font-size="18" font-weight="600" text-anchor="start" fill="#1C5984">#23483E</text>
+<text x="72" y="311" font-size="18" font-weight="600" text-anchor="start" fill="#23483E">內距</text>
+<text x="72" y="337" font-size="18" font-weight="600" text-anchor="start" fill="#1C5984">24 像素</text>
+<text x="72" y="383" font-size="18" font-weight="600" text-anchor="start" fill="#23483E">房卡圓角</text>
+<text x="72" y="409" font-size="18" font-weight="600" text-anchor="start" fill="#1C5984">16 像素</text>
+<text x="72" y="455" font-size="18" font-weight="600" text-anchor="start" fill="#23483E">標題字型</text>
+<text x="72" y="481" font-size="18" font-weight="600" text-anchor="start" fill="#1C5984">Noto Serif TC</text>
+<rect x="420" y="218" width="260" height="118" rx="16" fill="#23483E"/>
+<text x="442" y="286" font-size="19" font-weight="600" text-anchor="start" fill="white">可替換的房型照片</text>
+<text x="440" y="381" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">房名、床型與坪數</text>
+<text x="440" y="427" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">每晚價格</text>
+<text x="440" y="473" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">預訂連結 ↗</text>
+<text x="765" y="235" font-size="20" font-weight="600" text-anchor="start" fill="#23483E">首頁</text>
+<rect x="760" y="253" width="270" height="66" rx="9" fill="#E6EEE9"/>
+<text x="895.0" y="293.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">森景　 山嵐　 家庭</text>
+<text x="765" y="374" font-size="20" font-weight="600" text-anchor="start" fill="#23483E">房型介紹</text>
+<rect x="760" y="392" width="270" height="66" rx="9" fill="#E6EEE9"/>
+<text x="895.0" y="432.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">森景　 山嵐　 家庭</text>
+<path d="M359 335L394 335" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M705 335L739 335" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="48" y="555" width="1004" height="54" rx="14" fill="#23483E"/>
+<text x="69" y="590" font-size="19" font-weight="600" text-anchor="start" fill="white">原件改圓角，兩頁共六張卡片一起變。山嵐景觀房的照片與價格仍要維持自己的內容。</text>
+</svg>

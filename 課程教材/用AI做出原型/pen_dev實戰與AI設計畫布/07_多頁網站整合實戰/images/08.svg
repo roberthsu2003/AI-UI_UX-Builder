@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66776F"/></marker></defs>
+<rect x="18" y="18" width="1064" height="614" rx="22" fill="#F7F5EF"/>
+<text x="50" y="69" font-size="29" font-weight="600" text-anchor="start" fill="#23483E">08　改一次，預測哪些頁面會變</text>
+<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">綠色表示預期改變，灰色表示必須保持原狀。一次只做一項實驗，確認後復原。</text>
+<text x="506" y="171" font-size="20" font-weight="600" text-anchor="start" fill="#23483E">首頁</text>
+<text x="706" y="171" font-size="20" font-weight="600" text-anchor="start" fill="#23483E">房型介紹</text>
+<text x="906" y="171" font-size="20" font-weight="600" text-anchor="start" fill="#23483E">住宿預訂</text>
+<text x="65" y="224" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">01　品牌改成深藍色</text>
+<rect x="460" y="193" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="547.5" y="223.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<rect x="660" y="193" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="747.5" y="223.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<rect x="860" y="193" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="947.5" y="223.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<text x="65" y="281" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">02　主要按鈕圓角 8 → 24</text>
+<rect x="460" y="250" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="547.5" y="280.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<rect x="660" y="250" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="747.5" y="280.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<rect x="860" y="250" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="947.5" y="280.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<text x="65" y="338" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">03　房型卡片圓角 16 → 28</text>
+<rect x="460" y="307" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="547.5" y="337.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<rect x="660" y="307" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="747.5" y="337.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<rect x="860" y="307" width="175" height="46" rx="9" fill="#EAEAE8"/>
+<text x="947.5" y="337.0" font-size="18" font-weight="600" text-anchor="middle" fill="#646863">不變</text>
+<text x="65" y="395" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">04　明細外框改暖金色</text>
+<rect x="460" y="364" width="175" height="46" rx="9" fill="#EAEAE8"/>
+<text x="547.5" y="394.0" font-size="18" font-weight="600" text-anchor="middle" fill="#646863">不變</text>
+<rect x="660" y="364" width="175" height="46" rx="9" fill="#EAEAE8"/>
+<text x="747.5" y="394.0" font-size="18" font-weight="600" text-anchor="middle" fill="#646863">不變</text>
+<rect x="860" y="364" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="947.5" y="394.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<text x="65" y="452" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">05　增加折扣欄位</text>
+<rect x="460" y="421" width="175" height="46" rx="9" fill="#EAEAE8"/>
+<text x="547.5" y="451.0" font-size="18" font-weight="600" text-anchor="middle" fill="#646863">不變</text>
+<rect x="660" y="421" width="175" height="46" rx="9" fill="#EAEAE8"/>
+<text x="747.5" y="451.0" font-size="18" font-weight="600" text-anchor="middle" fill="#646863">不變</text>
+<rect x="860" y="421" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="947.5" y="451.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">改變</text>
+<text x="65" y="509" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">06　手機明細改排列</text>
+<rect x="460" y="478" width="175" height="46" rx="9" fill="#EAEAE8"/>
+<text x="547.5" y="508.0" font-size="18" font-weight="600" text-anchor="middle" fill="#646863">不變</text>
+<rect x="660" y="478" width="175" height="46" rx="9" fill="#EAEAE8"/>
+<text x="747.5" y="508.0" font-size="18" font-weight="600" text-anchor="middle" fill="#646863">不變</text>
+<rect x="860" y="478" width="175" height="46" rx="9" fill="#E6EEE9"/>
+<text x="947.5" y="508.0" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">僅手機</text>
+<rect x="48" y="555" width="1004" height="54" rx="14" fill="#23483E"/>
+<text x="69" y="590" font-size="19" font-weight="600" text-anchor="start" fill="white">若所有頁面都改變，先查看是否改到了共用變數或通用選擇器，再檢查頁面載入的檔案。</text>
+</svg>

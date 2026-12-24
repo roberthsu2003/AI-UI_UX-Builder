@@ -1,0 +1,482 @@
+{
+  "version": "2.28",
+  "fileToken": "7a9ee720-5b8d-55bc-96d3-5f0941e0d63d",
+  "children": [
+    {
+      "type": "page",
+      "name": "棲嶼｜全站共用",
+      "id": "s37",
+      "children": [
+        {
+          "type": "frame",
+          "name": "桌機導覽列",
+          "id": "nav",
+          "width": 1280,
+          "children": [
+            {
+              "type": "text",
+              "name": "棲嶼旅宿\nISLE RETR",
+              "id": "s28",
+              "content": "棲嶼旅宿\nISLE RETREAT",
+              "fontSize": 15,
+              "fontFamily": "$標題字型",
+              "fill": "$品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "text",
+              "name": "首頁　　　房型介紹　　　住宿",
+              "id": "s29",
+              "content": "首頁　　　房型介紹　　　住宿預訂",
+              "fontSize": 14,
+              "fontFamily": "$內文字型",
+              "fill": "$品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "ref",
+              "name": "立即預訂",
+              "id": "s30",
+              "ref": "primary"
+            }
+          ],
+          "layout": "horizontal",
+          "gap": 8,
+          "padding": [
+            18,
+            80
+          ],
+          "alignItems": "center",
+          "justifyContent": "space_between",
+          "fill": "$背景色",
+          "reusable": true,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "type": "frame",
+          "name": "手機導覽列",
+          "id": "navM",
+          "width": 390,
+          "children": [
+            {
+              "type": "text",
+              "name": "棲嶼旅宿\nISLE RETR",
+              "id": "s32",
+              "content": "棲嶼旅宿\nISLE RETREAT",
+              "fontSize": 15,
+              "fontFamily": "$標題字型",
+              "fill": "$品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "text",
+              "name": "選單",
+              "id": "s33",
+              "content": "選單",
+              "fontSize": 14,
+              "fontFamily": "$內文字型",
+              "fill": "$品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "ref",
+              "name": "立即預訂",
+              "id": "s34",
+              "ref": "primary"
+            }
+          ],
+          "layout": "horizontal",
+          "gap": 8,
+          "padding": [
+            18,
+            20
+          ],
+          "alignItems": "center",
+          "justifyContent": "space_between",
+          "fill": "$背景色",
+          "reusable": true,
+          "x": 0,
+          "y": 128
+        },
+        {
+          "type": "frame",
+          "name": "設計變數",
+          "id": "s27",
+          "width": 350,
+          "children": [
+            {
+              "type": "text",
+              "name": "ISLE　/　設計規範",
+              "id": "s19",
+              "content": "ISLE　/　設計規範",
+              "fontSize": 24,
+              "fontFamily": "$標題字型",
+              "fill": "$品牌主色",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "frame",
+              "name": "品牌主色",
+              "id": "s21",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "品牌主色　#23483E",
+                  "id": "s20",
+                  "content": "品牌主色　#23483E",
+                  "fontSize": 16,
+                  "fontFamily": "$內文字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                }
+              ],
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 18,
+              "fill": "$品牌主色"
+            },
+            {
+              "type": "frame",
+              "name": "暖金色",
+              "id": "s23",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "暖金色　#B69263",
+                  "id": "s22",
+                  "content": "暖金色　#B69263",
+                  "fontSize": 16,
+                  "fontFamily": "$內文字型",
+                  "fill": "#111111",
+                  "lineHeight": 1.5
+                }
+              ],
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 18,
+              "fill": "$暖金色"
+            },
+            {
+              "type": "frame",
+              "name": "背景色",
+              "id": "s25",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "背景色　#F8F6F1",
+                  "id": "s24",
+                  "content": "背景色　#F8F6F1",
+                  "fontSize": 16,
+                  "fontFamily": "$內文字型",
+                  "fill": "#111111",
+                  "lineHeight": 1.5
+                }
+              ],
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 18,
+              "fill": "$背景色"
+            },
+            {
+              "type": "text",
+              "name": "間距 24　按鈕 8　房卡 ",
+              "id": "s26",
+              "content": "間距 24　按鈕 8　房卡 16",
+              "fontSize": 16,
+              "fontFamily": "$內文字型",
+              "fill": "$品牌主色",
+              "lineHeight": 1.5
+            }
+          ],
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 22,
+          "fill": "#FFFFFF",
+          "x": 0,
+          "y": 260
+        },
+        {
+          "type": "frame",
+          "name": "主要按鈕",
+          "id": "primary",
+          "width": 144,
+          "children": [
+            {
+              "type": "text",
+              "name": "立即預訂　↗",
+              "id": "btnLabel",
+              "content": "立即預訂　↗",
+              "fontSize": 15,
+              "fontFamily": "$內文字型",
+              "fill": "#FFFFFF",
+              "lineHeight": 1.5
+            }
+          ],
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 12,
+          "fill": "$品牌主色",
+          "alignItems": "center",
+          "cornerRadius": "$按鈕圓角",
+          "reusable": true,
+          "x": 0,
+          "y": 630
+        },
+        {
+          "type": "frame",
+          "name": "停用按鈕",
+          "id": "disabled",
+          "width": 144,
+          "children": [
+            {
+              "type": "text",
+              "name": "暫停預訂",
+              "id": "s5",
+              "content": "暫停預訂",
+              "fontSize": 15,
+              "fontFamily": "$內文字型",
+              "fill": "#FFFFFF",
+              "lineHeight": 1.5
+            }
+          ],
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 12,
+          "alignItems": "center",
+          "fill": "#676C6A",
+          "cornerRadius": "$按鈕圓角",
+          "reusable": true,
+          "x": 176,
+          "y": 630
+        },
+        {
+          "type": "frame",
+          "name": "深色底",
+          "id": "s36",
+          "width": 205,
+          "children": [
+            {
+              "type": "frame",
+              "name": "次要按鈕",
+              "id": "secondary",
+              "width": 154,
+              "children": [
+                {
+                  "type": "text",
+                  "name": "探索房型　→",
+                  "id": "s3",
+                  "content": "探索房型　→",
+                  "fontSize": 15,
+                  "fontFamily": "$內文字型",
+                  "fill": "#FFFFFF",
+                  "lineHeight": 1.5
+                }
+              ],
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 12,
+              "alignItems": "center",
+              "stroke": "#FFFFFF",
+              "strokeWidth": 1,
+              "cornerRadius": "$按鈕圓角",
+              "reusable": true
+            }
+          ],
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 20,
+          "fill": "$品牌主色",
+          "x": 0,
+          "y": 720
+        },
+        {
+          "type": "text",
+          "name": "選一扇喜歡的窗",
+          "id": "heading",
+          "content": "選一扇喜歡的窗",
+          "fontSize": 28,
+          "fontFamily": "$標題字型",
+          "fill": "$品牌主色",
+          "lineHeight": 1.5,
+          "reusable": true,
+          "x": 460,
+          "y": 135
+        },
+        {
+          "type": "frame",
+          "name": "房型卡片",
+          "id": "card",
+          "width": 350,
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "房型照片",
+              "id": "rimage",
+              "width": "fill_container",
+              "height": 240,
+              "fill": {
+                "type": "image",
+                "url": "../website/images/forest.jpg",
+                "mode": "cover",
+                "enabled": true
+              }
+            },
+            {
+              "type": "frame",
+              "name": "資訊",
+              "id": "s16",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "name": "01　/　 FOREST R",
+                  "id": "renglish",
+                  "content": "01　/　 FOREST ROOM",
+                  "fontSize": 14,
+                  "fontFamily": "$英文字型",
+                  "fill": "$品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "text",
+                  "name": "森景雙人房",
+                  "id": "rname",
+                  "content": "森景雙人房",
+                  "fontSize": 23,
+                  "fontFamily": "$標題字型",
+                  "fill": "$品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "text",
+                  "name": "2 人　·　12 坪　·　一",
+                  "id": "rspec",
+                  "content": "2 人　·　12 坪　·　一大床",
+                  "fontSize": 16,
+                  "fontFamily": "$內文字型",
+                  "fill": "$品牌主色",
+                  "lineHeight": 1.5
+                },
+                {
+                  "type": "text",
+                  "name": "在窗邊泡一壺茶，看午後的樹影",
+                  "id": "rintro",
+                  "content": "在窗邊泡一壺茶，看午後的樹影慢慢爬上床沿。",
+                  "fontSize": 15,
+                  "fontFamily": "$內文字型",
+                  "fill": "$品牌主色",
+                  "lineHeight": 1.5,
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "text",
+                  "name": "每晚 NT$ 4,800 起",
+                  "id": "rprice",
+                  "content": "每晚 NT$ 4,800 起　　 預訂 ↗",
+                  "fontSize": 16,
+                  "fontFamily": "$內文字型",
+                  "fill": "$品牌主色",
+                  "lineHeight": 1.5
+                }
+              ],
+              "layout": "vertical",
+              "gap": 16,
+              "padding": "$間距"
+            }
+          ],
+          "layout": "vertical",
+          "gap": 0,
+          "padding": 0,
+          "fill": "#FFFFFF",
+          "clip": true,
+          "cornerRadius": "$房卡圓角",
+          "reusable": true,
+          "x": 460,
+          "y": 210
+        },
+        {
+          "type": "frame",
+          "name": "頁尾",
+          "id": "footer",
+          "width": 350,
+          "children": [
+            {
+              "type": "text",
+              "name": "棲嶼旅宿　 ISLE RET",
+              "id": "s7",
+              "content": "棲嶼旅宿　 ISLE RETREAT",
+              "fontSize": 19,
+              "fontFamily": "$標題字型",
+              "fill": "#FFFFFF",
+              "lineHeight": 1.5
+            },
+            {
+              "type": "text",
+              "name": "臺灣 · 山林旅宿　／　教學",
+              "id": "s8",
+              "content": "臺灣 · 山林旅宿　／　教學虛構品牌\nhello@isle.example　　查看房型 ↑",
+              "fontSize": 14,
+              "fontFamily": "$內文字型",
+              "fill": "#FFFFFF",
+              "lineHeight": 1.5
+            }
+          ],
+          "layout": "vertical",
+          "gap": 16,
+          "padding": "$間距",
+          "fill": "$品牌主色",
+          "reusable": true,
+          "x": 870,
+          "y": 210
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "品牌主色": {
+      "type": "color",
+      "value": "#23483E"
+    },
+    "暖金色": {
+      "type": "color",
+      "value": "#B69263"
+    },
+    "背景色": {
+      "type": "color",
+      "value": "#F8F6F1"
+    },
+    "標題字型": {
+      "type": "string",
+      "value": "Noto Serif TC"
+    },
+    "內文字型": {
+      "type": "string",
+      "value": "Noto Sans TC"
+    },
+    "英文字型": {
+      "type": "string",
+      "value": "Cormorant Garamond"
+    },
+    "間距": {
+      "type": "number",
+      "value": 24
+    },
+    "按鈕圓角": {
+      "type": "number",
+      "value": 8
+    },
+    "房卡圓角": {
+      "type": "number",
+      "value": 16
+    },
+    "容器寬度": {
+      "type": "number",
+      "value": 1120
+    }
+  }
+}

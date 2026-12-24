@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 690" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>三頁共用選單與預訂頁專屬計價流程</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#56786C"/></marker></defs>
+<rect x="18" y="18" width="1064" height="654" rx="22" fill="#F7F5EF"/>
+<g fill="#23483E" font-size="20" font-weight="600">
+<text x="50" y="69" font-size="29">11　旅客選了房型，哪一頁負責算錢？</text>
+<text x="50" y="108">全站共用選單操作。首頁與房型頁只傳遞房型代號，住宿預訂頁才讀取房價並試算。</text>
+<g text-anchor="middle">
+<rect x="50" y="138" width="1000" height="59" rx="12" fill="#23483E"/>
+<text x="550" y="175" fill="#FFFFFF">練習 1　共用選單　／　js/main.js　／　展開、收合與鍵盤操作</text>
+<path d="M200 198v40 M550 198v40 M900 198v40" stroke="#56786C" stroke-width="3" marker-end="url(#a)"/>
+<rect x="50" y="245" width="300" height="68" rx="10" fill="#E6EEE9"/>
+<rect x="400" y="245" width="300" height="68" rx="10" fill="#E6EEE9"/>
+<rect x="750" y="245" width="300" height="68" rx="10" fill="#F8EAD7"/>
+<text x="200" y="287">首頁　index.html</text>
+<text x="550" y="287">房型頁　rooms.html</text>
+<text x="900" y="287">預訂頁　booking.html</text>
+<path d="M200 313v28h350v-28 M375 341v52h368 M900 313v39" stroke="#56786C" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<text x="229" y="385">練習 2　選擇山嵐景觀房</text>
+<text x="544" y="382" fill="#1C5984">?room=mountain</text>
+<rect x="750" y="357" width="300" height="73" rx="12" fill="#F8EAD7"/>
+<text x="900" y="401" fill="#80551F">只載入於此　js/booking.js</text>
+<path d="M900 430v43 M745 536H708 M395 536H358" stroke="#56786C" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<g fill="#FFFFFF">
+<rect x="50" y="480" width="300" height="110" rx="12"/>
+<rect x="400" y="480" width="300" height="110" rx="12"/>
+<rect x="750" y="480" width="300" height="110" rx="12"/>
+</g>
+<text x="900" y="519">練習 3　更新房型</text><text x="900" y="561" fill="#1C5984">每晚 6,800 元，最多 2 人</text>
+<text x="550" y="519">練習 4、5　計算兩晚</text><text x="550" y="561" fill="#1C5984">13,600 ＋ 1,360 元</text>
+<text x="200" y="519">練習 6　驗證與確認</text><text x="200" y="561" fill="#1C5984">模擬總額 14,960 元</text>
+</g>
+<text x="50" y="636">退房日期早於或等於入住日期時，清除上一筆金額，停在日期欄位提示旅客修正。</text>
+</g></svg>
