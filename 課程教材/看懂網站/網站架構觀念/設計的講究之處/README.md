@@ -238,7 +238,7 @@ B. 打破慣例：把搜尋放在左下角、購物車改用一個抽象的圖�
 一個按鈕不是只有一種樣子，至少要定義：**預設、滑過（hover）、按下（active）、聚焦（focus）、停用（disabled）**，表單欄位還要加上 **錯誤** 狀態。少定義一種，AI 和工程師就會各自發揮。
 
 > [!NOTE]
-> 本節是後續兩個單元的觀念基礎：[建立自己的 DESIGN.md](../../../定義風格/建立自己的DESIGN_md/README.md) 用文字定義元件規格，[AI 設計畫布與 MCP 整合](../../../用AI做出原型/AI設計畫布與MCP整合/README.md) 把它們建成設計畫布 Components 與 Variants。
+> 接下來可在 [建立自己的 DESIGN.md](../../../定義風格/建立自己的DESIGN_md/README.md) 用文字定義元件規格，再到 [pen.dev 實戰 B2](../../../用AI做出原型/pen_dev實戰與AI設計畫布/B2_元件實例與變體/README.md) 練習建立元件（Component）與變體（Variant）。
 
 ### 🤖 用 AI 實作這個觀念
 

@@ -69,10 +69,6 @@ AI 畫得再快，判斷「哪一版才對」還是要靠你。學會版面佈�
 
 ## 🛠️ 第三階段：用 AI 做出原型
 
-### [AI 設計畫布與 MCP 整合](課程教材/用AI做出原型/AI設計畫布與MCP整合/README.md)
-
-三大 AI 設計工具的總覽：Figma、pen.dev、Google Stitch。了解各自的強項，以及怎麼用 MCP 讓 AI 直接操作設計畫布。
-
 ### [Google Stitch × Antigravity 整合實戰](課程教材/用AI做出原型/Google_Stitch實戰與AI設計畫布/README.md)
 
 承接 `DESIGN.md` 多原型之後的實戰關鍵：用 Google Stitch 快速產生畫面與變體，直接透過 `New Tab` 與 `Show QR Code` 即時預覽或匯出（AI Studio／Figma／`.zip`），再進 Antigravity App 串接 Stitch MCP 與官方 `stitch-skills` 轉成網頁專案，最後用 Antigravity 內建 Chrome 視覺化精修局部設計並回寫規範。

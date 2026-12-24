@@ -2,7 +2,6 @@
 
 [課程首頁](../../README.md) ｜ [教材總覽](../README.md) ｜ **用 AI 做出原型**
 
-- [AI 設計畫布與 MCP 整合](./AI設計畫布與MCP整合/README.md)
 - [Google Stitch × Antigravity 整合實戰](./Google_Stitch實戰與AI設計畫布/README.md)
 - [pen.dev 實戰](./pen_dev實戰與AI設計畫布/README.md)
 

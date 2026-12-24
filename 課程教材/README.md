@@ -22,7 +22,6 @@
 
 ## [用 AI 做出原型](./用AI做出原型/README.md)
 
-- [AI 設計畫布與 MCP 整合](./用AI做出原型/AI設計畫布與MCP整合/README.md)
 - [Google Stitch × Antigravity 整合實戰](./用AI做出原型/Google_Stitch實戰與AI設計畫布/README.md)
 - [pen.dev 實戰](./用AI做出原型/pen_dev實戰與AI設計畫布/README.md)
 
