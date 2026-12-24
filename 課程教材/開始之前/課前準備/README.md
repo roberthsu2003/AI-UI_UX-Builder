@@ -1,6 +1,6 @@
 # 課前準備：帳號、軟體與練習環境 🎒
 
-本課程要帶你成為一名專注在網站設計的 **[AI Product Builder](../什麼是AI_Product_Builder/README.md)**：從「看懂網站」一路走到「把網站部署上線」，每個單元都要親手做。前半段只需要瀏覽器和 AI 帳號，後半段會用到 Claude Code、Figma 與 GitHub。本頁整理了課前要準備的帳號、軟體與練習資料夾。
+在 [AI UI/UX & Frontend Builder](../什麼是AI_Product_Builder/README.md) 課程中，你會從評估網站一路練習到發布作品。先準備瀏覽器和 AI 帳號，再依實作單元準備設計工具、開發環境與練習資料夾。
 
 
 ## 🔑 帳號清單
