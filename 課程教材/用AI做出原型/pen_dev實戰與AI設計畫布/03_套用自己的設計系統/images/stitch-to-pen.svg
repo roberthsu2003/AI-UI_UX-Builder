@@ -41,7 +41,7 @@
 
   <!-- AI -->
   <rect x="620" y="215" width="220" height="170" rx="16" fill="#F3F0FA" stroke="#D9D2EE" stroke-width="2" />
-  <text x="730" y="262" text-anchor="middle" font-size="19" font-weight="700" fill="#6A4FB3">Antigravity AI</text>
+  <text x="730" y="262" text-anchor="middle" font-size="19" font-weight="700" fill="#6A4FB3">AI代理</text>
   <text x="730" y="292" text-anchor="middle" font-size="14" fill="#3E4A5C">透過 pencil MCP</text>
   <text x="730" y="330" text-anchor="middle" font-size="14" fill="#3E4A5C">讀 HTML 的區塊與文字</text>
   <text x="730" y="354" text-anchor="middle" font-size="14" fill="#3E4A5C">在畫布上逐區重建</text>

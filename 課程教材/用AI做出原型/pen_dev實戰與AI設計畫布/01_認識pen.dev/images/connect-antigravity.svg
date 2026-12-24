@@ -9,7 +9,7 @@
 <text y="201" font-size="22" fill="white">Copy MCP config</text></g>
 <g transform="translate(540 0)">
 <rect x="-156" y="26" width="312" height="228" rx="18" fill="white" stroke="#CBD9E8"/>
-<text y="82" font-size="25" font-weight="700">Antigravity</text>
+<text y="82" font-size="25" font-weight="700">AI代理</text>
 <text y="135" font-size="22">② 貼上設定和提示詞</text>
 <rect x="-130" y="162" width="260" height="62" rx="12" fill="#09685D"/>
 <text y="201" font-size="22" fill="white">③ 完全退出再重開</text></g>

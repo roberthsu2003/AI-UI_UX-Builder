@@ -7,7 +7,7 @@
 **[下載練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/02_為什麼需要設計庫/files/cafe.zip)**　｜　[下載完成檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/02_為什麼需要設計庫/files/cafe-done.zip)
 
 1. 建立 `晨光咖啡/設計/` 資料夾。解壓縮練習檔，把 `cafe.lib.pen` 和 `order.pen` 放進去，保留原檔名。
-2. 在 Antigravity 開啟「晨光咖啡」資料夾，並確認已完成 [第 01 章的連線](../01_認識pen.dev/02_連線與驗證.md)。
+2. 在 AI代理 開啟「晨光咖啡」資料夾，並確認已完成 [第 01 章的連線](../01_認識pen.dev/02_連線與驗證.md)。
 3. 用 pen.dev 開啟 **`cafe.lib.pen`**，找到「01 色彩」的「品牌主色」和「04 共用元件」的「主要按鈕」。
 4. 開啟 **`order.pen`**，切換菜單頁、飲品詳情頁和訂單確認頁。看看三顆按鈕，哪些地方相同？哪些地方不同？
 

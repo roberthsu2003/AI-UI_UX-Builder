@@ -6,7 +6,7 @@
 
 這一篇請 AI 讀取 Stitch 首頁的 HTML，在 pen.dev 重新搭建，並直接使用設計庫的變數和元件。
 
-![Stitch 匯出的 HTML、DESIGN.md 和設計庫一起交給 Antigravity AI，在 pen.dev 重建成可編輯的設計稿](./images/stitch-to-pen.svg)
+![Stitch 匯出的 HTML、DESIGN.md 和設計庫一起交給 AI代理，在 pen.dev 重建成可編輯的設計稿](./images/stitch-to-pen.svg)
 
 三份材料要一起給 AI：**HTML 提供版面與文案，`DESIGN.md` 提供使用規則，設計庫提供變數與元件。**
 
@@ -55,7 +55,7 @@
 
 一次把整頁交給 AI，很容易漏掉區塊或做到一半停住。先請它讀 HTML、列出計畫，你確認後再開始畫。AI 回報的變數名稱前面可能多了 `p:` 之類的字，代表它來自匯入的設計庫。
 
-在 Antigravity 開新對話，貼上這段提示詞：
+在 AI代理 開新對話，貼上這段提示詞：
 
 ```text
 請讀取專案根目錄的 stitch/home.html，先不要修改任何檔案。
@@ -109,7 +109,7 @@ stitch/home.html 是版面與文案的依據；DESIGN.md 只用來參考字級�
 <details>
 <summary>AI 說讀不到 home.html</summary>
 
-確認 Antigravity 開啟的是「山城小旅行」資料夾，而且 `stitch/home.html` 的路徑和檔名正確。若檔名是 Stitch 原本的名稱，請改名為 `home.html`，或在提示詞裡改成實際的檔名。
+確認 AI代理 開啟的是「山城小旅行」資料夾，而且 `stitch/home.html` 的路徑和檔名正確。若檔名是 Stitch 原本的名稱，請改名為 `home.html`，或在提示詞裡改成實際的檔名。
 
 </details>
 

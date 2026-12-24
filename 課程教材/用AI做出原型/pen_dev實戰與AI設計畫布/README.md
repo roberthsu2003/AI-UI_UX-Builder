@@ -4,13 +4,13 @@
 
 ## 第一部　認識與設定 pen.dev
 
-安裝 pen.dev 桌面版，再連上 Antigravity。看到 AI 成功修改登入頁標題，就可以進入第二部。
+安裝 pen.dev 桌面版，再連上 AI代理。看到 AI 成功修改登入頁標題，就可以進入第二部。
 
 | 章節 | 你會完成的練習 | 練習檔 |
 | --- | --- | --- |
-| [01　認識 pen.dev](./01_認識pen.dev/README.md) | 手動改按鈕，再請 Antigravity 修改登入頁標題 | [下載 01](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/01_認識pen.dev/files/ch01.zip) |
+| [01　認識 pen.dev](./01_認識pen.dev/README.md) | 手動改按鈕，再請 AI代理 修改登入頁標題 | [下載 01](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/01_認識pen.dev/files/ch01.zip) |
 | 　├　[安裝與開檔](./01_認識pen.dev/01_安裝與開檔.md) | 安裝應用程式，開啟練習檔並存到自己的電腦 |  |
-| 　├　[連線與驗證](./01_認識pen.dev/02_連線與驗證.md) | 讓 Antigravity 連上 pen.dev，確認能修改設計稿 |  |
+| 　├　[連線與驗證](./01_認識pen.dev/02_連線與驗證.md) | 讓 AI代理 連上 pen.dev，確認能修改設計稿 |  |
 | 　└　[免費額度](./01_認識pen.dev/03_免費額度.md) | 看懂免費天數與模型用量 |  |
 
 ## 第二部　用提示詞（Prompt）請 AI 做設計

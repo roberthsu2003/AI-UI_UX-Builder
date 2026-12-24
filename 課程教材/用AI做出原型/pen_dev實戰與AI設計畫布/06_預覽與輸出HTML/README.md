@@ -10,17 +10,14 @@
 
 | 路線 | 怎麼做 | 適合的情況 |
 | --- | --- | --- |
-| 內建輸出 | 屬性面板的 `Code` 區塊 → `Export HTML` | 快速得到一份 HTML，看看設計稿轉成程式碼的樣子 |
-| 請 AI 輸出 | AI 讀取設計庫、設計稿與 `DESIGN.md`，寫出網頁檔案 | 要指定網頁字型、圖示和手機版排法，當成正式網頁的起點 |
+| 內建輸出 | 屬性面板的 `Code` 區塊 → `Export HTML` | 快速得到一份 HTML，適合使用於預覽 |
+| 請 AI 輸出 | AI 讀取設計庫與設計稿，寫出網頁檔案 | 要指定網頁字型、圖示和手機版排法，當成正式網頁的起點 |
 
 > 兩條路線不衝突。建議先做內建輸出，看清楚哪些地方轉換後不完整，再請 AI 輸出時就知道要特別交代什麼。
 
 ## 開始前
 
-- **[下載本章練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/06_預覽與輸出HTML/files/ch06.zip)**。沒有做完前面章節時，把「練習檔」資料夾改名為「山城小旅行」，再用 Antigravity 開啟。晨光咖啡的練習檔在 [第 04 篇](./04_晨光咖啡三頁實作.md) 下載。
-- **也可以沿用第 05 章的成果**：「山城小旅行」資料夾裡的 `website-stitch.pen` 和 `mountain.lib.pen`，字型、圖示、元件與版面都已完成。
-- **參考原稿**：`stitch/home.html` 與 `stitch/home.png`，驗收時用來比對。
-- **工具**：pen.dev 桌面版、已連線的 Antigravity，以及 Chrome 或 Edge 瀏覽器。
+- **[下載本章練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/06_預覽與輸出HTML/files/ch06.zip)**
 
 ## 章節導覽
 

@@ -23,7 +23,7 @@ pen.dev 的自訂字型 **只屬於匯入它的那份文件**。這和變數、�
 
 ## 開始前
 
-- **[下載本章練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/04_中英文字型與圖示/files/ch04.zip)**。「練習檔」裡的首頁故意放了跑掉的字型和圖示，適合直接練習。解壓縮後，把「練習檔」資料夾改名為「山城小旅行」，再用 Antigravity 開啟。「參考成果」是修正後的樣子。
+- **[下載本章練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/04_中英文字型與圖示/files/ch04.zip)**。「練習檔」裡的首頁故意放了跑掉的字型和圖示，適合直接練習。解壓縮後，把「練習檔」資料夾改名為「山城小旅行」，再用 AI代理 開啟。「參考成果」是修正後的樣子。
 - **也可以沿用第 03 章的成果**：「山城小旅行」資料夾裡要有 `website-stitch.pen`、`mountain.lib.pen` 和 `stitch/home.html`。
 - **字型檔**：下載〈網頁中英文字型與圖示指南〉的[01 Google Fonts 繁體中文基本包](../../../定義風格/網頁中英文字型與圖示指南/課程字型資源包/README.md)，裡面有本章要用的 Noto Sans TC 和 Noto Serif TC。
 - **先修（建議）**：〈[在 pen.dev 套用字型](../../../定義風格/網頁中英文字型與圖示指南/06_pen.dev套用字型.md)〉已示範過匯入字型的操作，本章會直接沿用。

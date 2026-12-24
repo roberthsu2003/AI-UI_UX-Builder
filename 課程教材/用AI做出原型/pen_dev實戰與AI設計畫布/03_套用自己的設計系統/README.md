@@ -8,9 +8,9 @@
 
 ## 開始前
 
-1. 在電腦建立「山城小旅行」資料夾，並用 Antigravity 開啟它。
+1. 在電腦建立「山城小旅行」資料夾，並用 AI代理 開啟它。
 2. 放入 `DESIGN.md`。可以沿用 Google Stitch 課程做好的那一份，也可以 **[下載本章練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/03_套用自己的設計系統/files/ch03.zip)**，或先預覽 [DESIGN.md](./files/DESIGN.md)。
-3. 沿用第 01 章已連線的 Antigravity 和 pen.dev 桌面版。
+3. 沿用第 01 章已連線的 AI代理 和 pen.dev 桌面版。
 4. 第 03 篇會用到 Stitch 首頁。可以用自己在 Stitch 課程做的桌機版，也可以直接用練習檔裡的 `stitch` 資料夾。
 
 > **「參考成果」資料夾** 放了做好的 `mountain.lib.pen` 和 `website-stitch.pen`，供你對照。練習時請自己產生一份，不要先把它複製到專案資料夾。

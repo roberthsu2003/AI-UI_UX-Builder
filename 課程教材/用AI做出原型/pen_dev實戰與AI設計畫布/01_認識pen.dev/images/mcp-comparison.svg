@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 370" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
 <rect width="100%" height="100%" fill="#F5F8FC"/>
 <g font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" fill="#162D43">
-<text x="40" y="54" font-size="29" font-weight="700">同一天，Antigravity 執行 3 次計入額度的讀取操作</text>
+<text x="40" y="54" font-size="29" font-weight="700">同一天，AI代理 執行 3 次計入額度的讀取操作</text>
 <g transform="translate(0 82)" text-anchor="middle">
 <rect x="34" width="1012" height="118" rx="18" fill="white" stroke="#CFDBE6"/>
 <rect x="756" width="290" height="118" rx="18" fill="#534394"/>

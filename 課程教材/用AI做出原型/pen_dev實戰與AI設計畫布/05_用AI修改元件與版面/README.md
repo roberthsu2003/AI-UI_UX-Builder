@@ -21,7 +21,7 @@
 
 ## 開始前
 
-- **[下載本章練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/05_用AI修改元件與版面/files/ch05.zip)**。沒有做完前面章節時，把「練習檔」資料夾改名為「山城小旅行」，再用 Antigravity 開啟，就能從這一章開始。「參考成果」是全部改完的樣子，請另外存放，不要覆蓋自己的檔案。
+- **[下載本章練習檔（ZIP）](https://github.com/roberthsu2003/AI-UI_UX-Builder/raw/refs/heads/main/課程教材/用AI做出原型/pen_dev實戰與AI設計畫布/05_用AI修改元件與版面/files/ch05.zip)**。沒有做完前面章節時，把「練習檔」資料夾改名為「山城小旅行」，再用 AI代理 開啟，就能從這一章開始。「參考成果」是全部改完的樣子，請另外存放，不要覆蓋自己的檔案。
 - **也可以沿用前面章節的成果**：「山城小旅行」資料夾裡要有 `DESIGN.md`、`mountain.lib.pen` 和 `website-stitch.pen`，首頁已匯入設計庫。
 - **先備份**：把 `mountain.lib.pen` 和 `website-stitch.pen` 複製到 `備份` 資料夾。這一章會改動結構，改壞時可以重來。
 

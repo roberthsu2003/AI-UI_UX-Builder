@@ -8,7 +8,7 @@
 <rect x="65" y="194" width="270" height="46" rx="10" fill="#FFFFFF" stroke="#E3DED3"/>
 <text x="200" y="224" text-anchor="middle" font-size="20" fill="#1F2A24">安裝 pen.dev</text>
 <rect x="65" y="252" width="270" height="46" rx="10" fill="#FFFFFF" stroke="#E3DED3"/>
-<text x="200" y="282" text-anchor="middle" font-size="20" fill="#1F2A24">連上 Antigravity</text>
+<text x="200" y="282" text-anchor="middle" font-size="20" fill="#1F2A24">連上 AI代理</text>
 <rect x="65" y="310" width="270" height="46" rx="10" fill="#FFFFFF" stroke="#E3DED3"/>
 <text x="200" y="340" text-anchor="middle" font-size="20" fill="#1F2A24">確認 AI 能修改畫面</text>
 <path d="M368,210 L432,210" stroke="#7A847E" stroke-width="3" marker-end="url(#a)"/>
