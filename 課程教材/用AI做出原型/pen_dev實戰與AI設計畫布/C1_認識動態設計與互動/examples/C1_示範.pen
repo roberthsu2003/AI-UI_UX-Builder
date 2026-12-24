@@ -1,0 +1,185 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "name": "LearnHub C1",
+      "children": [
+        {
+          "type": "frame",
+          "name": "操作狀態對照",
+          "layout": "none",
+          "x": 0,
+          "y": 0,
+          "width": 1020,
+          "height": 360,
+          "fill": "#F9FAFB",
+          "children": [
+            {
+              "type": "text",
+              "x": 40,
+              "y": 32,
+              "content": "LearnHub    /    C1    認識動態設計與互動",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 26,
+              "fill": "#111827",
+              "id": "c1n2"
+            },
+            {
+              "type": "rectangle",
+              "x": 40,
+              "y": 100,
+              "width": 300,
+              "height": 220,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "id": "c1n3"
+            },
+            {
+              "type": "text",
+              "x": 60,
+              "y": 122,
+              "content": "01",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 18,
+              "fill": "#2563EB",
+              "id": "c1n4"
+            },
+            {
+              "type": "text",
+              "x": 60,
+              "y": 165,
+              "content": "點探索課程",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 20,
+              "fill": "#111827",
+              "id": "c1n5"
+            },
+            {
+              "type": "rectangle",
+              "x": 60,
+              "y": 226,
+              "width": 260,
+              "height": 62,
+              "fill": "#DBEAFE",
+              "cornerRadius": 12,
+              "id": "c1n6"
+            },
+            {
+              "type": "text",
+              "x": 72,
+              "y": 244,
+              "content": "原文｜探索課程 ↓",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 16,
+              "fill": "#1D4ED8",
+              "id": "c1n7"
+            },
+            {
+              "type": "rectangle",
+              "x": 360,
+              "y": 100,
+              "width": 300,
+              "height": 220,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "id": "c1n8"
+            },
+            {
+              "type": "text",
+              "x": 380,
+              "y": 122,
+              "content": "02",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 18,
+              "fill": "#2563EB",
+              "id": "c1n9"
+            },
+            {
+              "type": "text",
+              "x": 380,
+              "y": 165,
+              "content": "跳到精選課程",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 20,
+              "fill": "#111827",
+              "id": "c1n10"
+            },
+            {
+              "type": "rectangle",
+              "x": 380,
+              "y": 226,
+              "width": 260,
+              "height": 62,
+              "fill": "#DBEAFE",
+              "cornerRadius": 12,
+              "id": "c1n11"
+            },
+            {
+              "type": "text",
+              "x": 392,
+              "y": 244,
+              "content": "目的地｜#courses",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 16,
+              "fill": "#1D4ED8",
+              "id": "c1n12"
+            },
+            {
+              "type": "rectangle",
+              "x": 680,
+              "y": 100,
+              "width": 300,
+              "height": 220,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "id": "c1n13"
+            },
+            {
+              "type": "text",
+              "x": 700,
+              "y": 122,
+              "content": "03",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 18,
+              "fill": "#2563EB",
+              "id": "c1n14"
+            },
+            {
+              "type": "text",
+              "x": 700,
+              "y": 165,
+              "content": "回頂端看新文字",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 20,
+              "fill": "#111827",
+              "id": "c1n15"
+            },
+            {
+              "type": "rectangle",
+              "x": 700,
+              "y": 226,
+              "width": 260,
+              "height": 62,
+              "fill": "#DBEAFE",
+              "cornerRadius": 12,
+              "id": "c1n16"
+            },
+            {
+              "type": "text",
+              "x": 712,
+              "y": 244,
+              "content": "新文字｜再看一次 ↓",
+              "fontFamily": "Noto Sans TC",
+              "fontSize": 16,
+              "fill": "#1D4ED8",
+              "id": "c1n17"
+            }
+          ],
+          "id": "c1n1"
+        }
+      ],
+      "id": "c1n0"
+    }
+  ]
+}

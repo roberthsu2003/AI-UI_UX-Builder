@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+
+<text x="36" y="48" fill="#111827" font-size="26" font-weight="600">用鍵盤走一次課程詳情</text>
+<text x="36" y="89" fill="#111827" font-size="18" font-weight="600">按鍵上方的數字表示順序。橘框標示目前可以操作的元件。</text>
+<rect x="32" y="129" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="181" fill="#111827" font-size="18" font-weight="600">開啟前</text>
+<text x="745" y="181" fill="#075985" font-size="17" font-weight="600">按 Enter 開啟</text>
+<rect x="206" y="145" width="154" height="58" fill="#F59E0B" rx="5"/>
+<rect x="210" y="149" width="146" height="50" fill="#2563EB" rx="5"/>
+<text x="228" y="180" fill="white" font-size="16" font-weight="600">02 查看詳情</text>
+<rect x="546" y="149" width="146" height="50" fill="#2563EB" rx="5"/>
+<text x="564" y="180" fill="white" font-size="16" font-weight="600">03 查看詳情</text>
+<rect x="32" y="234" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="286" fill="#111827" font-size="18" font-weight="600">視窗開啟</text>
+<text x="745" y="286" fill="#075985" font-size="17" font-weight="600">Tab 留在窗內</text>
+<rect x="210" y="254" width="146" height="50" fill="#64748B" rx="5"/>
+<text x="228" y="285" fill="white" font-size="16" font-weight="600">02 查看詳情</text>
+<rect x="374" y="250" width="154" height="58" fill="#F59E0B" rx="5"/>
+<rect x="378" y="254" width="146" height="50" fill="#2563EB" rx="5"/>
+<text x="396" y="285" fill="white" font-size="16" font-weight="600">關閉</text>
+<rect x="546" y="254" width="146" height="50" fill="#64748B" rx="5"/>
+<text x="564" y="285" fill="white" font-size="16" font-weight="600">03 查看詳情</text>
+<rect x="32" y="339" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="391" fill="#111827" font-size="18" font-weight="600">關閉後</text>
+<text x="745" y="391" fill="#075985" font-size="17" font-weight="600">Esc 回原位置</text>
+<rect x="206" y="355" width="154" height="58" fill="#F59E0B" rx="5"/>
+<rect x="210" y="359" width="146" height="50" fill="#2563EB" rx="5"/>
+<text x="228" y="390" fill="white" font-size="16" font-weight="600">02 查看詳情</text>
+<rect x="546" y="359" width="146" height="50" fill="#2563EB" rx="5"/>
+<text x="564" y="390" fill="white" font-size="16" font-weight="600">03 查看詳情</text>
+<rect x="32" y="461" width="896" height="56" fill="#ECFDF5" rx="5"/>
+<text x="50" y="496" fill="#047857" font-size="17" font-weight="600">試著從 03 開啟，確認關閉後回到 03 的按鈕，不會跳回 01 或頁首。</text>
+</svg>

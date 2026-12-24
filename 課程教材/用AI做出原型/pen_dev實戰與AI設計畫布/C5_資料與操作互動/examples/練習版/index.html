@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LearnHub｜秋季選課</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<header><a href="#home"><b>◩ LearnHub</b></a>
+<button id="menu" aria-controls="links" aria-expanded="false">選單</button>
+<nav id="links"><a href="#courses">找課程</a>　<a href="#faq">選課問答</a></nav>
+</header>
+<main id="home">
+<section class="hero">
+<img id="poster" src="design.svg" alt="">
+<small>LEARNHUB　 /　秋季選課</small>
+<h1 id="headline">讓 AI 成為你的設計夥伴</h1>
+<p id="intro">從設計畫布到網頁，挑一堂課完成你的第一件作品。</p>
+<a class="primary" href="#courses">探索課程 ↓</a>
+<div class="controls"><button id="prev" aria-label="上一張">←</button><span id="page">1 / 3</span><button id="next" aria-label="下一張">→</button><button id="play">播放</button></div>
+</section>
+<h2 id="courses">精選課程</h2>
+<div class="row" role="tablist" aria-label="推薦方式">
+<button role="tab" id="all" aria-selected="true" aria-controls="panel">全部</button>
+<button role="tab" id="hot" aria-selected="false" aria-controls="panel" tabindex="-1">熱門</button>
+<button role="tab" id="fresh" aria-selected="false" aria-controls="panel" tabindex="-1">最新</button>
+</div>
+<section id="panel">
+<p id="status" role="status"></p>
+<div id="grid"></div>
+</section>
+<p class="stats">本季學員　<strong id="total">1280</strong> 人　／　示範資料</p>
+<section id="faq"><h2>選課問答</h2>
+<details><summary>沒有設計經驗，也能跟上嗎？</summary>先從「pen.dev 實戰」開始，用現成元件組合第一張卡片。</details>
+<details><summary>想做手機版網站，該選哪一堂？</summary>選「響應式網頁版面」，會練習三欄變單欄。</details></section>
+<dialog aria-labelledby="title"><h2 id="title"></h2><p id="project"></p><form method="dialog"><button autofocus>關閉</button></form></dialog>
+</main>
+<script src="script.js"></script>
+</body></html>

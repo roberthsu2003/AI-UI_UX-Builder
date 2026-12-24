@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="44" font-size="25" font-weight="600" fill="#111827">LearnHub    /    C5　資料與操作互動</text>
+<rect x="32" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="48" y="113" font-size="18" font-weight="600" fill="#2563EB">01   搜尋 AI 得 2 堂</text>
+<rect x="46" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="313" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="48" y="349" font-size="16" font-weight="600" fill="#111827">01 設計 ＋ 03 產品</text>
+<rect x="61" y="155" width="221" height="40" rx="10" fill="#EFF6FF"/>
+<text x="69" y="182" font-size="17" font-weight="600" fill="#2563EB">搜尋　AI</text>
+<text x="61" y="230" font-size="17" font-weight="600" fill="#111827">01　AI 設計畫布</text>
+<text x="61" y="273" font-size="17" font-weight="600" fill="#047857">03　AI 原型</text>
+<rect x="336" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="352" y="113" font-size="18" font-weight="600" fill="#2563EB">02   選設計剩 1 堂</text>
+<rect x="350" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="617" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="352" y="349" font-size="16" font-weight="600" fill="#111827">01 設計畫布</text>
+<rect x="365" y="155" width="221" height="40" rx="10" fill="#EFF6FF"/>
+<text x="373" y="182" font-size="17" font-weight="600" fill="#2563EB">AI　＋　設計</text>
+<text x="365" y="230" font-size="17" font-weight="600" fill="#111827">01　AI 設計畫布</text>
+<text x="365" y="273" font-size="17" font-weight="600" fill="#047857">符合 1 堂</text>
+<rect x="640" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="656" y="113" font-size="18" font-weight="600" fill="#2563EB">03   收藏後重整</text>
+<rect x="654" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="656" y="349" font-size="16" font-weight="600" fill="#111827">只看收藏｜01</text>
+<rect x="669" y="155" width="221" height="40" rx="10" fill="#EFF6FF"/>
+<text x="677" y="182" font-size="17" font-weight="600" fill="#2563EB">只看收藏</text>
+<text x="669" y="230" font-size="17" font-weight="600" fill="#111827">01　AI 設計畫布</text>
+<text x="669" y="273" font-size="17" font-weight="600" fill="#047857">♥　已收藏</text>
+<rect x="32" y="399" width="888" height="107" rx="10" fill="#ECFDF5"/>
+<text x="54" y="438" font-size="18" font-weight="600" fill="#047857">條件取交集。若再選最新（04、05、06），沒有任何一堂符合。</text>
+<text x="54" y="477" font-size="18" font-weight="600" fill="#047857">全部重設只清除篩選。重新整理後，收藏和主題仍會保留。</text>
+</svg>

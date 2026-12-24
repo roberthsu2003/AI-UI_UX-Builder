@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="44" font-size="25" font-weight="600" fill="#111827">LearnHub    /    C6　動畫規格與網站交付</text>
+<rect x="32" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="48" y="113" font-size="18" font-weight="600" fill="#2563EB">01   寫下預期行為</text>
+<rect x="46" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="313" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="48" y="349" font-size="16" font-weight="600" fill="#111827">觸發、終點與例外</text>
+<text x="61" y="181" font-size="17" font-weight="600" fill="#047857">□  移入上浮 6 像素</text>
+<text x="61" y="227" font-size="17" font-weight="600" fill="#047857">□  播放可停止</text>
+<text x="61" y="273" font-size="17" font-weight="600" fill="#047857">□  保留鍵盤操作</text>
+<rect x="336" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="352" y="113" font-size="18" font-weight="600" fill="#2563EB">02   用兩種寬度重做</text>
+<rect x="350" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="617" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="352" y="349" font-size="16" font-weight="600" fill="#111827">390 與 1280 像素</text>
+<rect x="365" y="169" width="65" height="103" rx="10" fill="#DBEAFE"/>
+<rect x="373" y="186" width="48" height="62" rx="10" fill="#2563EB"/>
+<rect x="445" y="169" width="135" height="103" rx="10" fill="#DBEAFE"/>
+<rect x="453" y="186" width="36" height="62" rx="10" fill="#2563EB"/>
+<rect x="494" y="186" width="36" height="62" rx="10" fill="#2563EB"/>
+<rect x="535" y="186" width="36" height="62" rx="10" fill="#2563EB"/>
+<rect x="640" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="656" y="113" font-size="18" font-weight="600" fill="#2563EB">03   比對結果再交付</text>
+<rect x="654" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="656" y="349" font-size="16" font-weight="600" fill="#111827">記錄實際結果與差異</text>
+<text x="669" y="181" font-size="17" font-weight="600" fill="#047857">✓  焦點回原按鈕</text>
+<text x="669" y="227" font-size="17" font-weight="600" fill="#047857">✓  重整保留收藏</text>
+<text x="669" y="273" font-size="17" font-weight="600" fill="#047857">✓  無橫向捲動</text>
+<rect x="32" y="399" width="888" height="107" rx="10" fill="#ECFDF5"/>
+<text x="54" y="438" font-size="18" font-weight="600" fill="#047857">先清除篩選，再驗收手機單欄與桌機三欄。</text>
+<text x="54" y="477" font-size="18" font-weight="600" fill="#047857">記錄瀏覽器、操作步驟、實際結果。未操作的項目標記為未測。</text>
+</svg>

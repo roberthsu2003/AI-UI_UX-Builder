@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="44" font-size="25" font-weight="600" fill="#111827">LearnHub    /    C3　互動式網頁元件</text>
+<rect x="32" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="48" y="113" font-size="18" font-weight="600" fill="#2563EB">01   切到熱門</text>
+<rect x="46" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="313" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="48" y="349" font-size="16" font-weight="600" fill="#111827">清單｜01、03、05</text>
+<text x="61" y="178" font-size="17" font-weight="600" fill="#111827">熱門    /    01</text>
+<text x="61" y="211" font-size="17" font-weight="600" fill="#111827">AI 設計畫布</text>
+<rect x="61" y="232" width="131" height="44" rx="10" fill="#2563EB"/>
+<text x="71" y="261" font-size="17" font-weight="600" fill="white">查看詳情</text>
+<rect x="336" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="352" y="113" font-size="18" font-weight="600" fill="#2563EB">02   開啟課程詳情</text>
+<rect x="350" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="617" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="352" y="349" font-size="16" font-weight="600" fill="#111827">作品｜報名按鈕</text>
+<rect x="365" y="151" width="220" height="145" rx="10" fill="#11285B"/>
+<text x="377" y="188" font-size="18" font-weight="600" fill="white">課堂作品</text>
+<text x="377" y="221" font-size="16" font-weight="600" fill="white">報名按鈕</text>
+<text x="377" y="269" font-size="17" font-weight="600" fill="white">關閉　×</text>
+<rect x="640" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="656" y="113" font-size="18" font-weight="600" fill="#2563EB">03   關閉回原按鈕</text>
+<rect x="654" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="656" y="349" font-size="16" font-weight="600" fill="#111827">焦點｜查看詳情</text>
+<text x="669" y="178" font-size="17" font-weight="600" fill="#111827">熱門    /    01</text>
+<text x="669" y="211" font-size="17" font-weight="600" fill="#111827">AI 設計畫布</text>
+<rect x="665" y="228" width="139" height="52" rx="10" fill="#F59E0B"/>
+<rect x="669" y="232" width="131" height="44" rx="10" fill="#2563EB"/>
+<text x="679" y="261" font-size="17" font-weight="600" fill="white">查看詳情</text>
+<rect x="32" y="399" width="888" height="107" rx="10" fill="#ECFDF5"/>
+<text x="54" y="438" font-size="18" font-weight="600" fill="#047857">開啟後按 Tab，焦點應留在對話框內。按 Esc 可關閉。</text>
+<text x="54" y="477" font-size="18" font-weight="600" fill="#047857">換選 03，課堂作品應改為找出結帳流程的障礙。</text>
+</svg>

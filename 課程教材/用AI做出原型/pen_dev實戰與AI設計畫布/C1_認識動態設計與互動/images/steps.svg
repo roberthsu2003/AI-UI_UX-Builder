@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="44" font-size="25" font-weight="600" fill="#111827">LearnHub    /    C1　認識動態設計與互動</text>
+<rect x="32" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="48" y="113" font-size="18" font-weight="600" fill="#2563EB">01   點探索課程</text>
+<rect x="46" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="313" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="48" y="349" font-size="16" font-weight="600" fill="#111827">原文｜探索課程 ↓</text>
+<text x="61" y="178" font-size="20" font-weight="600" fill="#111827">首頁</text>
+<rect x="61" y="202" width="170" height="48" rx="10" fill="#2563EB"/>
+<text x="77" y="233" font-size="18" font-weight="600" fill="white">探索課程 ↓</text>
+<rect x="336" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="352" y="113" font-size="18" font-weight="600" fill="#2563EB">02   跳到精選課程</text>
+<rect x="350" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="617" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="352" y="349" font-size="16" font-weight="600" fill="#111827">目的地｜#courses</text>
+<text x="365" y="178" font-size="20" font-weight="600" fill="#111827">精選課程</text>
+<rect x="365" y="202" width="67" height="77" rx="10" fill="#2563EB"/>
+<text x="384" y="248" font-size="19" font-weight="600" fill="white">01</text>
+<rect x="440" y="202" width="67" height="77" rx="10" fill="#08756E"/>
+<text x="459" y="248" font-size="19" font-weight="600" fill="white">02</text>
+<rect x="515" y="202" width="67" height="77" rx="10" fill="#663AB0"/>
+<text x="534" y="248" font-size="19" font-weight="600" fill="white">03</text>
+<rect x="640" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="656" y="113" font-size="18" font-weight="600" fill="#2563EB">03   回頂端看新文字</text>
+<rect x="654" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="656" y="349" font-size="16" font-weight="600" fill="#111827">新文字｜再看一次 ↓</text>
+<text x="669" y="178" font-size="20" font-weight="600" fill="#111827">首頁</text>
+<rect x="669" y="202" width="170" height="48" rx="10" fill="#2563EB"/>
+<text x="685" y="233" font-size="18" font-weight="600" fill="white">再看一次 ↓</text>
+<rect x="32" y="399" width="888" height="107" rx="10" fill="#ECFDF5"/>
+<text x="54" y="438" font-size="18" font-weight="600" fill="#047857">設計圖層｜在畫布上選取按鈕，能調整大小與文字。</text>
+<text x="54" y="477" font-size="18" font-weight="600" fill="#047857">網頁行為｜點擊後除了跳轉，還要回到頁首檢查按鈕文字。</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+
+<text x="36" y="48" fill="#111827" font-size="26" font-weight="600">同樣上浮 6 像素，哪一張先停下來？</text>
+<text x="36" y="89" fill="#111827" font-size="18" font-weight="600">橫軸表示經過的時間。圓點標出抵達終點的時刻。</text>
+<rect x="32" y="129" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="181" fill="#111827" font-size="18" font-weight="600">立即切換</text>
+<text x="745" y="181" fill="#075985" font-size="17" font-weight="600">瞬間到頂</text>
+<rect x="210" y="193" width="480" height="2" fill="#94A3B8" rx="5"/>
+<path d="M210 194 Q210.0 149 210 149 H690" stroke="#2563EB" stroke-width="4" fill="none"/><circle cx="210" cy="149" r="7" fill="#047857"/>
+<text x="440" y="185" fill="#111827" font-size="14" font-weight="600">0 → 1 秒</text>
+<rect x="32" y="234" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="286" fill="#111827" font-size="18" font-weight="600">過渡 0.3 秒</text>
+<text x="745" y="286" fill="#075985" font-size="17" font-weight="600">先快後慢</text>
+<rect x="210" y="298" width="480" height="2" fill="#94A3B8" rx="5"/>
+<path d="M210 299 Q260.4 254 354 254 H690" stroke="#2563EB" stroke-width="4" fill="none"/><circle cx="354" cy="254" r="7" fill="#047857"/>
+<text x="440" y="290" fill="#111827" font-size="14" font-weight="600">0 → 1 秒</text>
+<rect x="32" y="339" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="391" fill="#111827" font-size="18" font-weight="600">過渡 1 秒</text>
+<text x="745" y="391" fill="#075985" font-size="17" font-weight="600">距離一樣</text>
+<rect x="210" y="403" width="480" height="2" fill="#94A3B8" rx="5"/>
+<path d="M210 404 Q378.0 359 690 359 H690" stroke="#2563EB" stroke-width="4" fill="none"/><circle cx="690" cy="359" r="7" fill="#047857"/>
+<text x="440" y="395" fill="#111827" font-size="14" font-weight="600">0 → 1 秒</text>
+<rect x="32" y="461" width="896" height="56" fill="#ECFDF5" rx="5"/>
+<text x="50" y="496" fill="#047857" font-size="17" font-weight="600">把速度放慢方便觀察。確認沒有跳動後，再把過渡時間改回 0.3 秒。</text>
+</svg>

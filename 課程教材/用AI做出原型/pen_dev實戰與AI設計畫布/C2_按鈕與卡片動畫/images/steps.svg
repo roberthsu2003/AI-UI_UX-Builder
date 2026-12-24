@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="44" font-size="25" font-weight="600" fill="#111827">LearnHub    /    C2　按鈕與卡片動畫</text>
+<rect x="32" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="48" y="113" font-size="18" font-weight="600" fill="#2563EB">01   移入第一張卡</text>
+<rect x="46" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="313" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="48" y="349" font-size="16" font-weight="600" fill="#111827">封面原尺寸 100%</text>
+<rect x="61" y="184" width="217" height="105" rx="10" fill="#EFF6FF"/>
+<rect x="61" y="175" width="217" height="65" rx="10" fill="#2563EB"/>
+<text x="77" y="217" font-size="26" font-weight="600" fill="white">01</text>
+<text x="70" y="268" font-size="17" font-weight="600" fill="#111827">AI 設計畫布</text>
+<path d="M61 289h220" stroke="#64748B" stroke-dasharray="5 4"/>
+<rect x="336" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="352" y="113" font-size="18" font-weight="600" fill="#2563EB">02   上浮 6 像素</text>
+<rect x="350" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="617" y="234" font-size="23" font-weight="600" fill="#2563EB">→</text>
+<text x="352" y="349" font-size="16" font-weight="600" fill="#111827">封面放大至 105%</text>
+<rect x="365" y="178" width="217" height="105" rx="10" fill="#CBD5E1"/>
+<rect x="365" y="169" width="217" height="65" rx="10" fill="#2563EB"/>
+<text x="381" y="211" font-size="30" font-weight="600" fill="white">01</text>
+<text x="374" y="262" font-size="17" font-weight="600" fill="#111827">AI 設計畫布</text>
+<path d="M365 289h220" stroke="#64748B" stroke-dasharray="5 4"/>
+<rect x="640" y="78" width="280" height="298" rx="16" fill="#F3F6FB"/>
+<text x="656" y="113" font-size="18" font-weight="600" fill="#2563EB">03   移開回到原位</text>
+<rect x="654" y="137" width="252" height="174" rx="10" fill="white"/>
+<text x="656" y="349" font-size="16" font-weight="600" fill="#111827">陰影消失，位置歸零</text>
+<rect x="669" y="184" width="217" height="105" rx="10" fill="#EFF6FF"/>
+<rect x="669" y="175" width="217" height="65" rx="10" fill="#2563EB"/>
+<text x="685" y="217" font-size="26" font-weight="600" fill="white">01</text>
+<text x="678" y="268" font-size="17" font-weight="600" fill="#111827">AI 設計畫布</text>
+<path d="M669 289h220" stroke="#64748B" stroke-dasharray="5 4"/>
+<rect x="32" y="399" width="888" height="107" rx="10" fill="#ECFDF5"/>
+<text x="54" y="438" font-size="18" font-weight="600" fill="#047857">虛線代表原始基線。位移只改變顯示位置，鄰近卡片維持原位。</text>
+<text x="54" y="477" font-size="18" font-weight="600" fill="#047857">過渡 0.3 秒，離開時反向復原。觸控操作不依賴滑鼠移入。</text>
+</svg>

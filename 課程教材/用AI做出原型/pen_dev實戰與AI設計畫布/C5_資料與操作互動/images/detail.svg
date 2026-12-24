@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+
+<text x="36" y="48" fill="#111827" font-size="26" font-weight="600">為什麼搜尋結果從兩堂變成零堂？</text>
+<text x="36" y="89" fill="#111827" font-size="18" font-weight="600">色塊代表符合全部條件的課程。灰色代表這一關被排除或已經不符合。</text>
+<rect x="32" y="129" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="181" fill="#111827" font-size="18" font-weight="600">課名含 AI</text>
+<text x="745" y="181" fill="#075985" font-size="17" font-weight="600">01、03</text>
+<rect x="210" y="149" width="72" height="50" fill="#2563EB" rx="5"/>
+<text x="233" y="180" fill="white" font-size="17" font-weight="600">01</text>
+<rect x="293" y="149" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="316" y="180" fill="#475569" font-size="17" font-weight="600">02</text>
+<rect x="376" y="149" width="72" height="50" fill="#2563EB" rx="5"/>
+<text x="399" y="180" fill="white" font-size="17" font-weight="600">03</text>
+<rect x="459" y="149" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="482" y="180" fill="#475569" font-size="17" font-weight="600">04</text>
+<rect x="542" y="149" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="565" y="180" fill="#475569" font-size="17" font-weight="600">05</text>
+<rect x="625" y="149" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="648" y="180" fill="#475569" font-size="17" font-weight="600">06</text>
+<rect x="32" y="234" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="286" fill="#111827" font-size="18" font-weight="600">再選設計</text>
+<text x="745" y="286" fill="#075985" font-size="17" font-weight="600">只剩 01</text>
+<rect x="210" y="254" width="72" height="50" fill="#2563EB" rx="5"/>
+<text x="233" y="285" fill="white" font-size="17" font-weight="600">01</text>
+<rect x="293" y="254" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="316" y="285" fill="#475569" font-size="17" font-weight="600">02</text>
+<rect x="376" y="254" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="399" y="285" fill="#475569" font-size="17" font-weight="600">03</text>
+<rect x="459" y="254" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="482" y="285" fill="#475569" font-size="17" font-weight="600">04</text>
+<rect x="542" y="254" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="565" y="285" fill="#475569" font-size="17" font-weight="600">05</text>
+<rect x="625" y="254" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="648" y="285" fill="#475569" font-size="17" font-weight="600">06</text>
+<rect x="32" y="339" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="391" fill="#111827" font-size="18" font-weight="600">再選最新</text>
+<text x="745" y="391" fill="#075985" font-size="17" font-weight="600">沒有交集</text>
+<rect x="210" y="359" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="233" y="390" fill="#475569" font-size="17" font-weight="600">01</text>
+<rect x="293" y="359" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="316" y="390" fill="#475569" font-size="17" font-weight="600">02</text>
+<rect x="376" y="359" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="399" y="390" fill="#475569" font-size="17" font-weight="600">03</text>
+<rect x="459" y="359" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="482" y="390" fill="#475569" font-size="17" font-weight="600">04</text>
+<rect x="542" y="359" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="565" y="390" fill="#475569" font-size="17" font-weight="600">05</text>
+<rect x="625" y="359" width="72" height="50" fill="#E2E8F0" rx="5"/>
+<text x="648" y="390" fill="#475569" font-size="17" font-weight="600">06</text>
+<rect x="32" y="461" width="896" height="56" fill="#ECFDF5" rx="5"/>
+<text x="50" y="496" fill="#047857" font-size="17" font-weight="600">最新只有 04、05、06。按「全部重設」回到六堂，已收藏的課程不會消失。</text>
+</svg>

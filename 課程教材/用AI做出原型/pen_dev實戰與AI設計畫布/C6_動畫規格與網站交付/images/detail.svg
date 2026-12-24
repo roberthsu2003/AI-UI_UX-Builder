@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+
+<text x="36" y="48" fill="#111827" font-size="26" font-weight="600">同一份清單，三種寬度</text>
+<text x="36" y="89" fill="#111827" font-size="18" font-weight="600">清除搜尋與篩選後，對照第一排的卡號。畫面由左往右、由上往下閱讀。</text>
+<rect x="32" y="129" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="181" fill="#111827" font-size="18" font-weight="600">390 像素</text>
+<text x="745" y="181" fill="#075985" font-size="17" font-weight="600">單欄，收合選單</text>
+<rect x="210" y="135.0" width="151" height="11.0" fill="#2563EB" rx="5"/>
+<text x="274" y="144.53" fill="white" font-size="10" font-weight="600">01</text>
+<rect x="210" y="148.0" width="151" height="11.0" fill="#2563EB" rx="5"/>
+<text x="274" y="157.53" fill="white" font-size="10" font-weight="600">02</text>
+<rect x="210" y="161.0" width="151" height="11.0" fill="#2563EB" rx="5"/>
+<text x="274" y="170.53" fill="white" font-size="10" font-weight="600">03</text>
+<rect x="210" y="174.0" width="151" height="11.0" fill="#2563EB" rx="5"/>
+<text x="274" y="183.53" fill="white" font-size="10" font-weight="600">04</text>
+<rect x="210" y="187.0" width="151" height="11.0" fill="#2563EB" rx="5"/>
+<text x="274" y="196.53" fill="white" font-size="10" font-weight="600">05</text>
+<rect x="210" y="200.0" width="151" height="11.0" fill="#2563EB" rx="5"/>
+<text x="274" y="209.53" fill="white" font-size="10" font-weight="600">06</text>
+<rect x="32" y="234" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="286" fill="#111827" font-size="18" font-weight="600">768 像素</text>
+<text x="745" y="286" fill="#075985" font-size="17" font-weight="600">雙欄，顯示導覽</text>
+<rect x="210" y="240.0" width="151" height="24.0" fill="#2563EB" rx="5"/>
+<text x="274" y="260.06" fill="white" font-size="15" font-weight="600">01</text>
+<rect x="366" y="240.0" width="151" height="24.0" fill="#2563EB" rx="5"/>
+<text x="430" y="260.06" fill="white" font-size="15" font-weight="600">02</text>
+<rect x="210" y="266.0" width="151" height="24.0" fill="#2563EB" rx="5"/>
+<text x="274" y="286.06" fill="white" font-size="15" font-weight="600">03</text>
+<rect x="366" y="266.0" width="151" height="24.0" fill="#2563EB" rx="5"/>
+<text x="430" y="286.06" fill="white" font-size="15" font-weight="600">04</text>
+<rect x="210" y="292.0" width="151" height="24.0" fill="#2563EB" rx="5"/>
+<text x="274" y="312.06" fill="white" font-size="15" font-weight="600">05</text>
+<rect x="366" y="292.0" width="151" height="24.0" fill="#2563EB" rx="5"/>
+<text x="430" y="312.06" fill="white" font-size="15" font-weight="600">06</text>
+<rect x="32" y="339" width="896" height="90" fill="#F4F7FC" rx="5"/>
+<text x="52" y="391" fill="#111827" font-size="18" font-weight="600">1280 像素</text>
+<text x="745" y="391" fill="#075985" font-size="17" font-weight="600">三欄，顯示導覽</text>
+<rect x="210" y="345.0" width="151" height="37.0" fill="#2563EB" rx="5"/>
+<text x="274" y="375.59000000000003" fill="white" font-size="18" font-weight="600">01</text>
+<rect x="366" y="345.0" width="151" height="37.0" fill="#2563EB" rx="5"/>
+<text x="430" y="375.59000000000003" fill="white" font-size="18" font-weight="600">02</text>
+<rect x="522" y="345.0" width="151" height="37.0" fill="#2563EB" rx="5"/>
+<text x="586" y="375.59000000000003" fill="white" font-size="18" font-weight="600">03</text>
+<rect x="210" y="384.0" width="151" height="37.0" fill="#2563EB" rx="5"/>
+<text x="274" y="414.59000000000003" fill="white" font-size="18" font-weight="600">04</text>
+<rect x="366" y="384.0" width="151" height="37.0" fill="#2563EB" rx="5"/>
+<text x="430" y="414.59000000000003" fill="white" font-size="18" font-weight="600">05</text>
+<rect x="522" y="384.0" width="151" height="37.0" fill="#2563EB" rx="5"/>
+<text x="586" y="414.59000000000003" fill="white" font-size="18" font-weight="600">06</text>
+<rect x="32" y="461" width="896" height="56" fill="#ECFDF5" rx="5"/>
+<text x="50" y="496" fill="#047857" font-size="17" font-weight="600">若手機仍有兩欄，先確認瀏覽器顯示的是網頁寬度，並檢查是否有固定最小寬度。</text>
+</svg>
