@@ -4,7 +4,7 @@
 <g transform="translate(188 0)">
 <rect x="-166" y="22" width="332" height="202" rx="18" fill="white" stroke="#cedaea"/>
 <text y="68" font-size="25" font-weight="700">週一</text>
-<text y="110" font-size="19">內建代理與 Antigravity</text>
+<text y="110" font-size="19">內建 AI 與 Antigravity</text>
 <rect x="-137" y="139" width="274" height="60" rx="12" fill="#2255a2"/>
 <text y="178" font-size="22" fill="white">使用 1 天　累計 1 / 5 天</text>
 </g>
@@ -18,7 +18,7 @@
 <g transform="translate(892 0)">
 <rect x="-166" y="22" width="332" height="202" rx="18" fill="white" stroke="#cedaea"/>
 <text y="68" font-size="25" font-weight="700">週三</text>
-<text y="110" font-size="19">再請代理調整間距</text>
+<text y="110" font-size="19">再請 AI 調整間距</text>
 <rect x="-137" y="139" width="274" height="60" rx="12" fill="#2255a2"/>
 <text y="178" font-size="22" fill="white">使用 1 天　累計 2 / 5 天</text>
 </g>

@@ -2,9 +2,9 @@
 
 第 03 章　**本章導覽** ｜ [產生設計庫](./01_產生設計庫.md) ｜ [選取後請 AI 修改](./02_選取後請AI修改.md) ｜ [重建 Stitch 首頁](./03_重建Stitch首頁.md) ｜ [比對與驗收](./04_比對與驗收.md)
 
-你已經會用人工智慧（AI）寫出 `DESIGN.md`。這一章把它變成 pen.dev 的 **設計庫（Library）**：變數用繁體中文命名，每個樣本都能點選。之後想改顏色或按鈕，只要在畫布上選取它，再告訴代理（Agent）要改成什麼。
+你已經會用人工智慧（AI）寫出 `DESIGN.md`。這一章把它變成 pen.dev 的 **設計庫（Library）**：變數用繁體中文命名，每個樣本都能點選。之後想改顏色或按鈕，只要在畫布上選取它，再告訴 AI 要改成什麼。
 
-![DESIGN.md 經過兩段提示詞變成 mountain.lib.pen，選取樣本或元件請代理修改，再用設計庫重建 Stitch 首頁](./images/design-to-lib.svg)
+![DESIGN.md 經過兩段提示詞變成 mountain.lib.pen，選取樣本或元件請 AI 修改，再用設計庫重建 Stitch 首頁](./images/design-to-lib.svg)
 
 ## 開始前
 

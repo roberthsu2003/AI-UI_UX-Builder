@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
 <rect width="100%" height="100%" fill="#FFFFFF"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7A847E"/></marker></defs>
-<text x="600" y="54" text-anchor="middle" font-size="30" fill="#1F2A24" font-weight="700">選取哪裡，代理就修改哪裡</text>
+<text x="600" y="54" text-anchor="middle" font-size="30" fill="#1F2A24" font-weight="700">選取哪裡，AI 就修改哪裡</text>
 <text x="50" y="116" text-anchor="start" font-size="23" fill="#2F6B4F" font-weight="700">想改全站：選取變數的說明卡</text>
 <rect x="40" y="130" width="300" height="180" rx="14" fill="#F3F7F4" stroke="#2F6FED" stroke-width="2"/>
 <rect x="62" y="160" width="256" height="96" rx="14" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
@@ -11,7 +11,7 @@
 <text x="190" y="292" text-anchor="middle" font-size="18" fill="#235CB4" font-weight="700">你選取這裡</text>
 <path d="M344,220 L394,220" stroke="#7A847E" stroke-width="3" fill="none" marker-end="url(#a)"/>
 <rect x="400" y="130" width="250" height="180" rx="14" fill="#F3F0FA" stroke="#D9D2EE" stroke-width="2"/>
-<text x="525" y="175" text-anchor="middle" font-size="19" fill="#6A4FB3" font-weight="700">告訴代理</text>
+<text x="525" y="175" text-anchor="middle" font-size="19" fill="#6A4FB3" font-weight="700">告訴 AI</text>
 <text x="525" y="225" text-anchor="middle" font-size="21" fill="#1F2A24" font-weight="700">「改成深藍色」</text>
 <text x="525" y="257" text-anchor="middle" font-size="21" fill="#1F2A24" font-weight="700"></text>
 <path d="M654,220 L704,220" stroke="#7A847E" stroke-width="3" fill="none" marker-end="url(#a)"/>
@@ -30,7 +30,7 @@
 <text x="190" y="542" text-anchor="middle" font-size="18" fill="#235CB4" font-weight="700">你選取這裡</text>
 <path d="M344,470 L394,470" stroke="#7A847E" stroke-width="3" fill="none" marker-end="url(#a)"/>
 <rect x="400" y="380" width="250" height="180" rx="14" fill="#F3F0FA" stroke="#D9D2EE" stroke-width="2"/>
-<text x="525" y="425" text-anchor="middle" font-size="19" fill="#6A4FB3" font-weight="700">告訴代理</text>
+<text x="525" y="425" text-anchor="middle" font-size="19" fill="#6A4FB3" font-weight="700">告訴 AI</text>
 <text x="525" y="475" text-anchor="middle" font-size="21" fill="#1F2A24" font-weight="700">「高度改成 56」</text>
 <text x="525" y="507" text-anchor="middle" font-size="21" fill="#1F2A24" font-weight="700"></text>
 <path d="M654,470 L704,470" stroke="#7A847E" stroke-width="3" fill="none" marker-end="url(#a)"/>
@@ -43,5 +43,5 @@
 <text x="1060" y="472" text-anchor="middle" font-size="19" fill="#1F2A24">懸停狀態</text>
 <text x="1060" y="506" text-anchor="middle" font-size="19" fill="#1F2A24">各頁的主要按鈕</text>
 <rect x="40" y="600" width="1120" height="64" rx="14" fill="#F6F4EE" stroke="#F6F4EE" stroke-width="2"/>
-<text x="600" y="640" text-anchor="middle" font-size="20" fill="#1F2A24">點到旁邊的說明文字也沒關係，代理會從外框名稱「變數｜品牌主色」找到正確變數</text>
+<text x="600" y="640" text-anchor="middle" font-size="20" fill="#1F2A24">點到旁邊的說明文字也沒關係，AI 會從外框名稱「變數｜品牌主色」找到正確變數</text>
 </svg>

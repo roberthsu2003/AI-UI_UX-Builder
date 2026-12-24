@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 525" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
 <title id="title">兩份設計檔如何變成三頁網站</title>
-<desc id="desc">代理讀取設計庫和點餐稿，建立共用的變數、元件和排版樣式表。三個頁面都載入相同的三份檔案。</desc>
+<desc id="desc">AI 讀取設計庫和點餐稿，建立共用的變數、元件和排版樣式表。三個頁面都載入相同的三份檔案。</desc>
 <rect width="100%" height="100%" fill="#fff"/>
 <style>text{font-family:system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;text-anchor:middle;fill:#173d32;font-size:21px}.title{font-weight:700;font-size:24px}.white{fill:white;font-weight:650}</style>
 <rect x="32" y="20" width="496" height="75" rx="14" fill="#EAF3ED"/>
@@ -9,7 +9,7 @@
 <text x="800" y="66" class="title">點餐稿　order.pen</text>
 <path d="M280 95V125H800V95 M540 125V186 M200 210V186H880V210 M200 322V358H880V322 M540 322V358 M200 358V424 M540 358V424 M880 358V424" fill="none" stroke="#4A7865" stroke-width="3"/>
 <rect x="310" y="107" width="460" height="54" rx="27" fill="#183E34"/>
-<text x="540" y="141" class="white">代理讀取綁定，產生網頁與樣式</text>
+<text x="540" y="141" class="white">AI 讀取綁定，產生網頁與樣式</text>
 <rect x="335" y="339" width="410" height="45" rx="22" fill="#fff"/>
 <text x="540" y="369" class="title">每一頁都載入這三份樣式表</text>
 <g transform="translate(200 0)">

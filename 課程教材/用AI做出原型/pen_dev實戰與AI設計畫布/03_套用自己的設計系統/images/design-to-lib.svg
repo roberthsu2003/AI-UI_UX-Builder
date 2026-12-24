@@ -39,6 +39,6 @@
 <rect x="1076" y="334" width="60" height="46" rx="8" fill="#FFFFFF" stroke="#E3DED3" stroke-width="2"/>
 <text x="1040" y="406" text-anchor="middle" font-size="18" fill="#5B665F">Stitch 首頁</text>
 <rect x="40" y="500" width="1120" height="80" rx="14" fill="#F6F4EE" stroke="#F6F4EE" stroke-width="2"/>
-<text x="600" y="533" text-anchor="middle" font-size="22" fill="#1F2A24" font-weight="700">之後想修改，就在設計庫選取色塊或按鈕，請代理直接改</text>
+<text x="600" y="533" text-anchor="middle" font-size="22" fill="#1F2A24" font-weight="700">之後想修改，就在設計庫選取色塊或按鈕，請 AI 直接改</text>
 <text x="600" y="563" text-anchor="middle" font-size="19" fill="#5B665F">存檔後，引用它的頁面會一起更新</text>
 </svg>

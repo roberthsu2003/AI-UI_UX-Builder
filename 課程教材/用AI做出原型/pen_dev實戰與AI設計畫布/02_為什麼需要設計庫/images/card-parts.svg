@@ -36,7 +36,7 @@
 <rect x="635" y="329" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>
 <text x="652" y="354" font-size="20" font-weight="750" fill="#FFFFFF" text-anchor="middle">2</text>
 <text x="682" y="356" font-size="23" font-weight="700" fill="#1F2A24" text-anchor="start">項目之間的空隙</text>
-<text x="640" y="398" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">請代理把項目間距從 12 改為 20。</text>
+<text x="640" y="398" font-size="21" font-weight="500" fill="#1F2A24" text-anchor="start">請 AI 把項目間距從 12 改為 20。</text>
 <text x="640" y="431" font-size="19" font-weight="500" fill="#51665F" text-anchor="start">兩段空隙各增加 8，內容往下展開。</text>
 <rect x="615" y="465" width="553" height="132" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
 <rect x="635" y="477" width="34" height="34" rx="17" fill="#235CB4" stroke="none" stroke-width="1"/>

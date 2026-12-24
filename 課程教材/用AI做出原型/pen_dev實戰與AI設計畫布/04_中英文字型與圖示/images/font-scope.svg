@@ -60,5 +60,5 @@
   <path d="M730,465 L776,465" stroke="#A8601E" stroke-width="2" fill="none" marker-end="url(#arrow)" />
 
   <rect x="40" y="560" width="1120" height="50" rx="12" fill="#F6F4EE" />
-  <text x="600" y="591" text-anchor="middle" font-size="16" fill="#1F2A24">代理只能設定字型名稱，無法安裝字型檔；缺少的字型要由你在每份文件匯入</text>
+  <text x="600" y="591" text-anchor="middle" font-size="16" fill="#1F2A24">AI 只能設定字型名稱，無法安裝字型檔；缺少的字型要由你在每份文件匯入</text>
 </svg>
