@@ -298,10 +298,11 @@
           "name": "選一扇喜歡的窗",
           "id": "heading",
           "content": "選一扇喜歡的窗",
-          "fontSize": 28,
+          "fontSize": "$標題字級",
           "fontFamily": "$標題字型",
           "fill": "$品牌主色",
-          "lineHeight": 1.5,
+          "letterSpacing": "$標題字距",
+          "lineHeight": "$標題行高",
           "reusable": true,
           "x": 460,
           "y": 135
@@ -449,6 +450,18 @@
     "背景色": {
       "type": "color",
       "value": "#F8F6F1"
+    },
+    "標題字級": {
+      "type": "number",
+      "value": 28
+    },
+    "標題字距": {
+      "type": "number",
+      "value": 1
+    },
+    "標題行高": {
+      "type": "number",
+      "value": 1.5
     },
     "標題字型": {
       "type": "string",

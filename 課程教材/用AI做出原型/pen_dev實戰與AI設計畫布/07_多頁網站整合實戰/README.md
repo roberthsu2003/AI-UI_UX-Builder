@@ -10,11 +10,12 @@
 
 **[下載棲嶼旅宿設計素材包](./files/isle-starter.zip)**
 
-解壓縮後共有八個檔案。請在 Antigravity 開啟同時包含以下兩個資料夾的專案。
+解壓縮後共有十一個檔案。請在 Antigravity 開啟同時包含以下兩個資料夾的專案。
 
 | 資料夾 | 內容 |
 | --- | --- |
 | `設計稿` | `home.pen`、`rooms.pen`、`booking.pen` 和共用設計庫 `isle.lib.pen` |
+| `website/css` | 三份共用樣式表，分別存放單一設計值、元件外觀與桌機及手機版面 |
 | `website/images` | 旅宿外觀照與三張房型照片 |
 
 > 設計稿會從 `website/images` 讀取照片，請保留原本的資料夾位置。下載時還沒有網頁，這是正常的。

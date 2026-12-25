@@ -2,35 +2,34 @@
 <rect width="100%" height="100%" fill="#FFFFFF"/>
 <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66776F"/></marker></defs>
 <rect x="18" y="18" width="1064" height="614" rx="22" fill="#F7F5EF"/>
-<text x="50" y="69" font-size="29" font-weight="600" text-anchor="start" fill="#23483E">07　每一頁依序載入四份共用樣式和一份專屬樣式</text>
-<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">開啟網頁原始碼，從上往下找五行樣式表連結。共用檔案的順序在三頁一致。</text>
-<rect x="50" y="152" width="238" height="63" rx="9" fill="#23483E"/>
-<text x="169.0" y="190.5" font-size="19" font-weight="600" text-anchor="middle" fill="white">1　variables.css</text>
-<text x="169" y="249" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">品牌與尺寸</text>
-<rect x="304" y="152" width="238" height="63" rx="9" fill="#23483E"/>
-<text x="423.0" y="190.5" font-size="19" font-weight="600" text-anchor="middle" fill="white">2　base.css</text>
-<text x="423" y="249" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">文字基礎</text>
-<rect x="558" y="152" width="238" height="63" rx="9" fill="#23483E"/>
-<text x="677.0" y="190.5" font-size="19" font-weight="600" text-anchor="middle" fill="white">3　components.css</text>
-<text x="677" y="249" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">元件外觀</text>
-<rect x="812" y="152" width="238" height="63" rx="9" fill="#23483E"/>
-<text x="931.0" y="190.5" font-size="19" font-weight="600" text-anchor="middle" fill="white">4　layout.css</text>
-<text x="931" y="249" font-size="18" font-weight="600" text-anchor="middle" fill="#23483E">共用格線</text>
-<path d="M205 267L205 309" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="50" y="69" font-size="29" font-weight="600" text-anchor="start" fill="#23483E">07　每一頁依序載入三份共用樣式和一份專屬樣式</text>
+<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">開啟網頁原始碼，從上往下找四行樣式表連結。共用檔案的順序在三頁一致。</text>
+<rect x="50" y="137" width="310" height="98" rx="12" fill="#23483E"/>
+<text x="205" y="175" text-anchor="middle" font-size="22" fill="white">1　variables.css</text>
+<text x="205" y="211" text-anchor="middle" font-size="18" fill="white">一個變數存一個值</text>
+<rect x="395" y="137" width="310" height="98" rx="12" fill="#23483E"/>
+<text x="550" y="175" text-anchor="middle" font-size="22" fill="white">2　components.css</text>
+<text x="550" y="211" text-anchor="middle" font-size="18" fill="white">組合字型、色彩與字距</text>
+<rect x="740" y="137" width="310" height="98" rx="12" fill="#23483E"/>
+<text x="895" y="175" text-anchor="middle" font-size="22" fill="white">3　layout.css</text>
+<text x="895" y="211" text-anchor="middle" font-size="18" fill="white">桌機與手機的排列</text>
+<rect x="50" y="245" width="1000" height="32" rx="10" fill="#D7E7DF"/>
+<text x="550" y="267" text-anchor="middle" font-size="17" fill="#23483E">每頁都載入以上三份，再選下方對應的一份</text>
+<path d="M205 280L205 309" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
 <rect x="50" y="318" width="310" height="66" rx="9" fill="#F8EAD7"/>
-<text x="205.0" y="358.0" font-size="22" font-weight="600" text-anchor="middle" fill="#98652E">5　home.css</text>
+<text x="205.0" y="358.0" font-size="22" font-weight="600" text-anchor="middle" fill="#98652E">4　home.css</text>
 <path d="M205 393L205 431" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
 <rect x="50" y="442" width="310" height="71" rx="9" fill="#E8F2FC"/>
 <text x="205.0" y="484.5" font-size="23" font-weight="600" text-anchor="middle" fill="#1C5984">index.html</text>
-<path d="M550 267L550 309" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M550 280L550 309" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
 <rect x="395" y="318" width="310" height="66" rx="9" fill="#F8EAD7"/>
-<text x="550.0" y="358.0" font-size="22" font-weight="600" text-anchor="middle" fill="#98652E">5　rooms.css</text>
+<text x="550.0" y="358.0" font-size="22" font-weight="600" text-anchor="middle" fill="#98652E">4　rooms.css</text>
 <path d="M550 393L550 431" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
 <rect x="395" y="442" width="310" height="71" rx="9" fill="#E8F2FC"/>
 <text x="550.0" y="484.5" font-size="23" font-weight="600" text-anchor="middle" fill="#1C5984">rooms.html</text>
-<path d="M895 267L895 309" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M895 280L895 309" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
 <rect x="740" y="318" width="310" height="66" rx="9" fill="#F8EAD7"/>
-<text x="895.0" y="358.0" font-size="22" font-weight="600" text-anchor="middle" fill="#98652E">5　booking.css</text>
+<text x="895.0" y="358.0" font-size="22" font-weight="600" text-anchor="middle" fill="#98652E">4　booking.css</text>
 <path d="M895 393L895 431" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
 <rect x="740" y="442" width="310" height="71" rx="9" fill="#E8F2FC"/>
 <text x="895.0" y="484.5" font-size="23" font-weight="600" text-anchor="middle" fill="#1C5984">booking.html</text>
