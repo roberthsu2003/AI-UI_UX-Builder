@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 728" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
 <rect width="100%" height="100%" fill="#FFFFFF"/>
 <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66776F"/></marker></defs>
-<rect x="18" y="18" width="1064" height="614" rx="22" fill="#F7F5EF"/>
+<rect x="18" y="18" width="1064" height="692" rx="22" fill="#F7F5EF"/>
 <text x="50" y="69" font-size="29" font-weight="600" text-anchor="start" fill="#23483E">06　從設計稿到可交付的檔案</text>
-<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">請 AI 先寫出對應關係，再開始輸出。每一行都能在專案內找到實際檔案。</text>
+<text x="50" y="109" font-size="19" font-weight="600" text-anchor="start" fill="#23483E">先對照設計稿，規劃要輸出的檔案。前三列是三頁共用的樣式表。</text>
 <rect x="50" y="150" width="300" height="60" rx="9" fill="#E6EEE9"/>
 <text x="200.0" y="187.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">設計庫變數</text>
 <path d="M357 180L404 180" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
@@ -13,13 +13,24 @@
 <rect x="745" y="150" width="305" height="60" rx="9" fill="#E8F2FC"/>
 <text x="897.5" y="187.0" font-size="19" font-weight="600" text-anchor="middle" fill="#1C5984">css/variables.css</text>
 <rect x="50" y="228" width="300" height="60" rx="9" fill="#E6EEE9"/>
-<text x="200.0" y="265.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">共用按鈕及房型卡片</text>
+<text x="200.0" y="265.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">共用文字、按鈕與房型卡片</text>
 <path d="M357 258L404 258" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
 <rect x="412" y="228" width="270" height="60" rx="9" fill="white"/>
 <text x="547.0" y="265.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">集中管理外觀</text>
 <path d="M691 258L734 258" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
 <rect x="745" y="228" width="305" height="60" rx="9" fill="#E8F2FC"/>
 <text x="897.5" y="265.0" font-size="19" font-weight="600" text-anchor="middle" fill="#1C5984">css/components.css</text>
+<g transform="translate(0 78)">
+<rect x="50" y="228" width="300" height="60" rx="9" fill="#E6EEE9"/>
+<text x="200.0" y="265.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">桌機與手機版面</text>
+<path d="M357 258L404 258" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="412" y="228" width="270" height="60" rx="9" fill="white"/>
+<text x="547.0" y="265.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">切換房卡欄數與明細位置</text>
+<path d="M691 258L734 258" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="745" y="228" width="305" height="60" rx="9" fill="#E8F2FC"/>
+<text x="897.5" y="265.0" font-size="19" font-weight="600" text-anchor="middle" fill="#1C5984">css/layout.css</text>
+</g>
+<g transform="translate(0 78)">
 <rect x="50" y="306" width="300" height="60" rx="9" fill="#F8EAD7"/>
 <text x="200.0" y="343.0" font-size="19" font-weight="600" text-anchor="middle" fill="#23483E">三份設計稿</text>
 <path d="M357 336L404 336" fill="none" stroke="#66776F" stroke-width="2.5" marker-end="url(#arr)"/>
@@ -46,4 +57,5 @@
 <text x="897.5" y="499.0" font-size="19" font-weight="600" text-anchor="middle" fill="#1C5984">website/images/</text>
 <rect x="48" y="555" width="1004" height="54" rx="14" fill="#23483E"/>
 <text x="69" y="590" font-size="19" font-weight="600" text-anchor="start" fill="white">網頁檔名都以 .html 結尾。交付時複製完整 website 資料夾，保留圖片與樣式的相對位置。</text>
+</g>
 </svg>
