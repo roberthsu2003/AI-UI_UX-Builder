@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 236" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle" fill="#18324a">
+  <rect width="100%" height="100%" fill="#fff"/>
+  <defs>
+    <g id="form">
+      <text y="0" font-size="13" font-weight="bold">會員登入</text>
+      <rect x="-36" y="10" width="72" height="12" rx="3" fill="#dce4ef"/>
+      <rect x="-36" y="28" width="72" height="12" rx="3" fill="#dce4ef"/>
+      <rect x="-36" y="46" width="72" height="14" rx="4" fill="#3657b0"/>
+    </g>
+    <g id="art">
+      <rect width="100" height="100" fill="#cef3eb"/>
+      <circle cx="68" cy="27" r="14" fill="#f9b740"/>
+      <path d="M0 75L34 32 66 70 86 51 100 68V100H0Z" fill="#168477"/>
+    </g>
+  </defs>
+  <path d="M385 18V218" stroke="#dce4ef"/>
+  <g font-size="21" font-weight="bold">
+    <text x="190" y="34">分工合作</text>
+    <text x="590" y="34">分別製作版本</text>
+  </g>
+  <g stroke="#aab9ce" fill="white">
+    <rect x="74" y="56" width="232" height="120" rx="10"/>
+    <rect x="411" y="56" width="170" height="120" rx="10"/>
+    <rect x="601" y="56" width="170" height="120" rx="10"/>
+  </g>
+  <use href="#art" x="84" y="66"/>
+  <use href="#form" x="244" y="91"/>
+  <use href="#art" transform="translate(421 66) scale(.6 1)"/>
+  <use href="#form" x="530" y="91"/>
+  <use href="#form" x="652" y="91"/>
+  <use href="#art" transform="translate(701 66) scale(.6 1)"/>
+  <g font-size="17">
+    <text x="190" y="208">甲畫插圖，乙做表單</text>
+    <text x="496" y="208">甲的登入頁</text>
+    <text x="686" y="208">乙的登入頁</text>
+  </g>
+</svg>
